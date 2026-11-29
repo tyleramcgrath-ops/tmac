@@ -14947,6 +14947,345 @@ Requests from the form land in your leads pipeline with what the job is, the ZIP
     published: '2026-11-28',
     status: 'published',
   },
+  {
+    slug: 'providence-law-firm-website-design',
+    title: 'Providence Law Firm Websites: Rhode Island Ad Rules',
+    description: 'Build a Providence law firm website that fits Rhode Island Rules 7.1 to 7.5: the responsible-lawyer line, referral disclaimers, specialist wording, firm names.',
+    kind: 'guide',
+    summary: [
+      'Rhode Island Rule 7.2(d) says every advertisement must include the name and office address of at least one lawyer or law firm responsible for its content, so put that line in the footer of every page.',
+      'If you advertise a practice area but refer most of those cases to other lawyers, Rule 7.2(f) requires one of two exact disclaimers on the page. Few states have this rule.',
+      'Claiming to be a certified specialist needs an approved certifying body, its name in the same communication and Rhode Island’s two-sentence court disclaimer under Rule 7.4(d).',
+      'Testimonials must be labeled as testimonials, paid ones must say so, and dramatizations must be identified (Rule 7.1(b) and (c)).',
+      'Rule 7.5 limits firm names: no comparisons like "Best," no names that promise results, and no "and Associates," "Group" or "Team" for a solo practice.',
+    ],
+    hero: { src: 'https://images.unsplash.com/photo-1725429431068-64f17a2a2347?auto=format&fit=crop&w=1600&q=75', alt: 'Downtown Providence skyline across the Providence River, with old wooden pier pilings in the foreground' },
+    body: `A Providence law firm website has to follow Rhode Island's version of the lawyer advertising rules, and a few of them are stricter or more specific than in neighboring states. Every page needs the name and office address of a lawyer or firm responsible for it. A practice area page for cases you mostly refer out needs one of two disclaimers written into Rule 7.2(f). Any claim of certification as a specialist needs the certifying body's name and a two-sentence statement about the Rhode Island Supreme Court. Testimonials and dramatizations must be labeled, and your firm name can't compare you to other lawyers or promise results. Build those into the site's structure once and every page you add later follows them automatically.
+
+This guide is based on Article V of the Rhode Island Supreme Court Rules, the [Rules of Professional Conduct](https://courts.ri.gov/Courts/SupremeCourt/Documents/Article%20v.%20Rules%20of%20Professional%20Conduct.pdf) (the version marked "Revised October 2023"), and the Rhode Island Judiciary's own courthouse pages, all read on November 29, 2026. It's practical guidance for building a website, not legal advice. Have a Rhode Island ethics lawyer review anything you're unsure about before it goes live.
+
+## Which Rhode Island rules apply to a law firm website?
+
+Five rules in Article V, numbered 7.1 to 7.5, decide almost everything a Providence firm can say online. Rule 7.2(a) expressly allows advertising "through written, recorded or electronic communication," so a website sits squarely inside these rules rather than in a gray zone.
+
+| Rule | What it controls | Where it shows up on your site |
+|---|---|---|
+| 7.1 | False or misleading communications, testimonials, dramatizations | Results pages, reviews, videos, every claim you make |
+| 7.2 | Advertising: responsible lawyer, fees, referral disclaimers, paying for leads | Footer, fee pages, practice area pages, marketing contracts |
+| 7.3 | Solicitation of prospective clients | Live chat, targeted emails, follow-up messages |
+| 7.4 | Fields of practice and certification as a specialist | Bios, practice area pages, headlines |
+| 7.5 | Firm names and letterheads | Your logo, domain name, page titles, lawyer listings |
+
+Rule 7.6 doesn't exist in Rhode Island's version; Article V goes straight from 7.5 to Rule 8.1.
+
+## What has to be on every page of a Rhode Island law firm site?
+
+Rule 7.2(d) is short: "Any communication made pursuant to this rule shall include the name and office address of at least one lawyer or law firm responsible for its content." The rule doesn't set a format or a position on the page. The simplest way to meet it on a website is a footer line that appears on every page, for example the firm's name, its Providence street address and the name of the partner responsible for the site's content.
+
+A footer matters because people rarely arrive at your home page. Someone searching for a Providence landlord-tenant lawyer usually lands straight on a practice area page or a blog post, so a responsible-lawyer line that lives only on the contact page leaves most entry points without it.
+
+Two related details belong near that line:
+
+1. **Jurisdictional limits.** Rule 7.5(b) says the identification of lawyers in a firm "shall indicate the jurisdictional limitations on those not licensed to practice in Rhode Island." Providence firms often have lawyers admitted only in Massachusetts or Connecticut. Each of those bios, and any page that lists the team, should say where that lawyer is admitted.
+2. **Out-of-state firms.** Comment 4 to Rule 5.5 describes an out-of-state lawyer who isn't establishing a Rhode Island office as one who, among other things, "does not use local contact information on letterhead, business cards, websites, or advertisements." If you aren't admitted in Rhode Island, a Providence phone number and address on your site can suggest an office you're not allowed to have.
+
+## Do you have to file or keep copies of your website?
+
+Rhode Island is one of the states with a filing rule, so this is a fair question. Rule 7.2(b) requires a copy of each print ad (other than yellow pages), radio recording and TV videotape to go to Supreme Court Disciplinary Counsel "prior to or within 48 hours of the first dissemination," and each print, radio and TV ad must be kept for three years after its last use, with a record of when and where it ran.
+
+Websites aren't in that list. Comment 5, though, says a record of an advertisement's content and use "is required," while making clear the rule "does not require that advertising be subject to review prior to dissemination." Read together, the safest practice is cheap: keep dated copies of your website's pages whenever you make a significant change, and keep them for at least three years. If a complaint ever turns on what a page said in a given month, you'll have the answer.
+
+Targeted emails and letters are different and clearly covered. Rule 7.3(d) requires a copy of a written, recorded or electronic solicitation to go to Disciplinary Counsel and another copy to be kept for three years. For identical messages sent to two or more people, one copy plus a list of recipients can be filed.
+
+![Downtown Providence office towers lit by late-afternoon sun, with a white church steeple and bare trees in front](https://images.unsplash.com/photo-1675452801464-34bcafa70f9a?auto=format&fit=crop&w=1200&q=75)
+
+## What is Rhode Island's referral disclaimer, and when do you need it?
+
+This is the rule most often missed by firms that copy a website design from another state. Rule 7.2(f) applies when a firm advertises a practice focus in particular fields but refers most of those cases to other lawyers. The page must then "clearly state" one of two sentences:
+
+- "Most cases of this type are not handled by this firm, but are referred to other attorneys."
+- If it applies: "While this firm maintains joint responsibility, most cases of this type are referred to other attorneys for principal responsibility."
+
+The practical test is honest bookkeeping. If your firm has a medical malpractice page but sends most of those matters to a trial firm and shares the fee, the disclaimer belongs on that page, close to the description of the service. If you actually handle the cases, you don't need it. When you're unsure, look at the last year of intake for that practice area before deciding.
+
+## Can a Providence firm advertise "no fee unless we win"?
+
+Yes, with a condition. Rule 7.2(e) says that if an ad states that no fee is charged unless there's a recovery, it "shall also state conspicuously if the client will be responsible for costs or expenses regardless of outcome." A contingency fee page that promises "no fee unless we win" in a large heading and mentions costs only in the engagement letter doesn't meet that standard.
+
+A clean way to write it: put the fee statement and the costs statement in the same paragraph, at the same size, and explain in plain words which costs a client might pay (filing fees, expert fees, medical records) whatever the outcome. Comment 10 to Rule 7.2 lists the distinction between fees and costs among the disclosures expected in lawyer advertising, so this paragraph is doing real work, not legal decoration.
+
+## How do testimonials, reviews and past results work under Rule 7.1?
+
+Rule 7.1 bans false or misleading communications, then names situations that count as misleading in Rhode Island:
+
+1. **Material misstatements or omissions.** A statement that leaves out a fact needed to keep it from being misleading counts, even if every word is true.
+2. **Unlabeled testimonials or endorsements.** A testimonial must be identified as one. If you paid for it, that must be disclosed. If it isn't from an actual client, that must be identified too.
+3. **Unlabeled dramatizations.** A reenactment or simulated description must be identified as one. In TV ads, the label has to stay on screen throughout.
+
+On a website, that means a reviews section headed "Client testimonials," with each quote from a real client, never a paid actor without a label. If you show a video that reenacts a crash, a caption such as "Dramatization" should sit on the video itself, not in a footnote.
+
+Past results need care. Comment 3 says an ad about results "may be misleading if presented so as to lead a reasonable person to form an unjustified expectation" that the same results would follow for others, and that a disclaimer or qualifying language "may preclude a finding" that it's misleading. If you publish verdicts or settlements, give the context that makes each one meaningful (the type of case, what was disputed) and add a plain statement that every case is different and past results don't predict future ones.
+
+Google has its own rules for reviews on your Business Profile: you can ask clients for reviews, but never offer anything in return or select only happy clients, according to [Google's guide to getting reviews](${REVIEW_TIPS}) and its [policy on fake engagement](${MAPS_POLICY}). Those rules and Rule 7.1 point the same way.
+
+## What can you say about specialties and certifications?
+
+Rule 7.4(a) lets you state that you do or don't practice in particular fields. "We handle workers' compensation claims" or "Our practice is limited to family law" is fine. Patent lawyers admitted before the USPTO may use "Patent Attorney," and admiralty lawyers may use "Admiralty" or "Proctor in Admiralty" (Rules 7.4(b) and (c)).
+
+Saying you are certified as a specialist is a different matter. Under Rule 7.4(d), you may only state or imply certification if three conditions are all met:
+
+1. The certifying organization is approved by an appropriate state authority or accredited by the American Bar Association.
+2. The organization's name "is clearly identified in the communication."
+3. The same communication includes this disclaimer: "The Rhode Island Supreme Court licenses all lawyers in the general practice of law. The court does not license or certify any lawyer as an expert or specialist in any particular field of practice."
+
+On a website, "the same communication" means the same page. If a lawyer's bio mentions board certification, the certifying body's name and both sentences belong on that bio, not on a separate disclaimer page reached from the footer. Comment 1 adds that words like "specializes" or "specialty" are still judged under Rule 7.1, so avoid them unless they're plainly accurate and supported.
+
+## What firm names and domain names are allowed in Rhode Island?
+
+Rule 7.5 is unusually helpful because its comment gives examples. A trade name is acceptable "so long as it is not misleading," and a distinctive website address may be used as a designation. The comment offers "Providence Personal Injury Group" and "Smith Criminal Defense Firm" as permissible, and "Best Tax Lawyers" (comparative) and "Tax Fixers" (suggests results) as not.
+
+Apply the same test to your domain name and page titles:
+
+- [ ] No comparative words such as "best," "top" or "No. 1" in the firm name or domain
+- [ ] No names that suggest outcomes, such as "winning" or "case fixers"
+- [ ] No suggestion of a connection to a government agency or a public or charitable legal services organization
+- [ ] "And Associates," "Group" or "Team" only if accurate; a solo practitioner can't use them
+- [ ] A geographic trade name may need a statement that you aren't a public legal aid office
+- [ ] Lawyers who share space but aren't partners don't share a firm name
+
+![A gondola passing under a stone bridge on the Providence River in front of downtown office buildings](https://images.unsplash.com/photo-1656095176667-fa75558b4ae7?auto=format&fit=crop&w=1200&q=75)
+
+## Is live chat on a law firm website allowed under Rule 7.3?
+
+Rule 7.3(a) bars soliciting professional employment "by in-person, live telephone or real-time electronic contact" when a significant motive is the lawyer's financial gain, with exceptions for other lawyers, people with a family, close personal or prior professional relationship, and businesses and public bodies on matters related to them. Comment 3 to Rule 7.2 notes that real-time electronic solicitation the prospective client didn't start falls under that ban.
+
+The distinction for a website is who starts the conversation. A chat box a visitor opens to ask a question is a response to that person. A chat window that pops open and has a person pressing a stranger to hire the firm right now looks much more like the real-time contact the rule addresses. If you use chat, set it to wait for the visitor, and train whoever answers it to collect facts and book a consultation rather than sell.
+
+Targeted follow-up is covered too. Under Rule 7.3(c), a written or electronic message to someone known to need legal help with a particular matter must carry the words "Advertising Material" at the beginning and end of the message, and Rule 7.3(b) forbids any solicitation once a person has asked not to be contacted. A general newsletter to people who signed up isn't the same as a message aimed at a specific accident victim, but the second kind is exactly what this rule was written for.
+
+## Can you pay for leads or a referral network?
+
+Rule 7.2(c) says a lawyer "shall not give anything of value to a person for recommending the lawyer's services," with exceptions for the reasonable cost of permitted advertising, the usual charges of a legal service plan or a not-for-profit lawyer referral service, buying a practice under Rule 1.17, and non-exclusive reciprocal referral agreements that clients are told about.
+
+Comment 6 spells out what you may pay for: online directory listings, domain-name registrations, banner ads, marketing staff and vendors, including "website designers." What you can't do is pay someone for channeling particular clients to you. Before signing with a lead service, ask how it's paid. A flat fee for advertising space is advertising; a fee per signed client starts to look like paying for a recommendation.
+
+The Rhode Island Bar Association runs a [Lawyer Referral Service](https://www.ribar.com/page.aspx?id=58) that the public reaches by phone, under which a lawyer consults with a caller for up to a half hour for free. It's an example of the not-for-profit referral service Rule 7.2(c) permits.
+
+## How do Providence clients search, and what pages should you build?
+
+People looking for a lawyer usually search by problem and place at once: "divorce lawyer Providence," "workers comp attorney Rhode Island," "eviction lawyer Pawtucket." Your site should have a page for each practice area that answers the questions a client in that situation actually has, written by someone who handles those cases. Google's guidance on [helpful, people-first content](${HELPFUL}) describes exactly this kind of page and warns against pages written only to rank.
+
+Knowing where a case will be heard is useful local substance. According to the Rhode Island Judiciary's [courthouse addresses page](https://www.courts.ri.gov/Pages/Courthouse%20Addresses%20and%20Directions.aspx):
+
+| Courthouse | Location | Courts |
+|---|---|---|
+| Licht Judicial Complex | 250 Benefit Street, Providence | Supreme and Superior Courts |
+| Garrahy Judicial Complex | One Dorrance Plaza, Providence | Superior, Family, District and Workers' Compensation Courts |
+| Noel Judicial Complex | 222 Quaker Lane, Warwick | Superior, Family and District Courts |
+| Murray Judicial Complex | 45 Washington Square, Newport | Superior, Family and District Courts |
+| McGrath Judicial Complex | 4800 Tower Hill Road, Wakefield | Superior, Family and District Courts |
+| Rhode Island Traffic Tribunal | 670 New London Avenue, Cranston | Traffic Tribunal |
+
+A family law page can explain that in Providence the Family Court sits at the Garrahy complex, not at the Licht building on Benefit Street; a criminal defense page can tell a client which building the District Court uses; a workers' compensation page can tell an injured worker where that court is. That's the information a nervous first-time client looks for, and it's specific enough that no generic template supplies it.
+
+Because Rhode Island is small, many firms serve the whole state from one Providence office. Build one strong page per practice area rather than a page per town with the town name swapped in; Google's [spam policies](${SPAM}) name doorway pages and scaled content as violations. Add a town page only where you have something true and different to say, such as a Newport or Warwick office.
+
+If you serve Spanish- or Portuguese-speaking clients, translate whole pages, list which lawyers and staff speak each language on their bios, and connect each translated page to its English version as Google explains in its guide to [localized versions](${HREFLANG}). Your Rule 7.2(d) footer line and any Rule 7.2(f) or 7.4(d) disclaimer should appear in the translated version too.
+
+![Aerial view of Providence with the river running through downtown toward Narragansett Bay](https://images.unsplash.com/photo-1670530898662-92dde9e3f64b?auto=format&fit=crop&w=1200&q=75)
+
+## A Providence law firm website checklist
+
+- [ ] Responsible lawyer or firm name and office address in the footer of every page (Rule 7.2(d))
+- [ ] Jurisdictional limits on every bio of a lawyer not admitted in Rhode Island (Rule 7.5(b))
+- [ ] Rule 7.2(f) disclaimer on any practice area page for cases you mostly refer out
+- [ ] Costs statement next to any "no fee unless we win" claim (Rule 7.2(e))
+- [ ] Testimonials labeled, paid ones disclosed, non-client endorsements identified (Rule 7.1(b))
+- [ ] Dramatizations labeled on the video or image itself (Rule 7.1(c))
+- [ ] Results shown with context and a plain statement about future cases
+- [ ] Certification claims name the certifying body and carry both sentences of the Rule 7.4(d) disclaimer on the same page
+- [ ] Firm name, domain and page titles pass Rule 7.5
+- [ ] Chat waits for the visitor; targeted emails say "Advertising Material" and are filed and kept under Rule 7.3
+- [ ] Lead and marketing contracts paid as advertising, not per referral (Rule 7.2(c))
+- [ ] Dated copies of the site kept after each major change
+- [ ] Google Business Profile name, address and phone match the site exactly
+
+For the parts every firm site shares, see our [law firm website checklist](/blog/law-firm-website-checklist) and our guide to [writing a practice area page that earns calls](/blog/practice-area-page-that-earns-calls). To compare neighboring states, read our [Boston law firm website guide](/blog/boston-law-firm-website-design) and our [Connecticut guide](/blog/connecticut-law-firm-website-design), and if you're budgeting, see [what a law firm website costs](/blog/law-firm-website-cost).
+
+## How SaySites builds a Providence law firm website
+
+SaySites gives every practice area its own page and every lawyer a bio with bar admissions, languages and background, so the jurisdictional note Rule 7.5(b) asks for has an obvious home. The footer is shared by every page, so one line with the responsible lawyer's name and your office address covers Rule 7.2(d) across the whole site. The consultation form can ask for the other party's name so you can check conflicts before calling back, and the firm is described to search engines as a LegalService with its name, address, phone and hours. No page goes live until it passes a 95+ speed check.
+
+You make changes by describing them. Tell Sofie, the assistant built into the editor, "add the Rule 7.2(f) referral sentence to the medical malpractice page," "note under Daniel's name that he's admitted in Massachusetts only," or "add a section to the family law page about hearings at the Garrahy complex." Each change waits as a draft until a lawyer approves it. Sofie never invents results, reviews or credentials; those come only from you.
+
+Law Firm Starter is $79 a month ([websites for law firms](/websites-for/law-firms), [pricing](/pricing)). [Start a 7-day free trial](/signup) and build your Providence site yourself, or [ask for a free redesign](/redesign) to see your current site rebuilt with your own content and a compliant footer before you decide.`,
+    faq: [
+      { q: "Does a Rhode Island law firm website have to name a responsible lawyer?", a: "Yes. Rule 7.2(d) says any advertising communication must include the name and office address of at least one lawyer or law firm responsible for its content. The rule doesn’t set a format, so most firms put that line in the website footer, where it appears on every page, including practice area pages and blog posts that people reach directly from search." },
+      { q: "Do Rhode Island lawyers have to file their website with Disciplinary Counsel?", a: "The filing sentence in Rule 7.2(b) lists print ads other than yellow pages, radio recordings and TV videotapes, and websites aren’t named. Comment 5 still says a record of an ad’s content and use is required, so keeping dated copies of your pages for three years is sensible. Targeted solicitation emails are clearly covered by Rule 7.3(d) filing and retention." },
+      { q: "What is the Rhode Island referral disclaimer for law firm ads?", a: "Rule 7.2(f) applies when a firm advertises a practice area but refers most of those cases to other lawyers. The ad must clearly state either “Most cases of this type are not handled by this firm, but are referred to other attorneys” or, if applicable, the joint-responsibility version of that sentence. Put it on the practice area page itself." },
+      { q: "Can a Rhode Island lawyer say they are a certified specialist online?", a: "Only if the certifying organization is approved by an appropriate state authority or accredited by the ABA, its name appears in the same communication, and the page includes Rule 7.4(d)’s disclaimer that the Rhode Island Supreme Court licenses all lawyers in general practice and doesn’t certify any lawyer as an expert or specialist in any field." },
+      { q: "Can a solo lawyer in Providence call the firm “and Associates”?", a: "No. Comment 2 to Rule 7.5 says a solo practitioner can’t use “and Associates,” “Group” or “Team,” and Rule 7.5(d) allows those terms only when accurate and descriptive of the firm. Trade names are allowed if not misleading: the comment gives “Providence Personal Injury Group” as acceptable and “Best Tax Lawyers” as comparative and not allowed." },
+      { q: "Are client testimonials allowed on a Rhode Island law firm website?", a: "Yes, if they’re honest and labeled. Rule 7.1(b) treats a testimonial or endorsement as misleading unless it’s identified as one, unless any payment for it is disclosed, and unless a non-client endorsement is identified as such. Dramatizations must be labeled too, and results should come with context so readers don’t form unjustified expectations about their own case." },
+      { q: "How much does a SaySites law firm website cost?", a: "Law Firm Starter is $79 a month after a 7-day free trial. It includes a page per practice area, lawyer bios with admissions and languages, a consultation form that can collect the other party’s name for conflict checks, LegalService structured data and a shared footer for the responsible lawyer and office address. A free redesign preview of your current site is also available." },
+    ],
+    about: ['Rhode Island Rules of Professional Conduct', 'Lawyer advertising rules', 'Law firm website design', 'Providence, Rhode Island'],
+    published: '2026-11-29',
+    status: 'published',
+  },
+  {
+    slug: 'new-york-city-plumber-website-design',
+    title: 'NYC Plumber Websites: Licensed Master Plumber Rules',
+    description: 'Build a New York City plumber website that meets Admin Code 28-408.6.2: your name, "N.Y.C. licensed plumber," license number and address, plus LL152 gas pages.',
+    kind: 'guide',
+    summary: [
+      'NYC Administrative Code 28-408.6.2 says websites, advertising, vehicles and stationery of a master plumber business must prominently show the licensee’s full name, the words "N.Y.C. licensed plumber," the license number and the business address.',
+      'Only a master plumber business, at least 51% owned by licensed master plumbers, may run a plumbing contractor business in the city or use "plumber" or "plumbing" in its name.',
+      'Your license must be tied to an established place of business inside the five boroughs; the Department of Buildings says a post office box, virtual office or home office won’t do.',
+      'Local Law 152 gas piping inspections are steady, scheduled work: most buildings other than one- and two-family homes need one at least every four years, filed in DOB NOW: Safety since July 27, 2026.',
+      'A good NYC plumbing site puts the license block in the footer, explains permits and inspections in plain words and links to the city’s license lookup.',
+    ],
+    hero: { src: 'https://images.unsplash.com/photo-1702677780313-079f79a6bed8?auto=format&fit=crop&w=1600&q=75', alt: 'A long row of brownstone townhouses behind street trees in Brooklyn, New York' },
+    body: `A New York City plumber's website has a legal job before it has a marketing one. Section 28-408.6.2 of the city's Administrative Code says that all business vehicles, advertising, websites and stationery used by a master plumber business must "display prominently" the licensee's full name, the words "N.Y.C. licensed plumber," the license number and the business address. Put that block in the footer so it appears on every page, make sure the business behind the site is a lawful master plumber business, and then build pages that explain the work New Yorkers actually need: emergencies, renovations, permits and the Local Law 152 gas piping inspections that come around every four years. That combination is what makes a site both lawful and worth calling from.
+
+This guide is based on Chapter 4 of Title 28 of the [NYC Administrative Code](https://www.nyc.gov/assets/buildings/codes-pdf/cons_codes_2022/2022GAP_Chapter4_LicensingWBwm.pdf) (the 2022 code as published by the Department of Buildings, which notes later amendments) and the Department of Buildings' own pages on permits and gas piping inspections, all read on November 29, 2026. It's practical guidance, not legal advice; check anything you're unsure about with DOB or a construction lawyer before it goes live.
+
+## What does NYC law require on a plumber's website?
+
+Section 28-408.6.2 is the rule written for this exact question. It covers "All business vehicles, advertising, websites and stationery used in connection with a master plumber business," and requires each to show four things prominently:
+
+1. The **full name of the licensee**, meaning the licensed master plumber, not only the company name.
+2. The words **"N.Y.C. licensed plumber."**
+3. The **licensee's license number.**
+4. The **business address.**
+
+The word "websites" is in the statute, so there's no question about whether it applies online. "Display prominently" is the part to take seriously in design: grey eight-point text at the very bottom of the contact page is a poor match for the word. A clear footer block that repeats on every page, in the same size as the rest of your footer text, is a better reading.
+
+On the DOB's own [plumbing project requirements page](https://www.nyc.gov/site/buildings/industry/project-requirements-registrant-plumbing-n-site-req.page), the department describes the same duty more loosely: the code "requires the LMP to include their license number and business information on trucks, business cards and advertisements." That page points to an older code section number, so cite 28-408.6.2 if anyone asks where the rule lives today.
+
+A footer block can be as simple as:
+
+> **Note:** [Licensee's full name], N.Y.C. licensed plumber, License No. [number]. [Business name], [street address], [borough], NY.
+
+If more than one licensed master plumber owns the business, list the one whose license the business operates under, and make sure the name matches what DOB has on file.
+
+## Who is allowed to advertise as a plumber in New York City?
+
+The city controls not just the work but the words. Three provisions matter for a website:
+
+- **The title.** Section 28-408.1 makes it unlawful to use "the title licensed master plumber, master plumber or any other title" in a way that suggests a license you don't have.
+- **The business name.** Under 28-408.6, no individual, corporation or partnership may "conduct a plumbing contractor business" in the city, or use "plumber" or "plumbing" in its name, unless it is a master plumber business. That means at least 51 percent of the control and voting stock is owned by licensed master plumbers, all plumbing and gas piping work is done by or under the direct and continuing supervision of one, and the people doing the work are employed by that business.
+- **Lending a license.** Section 28-401.16 says no license holder "shall authorize, consent to or permit the use of his or her license by or on behalf of any other person," and no unlicensed person may hold themselves out as licensed "by means of signs, sign cards, stationery, or in any other manner whatsoever."
+
+For a website, the practical consequences are straightforward. A general contractor or handyman service can't put up a "plumbing" page that implies it does the work itself. A licensed master plumber can't let a friend's renovation company use their license number on that company's site. And a company that markets plumbing under a brand name still needs the licensed master plumber's name and number on every page.
+
+A licensee can hold an interest in "only one other master plumber business," and both must be at the same place of business (28-408.6.4). If you run two brands for different neighborhoods, each website should show the same licensee and the same address.
+
+![Gas meters, regulators and grey steel gas piping mounted on a red brick wall](https://images.unsplash.com/photo-1607472586893-edb57bdc0e39?auto=format&fit=crop&w=1200&q=75)
+
+## What address can a NYC plumber put on the website?
+
+A real one in the city. Section 28-401.18 ties a licensee to a business with "an established place dedicated to the licensee's business with an address within the city of New York," and the code adds, "A post office box or virtual office is not acceptable." The DOB's plumbing requirements page puts it even more simply: licensed master plumbers "must have a place of business in New York City - not a home office."
+
+That has a useful side effect for local search. Google's [Business Profile guidelines](${GBP_GUIDELINES}) also exclude virtual offices and mailboxes, and businesses that serve customers at their homes are expected to set a service area rather than pretend to have a storefront in each borough ([Google's service-area guidance](${SERVICE_AREAS})). The address in your website footer, the address on your Business Profile and the address DOB has should be the same place. If customers don't visit your shop, you can hide the address on your Business Profile and still show it in the website footer, as the city's rule requires.
+
+## How should a plumber's site explain permits and DOB filings?
+
+People hiring a plumber for a renovation want to know who handles the paperwork. The answer in New York City is clear and worth putting on your site: according to the DOB's requirements page, "Permits for plumbing and fire suppression work are only issued to a Licensed Master Plumber" or a licensed master fire suppression contractor, and only those licensees "or the employees they supervise, may work on piping systems." The same page says plumbing job filings and permit requests are submitted in DOB NOW: Build, and "Applicants can no longer submit paper filing to the Department."
+
+A permits page on your website can turn that into something a co-op board, a brownstone owner or a restaurant manager understands:
+
+1. Which jobs need a permit and which are ordinary repairs (be specific about the work you do, and don't guess about work you don't).
+2. That you, as the licensed master plumber, file the job and pull the permit in DOB NOW: Build.
+3. What the customer needs to provide: building access, plans from their architect or engineer where needed, and contact details for the managing agent or board.
+4. How inspections and sign-offs work, and roughly when they happen in the job.
+
+That page also earns its place with search engines. Google says it wants pages written to help people, from someone with first-hand experience of the subject ([creating helpful, people-first content](${HELPFUL})). A licensed master plumber explaining how the city's permit process actually goes is exactly that.
+
+## Why should a NYC plumbing website have a Local Law 152 page?
+
+Because building owners search for it, and only licensed master plumbers can sign it off. The DOB's [periodic gas piping inspections page](https://www.nyc.gov/site/buildings/property-or-business-owner/gas-piping-inspections.page) says covered buildings' exposed gas piping "must be inspected by a Licensed Master Plumber (LMP), or a qualified individual working for an LMP," "at least once every four years," on a schedule set by the building's community district.
+
+| Sub-cycle | Community districts | Cycle 2 | Cycle 3 |
+|---|---|---|---|
+| A | 1, 3, 10 | 2024 | 2028 |
+| B | 2, 5, 7, 13, 18 | 2025 | 2029 |
+| C | 4, 6, 8, 9, 16 | 2026 | 2030 |
+| D | 11, 12, 14, 15, 17 | 2027 | 2031 |
+
+A few details from DOB's pages that a good inspection page should explain accurately:
+
+- **Which buildings.** The DOB's [Local Law 152 FAQ](https://www.nyc.gov/site/buildings/property-or-business-owner/ll152-faqs.page) says the law "applies to all properties except one- and two-family homes and other buildings classified in occupancy group R-3." New buildings get a ten-year exemption from their first certificate of occupancy.
+- **How it's filed now.** The FAQ says that starting July 27, 2026, the old GPS1 and GPS2 forms "are no longer required or accepted," and certifications are filed in DOB NOW: Safety. If your site still describes GPS forms, update it.
+- **Corrections.** If conditions need fixing, a correction certification is due within 120 days of the inspection, or 180 days where more time was indicated, and a one-time 180-day extension can be requested. DOB lists a $5,000 civil penalty for a late certification.
+- **Unsafe conditions.** If the inspector finds an unsafe condition, the licensed master plumber must notify the owner, the utility and DOB immediately.
+
+Write this page for property managers and boards: what the inspection involves in their kind of building, how you schedule access to tenant spaces, what happens if you find something, and how long corrections usually take. Don't promise a pass, don't quote penalties beyond DOB's own figures, and link to DOB's page so readers can check the schedule for their district.
+
+> **Tip:** Add the sub-cycle table to the page and update it when DOB publishes the next cycle. Owners in districts due next year are your best leads this year.
+
+![Open stud wall in a renovation with new grey plumbing supply and drain lines roughed in](https://images.unsplash.com/photo-1768321918210-a775e4c88f08?auto=format&fit=crop&w=1200&q=75)
+
+## What pages does a New York City plumber website need?
+
+New Yorkers searching for a plumber are usually in one of three situations: something is leaking right now, a renovation needs a licensed plumber to file, or a building needs an inspection or a repair to clear a violation. Build pages for each:
+
+1. **Home page** with your phone number at the top, the boroughs you serve, your hours and whether you answer emergency calls at night.
+2. **One page per service:** leak and burst pipe repair, drain and sewer work, water heaters and boilers where you do them, gas piping, fixture installation, renovation plumbing, backflow devices if you test them.
+3. **A Local Law 152 page,** as described above, if you do gas piping inspections.
+4. **A permits and filings page** explaining DOB NOW: Build in plain words.
+5. **A service area page** listing the boroughs and neighborhoods you actually cover. Add a borough page only when you have something real to say about that borough, such as a separate crew or a type of building you work on often there. Google's [spam policies](${SPAM}) name doorway pages, near-identical pages made for each place name, as a violation.
+6. **An about page** with the licensed master plumber's name, license number, a short background and the business address, plus a link to DOB's [license and registration lookup](https://www.nyc.gov/site/buildings/industry/check-license-registration-status.page) so customers can check you.
+7. **Reviews** that are real and word for word. Google prohibits paying for or filtering reviews ([fake engagement policy](${MAPS_POLICY})).
+8. **A short request form:** what's wrong, the address or ZIP code, the type of building and how soon they need you.
+
+New York is a city of many languages. If many of your customers speak Spanish, Chinese, Russian or another language, translate whole pages rather than a single banner, and connect each version to its English page as Google explains in its guide to [localized versions](${HREFLANG}). The license block belongs on the translated pages too, with "N.Y.C. licensed plumber" kept exactly as the code words it.
+
+![Red brick apartment building with arched entrances and iron balconies on a tree-lined Brooklyn Heights street](https://images.unsplash.com/photo-1722179320614-77669c9ac0b9?auto=format&fit=crop&w=1200&q=75)
+
+## How should a plumber's site handle building types in New York?
+
+The building decides almost everything about a plumbing job here, so say which ones you work in. A brownstone owner wants to know you've opened walls in a hundred-year-old house before. A co-op board wants to know you deal with managing agents, alteration agreements and insurance certificates. A restaurant wants grease interceptor and gas work done around service hours.
+
+A short "Who we work for" section on the home page, with a sentence or two about each building type you actually serve, does three things. It tells customers they've found the right plumber, it gives search engines plain text that matches how people describe their situation, and it keeps you from attracting calls for work you don't do. Use your own project photos where you can; a stock picture of a pipe says less than a photo of your crew in a basement boiler room. Mark up the business as a [Plumber](https://schema.org/Plumber) in your structured data, following Google's guide to [local business structured data](${LOCAL_SD}), and keep the name, address and phone identical to the footer.
+
+## A NYC plumber website checklist
+
+- [ ] Footer on every page shows the licensee's full name, "N.Y.C. licensed plumber," the license number and the business address (28-408.6.2)
+- [ ] Business is a master plumber business before "plumber" or "plumbing" appears in its name (28-408.6)
+- [ ] No other company's site uses your license, and you don't use anyone else's (28-401.16)
+- [ ] Address is an established place of business in the city, not a P.O. box, virtual office or home office (28-401.18)
+- [ ] Same name, address and phone on the website, Google Business Profile and DOB records
+- [ ] Trucks in website photos show the same license details as the footer
+- [ ] Permits page explains DOB NOW: Build filings accurately
+- [ ] Local Law 152 page uses DOB's schedule, DOB NOW: Safety and DOB's own deadlines
+- [ ] Borough pages only where each has real, different content
+- [ ] Link to DOB's license lookup from the about page
+- [ ] Reviews real and never paid for
+- [ ] Translated pages complete, with the license block included
+- [ ] Request form asks about the job, the address and the building type
+
+For the basics every trade site shares, read our [home service website checklist](/blog/home-service-website-checklist) and our guide to [service-area businesses on Google](/blog/service-area-business-google). To see how other cities handle plumbing licenses online, compare our [Chicago plumber website guide](/blog/chicago-plumber-website-design) and our [Seattle plumber website guide](/blog/seattle-plumber-website-design).
+
+## How SaySites builds a New York City plumber website
+
+A SaySites plumbing site comes with a page for each service, a service-area page, a tap-to-call number and a job request form on every page. The footer is shared by every page, so one license block, with your name, "N.Y.C. licensed plumber," your number and your address, covers 28-408.6.2 across the whole site. The business is described to search engines as a Plumber, photos you upload are resized for phones, and no page can go live until it passes a 95+ speed check.
+
+You edit by saying what you want. Tell Sofie, the assistant built into the editor, "put my license block in the footer," "write a Local Law 152 page for co-op boards in Queens," or "add a section about brownstone renovations." Each change waits as a draft until you approve it. Sofie never makes up licenses, reviews or project photos; those come from you.
+
+Requests from the form land in your leads pipeline with what's wrong, the ZIP code and how soon they need you, so you can call, text or email back from a job site. The Site plan is $15 a month with hosting included ([websites for plumbers](/websites-for/plumbers), [all plans](/pricing)). [Start a 7-day free trial](/signup) and build your NYC plumbing site yourself, or [ask for a free redesign](/redesign) to see your current site rebuilt with your license block in place before you decide.`,
+    faq: [
+      { q: "What must a NYC plumber put on their website?", a: "NYC Administrative Code 28-408.6.2 says all business vehicles, advertising, websites and stationery of a master plumber business must prominently display the licensee’s full name, the words “N.Y.C. licensed plumber,” the license number and the business address. Putting that block in the site footer shows it on every page, including pages people reach straight from search." },
+      { q: "Can a general contractor advertise plumbing in New York City?", a: "Not as its own plumbing business. Under 28-408.6, only a master plumber business, at least 51 percent owned and controlled by licensed master plumbers, may conduct a plumbing contractor business in the city or use “plumber” or “plumbing” in its name. Section 28-401.16 also bars licensees from letting anyone else use their license." },
+      { q: "Can a NYC plumber list a home or virtual office on their website?", a: "No. Section 28-401.18 requires an established place dedicated to the business with an address in New York City, and says a post office box or virtual office isn’t acceptable. DOB’s plumbing requirements page adds that licensed master plumbers need a place of business in the city, not a home office. Use that address in your footer." },
+      { q: "Who can do a Local Law 152 gas piping inspection?", a: "DOB says exposed gas piping in covered buildings must be inspected by a licensed master plumber or a qualified individual working for one, at least every four years, on a schedule set by community district. One- and two-family homes and other R-3 buildings are exempt. Since July 27, 2026, certifications are filed in DOB NOW: Safety instead of on GPS forms." },
+      { q: "How can customers check a NYC plumber’s license?", a: "The Department of Buildings has a “Check License & Registration Status” page that links to its search for skilled trades licensees. A plumbing website can link to that page from the about page and show the license number in the footer, so customers can confirm the licensee and number match before they hire." },
+      { q: "Should a NYC plumber make a page for every neighborhood?", a: "Only where you have something real and different to say. Google’s spam policies treat near-identical pages made for each place name as doorway pages. A service area page listing the boroughs and neighborhoods you cover, plus borough pages where you have a separate crew or a specific kind of building work, serves customers better." },
+      { q: "How much does a SaySites plumbing website cost?", a: "The Site plan is $15 a month after a 7-day free trial, with hosting included. It comes with a page per service, a service-area page, tap-to-call, a job request form, a shared footer for your NYC license block, Plumber structured data and a 95+ speed check on every page. A free redesign preview of your current site is also available." },
+    ],
+    about: ['NYC Administrative Code 28-408', 'Licensed master plumber', 'Local Law 152 gas piping inspections', 'New York City'],
+    published: '2026-11-29',
+    status: 'published',
+  },
   // The pillar guides, one a day after these (lib/articles-pillars).
   ...PILLAR_ARTICLES,
 ]
