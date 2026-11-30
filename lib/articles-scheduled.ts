@@ -15286,6 +15286,338 @@ Requests from the form land in your leads pipeline with what's wrong, the ZIP co
     published: '2026-11-29',
     status: 'published',
   },
+  {
+    slug: "personal-injury-lawyer-website",
+    title: "Personal Injury Lawyer Website: What It Must Include",
+    description: "What a personal injury lawyer website needs: case type pages, contingency fee wording, results and reviews within the rules, and intake that works at night.",
+    kind: 'guide',
+    summary: [
+      "Build one genuinely useful page per kind of injury case you take, not one catch-all page and not dozens of near-identical town pages.",
+      "Explain the contingency fee plainly, including who pays case costs if there is no recovery. Texas Rule 7.02(c) requires that statement in any ad offering contingent fees.",
+      "Show past results with context and a nearby disclaimer. New York dropped its mandatory disclaimer in 2026, but its state bar suggests firms may still want one.",
+      "Since October 21, 2024, the FTC rule on reviews bans fake, bought and certain insider reviews, and law firms are covered.",
+      "Make intake fast and safe: tap-to-call on every page, a short form with a conflict check, and a reply plan for nights and weekends.",
+    ],
+    hero: { src: "https://images.unsplash.com/photo-1556086744-7502d61b1af5?auto=format&fit=crop&w=1600&q=75", alt: "Two cars stopped in the road after a daytime collision" },
+    body: `A personal injury lawyer website has one job above the rest: help a hurt, stressed person decide, usually on a phone and often the same day, that your firm is the one to call. To do that it needs a page for each kind of injury case you take, a plain explanation of how your contingency fee works (including who pays case costs, which some states require you to say), past results shown with honest context, real reviews gathered the lawful way, and an intake path that works at 11 p.m. from a hospital waiting room. Your state's lawyer advertising rules apply to every one of those pages, so build them in from the start rather than patching them later.
+
+This guide is for firm owners and marketing partners choosing or rebuilding a personal injury site. It isn't legal advice: your own state bar's rules decide what your site may say, and the examples below show how two large states handle the same questions differently.
+
+## What makes a personal injury website different from other law firm sites?
+
+Three things set personal injury apart, and each one changes how the site should be built.
+
+1. **The reader is in a bad moment.** Someone searching for an injury lawyer may be in pain, missing work, dealing with a damaged car and fielding calls from an insurance adjuster. They want to know whether they have a case, what it will cost them and what happens next. Pages that open with the firm's history make them work too hard.
+2. **The fee is the first objection.** Most injury clients can't pay hourly. The contingency fee is the reason they can hire you at all, so how you describe it matters more than on almost any other practice area page, and it is exactly where lawyer advertising rules get specific.
+3. **Timing matters to the case.** Evidence fades, deadlines run and insurers move quickly. Your site should make it easy to reach a person, or at least to leave the facts, at any hour.
+
+Everything else follows from those three: the page structure, the fee page, the results section, the reviews and the intake form.
+
+## Which pages should a personal injury law firm website have?
+
+Build around the cases people actually have, not around legal categories. A practical structure looks like this:
+
+| Page | What it should answer |
+|---|---|
+| Home | What you handle, where, how the fee works in one sentence, and a way to call or send the facts |
+| One page per case type | Car crashes, truck crashes, motorcycle crashes, falls on someone's property, injuries at work, wrongful death: what to do first, what affects the case, how you help |
+| How fees and costs work | The percentage basis, who pays costs if there's no recovery, when costs come out |
+| Results | Selected outcomes with the context a reader needs to understand them |
+| Reviews | Real client reviews, gathered and shown lawfully |
+| Attorney pages | Each lawyer's admissions, experience and the cases they handle |
+| What to do after an injury | A practical guide people can use before they ever call you |
+| Contact | Phone, office address, hours and a short form |
+
+Each case type page should stand on its own. Someone hit by a commercial truck has different questions from someone who slipped in a grocery store: who else might be responsible, what records exist, what the insurer will ask for. A single "Personal Injury" page that lists ten case types in a paragraph answers none of them well. Our guide to [practice area pages that earn calls](/blog/practice-area-page-that-earns-calls) walks through how to write each one.
+
+Resist the urge to multiply pages that say the same thing. Google's [spam policies](https://developers.google.com/search/docs/essentials/spam-policies) treat doorway pages, sites or pages made to rank for similar searches that funnel visitors to one place, as spam. A real page for each kind of case you handle is useful. Thirty near-identical "car accident lawyer in [suburb]" pages are not.
+
+![A red car with front-end damage loaded onto a flatbed tow truck](https://images.unsplash.com/photo-1673187139211-1e7ec3dd60ec?auto=format&fit=crop&w=1200&q=75)
+
+## How should a personal injury website explain contingency fees?
+
+Say it plainly, then say what it doesn't cover. "No fee unless we win" is the phrase most firms reach for, and it is also the phrase most likely to need a qualifier, because a client who loses can still owe case costs under some fee agreements. Many states require you to say which applies.
+
+Texas is a clear example. Under Texas Disciplinary Rule 7.02(c), as published by the [Texas Center for Legal Ethics](https://legalethicstexas.com/resources/rules/texas-disciplinary-rules-of-professional-conduct/advertisements/), "If an advertisement by a lawyer discloses a willingness to render services on a contingent fee basis, the advertisement must state whether the client will be obligated to pay for other expenses, such as the costs of litigation." The same rule requires every advertisement to "publish the name of a lawyer who is responsible for the content of the advertisement and identify the lawyer's primary practice location," and Rule 7.02(d) holds you to any specific fee you advertise for the period the ad is expected to attract clients, up to a year unless you promise longer. Our [Houston law firm guide](/blog/houston-law-firm-website-design) covers the rest of the Texas rules.
+
+Whatever your state requires, a good fee page answers these questions in this order:
+
+1. **What percentage do you charge, and is it fixed or does it change** if the case settles early, goes to trial or is appealed?
+2. **What are case costs?** Filing fees, medical records, expert witnesses, depositions. Give examples so the word means something.
+3. **Who pays costs if there's no recovery?** State the answer that matches your actual fee agreement.
+4. **Are costs taken out before or after your percentage is calculated?** Show a simple worked example with round, clearly hypothetical numbers.
+5. **What about medical bills and liens?** Explain in general terms that medical providers or insurers may have a claim on part of a settlement, and that you'll explain how that works in their case.
+6. **Is the first consultation free?** If it is, say so, and say what it includes.
+
+> **Watch out:** The fee page has to match the fee agreement you actually sign with clients. If the page says one thing about costs and the agreement says another, the page is the problem, and it is the first thing a grievance committee will read.
+
+## How do you show past results and verdicts without breaking advertising rules?
+
+Results are persuasive, which is exactly why every state regulates them. The common thread is that a result must not be misleading, and a big number shown with no context can create the impression that every client will get something similar.
+
+New York's rules show how this has shifted. As of June 1, 2026, New York adopted rules modeled on the ABA's 2018 Model Rules, and its old requirement that results carry the statement "Prior results do not guarantee a similar outcome" was eliminated, according to the New York State Bar Association's [summary of the amendments](https://nysba.org/wp-content/uploads/2026/08/The-Amendments-to-the-Advertising-Rules.pdf). The same summary adds that "lawyers may want to consider using the disclaimer to avoid the charge that their ads are misleading because of differences in the facts." Our [New York law firm website rules](/blog/new-york-law-firm-website-rules) guide has the full picture for firms there.
+
+Whatever your state says, these practices keep a results page honest and useful:
+
+- **Give each result its context.** The kind of case, the injury, and whether it was a settlement or a verdict. A reader learns more from "settlement for a client whose shoulder injury required surgery after a rear-end crash" than from a number in large type.
+- **Say whether the figure is gross or net,** if your state requires it or if the difference would change how a reader understands it.
+- **Put a short disclaimer beside the results,** not in the footer, even where it's no longer mandatory. Every case turns on its own facts, and readers deserve to know that.
+- **Use only real, accurate results,** with the client's consent where your rules or your confidentiality obligations call for it.
+- **Keep comparisons out unless you can prove them.** "Highest verdicts in the state" is a factual claim, and factual claims about your firm must be true.
+
+## Can a personal injury website show client reviews and testimonials?
+
+Yes, with care on three fronts: your bar's rules, federal consumer protection law and Google's own guidelines.
+
+**Federal law.** The Federal Trade Commission's [Trade Regulation Rule on the Use of Consumer Reviews and Testimonials](https://www.federalregister.gov/documents/2024/08/22/2024-18519/trade-regulation-rule-on-the-use-of-consumer-reviews-and-testimonials), in effect since October 21, 2024, prohibits buying or selling fake reviews, buying positive or negative reviews, certain insider reviews without clear disclosure of the relationship, company-controlled review websites that claim to be independent, certain review suppression practices, and buying or selling fake indicators of social media influence. Law firms are not exempt. Never write reviews for clients, never pay for them, and never reward only the clients who leave five stars.
+
+**Your bar's rules.** Most states treat testimonials as advertising that must not be misleading. Some ask for disclosure when a testimonial was paid for or when the speaker is an actor. Check your own rule before you publish.
+
+**Google.** If you add review stars to your site's structured data, know that Google's [review snippet guidelines](https://developers.google.com/search/docs/appearance/structured-data/review-snippet) support ratings for a local business or organization only on sites that capture reviews about other businesses, and they point to the rules on self-serving reviews. Reviews of your own firm, marked up on your own site, generally won't earn stars in results. Show them on the page for readers; don't expect markup to turn them into stars.
+
+The best review strategy for an injury firm is a simple, consistent request after a matter closes, sent to every client, asking for honest feedback. Our guide on [asking for Google reviews the right way](/blog/ask-for-google-reviews-the-right-way) covers the mechanics.
+
+![A damaged silver car with a crushed hood and broken headlight after a collision](https://images.unsplash.com/photo-1597328290883-50c5787b7c7e?auto=format&fit=crop&w=1200&q=75)
+
+## Where is the line between advertising and solicitation online?
+
+A website, a blog post and a search ad are advertising: the person finds you. Solicitation is you reaching out to a specific person you know needs help, and the strictest limits apply to live, person-to-person contact. New York's amended Rule 7.3, for example, "prohibits live in-person contact in most cases," per the NYSBA summary.
+
+Some limits sit outside bar rules entirely. The same NYSBA summary notes that New York's 2026 changes did not affect federal statutes that prohibit certain unsolicited communications about personal injury or wrongful death claims after airplane or rail accidents, citing 49 U.S.C. 1136 and 1139. Some states also set their own waiting periods for contacting accident victims; New York had a 30-day ban on solicitation in personal injury and wrongful death cases until the 2026 amendments removed it. Check your own state's rule before running any targeted campaign.
+
+For the website itself, a few practical rules keep you on the right side of the line:
+
+- Let people come to you. A chat box that waits for the visitor to start the conversation is very different from a pop-up that pressures a hurt person to sign tonight, but check how your state treats live chat before you add one.
+- Don't let any automated tool send messages that you haven't approved.
+- Make sure any lead service or referral partner you pay follows your state's rules on paying for recommendations, because their conduct can become yours.
+
+## What should a personal injury intake form ask?
+
+Less than you think, and nothing confidential before you've checked for conflicts. The form's job is to start a conversation, not to take a full statement. A good form asks for:
+
+1. Name and the best way to reach them (phone, text or email).
+2. What happened, as a short choice: car crash, truck crash, motorcycle crash, fall, injury at work, something else.
+3. When it happened.
+4. Whether they were hurt and have seen a doctor.
+5. Whether they've already spoken with an insurance company.
+6. The name of the other person or company involved, so you can run a conflict check before you call back.
+
+Then add a line near the button saying not to send confidential details until someone from the firm has been in touch. Keep every extra question optional so nobody abandons the form halfway. And put a tap-to-call button where a thumb can reach it on every page, because many injured people would rather talk than type.
+
+> **Tip:** Measure how long it takes your firm to answer a new inquiry, including at night and on weekends. A fast reply is something you control completely, and no website design can make up for a slow one.
+
+## What do Google Business Profile rules mean for personal injury firms?
+
+Your Business Profile often sits beside your website in local results, and its rules are strict about names. Google's [Business Profile guidelines](https://support.google.com/business/answer/3038177) say your name "should reflect your business's real-world name," and "Including unnecessary information in your business name isn't permitted, and could result in the suspension of your Business Profile." A profile named "Example Law Car Accident Injury Lawyer" when the sign on the door says "Example Law" breaks that rule.
+
+The guidelines also treat lawyers as individual practitioners. A lawyer in a public-facing role can have a profile of their own, and it "may include title or degree certification (for example Dr., MD, JD, Esq., CFA)." Where several lawyers practice at one office, the firm should have its own profile for that location, and each practitioner's profile "should include only the name of the practitioner." And "A practitioner shouldn't have multiple Business Profiles to cover all of their specializations," so one lawyer doesn't get a car accident profile and a separate truck accident profile.
+
+Match your website's office page to the profile exactly: the same firm name, street address and phone number. Google's guide to [local business structured data](https://developers.google.com/search/docs/appearance/structured-data/local-business) explains how to describe the office so search engines read it correctly, and [schema.org's LegalService type](https://schema.org/LegalService) is the right type for a law office.
+
+## How do personal injury websites earn a place in Google and AI answers?
+
+The same way they earn trust from readers: by answering questions completely and accurately. Google's guidance on [creating helpful, reliable, people-first content](https://developers.google.com/search/docs/fundamentals/creating-helpful-content) asks whether content provides original information, demonstrates first-hand expertise and leaves a reader feeling they've learned enough to reach their goal. An injury firm is unusually well placed to do that, because you know what clients get wrong in the first week after a crash.
+
+Pages that tend to serve readers well, and that AI answers can quote cleanly, include:
+
+- **"What to do after a car crash in [your state]"**, written step by step: safety, reporting, photos, medical care, insurance calls, what not to sign.
+- **"How long do I have to file an injury claim?"**, explaining that deadlines vary by state and claim type and that some, such as claims against government bodies, can be much shorter. Give your state's rule only after you've checked the statute, and link to it.
+- **"Should I talk to the other driver's insurance company?"**, explaining the general risks without telling the reader what to do in their case.
+- **One page per case type**, each with its own common questions answered in short paragraphs.
+
+Write each answer in the first two sentences under a question-style heading, then add the detail. That format helps readers who skim and helps answer engines that pull a passage. Our guide to [Google's AI Overviews for law firms](/blog/google-ai-overviews-for-law-firms) explains how those answers choose sources.
+
+![A toy car and a wooden gavel on a table](https://images.unsplash.com/photo-1654588833543-f231a643ee72?auto=format&fit=crop&w=1200&q=75)
+
+## Personal injury website checklist
+
+Use this before you launch or before you sign with any vendor.
+
+- [ ] A separate, genuinely useful page for each kind of injury case you take
+- [ ] A fee page that states the percentage basis and who pays costs if there's no recovery, matching your fee agreement
+- [ ] The responsible lawyer named, with contact information, as your state requires
+- [ ] Results shown with context and a nearby disclaimer
+- [ ] Reviews collected from every closed matter, never bought, written or filtered
+- [ ] A short intake form with a conflict check and a "don't send confidential details yet" line
+- [ ] Tap-to-call on every page, and a plan for answering after hours
+- [ ] A Google Business Profile whose name matches your real-world name, with no keywords added
+- [ ] Office details that match the profile exactly, with LegalService structured data
+- [ ] A fast, accessible mobile site
+- [ ] Every page checked against your own state's advertising rules before it goes live
+
+Our full [law firm website checklist](/blog/law-firm-website-checklist) covers the parts every practice area shares, and our guide to [what a law firm website should cost](/blog/law-firm-website-cost) shows how to compare quotes.
+
+## How does SaySites handle a personal injury firm's website?
+
+SaySites builds law firm sites with the pieces above already in place, and you stay in control of every word. A Law Firm Starter site includes a page for every practice area, attorney profiles and office pages, and a consultation request on every page. You can turn on a personal injury question set for any page with a form: it asks what happened (car, truck or motorcycle accident, slip and fall, injury at work or something else), when, whether the person was hurt and has seen a doctor, whether they've spoken with an insurance company, and the other party's name for a conflict check. Every question is optional, and the answers arrive with the lead.
+
+Leads land in a pipeline with instant replies, alerts and follow-up reminders, intake staff can have their own logins, and leads can go to Clio Grow, HubSpot, Salesforce or Pipedrive. Attorney advertising notices and disclaimers sit in the footer, every page has to pass a 95+ speed check before it goes live, and the site is marked up as a legal business with its attorneys and services described in structured data.
+
+You make changes by saying what you want. Ask Sofie, the built-in assistant, to "add a page about truck accident cases" or "put a results disclaimer under our verdicts," and each change waits as a draft until you approve it. Sofie never invents results, reviews or credentials; those come from you. And SaySites never promises rankings or a number of cases.
+
+Law Firm Starter is $79 a month or $790 a year, with no setup fee and no contract; see every plan on the [pricing page](/pricing) and everything a firm site includes on our [websites for law firms](/websites-for/law-firms) page. Then [start a 7-day free trial](/signup) and build your injury firm's site yourself, or [request a free redesign](/redesign) to see your current site rebuilt with your own content before you spend anything.`,
+    faq: [
+      { q: "What should a personal injury lawyer website include?", a: "A page for each kind of injury case you take, a clear page on how your contingency fee and case costs work, attorney pages, results shown with context, real client reviews, a guide to what to do after an injury, and a short intake form with tap-to-call on every page. Every page should be checked against your state’s lawyer advertising rules before it goes live." },
+      { q: "Can a personal injury firm website say “no fee unless we win”?", a: "Usually yes, but many states require a qualifier. Texas Rule 7.02(c), for example, says any ad offering contingent fees must state whether the client will be obligated to pay other expenses, such as the costs of litigation. Make sure the wording on your site matches the fee agreement you actually sign with clients." },
+      { q: "Do I need a disclaimer next to verdicts and settlements?", a: "It depends on your state. New York eliminated its mandatory “Prior results do not guarantee a similar outcome” statement on June 1, 2026, though the state bar’s summary suggests lawyers may still want to use it. Whatever your rule says, a short disclaimer beside your results, plus context for each result, keeps the page from misleading readers." },
+      { q: "Can a law firm pay for or reward client reviews?", a: "No. The FTC’s rule on consumer reviews and testimonials, in effect since October 21, 2024, bans buying positive or negative reviews, fake reviews and certain undisclosed insider reviews, among other practices. Your bar’s rules on testimonials apply as well. Ask every client the same simple question after a matter closes and let them answer honestly." },
+      { q: "Can I put injury keywords in my Google Business Profile name?", a: "No. Google’s Business Profile guidelines say your name should reflect your real-world name and that adding unnecessary information can lead to suspension. Lawyers can have their own practitioner profiles, which may include a title such as Esq., but one lawyer shouldn’t have separate profiles for each specialty." },
+      { q: "What should a personal injury intake form ask?", a: "Keep it short: name and contact details, what happened, when, whether the person was hurt and has seen a doctor, whether they have spoken with an insurer, and the other party’s name for a conflict check. Make every extra question optional, and add a line asking people not to send confidential details until the firm has been in touch." },
+      { q: "How much does a SaySites personal injury law firm website cost?", a: "Law Firm Starter is $79 a month or $790 a year, with a 7-day free trial, no setup fee and no contract. It includes practice area and attorney pages, a consultation request on every page, an optional personal injury question set with a conflict-check field, advertising notices, a leads pipeline and staff logins. You can also request a free redesign of your current site first." },
+    ],
+    about: ["Personal injury law firm website", "Law firm website design", "Attorney advertising rules", "Contingency fees"],
+    published: '2026-11-30',
+    status: 'published',
+  },
+  {
+    slug: "san-antonio-roofing-website-design",
+    title: "San Antonio Roofer Website Guide: Texas Deductible Law",
+    description: "Build a San Antonio roofing website that follows Texas law: no deductible waivers, no claim adjusting, the 12-point notice, re-roof permits and local trust.",
+    kind: 'guide',
+    summary: [
+      "Texas Business and Commerce Code 27.02 makes it a Class B misdemeanor to advertise or promise to pay, waive, absorb or rebate a homeowner’s insurance deductible.",
+      "Insurance Code 4102.163 bars a roofer from acting as a public adjuster or advertising to adjust claims on jobs it does, and TDI says that includes what your website implies.",
+      "Texas has no state license for reroofing (a 2025 bill to create one stalled), so your site has to show the proof a license lookup would: address, insurance, real jobs.",
+      "A Bexar County office you have kept for a year or more puts you outside the storm-repair contract rules aimed at out-of-town crews, so make your address easy to see.",
+      "The City of San Antonio requires a permit for re-roofing, and a change in pitch or materials needs an engineer’s report. Explain that on your replacement page.",
+    ],
+    hero: { src: "https://images.unsplash.com/photo-1630686726086-41df042f1be4?auto=format&fit=crop&w=1600&q=75", alt: "The Tower of the Americas in San Antonio silhouetted against a sunset sky" },
+    body: `A San Antonio roofing website has to win the trust of homeowners who usually have an insurance claim on their mind, and Texas law limits what a roofer may say about that claim. You can't offer to waive, absorb or rebate a deductible, you can't advertise that you'll adjust or negotiate the claim, and contracts paid from insurance proceeds need a specific deductible notice. Build your site around what you're allowed to promise: honest explanations of the work, the permit and the claim process, your real local address, real photos and a fast way to ask for an inspection. That combination is legal, it answers the questions homeowners actually have, and it sets you apart from the crews who arrive after every storm.
+
+This guide is for San Antonio roofing company owners building or rebuilding a site. It isn't legal advice, and the laws below change, so check the linked sources before you publish.
+
+## Does Texas require a license to advertise roofing work?
+
+No state license is required for reroofing in Texas today. The House committee's [bill analysis for HB 3344](https://capitol.texas.gov/tlodocs/89R/analysis/html/HB03344H.htm), a 2025 bill to license reroofing contractors through the Texas Department of Licensing and Regulation, opens with: "Texas does not currently require a state-issued license for reroofing contractors." The bill's [legislative history](https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=HB3344) shows its last action on May 8, 2025, when the committee report was sent to Calendars, so it did not become law that session.
+
+That cuts two ways for your website. You don't have a state license number to display, which also means homeowners can't use one to check you. So your site has to do the work a license lookup would: show who you are, where your office is, how long you've worked in the area, what insurance you carry, which manufacturer certifications or warranties you can actually offer, and real jobs with real photos. If you hold a voluntary credential from a trade association or a manufacturer, name it exactly and link to where a homeowner can verify it.
+
+> **Note:** If the legislature passes a roofing license law in a future session, the rules for what your ads must show will change. Recheck before you rely on this section.
+
+## What can't a Texas roofing website say about insurance claims?
+
+Two laws do most of the work here, and the Texas Department of Insurance spells out how they apply to marketing in its page [Roofing and insurance: Know the law](https://tdi.texas.gov/CONSUMER/storms/roofing-and-insurance-know-the-law.html).
+
+**You can't act as the homeowner's adjuster.** Texas Insurance Code [section 4102.163](https://statutes.capitol.texas.gov/Docs/IN/htm/IN.4102.htm) says "A contractor may not act as a public adjuster or advertise to adjust claims for any property for which the contractor is providing or may provide contracting services," and that holds whether or not the contractor holds an adjuster license or a power of attorney from the homeowner. TDI tells roofers to "Make sure your websites, ads, and other materials don't say or imply that you will act as both a contractor and adjuster on a project." Its examples of improper language include:
+
+- "Offering to negotiate claim settlements or file a claim for the policyholder."
+- "Promising to recover 'every dime you are owed' from an insurer."
+- "Advertising to help homeowners avoid 'incorrect settlement pricing.'"
+- Telling insurers or others that you represent the policyholder or can speak for them on coverage issues.
+
+TDI also points out that the Texas Administrative Code, Title 28, section 21.102(1), defines advertisement to include a website. Your site is an ad.
+
+**You can't touch the deductible.** Texas Business and Commerce Code [section 27.02](https://statutes.capitol.texas.gov/Docs/BC/htm/BC.27.htm) makes it an offense to advertise or promise a good or service paid from a property insurance claim where the seller will, without the insurer's consent, "pay, waive, absorb, or otherwise decline to charge or collect the amount of the insured's deductible," provide a rebate or credit that offsets it, or "in any other manner assist the insured in avoiding monetary payment" of the deductible. An offense is a Class B misdemeanor. Insurance Code [chapter 707](https://statutes.capitol.texas.gov/Docs/IN/htm/IN.707.htm) puts the matching duty on the homeowner to pay the deductible, and TDI notes it allows insurers to request proof of payment.
+
+So phrases that show up on roofing sites everywhere, like "we'll cover your deductible," "we handle your insurance company for you" or "free roof, insurance pays," have no place on a Texas roofer's site.
+
+![Workers installing shingles on a steep residential roof](https://images.unsplash.com/photo-1763665814605-a6489a3bf2a0?auto=format&fit=crop&w=1200&q=75)
+
+## What should a San Antonio roofer say about insurance instead?
+
+Plenty, as long as you explain rather than adjust. Homeowners genuinely need to understand the process, and TDI's own consumer guidance gives you accurate material to build on. Its page [Insurance and your roof](https://www.tdi.texas.gov/tips/replacing-your-roof.html) explains points worth covering in your own words:
+
+- **Replacement cost or actual cash value.** Some policies pay to repair a roof at current prices; others pay less for an older or worn roof, and TDI notes that as roofs age, some companies switch coverage to actual cash value.
+- **Wind and hail deductibles can differ.** TDI suggests homeowners ask their agent whether the wind and hail deductible is different from the deductible for other damage, because it can mean paying more out of pocket after a storm.
+- **Payment can come in two checks.** With replacement cost coverage, TDI says the company pays with two checks: a partial payment first, then the rest after repairs have started.
+- **Old age isn't storm damage.** "Your insurance company won't pay for a new roof just because it's old or worn out," TDI says.
+- **Materials can matter.** TDI suggests considering materials less likely to be damaged by wind, hail or fire, and says insurers might give a discount for them.
+
+A page called something like "How roof insurance claims work in Texas" can walk through these points, describe what your inspection looks for and what your written estimate includes, and then stop at the line: the claim belongs to the homeowner and their insurer. Add a sentence saying so. That one sentence protects you and reassures careful buyers.
+
+Your estimate and contract pages should also mention the deductible notice. Section 27.02 requires contracts for goods or services expected to be paid from a property claim, with a contract price of $1,000 or more, to contain a set notice "in at least 12-point boldfaced type" stating that Texas law requires the insured to pay the deductible. Telling homeowners up front that your contract carries it signals that you follow the law.
+
+## How does being local help you under Texas storm repair law?
+
+More than most roofers realize. Texas Business and Commerce Code [chapter 58](https://statutes.capitol.texas.gov/Docs/BC/htm/BC.58.htm), on disaster remediation contracts, covers the removal, demolition, reconstruction or other treatment of property damaged by a natural disaster, such as wind or storm, that leads to a disaster declaration by the governor or a county judge. Under [section 58.003](https://texas.public.law/statutes/tex._bus._and_com._code_section_58.003), a contract it covers must be in writing, and the contractor "may not require a person to make a full or partial payment under a contract before the contractor begins work," must keep partial payments proportionate to the work done and materials delivered, and must print a specific notice in bold type.
+
+The chapter doesn't apply to a contractor that has kept a physical business address for at least one year before the contract in the county where the property sits or in an adjacent county. For a San Antonio roofer with a long-standing office in Bexar County, that's a meaningful difference from an out-of-town crew, and TDI's guidance on [avoiding contracting scams](https://www.tdi.texas.gov/tips/contractor-scams.html) puts it plainly for homeowners: "After a disaster, it's against the law for out-of-town contractors to ask for a down payment before they start."
+
+Your website can make your local standing easy to see, honestly:
+
+- Put your full street address on the contact page and in the footer, and keep it identical to your Google Business Profile.
+- Say how long you've operated from that address, if it's true and you can show it.
+- Explain your payment schedule in plain words, so nobody has to ask.
+
+TDI's tips for homeowners also tell you what careful buyers will look for: "hire local contractors, get written bids, and check references," get "at least three bids," and expect bids "on the company's letterhead with a phone number and an address." TDI warns against contracts that say "Homeowner agrees to the listed repairs for the value of insurance proceeds" and tells homeowners to make sure the contract lists the materials. A site that shows a sample estimate with materials itemized answers those concerns before the homeowner raises them.
+
+![Two roofers working together on the roof of a house](https://images.unsplash.com/photo-1681049400158-0ff6249ac315?auto=format&fit=crop&w=1200&q=75)
+
+## Do you need a permit to replace a roof in San Antonio?
+
+Yes. The City of San Antonio's Development Services [home remodeling FAQ](https://docsonline.sanantonio.gov/DSDUploads/HomeRemodeling.pdf) says "Re-roofing your home needs a permit," and that "For changes in pitch or materials, an engineer's inspection report is needed." The department's [residential permits page](https://www.sa.gov/Directory/Departments/DSD/Constructing/Residential/Permits) lists a re-roof with no change in pitch as a permit issued over the counter, while a re-roof that changes the pitch needs full plan review. It also notes that home improvement contractors registered with the City "may obtain certain permits on behalf of the homeowner."
+
+That's useful content for your site, because homeowners rarely know it and the crews that knock on doors after a storm rarely mention it. A short section on your replacement page can cover:
+
+1. That a permit is part of every re-roof you do, and that you pull it.
+2. Whether you're registered with the City to pull permits for homeowners.
+3. What changes when a homeowner wants a different material or roof pitch, including the engineer's report.
+4. How the permit fits into your timeline.
+
+If you work outside city limits, in suburban cities or unincorporated parts of the county, say that rules differ by city and that you check each job's requirements. Don't publish another city's process unless you've checked it.
+
+## How do San Antonio homeowners search for a roofer?
+
+Mostly on phones, often right after damage, and sometimes in Spanish. KSAT reported in October 2025 on a study of Census Bureau data that ranked [San Antonio fourth among the most bilingual large U.S. cities](https://www.ksat.com/news/local/2025/10/04/san-antonio-ranks-fourth-among-most-bilingual-cities-in-us-study-finds/), with nearly 30% of residents bilingual. If your crew and office can serve customers in Spanish, say so prominently, and consider proper Spanish versions of your key pages, written or checked by a fluent speaker rather than machine-translated. If you can't serve customers in Spanish, don't imply that you can.
+
+Searches tend to fall into a few groups, and each deserves its own real page:
+
+- **Urgent repairs:** leaks, missing shingles, storm damage, tarping. These visitors want a phone number and how soon you can come.
+- **Replacement:** materials, what affects cost, timelines, warranties and permits. These visitors compare several roofers before they call.
+- **Insurance questions:** how claims work and what an inspection includes, written within the limits above.
+- **Specific roof types:** metal, tile, flat or low-slope roofs, if you actually do them.
+
+Resist building a page for every suburb with the same text and a new town name. Google's [spam policies](https://developers.google.com/search/docs/essentials/spam-policies) describe doorway pages, pages created to rank for specific, similar searches that funnel people to one place, as spam. One honest service area page that lists the areas you really cover, plus job photos and stories from those areas, does the job better. Our guide to [service area businesses on Google](/blog/service-area-business-google) explains how to set that up.
+
+## What should a San Antonio roofing company put on its Google Business Profile?
+
+Your profile and your website should tell the same story. Google's [Business Profile guidelines](https://support.google.com/business/answer/3038177) say your name "should reflect your business's real-world name, as used consistently on your storefront, website, stationery, and as known to customers," and "Including unnecessary information in your business name isn't permitted, and could result in the suspension of your Business Profile." A profile named "Example Roofing Storm Damage Roof Repair San Antonio" when the trucks say "Example Roofing" is a risk you don't need.
+
+The same guidelines ask for "a precise, accurate address and/or service area" and say "P.O. boxes or mailboxes located at remote locations aren't acceptable." If you don't receive customers at your office, set a service area instead of showing the address. Either way, use the same name and phone number on your site, and ask every finished customer for an honest review; our guide on [asking for Google reviews the right way](/blog/ask-for-google-reviews-the-right-way) covers how without breaking Google's rules.
+
+> **Tip:** Photos from your own jobs, with a line on the neighborhood, the material and what was wrong, beat stock photos on both your site and your profile. They're proof no out-of-town crew can copy.
+
+## San Antonio roofing website checklist
+
+- [ ] No offer to waive, absorb, rebate or "cover" a deductible, anywhere on the site
+- [ ] No promise to file, negotiate or adjust a claim, and a line saying the claim stays between the homeowner and their insurer
+- [ ] A plain explanation of how roof claims work, based on TDI's guidance
+- [ ] A note that your contracts carry the Texas deductible notice
+- [ ] Your full street address, how long you've been there, and your payment schedule
+- [ ] Insurance, warranties and any real certifications, named exactly
+- [ ] A permits section for re-roofs in the City of San Antonio
+- [ ] Separate pages for repairs, replacement, insurance questions and the roof types you actually install
+- [ ] One honest service area page, not a page per suburb
+- [ ] Spanish pages only if you can serve customers in Spanish
+- [ ] A Business Profile name that matches your real name, with no keywords
+- [ ] Tap-to-call on every page and a short estimate request form
+
+Our [home service website checklist](/blog/home-service-website-checklist) covers what every trade site needs, and our [Miami roofing guide](/blog/miami-roofing-website-design) shows how differently Florida handles the same insurance questions.
+
+![A row of houses with brown shingle roofs and white windows](https://images.unsplash.com/photo-1710139323182-69622cad5c3b?auto=format&fit=crop&w=1200&q=75)
+
+## How can SaySites help a San Antonio roofer build this site?
+
+SaySites gives roofers a fast site built around how homeowners shop: a home page with your service area, services and real roof photos, a page per service (replacement, repair, storm damage, gutters, flat roofs), a gallery you fill from your phone with photos resized automatically, a testimonials section for real reviews, one honest service area page, and a contact form for estimate requests. The site is marked up as a RoofingContractor with your address, phone and hours, and every page has to pass a 95+ speed check before it goes live.
+
+Requests land in a leads pipeline, and you can add a few optional questions to the form: how soon the homeowner needs you, the ZIP code of the job and whether they own or rent. Call tracking is included. If most of your customers prefer Spanish, a SaySites site can be set to Spanish: Sofie rewrites the pages in Spanish, and the buttons, forms and labels switch with them.
+
+You change the site by saying what you want. Tell Sofie, the built-in assistant, "add a page explaining how roof insurance claims work in Texas" or "add these photos from the Alamo Heights job," and each change waits as a draft until you approve it. Sofie never invents reviews, results or credentials, and SaySites never promises rankings or a number of calls.
+
+The Site plan is $15 a month or $150 a year, with no setup fee and no contract; see the [pricing page](/pricing) for everything included and our [websites for roofers](/websites-for/roofers) page for what a roofing site looks like. Then [start a 7-day free trial](/signup) and build your site yourself, or [request a free redesign](/redesign) to see your current site rebuilt with your own content before you spend anything.`,
+    faq: [
+      { q: "Can a roofer in Texas offer to pay or waive my deductible?", a: "No. Texas Business and Commerce Code section 27.02 makes it an offense to advertise or promise to pay, waive, absorb or rebate an insured’s deductible on work paid from a property insurance claim without the insurer’s consent. It is a Class B misdemeanor. TDI tells homeowners to find a new contractor if one makes that offer." },
+      { q: "Can my roofing company help homeowners with their insurance claim?", a: "You can explain how claims work, inspect the roof and give a written estimate. You can’t act as a public adjuster or advertise to adjust claims on a job you are doing or may do, under Insurance Code section 4102.163. TDI says websites must not say or imply you will negotiate settlements, file claims or speak for the policyholder." },
+      { q: "Do roofers need a license in Texas?", a: "Not a state license today. A 2025 bill, HB 3344, would have created reroofing contractor licensing through the Texas Department of Licensing and Regulation, but its last action was a committee report sent to Calendars in May 2025. Cities can still require permits and registration, so check each city where you work." },
+      { q: "Do I need a permit to replace a roof in San Antonio?", a: "Yes. The City of San Antonio says re-roofing a home needs a permit. A re-roof with no change in pitch is issued over the counter, while a change in pitch needs full plan review, and changes in pitch or materials call for an engineer’s inspection report. City-registered home improvement contractors may obtain certain permits for homeowners." },
+      { q: "What must a Texas roofing contract say about the deductible?", a: "If the job is expected to be paid wholly or partly from a property insurance claim and the contract price is $1,000 or more, section 27.02 requires a set notice in at least 12-point bold type. It states that Texas law requires the insured to pay the deductible and that helping them avoid it is a violation." },
+      { q: "Should my roofing website have a page for every San Antonio suburb?", a: "No. Pages that repeat the same text with a new town name are what Google’s spam policies call doorway pages. Build one honest service area page listing where you really work, plus job photos and short write-ups from those areas, and real pages for each service you offer." },
+      { q: "How much does a SaySites roofing website cost?", a: "The Site plan is $15 a month or $150 a year, with a 7-day free trial, no setup fee and no contract. It includes a page per service, a photo gallery, a service area page, an estimate request form, a leads pipeline, call tracking, RoofingContractor structured data and hosting. You can also request a free redesign of your current site first." },
+    ],
+    about: ["Roofing contractor website", "San Antonio", "Texas roofing and insurance law", "Roof replacement permits"],
+    published: '2026-11-30',
+    status: 'published',
+  },
   // The pillar guides, one a day after these (lib/articles-pillars).
   ...PILLAR_ARTICLES,
 ]
