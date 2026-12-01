@@ -15618,6 +15618,327 @@ The Site plan is $15 a month or $150 a year, with no setup fee and no contract; 
     published: '2026-11-30',
     status: 'published',
   },
+  {
+    slug: "criminal-defense-lawyer-website",
+    title: "Criminal Defense Lawyer Website: What to Put on It",
+    description: "What a criminal defense attorney website needs: charge pages, an after-arrest guide, honest results, a safe contact form and blog posts that respect Rule 3.6.",
+    kind: 'guide',
+    summary: [
+      "Most people find a defense lawyer in a hurry, often at night and often for someone else. Put a phone number, what happens next and how fees work where they see them first.",
+      "Build one real page per charge you defend and per court you actually appear in, not dozens of pages with only the town name changed.",
+      "Under ABA Model Rule 7.2(c) you can call yourself a certified specialist only if an approved or ABA-accredited body certified you, and you name it.",
+      "Your contact form should warn people not to send case details. Under the comment to Rule 1.18, a form that invites details without clear warnings can create duties to that person.",
+      "Blogging about your own cases is limited by confidentiality (ABA Formal Opinion 480) and by trial publicity rules (Rule 3.6), even when the facts are in a public record.",
+    ],
+    hero: { src: "https://images.unsplash.com/photo-1776455971672-2aa3568dcb2c?auto=format&fit=crop&w=1600&q=75", alt: "A red brick county courthouse with a clock tower under a bright blue sky" },
+    body: `A criminal defense attorney website has one job above all others: when someone has just been arrested, or a parent has just taken the call from jail, the site has to tell them within seconds that you handle this kind of case, how to reach you right now, and what happens next. Everything else supports that: a page for each charge you defend, a plain guide to the first days after an arrest, an honest explanation of fees, attorney pages that show real experience, and a contact form that protects the person writing to you. All of it has to stay inside your state's lawyer advertising and confidentiality rules, which are stricter for defense work than most firms realize.
+
+This guide walks through what to include and the rules that shape it. It cites the ABA Model Rules because most states base their rules on them, but your state's version is the one that binds you, so check it before you publish. This isn't legal advice.
+
+## Who visits a criminal defense website, and what do they need first?
+
+Two kinds of visitors make up most of your traffic, and both are under stress. The first is the person charged, who may be out on bond and reading on a phone. The second is a family member trying to get someone out of custody, often late at night, who may not know what the charge even means.
+
+Many of them are also deciding whether to hire a private lawyer at all. A Bureau of Justice Statistics report, [Defense Counsel in Criminal Cases](https://bjs.ojp.gov/content/pub/pdf/dccc.pdf), found that at the end of their cases "approximately 66% of felony Federal defendants and 82% of felony defendants in large State courts were represented by public defenders or assigned counsel." That report dates from 2000, so treat the exact figures as history, but the point still shapes your site: your visitor is often comparing you with a free option, and they need to understand what private representation adds and what it costs.
+
+So the top of every page should answer three questions without scrolling:
+
+1. **Can you help with this?** Name the charges you defend and the courts you appear in.
+2. **How do I reach you now?** A tap-to-call number, and an honest line about when calls are answered. If you take calls around the clock, say so. If you don't, say when someone will call back.
+3. **What happens next?** One or two sentences: a free or paid consultation, how long it takes, what to bring.
+
+## What pages should a criminal defense attorney website have?
+
+Think of the site as a set of answers, one per question a frightened person types into a search box.
+
+- **A home page** that states who you defend, where, and how to reach you, with your name and office address visible.
+- **One page per charge type you actually take**: DUI or DWI, drug charges, assault and domestic violence, theft, weapons, sex offenses, white collar and federal cases, juvenile cases, probation violations, record sealing or expungement. Each page should explain the charge in your state's terms, the possible penalties with a link to the statute, common defenses in general terms, and what you do in the first week of a case. A thin paragraph with a phone number is not a page. Our guide to [writing a practice area page that earns calls](/blog/practice-area-page-that-earns-calls) shows the structure.
+- **An "arrested? read this first" guide**: what to do and not do in custody, why not to discuss the case on recorded jail phone lines, how bond and first appearance work in your courts, and when to call you.
+- **Court pages for the courts you really practice in**, with something useful on each: where the courthouse is, how first appearances run there, parking and security notes, the clerk's contact. Write these only for courts where you appear, from your own experience.
+- **Attorney pages** with real background: years in criminal practice, prior work as a prosecutor or public defender if true, bar admissions, and any certification, named exactly.
+- **A fees page.** Explain how you charge (flat fee by stage, hourly, retainer), what a fee covers, whether trial costs extra, and whether payment plans exist. You don't have to publish prices, but you do have to be clear.
+- **A contact page** with your address, phone, hours and a short form (more on the form below).
+
+![A lawyer in a suit taking a phone call at his desk while writing notes](https://images.unsplash.com/photo-1642522029686-5485ea7e6042?auto=format&fit=crop&w=1200&q=75)
+
+## How do lawyer advertising rules apply to a defense firm's website?
+
+Your website is lawyer advertising, and three Model Rules do most of the work. The text below comes from the ABA's [report on the 2018 amendments to Rules 7.1 to 7.5](https://www.ctbar.org/docs/default-source/rules-committee/november-2018/item-03-05-%28111918%29-aba-report-amends-to-rules-7-1-7-5-aba-model-rpc), which reprints the rules and comments as adopted.
+
+**Nothing false or misleading.** Rule 7.1 says "A lawyer shall not make a false or misleading communication about the lawyer or the lawyer's services." Comment [3] goes straight at results pages: a truthful report of past wins "may be misleading if presented so as to lead a reasonable person to form an unjustified expectation that the same results could be obtained for other clients in similar matters without reference to the specific factual and legal circumstances of each client's case." The same comment says an appropriate disclaimer or qualifying language "may preclude a finding" that a statement misleads.
+
+For a defense firm this matters more than for most. A page full of "CASE DISMISSED" and "NOT GUILTY" banners with no context invites exactly the expectation the rule warns about. Give each result a sentence of context (the charge, what the defense did, why it worked) and put a plain disclaimer beside the list, not only in the footer.
+
+**Say who is responsible.** Rule 7.2(d) says any communication under the rule "must include the name and contact information of at least one lawyer or law firm responsible for its content," and comment [12] says contact information includes "a website address, a telephone number, an email address or a physical office location." On a website that's easy: your firm name, a lawyer's name and your address in the footer of every page.
+
+**Check your own state's extras.** Many states add filing requirements, required labels such as "Attorney Advertising," or rules about testimonials and dramatizations. A page that is fine in one state can be a problem in the next, which is one reason a template written for another state is risky.
+
+### Can you call yourself a criminal law specialist on your website?
+
+Only if you are certified. Rule 7.2(c) says a lawyer "shall not state or imply that a lawyer is certified as a specialist in a particular field of law, unless" the lawyer has been certified by an organization approved by an appropriate state authority or accredited by the American Bar Association, and "the name of the certifying organization is clearly identified in the communication."
+
+Two examples of real certifications for defense lawyers:
+
+- The National Board of Trial Advocacy, which describes itself as a "National Board Certifying Organization accredited by the American Bar Association," certifies lawyers in [Criminal Trial Law](https://www.nbtalawyers.org/criminal-trial-law/).
+- The Florida Bar offers [Criminal Trial Law certification](https://www.floridabar.org/about/cert/cert-applications-and-requirements/cert-cr/), which requires, among other things, at least five years of practice and "at least 25 contested criminal cases, with 20 jury trials, tried to a verdict."
+
+If you hold one, name the certifying body every time you mention it. If you don't, avoid "specialist," "expert" and "specializing in" on your site, and say what is true instead: "I have defended DUI cases in this county for twelve years," if that's the case. Specific facts persuade better than labels anyway.
+
+> **Tip:** Write your attorney bio as a record, not a pitch: where you trained, where you've practiced, how many years you've handled each kind of case, and the courts you appear in. That's what a worried family member is trying to judge.
+
+If you'd rather see these pages built from your own content than start from a blank page, you can [request a free redesign](/redesign) of your current site and compare.
+
+## Can your website help you reach people who were just arrested?
+
+Your website can, because people come to it. What you can't do is go to them in person or by phone. Rule 7.3(b) says "A lawyer shall not solicit professional employment by live person-to-person contact when a significant motive for the lawyer's doing so is the lawyer's or law firm's pecuniary gain," with narrow exceptions (other lawyers, people you already have a close or professional relationship with, and routine business users of the service). Comment [2] defines live person-to-person contact as "in-person, face-to-face, live telephone and other real-time visual or auditory person-to-person communications."
+
+A website is on the safe side of that line. Comment [1] says a communication "is not a solicitation if it is directed to the general public, such as through a billboard, an Internet banner advertisement, a website or a television commercial, or if it is in response to a request for information." That's the strongest argument for investing in your site: it's how you're allowed to be found at the moment someone needs you.
+
+Under the model rule, text messages and other written messages are not live contact. But many states add their own rules for written outreach to people with pending matters, including waiting periods, required labels and filing with the bar. Check yours before using arrest records for any kind of mailing.
+
+## What should your contact form say?
+
+Less than most firms think, and with a clear warning. The comment to Rule 1.18, on prospective clients, explains when someone who writes to you becomes a prospective client you owe duties to. As [North Dakota's version of the comment](https://www.ndcourts.gov/legal-resources/rules/ndrprofconduct/1-18) puts it, a consultation is likely to have occurred if a lawyer's advertising "specifically requests or invites the submission of information about a prospective representation without clear and reasonably understandable warnings and cautionary statements that limit the lawyer's obligations, and a person provides information in response." In contrast, someone who writes in response to advertising that "merely describes the lawyer's education, experience, areas of practice, and contact information" communicates "unilaterally."
+
+For a defense firm, the risk is real. If a co-defendant or a witness pours the facts of a case into your form, you may have created a conflict with the client you actually want to represent. So:
+
+- Put a plain warning right above the submit button: sending the form doesn't make you their lawyer, and they shouldn't include details of what happened.
+- Ask only what you need to call back: name, phone, the charge, the court date if there is one, and whether someone is in custody.
+- Don't ask "Tell us what happened." Save that for the conversation, after your conflict check.
+- Reply quickly. A family trying to post bond will call the next firm if no one answers.
+
+## Can you blog about your own cases?
+
+Carefully, and less than you might like. ABA [Formal Opinion 480](https://lawnext.com/wp-content/uploads/2024/09/FO_480_FINAL.pdf) (March 2018) says "Lawyers who blog or engage in other public commentary may not reveal information relating to a representation, including information contained in a public record, unless authorized by a provision of the Model Rules." The fact that a case was in the newspaper or on the docket does not free you to write about it without the client's informed consent.
+
+Disguising it doesn't solve the problem either. The opinion says a violation "is not avoided by describing public commentary as a 'hypothetical' if there is a reasonable likelihood that a third party may ascertain the identity or situation of the client from the facts set forth in the hypothetical." In a small county, a "hypothetical" about a DUI on a named road last month can identify your client.
+
+Pending cases add a second limit. Rule 3.6(a), quoted here from [North Dakota's version](https://www.ndcourts.gov/legal-resources/rules/ndrprofconduct/3-6), which follows the model rule, bars a lawyer involved in a matter from making an extrajudicial statement that the lawyer "knows or reasonably should know will be disseminated by means of public communication and will have a substantial likelihood of materially prejudicing an adjudicative proceeding in the matter." Rule 3.6(b) lists what you may say, including "the claim, offense, or defense involved," "information contained in a public record," and "the scheduling or result of any step in litigation." Rule 3.6(c) allows a statement needed to protect a client from "recent publicity not initiated by the lawyer or the lawyer's client."
+
+What does that leave for a blog? Plenty that's genuinely useful and safe:
+
+- How a charge works in your state, with the statute linked.
+- What happens at arraignment, preliminary hearings and pretrial conferences in your courts.
+- Changes in the law, such as new record-sealing rules, explained for ordinary readers.
+- Answers to the questions clients ask you every week, written in general terms.
+
+These are also the pages search engines and AI answers are most likely to quote, because they answer a question fully.
+
+![Looking up between tall white stone columns of a classical courthouse portico](https://images.unsplash.com/photo-1483600516620-7254872369ae?auto=format&fit=crop&w=1200&q=75)
+
+## How should results and reviews appear on a defense site?
+
+**Results.** Only with the client's informed consent where the result reveals information about their representation, only with context, and always with a disclaimer next to them. Avoid names. Group them by charge type so a reader sees what you do, not just your best day.
+
+**Reviews.** Real reviews from real clients are persuasive and allowed in most states, subject to your state's rules on testimonials. The federal [Trade Regulation Rule on the Use of Consumer Reviews and Testimonials](https://www.ecfr.gov/current/title-16/chapter-I/subchapter-D/part-465), which the Federal Register notice says became [effective October 21, 2024](https://www.govinfo.gov/content/pkg/FR-2024-08-22/html/2024-18519.htm), bans fake reviews and certain bought or insider reviews, and law firms are covered. Never write reviews for clients, never pay for them, and never reply to a negative review with details of the case. Our guide on [asking for Google reviews the right way](/blog/ask-for-google-reviews-the-right-way) covers how to ask without breaking Google's rules.
+
+Many defense clients don't want to be seen reviewing a criminal lawyer at all. That's normal. A handful of honest reviews with first names or initials beats a wall of suspiciously perfect ones.
+
+## How do people find a criminal defense lawyer on Google?
+
+Mostly through local results and a few strong pages, so get both right.
+
+**Your Business Profile.** Google's [Business Profile guidelines](https://support.google.com/business/answer/3038177) treat lawyers as individual practitioners: "Doctors, dentists, lawyers, financial planners, and insurance or real estate agents are all individual practitioners." If several lawyers work from one office, "The organization should create a Business Profile for this location, separate from that of the practitioner," and each lawyer's profile title "should include only the name of the practitioner." A solo lawyer practicing under a brand should share one profile named "[brand/company]: [practitioner name]." The same page warns that "A practitioner shouldn't have multiple Business Profiles to cover all of their specializations," so one profile named "DUI Lawyer" and another named "Drug Crimes Lawyer" is out.
+
+**One real page per court and county, not one per town.** Google's [spam policies](https://developers.google.com/search/docs/essentials/spam-policies) describe doorway abuse as "when sites or pages are created to rank for specific, similar search queries," and list as an example "Having multiple domain names or pages targeted at specific regions or cities that funnel users to one page." Twenty pages reading "Best DUI lawyer in [town]" with the same text are exactly that. A page about the county court you appear in every week, written from experience, is not.
+
+**Show who wrote it.** Google's guide to [creating helpful, reliable, people-first content](https://developers.google.com/search/docs/fundamentals/creating-helpful-content) says its systems give extra weight to content that shows experience, expertise, authoritativeness and trustworthiness, adding that "trust is most important," and that this matters most for topics that "could significantly impact the health, financial stability, or safety of people." Criminal charges qualify. Put a lawyer's name on every guide, link it to their bio, and date your updates honestly.
+
+**Speak your clients' language, honestly.** If you or your staff serve clients in Spanish or another language, say so near the top and consider real translated pages written or checked by a fluent speaker. If no one in the office speaks it, don't imply that anyone does.
+
+## Criminal defense website checklist
+
+- [ ] Phone number, hours and "what happens next" visible at the top of every page
+- [ ] One substantial page per charge type you actually defend, with statutes linked
+- [ ] An "arrested? read this first" guide, including a warning about recorded jail calls
+- [ ] Court pages only for courts where you appear, written from experience
+- [ ] A fees page that explains how you charge and what a fee covers
+- [ ] Results shown with context, client consent where needed, and a disclaimer beside them
+- [ ] "Specialist" or "certified" only with the certifying organization named
+- [ ] A lawyer's name and office address on every page
+- [ ] A short contact form with a clear warning not to send case details
+- [ ] Blog posts that teach in general terms and never reveal client information
+- [ ] One Google Business Profile per lawyer or office, named by the rules
+- [ ] Your state's own advertising rules checked against every page
+
+Our [law firm website checklist](/blog/law-firm-website-checklist) covers the parts every firm site needs, and our [personal injury lawyer website guide](/blog/personal-injury-lawyer-website) shows how a different practice area changes the same plan.
+
+## How can SaySites help a criminal defense firm build this site?
+
+SaySites builds law firm sites with these pieces in place, and you write and approve every word. A Law Firm Starter site includes a page for each practice area, attorney profiles, office pages and a consultation request form, and law firm sites start with a note on the contact page saying that sending a message doesn't create an attorney-client relationship and asking people not to include confidential details until you've spoken.
+
+You can turn on a criminal defense question set for any page with a form. It asks just three optional questions: the charge (DUI or DWI, drug charge, assault, theft, traffic offense or something else), the court date if there is one, and whether the person is in custody now. The answers arrive with the lead, so you know who to call first.
+
+Leads land in a pipeline with instant replies, alerts and follow-up reminders; intake staff can have their own logins; and leads can go to Clio Grow, HubSpot, Salesforce or Pipedrive. Every page has to pass a 95+ speed check before it goes live, which matters when your visitor is on a phone outside a jail. The site is marked up as a legal business, with each attorney and each practice area described in structured data. If many of your clients prefer Spanish, a site can be set to Spanish: Sofie, the built-in assistant, rewrites the pages, and the buttons, forms and labels switch with them.
+
+Changes happen when you say them. Tell Sofie "add a page about DUI cases in our county court" or "put a disclaimer under our case results," and each change waits as a draft until you approve it. Sofie never invents results, reviews or credentials; those come from you. SaySites never promises rankings or a number of clients.
+
+Law Firm Starter is $79 a month or $790 a year, with no setup fee and no contract. See every plan on the [pricing page](/pricing) and what a firm site includes on our [websites for law firms](/websites-for/law-firms) page. Then [start a 7-day free trial](/signup) and build your defense firm's site yourself, or [request a free redesign](/redesign) to see your current site rebuilt with your own content before you spend anything.`,
+    faq: [
+      { q: "What should a criminal defense attorney website include?", a: "A tap-to-call number and a line on what happens next at the top of every page, one real page per charge you defend, a guide to the first days after an arrest, court pages for courts where you appear, honest attorney bios, a fees page, and a short contact form that warns people not to send case details. Check every page against your state’s advertising rules." },
+      { q: "Can I call myself a criminal law specialist on my website?", a: "Only if you are certified. Under ABA Model Rule 7.2(c), a lawyer may state or imply certification as a specialist only when certified by an organization approved by a state authority or accredited by the ABA, and the certifying organization must be named. Examples include NBTA Criminal Trial Law and The Florida Bar’s Criminal Trial Law certification. Your state’s rule controls." },
+      { q: "Can I post my not guilty verdicts and dismissals?", a: "Usually, with care. Comment [3] to Model Rule 7.1 warns that truthful results can mislead if they create unjustified expectations. Give each result context, place a disclaimer beside the list, and get the client’s informed consent where the result reveals information about their case. ABA Formal Opinion 480 says even public-record information is covered by confidentiality." },
+      { q: "Can I blog about a client’s case if it was in the news?", a: "Not without the client’s informed consent. ABA Formal Opinion 480 says lawyers who blog may not reveal information relating to a representation, including information in a public record, unless a rule allows it, and a thinly disguised hypothetical doesn’t avoid the problem. For pending cases, Rule 3.6 also limits statements likely to prejudice the proceeding." },
+      { q: "Is it legal to contact people who were just arrested?", a: "Live outreach is not. Model Rule 7.3(b) bars soliciting employment by in-person or live telephone contact when a significant motive is pecuniary gain. A website is not solicitation, because it’s directed to the general public. Written outreach to people with pending matters is regulated differently in many states, so check your state’s rules before any mailing." },
+      { q: "What should a law firm contact form say?", a: "Say that sending the form doesn’t create an attorney-client relationship and ask people not to include details of what happened. The comment to Rule 1.18 explains that inviting information without clear warnings can make the sender a prospective client. Ask only for a name, phone number, the charge, any court date and whether someone is in custody." },
+      { q: "How much does a SaySites criminal defense website cost?", a: "Law Firm Starter is $79 a month or $790 a year, with a 7-day free trial, no setup fee and no contract. It includes practice area and attorney pages, a consultation form with a criminal defense question set, a leads pipeline, CRM connections such as Clio Grow, legal business structured data and hosting. You can request a free redesign of your current site first." },
+    ],
+    about: ["Criminal defense attorney website", "ABA Model Rules 7.1 to 7.3", "ABA Formal Opinion 480", "Lawyer advertising"],
+    published: '2026-12-01',
+    status: 'published',
+  },
+  {
+    slug: "denver-dental-practice-website-design",
+    title: "Denver Dental Websites: Colorado Advertising Rules",
+    description: "Build a Denver dental website that follows Colorado's Rule 1.17: specialty and General Dentistry wording, testimonials, fee ads, HIPAA and Medicaid patients.",
+    kind: 'guide',
+    summary: [
+      "Colorado Dental Board Rule 1.17 governs dental advertising, and a practice website counts. A licensed dentist must approve each ad, and the practice keeps a list of approvers for three years.",
+      "A general dentist who advertises specialty work such as implants or orthodontics must show “General Dentistry” larger, bolder and more prominent than any service listed.",
+      "Testimonials need the patient’s specific release, a “results may vary” statement and a note if the patient was compensated.",
+      "A price ad must say the patient’s insurance may pay for all or part of the service.",
+      "Health First Colorado has covered adult dental care with no annual limit since July 1, 2023, so say clearly whether you accept it.",
+    ],
+    hero: { src: "https://images.unsplash.com/photo-1648441095877-90406e6ba04d?auto=format&fit=crop&w=1600&q=75", alt: "Downtown Denver's skyline rising above tree-lined neighborhoods with the Rocky Mountains behind" },
+    body: `A Denver dental website works when it helps a nearby patient decide, quickly and with confidence, that your practice is the right one to call, and when every word on it fits Colorado's dental advertising rules. Those rules are more specific than most dentists expect. They decide how a general dentist may present implants or aligners, what a testimonial must include, how a fee special must be worded, and who signs off on the site. Build the site around them from the start, add the things Denver patients actually check (insurance and Medicaid, languages, location, hours, real photos of your office and team) and you'll have a site that's both safe and persuasive.
+
+This guide is for Denver-area dentists and practice managers planning a new site or a rebuild. It isn't legal advice, and rules change, so check the linked sources before you publish.
+
+## What does Colorado law say about dental advertising?
+
+Two layers apply: the Dental Practice Act and the Dental Board's rules.
+
+The Act lists [grounds for discipline in C.R.S. 12-220-201](https://colorado.public.law/statutes/crs_12-220-201), and two of them are about advertising. One is "Advertising in a manner that is misleading, deceptive, or false." The other is "Advertising or otherwise holding oneself out to the public as practicing a dental specialty in which the dentist has not successfully completed the education specified for the dental specialty as defined by the American Dental Association."
+
+The Board's rule, [3 CCR 709-1, Rule 1.17 "Advertising"](https://www.law.cornell.edu/regulations/colorado/3-CCR-709-1.17), fills in the detail. It opens with the general standard: "No dentist, dental therapist or dental hygienist shall advertise in any form of communication in a manner that is misleading, deceptive, or false." Then come three duties that shape how you run your website:
+
+- **You must be able to back up every claim.** The licensee "must in good faith possess information that would substantiate the truthfulness of any assertion, omission, or claim set forth in the advertisement." If your home page says "pain-free" or "Denver's most advanced technology," ask yourself what document proves it.
+- **A licensed dentist approves the ads.** Under the rule, "A licensed dentist or dental hygienist shall be responsible for, and shall approve any advertisement made on behalf of the dental or dental hygiene practice, except for brand advertising," meaning ads limited to promoting the practice's name.
+- **Keep a record of who approved them.** The practice must keep a list of the people who approve its advertising for three years.
+
+In practice, that means your website shouldn't be something a marketing contractor publishes on its own. Every page and every change needs a dentist's sign-off, and you should keep a simple log of who approved what and when.
+
+![A modern dental operatory with a red patient chair beside floor-to-ceiling windows](https://images.unsplash.com/photo-1616391182219-e080b4d1043a?auto=format&fit=crop&w=1200&q=75)
+
+## Can a general dentist in Denver advertise implants, Invisalign or other specialty work?
+
+Yes, but the wording is prescribed, and it's the rule Colorado practice websites break most often.
+
+Rule 1.17 says a general dentist who advertises procedures in a specialty area without completing the specialty training "must clearly state in all advertising and/or public promotions, that he or she is a general dentist by disclosing 'General Dentistry' in print larger and/or bolder and noticeably more prominent than any other area of practice or service advertised."
+
+On a website, "all advertising" means every page that promotes those services, not just the home page. A page headed "Dental Implants" in large type, with "general dentistry" tucked into a sentence below, doesn't meet that test. The simplest fix is in the design itself: put "General Dentistry" in your site header or directly under your practice name on every page, and make sure no service heading is larger or bolder than it.
+
+For specialists the rule runs the other way. It defines ADA specialists as "those dentists who have successfully completed a Commission on Dental Accreditation (CODA) approved specialty program," and requires specialists to "clearly state in all such advertising and/or public promotions that their specialty has been defined by the American Dental Association, provide the full name of the CODA approved school where their residency was completed." So an orthodontist's site names the specialty as ADA-defined and names the school, in full.
+
+Group practices that mix general dentists and specialists have their own line: "General Dentistry and Specialty Practice" must appear "larger and/or bolder and noticeably more prominent than any service offered." The rule lists the twelve ADA specialties, including newer ones such as Oral Medicine, Orofacial Pain and Dentist Anesthesiologist, so check yours against the current list.
+
+> **Tip:** On each service page, add a short line about who does the work: "Implants are placed by Dr. Example, a general dentist with [your real training]." It satisfies the spirit of the rule and answers the question patients are really asking.
+
+## What can your site say about credentials and memberships?
+
+Only what's true and earned. Rule 1.17 prohibits "The false or misleading use of a claim regarding licensure, certification, registration, permitting, listing, education, or an unearned degree." Its section on credentials adds that only acronyms earned from accredited programs may be used, and "Any credential that does not meet this requirement must be completely spelled out."
+
+For your team page, that means:
+
+- Use DDS or DMD, and specialty credentials you actually earned.
+- Spell out continuing-education memberships, fellowships and course certificates in full rather than as a string of letters that could look like degrees.
+- Don't call anyone "board certified" unless you can name the board and show the certification.
+
+Honest, detailed bios do more for you anyway: where each dentist trained, how long they've practiced in Denver, what they enjoy treating, and the languages they speak.
+
+## Can you post testimonials and before-and-after photos?
+
+Yes, with conditions. Rule 1.17 allows testimonials only when several conditions are met, including "A specific release and consent for the testimonial from the patient." Compensated testimonials "must include a statement that the patient has been compensated," and "Any testimonial shall indicate that results may vary in individual cases." Paid endorsements must say that they are paid endorsements, and an ad styled like a news story must use the phrase "paid advertisement."
+
+Before-and-after photos raise the same issues. Get a written release that covers the website specifically, show typical cases rather than only your best one, and put "Results may vary" next to the gallery.
+
+Be just as careful when you respond to reviews. The HHS Office for Civil Rights has settled with dental practices over replies to online reviews. In December 2022 it announced that [New Vision Dental paid $23,000](https://www.hhs.gov/about/news/2022/12/14/hhs-civil-rights-office-enters-settlement-with-dental-practice-over-disclosures-of-patients-protected-health-information.html) after disclosing patient names, treatment and insurance information in review replies, and OCR's director said "Providers cannot disclose protected health information of their patients when responding to negative online reviews." An earlier case, [Elite Dental Associates](https://www.hhs.gov/hipaa/for-professionals/compliance-enforcement/agreements/elite/index.html), ended with a $10,000 settlement over a Yelp reply. Thank reviewers, invite them to call the office, and say nothing about their care. Our guide on [asking for Google reviews the right way](/blog/ask-for-google-reviews-the-right-way) covers the asking side.
+
+![A dentist in a mask and gloves treating a patient in the chair](https://images.unsplash.com/photo-1657470179447-0f5aa16daa91?auto=format&fit=crop&w=1200&q=75)
+
+## How should a Denver practice advertise fees and new-patient specials?
+
+With the insurance disclosure. Rule 1.17 prohibits "Advertising that claims to provide services at a specific rate and fails to disclose that the patient's insurance may provide payment for all or part of the services."
+
+If your site advertises a new-patient exam and cleaning at a set price, a whitening special or a membership plan with listed prices, add a line next to each price such as: "Your dental insurance may pay for all or part of this service. We'll check your benefits before your visit." Put it next to the price, not on a separate policy page.
+
+Prices themselves are fine to publish and often help. Patients without insurance are trying to compare, and a clear membership plan page answers their question before they call.
+
+If you'd like to see your current pages rebuilt with these fixes in place, you can [request a free redesign](/redesign) and compare it side by side with what you have now.
+
+## Who owns the practice, and does your site need to say?
+
+Colorado is strict about ownership. Under [C.R.S. 12-220-303](https://colorado.public.law/statutes/crs_12-220-303), "Only a dentist licensed to practice dentistry in this state pursuant to this article 220 may be the proprietor of a dental practice in this state," with exceptions for some nonprofits and government programs. The same section requires each proprietor's name, license number, ownership percentage and other information to be available at the reception desk during office hours. [Section 12-220-304](https://colorado.public.law/statutes/crs_12-220-304) prohibits practicing dentistry "in a corporate capacity," apart from professional service corporations and the other entities it permits.
+
+The website doesn't have to publish ownership percentages, but it should make it obvious which dentists run the practice and who will treat the patient. An "About" page with the owner dentist or dentists by name, photo and license information builds the trust that a faceless brand name doesn't.
+
+## What do Denver patients check before they call?
+
+**Whether you take their coverage.** Health First Colorado, the state's Medicaid program, says that "Effective July 1, 2023 adult members can receive dental services with no annual limit" on its [dental benefits page](https://hcpf.colorado.gov/dental-benefits). That makes "Do you take Health First Colorado?" a common question. Answer it plainly on your insurance page, along with the commercial plans you're in network with, and keep the list current. If you aren't accepting new Medicaid patients, say so; it saves both sides a phone call.
+
+**Languages.** Denver has a large Spanish-speaking community. If your team can serve patients in Spanish, say so near the top of the home page and on the appointment page, and consider proper Spanish pages written or checked by a fluent speaker. If you can't, don't suggest otherwise.
+
+**Location and access.** Your neighborhood, parking, the nearest light rail or bus stop if it's genuinely close, and whether the office is step-free.
+
+**Hours, emergencies and what a first visit involves.** Same-day emergency slots, early or Saturday hours if you have them, and a simple "what to expect at your first visit" page.
+
+## Do HIPAA and accessibility rules affect a dental website?
+
+Both can.
+
+**Tracking.** HHS's [guidance on online tracking technologies](https://www.hhs.gov/hipaa/for-professionals/privacy/guidance/hipaa-online-tracking/index.html) was partly vacated by a federal court in June 2024, for the part that said HIPAA applies when a tool connects an IP address with a visit to an unauthenticated public page about health conditions or providers. The guidance still says "Tracking technologies on a regulated entity's user-authenticated webpages generally have access to PHI." If your site has a patient portal, online forms or booking pages, review which third-party scripts load on them, and keep ad pixels off anything a patient logs into or fills out.
+
+**Accessibility.** HHS's Section 504 rule requires recipients of HHS federal financial assistance to make their websites meet WCAG 2.1 Level AA. In May 2026, HHS pushed the deadlines back by a year: a [Federal Register notice](https://www.federalregister.gov/documents/2026/05/11/2026-09266/extension-of-compliance-dates-for-nondiscrimination-on-the-basis-of-disability-accessibility-of-web) moved the compliance date for recipients with 15 or more employees "from May 11, 2026, to May 11, 2027," and for smaller recipients "from May 10, 2027, to May 10, 2028." Ask your counsel whether your practice counts as a recipient, but either way, an accessible site (real text, image descriptions, good contrast, forms that work with a keyboard) is better for every patient.
+
+![A patient waiting in a quiet, softly lit dental office reception area](https://images.unsplash.com/photo-1759262151080-e05ba1c6294f?auto=format&fit=crop&w=1200&q=75)
+
+## How should a Denver dentist set up Google Business Profile?
+
+Google's [Business Profile guidelines](https://support.google.com/business/answer/3038177) treat dentists as individual practitioners. If several dentists practice at your office, "The organization should create a Business Profile for this location, separate from that of the practitioner," and each dentist's own profile title "should include only the name of the practitioner" and "shouldn't include the name of the organization." A solo dentist practicing under a brand should use one profile in the format "[brand/company]: [practitioner name]." Only people in public-facing roles get profiles; support staff don't.
+
+Match the name, address and phone number on your website exactly, and use real photos of your office, team and building.
+
+Resist building a page for every suburb from Aurora to Lakewood with the same text and a new town name. Google's [spam policies](https://developers.google.com/search/docs/essentials/spam-policies) list "multiple domain names or pages targeted at specific regions or cities that funnel users to one page" as an example of doorway abuse. One honest page about where your patients come from, with directions from the neighborhoods you really serve, is safer and more useful.
+
+## Denver dental website checklist
+
+- [ ] A licensed dentist approves every page and change, with a three-year record of approvers
+- [ ] "General Dentistry" shown larger and more prominent than any specialty service, on every page that promotes one
+- [ ] Specialists name the ADA-defined specialty and the full name of their CODA program
+- [ ] Credentials spelled out unless they're accredited acronyms; no unearned claims
+- [ ] Testimonials with a specific patient release, "results may vary," and a note if compensated
+- [ ] Every advertised price paired with the insurance disclosure
+- [ ] Owner dentists named, with photos and real bios
+- [ ] Clear insurance page, including whether you accept Health First Colorado
+- [ ] Spanish pages only if your team serves patients in Spanish
+- [ ] No ad pixels on forms, booking or portal pages
+- [ ] Accessible design: real text, alt text, contrast, keyboard-friendly forms
+- [ ] Business Profiles set up by Google's practitioner rules, matching the website
+
+Our [medical practice website checklist](/blog/medical-practice-website-checklist) covers what every health practice site needs, and our [Boston dental website guide](/blog/boston-dental-practice-website-design) shows how Massachusetts handles similar questions differently.
+
+## How can SaySites help a Denver dental practice build this site?
+
+SaySites gives dentists a fast site built around how patients choose: a home page with your services, location and hours, a page for each service, team pages with real bios and photos, an insurance page, a gallery you fill from your phone, a testimonials section for real reviews, and an appointment request form. The site is marked up for Google as a Dentist with your address, phone and hours, and every page has to pass a 95+ speed check before it goes live.
+
+You can turn on a new patient question set for your appointment form. It asks whether they're a new or returning patient, their insurance provider and the best time for an appointment, and it carries a note asking patients not to include detailed medical information. Requests land in a leads pipeline with instant replies and follow-up reminders, and your front desk can have their own logins to the leads. SaySites pages carry no third-party ad tracking scripts. If many of your patients prefer Spanish, a site can be set to Spanish: Sofie rewrites the pages, and the buttons, forms and labels switch with them.
+
+You stay in control of every word, which is exactly what Rule 1.17 expects. Tell Sofie, the built-in assistant, "put General Dentistry in the header above our services" or "add 'your insurance may pay for all or part of this service' under our new-patient special," and each change waits as a draft until you approve it. Sofie never invents reviews, results or credentials, and SaySites never promises rankings or a number of new patients.
+
+The Site plan is $15 a month or $150 a year, with no setup fee and no contract. See everything included on the [pricing page](/pricing) and what a dental site looks like on our [websites for dentists](/websites-for/dentists) page. Then [start a 7-day free trial](/signup) and build your practice's site yourself, or [request a free redesign](/redesign) to see your current site rebuilt with your own content before you spend anything.`,
+    faq: [
+      { q: "Can a general dentist in Colorado advertise implants or orthodontics?", a: "Yes, but Colorado Dental Board Rule 1.17 requires a general dentist who advertises specialty procedures without CODA specialty training to disclose “General Dentistry” in print larger, bolder and noticeably more prominent than any other service advertised, in all advertising. On a website, the simplest approach is to show it in the header of every page." },
+      { q: "Who has to approve a Colorado dental practice’s website?", a: "Rule 1.17 says a licensed dentist or dental hygienist is responsible for, and must approve, any advertisement made on behalf of the practice, except brand advertising that only promotes the practice name. The practice must keep a list of the people who approve its advertising for three years. Keep a simple log of approved pages and changes." },
+      { q: "Can I put patient testimonials on my Denver dental website?", a: "Yes, if you meet Rule 1.17’s conditions. You need a specific release and consent from the patient, each testimonial must say results may vary in individual cases, and a compensated testimonial must state that the patient was compensated. Never reply to an online review with treatment details; HHS has settled with dental practices over that." },
+      { q: "Can my dental website advertise a price for a cleaning or exam?", a: "Yes. Under Rule 1.17, an ad that claims to provide services at a specific rate must disclose that the patient’s insurance may provide payment for all or part of the services. Put that line right next to each advertised price, including new-patient specials, whitening offers and membership plan fees." },
+      { q: "Does Health First Colorado cover adult dental care?", a: "Yes. According to the Colorado Department of Health Care Policy and Financing, adult members have been able to receive dental services with no annual limit since July 1, 2023. Covered services and rules can change, so link to the department’s dental benefits page and say plainly on your site whether you accept Health First Colorado." },
+      { q: "Do dental websites have to meet accessibility rules?", a: "HHS’s Section 504 rule requires recipients of HHS federal financial assistance to meet WCAG 2.1 Level AA. In May 2026 HHS extended the deadlines to May 11, 2027 for recipients with 15 or more employees and May 10, 2028 for smaller ones. Ask your counsel whether you’re a recipient; accessible design helps every patient regardless." },
+      { q: "How much does a SaySites dental website cost?", a: "The Site plan is $15 a month or $150 a year, with a 7-day free trial, no setup fee and no contract. It includes service and team pages, an insurance page, a gallery, an appointment request form with a new patient question set, a leads pipeline, Dentist structured data and hosting. You can also request a free redesign of your current site first." },
+    ],
+    about: ["Dental practice website", "Denver", "Colorado Dental Board Rule 1.17", "Dental advertising"],
+    published: '2026-12-01',
+    status: 'published',
+  },
   // The pillar guides, one a day after these (lib/articles-pillars).
   ...PILLAR_ARTICLES,
 ]
