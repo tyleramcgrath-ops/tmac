@@ -5,7 +5,7 @@
 // status: "live" opens the tool; "offline" still shows the card but says it's
 // coming back instead of sending visitors to an error page. Flip it back to
 // "live" once the host is serving again. RankForge, Citation Gap and North Star
-// HQ are back on Vercel; Competitor Intel's Vercel project serves a 404.
+// HQ and Competitor Intel are all serving on Vercel.
 export type Tool = {
   key: string;
   name: string;
@@ -70,7 +70,7 @@ const tools: Tool[] = [
     body: "Enter a page and a keyword. It pulls the live Google top 10, crawls every result and your page, and compares content, headings, schema, links, keyword placement and page speed, then hands back a prioritised action plan.",
     list: ["Live top 10, featured snippets and People Also Ask", "Content, schema and heading gaps, with ready-to-paste JSON-LD", "Internal and external link comparison", "PageSpeed and Core Web Vitals against competitors"],
     url: "https://seo-competitor-intelligence.vercel.app/",
-    status: "offline",
+    status: "live",
     home: "seo-competitor-intelligence.vercel.app",
   },
   {

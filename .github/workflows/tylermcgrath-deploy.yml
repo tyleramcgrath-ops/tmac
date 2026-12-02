@@ -14,7 +14,7 @@ name: tylermcgrath.com deploy
 on:
   push:
     branches: [main]
-    paths: ['apps/tylermcgrath/**']
+    paths: ['apps/tylermcgrath/**', '.github/workflows/tylermcgrath-deploy.yml']
   workflow_dispatch:
     inputs:
       flush_only:
@@ -106,6 +106,24 @@ jobs:
           rsync -az --delete \
             --exclude '.htaccess' --exclude '.well-known/' --exclude 'cgi-bin/' --exclude 'serp-quake/' \
             "$APP_DIR/out/" "sg:$DOC_ROOT/"
+
+      # Pages must be re-checked on every visit, or browsers keep showing an
+      # old homepage (and its old tool links) after a deploy. Hashed files in
+      # _next/static never change, so they stay cacheable. The block is
+      # rewritten in place each deploy; the rest of .htaccess is untouched.
+      - name: Keep pages fresh in browsers
+        if: ${{ !inputs.flush_only }}
+        run: |
+          cat > /tmp/cache-block <<'BLOCK'
+          # BEGIN tylermcgrath-cache
+          <IfModule mod_headers.c>
+            <FilesMatch "\.(html|txt|xml)$">
+              Header set Cache-Control "no-cache, must-revalidate"
+            </FilesMatch>
+          </IfModule>
+          # END tylermcgrath-cache
+          BLOCK
+          ssh sg "f=$DOC_ROOT/.htaccess; touch \$f; sed -i '/# BEGIN tylermcgrath-cache/,/# END tylermcgrath-cache/d' \$f; cat >> \$f" < /tmp/cache-block
 
       - name: Flush SiteGround cache
         run: ssh sg "site-tools-client domain-all update id=1 flush_cache=1"
