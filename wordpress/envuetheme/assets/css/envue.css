@@ -3370,3 +3370,10 @@ body.home .section-head { align-items: end; }
 .lead-card .wpforms-field-radio ul { display: flex; flex-wrap: wrap; gap: 6px 18px; }
 .lead-card .wpforms-field-radio li { margin: 0 !important; }
 .lead-card .wpforms-field-label-inline { font-size: 14px !important; color: var(--ink-2) !important; }
+
+/* v6.25: Fleet Lume adds a seventh top-level item; tighten the bar on narrow desktops so it stays on one line with room either side */
+@media (min-width: 1081px) and (max-width: 1240px) {
+  .primary-nav .menu { gap: 2px; }
+  .primary-nav .menu > li > a { padding: 9px 9px; font-size: 14px; }
+  .header-actions .button { padding-left: 16px; padding-right: 16px; }
+}

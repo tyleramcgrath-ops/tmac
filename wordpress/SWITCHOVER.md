@@ -283,3 +283,11 @@ v6 installs alongside it as a separate theme; activate v6 and delete "build" aft
   the Video Safety section of /our-partners/. Both link to /geotab-go-focus-plus/.
 - **AI Dash Cams page.** "Geotab GO Focus" is renamed to "Geotab GO Focus Plus" so it matches the photo:
   the product card (heading and image alt text), the intro paragraph and the FAQ answer.
+
+## v6.25 — Fleet Lume in the main menu
+- **Fleet Lume button.** Added as its own top-level link, right after Results, on desktop and in the mobile
+  menu. It has no dropdown and goes to /fleet-lume/. The theme has no template for that page, so it shows
+  whatever page has the slug `fleet-lume` in WordPress. Check that the page is published before uploading.
+- **Narrow desktops.** With seven menu items, the bar was tight between 1081px and 1240px wide. At those widths
+  the menu links and the Get a Demo button now use slightly less padding (14px text), so everything stays
+  on one line with space around the logo and the button. Above 1240px nothing changes.
