@@ -15939,6 +15939,335 @@ The Site plan is $15 a month or $150 a year, with no setup fee and no contract. 
     published: '2026-12-01',
     status: 'published',
   },
+  {
+    slug: 'family-law-attorney-website',
+    title: 'Family Law Attorney Website: Pages, Intake and Safety',
+    description: 'What a family law attorney website needs: divorce and custody pages, a conflict-safe intake form, safety features for abuse survivors and ad rules.',
+    kind: 'guide',
+    summary: [
+      'A family law website is read by people in the middle of a divorce, a custody fight or a safety crisis, so it has to be calm, specific and easy to act on from a phone.',
+      'Every family matter has another party. Ask for that person’s name early, keep the first form short, and say plainly that sending it does not make someone a client (the Rule 1.18 comment on website inquiries explains why).',
+      'Some visitors are leaving an abusive relationship. A quick-exit link, discreet confirmation messages and a choice of safe contact method protect them.',
+      'Give each matter its own page (divorce, custody, child support, support, property, modifications, adoption, protective orders) built on your state’s actual process.',
+      'Words like “specialist” and “certified” are limited by state bar rules, and results, reviews and fee claims must not mislead.',
+    ],
+    hero: { src: 'https://images.unsplash.com/photo-1558366361-557c7a4b31b8?auto=format&fit=crop&w=1600&q=75', alt: 'A parent in a yellow jacket holding a toddler’s hand as they walk down a leaf-covered path between autumn trees' },
+    body: `A family law attorney website has three jobs, and the order matters. It has to make a frightened or exhausted person feel they have found the right lawyer, it has to collect just enough information to check conflicts without collecting too much, and it has to do both without putting anyone at risk. Practice area pages, attorney bios and reviews still count, but a family law site that gets intake and safety wrong can hurt the very people it was built to reach.
+
+This guide walks through what to put on the site, how to set up the contact form, how to make the site safer for survivors of abuse, and what your state's advertising rules mean for words like "specialist." It is general information for firms planning a website, not legal or ethics advice. Rules differ by state, so check your own bar's rules before you publish.
+
+## What should a family law attorney website include?
+
+Start with the pages people actually look for when their family situation changes:
+
+1. **A home page that answers three questions fast:** what you handle, where you practice (state and counties), and how to reach you today. A phone number that can be tapped, office hours and a short consultation form belong above the fold on a phone.
+2. **One page per type of matter:** divorce, child custody and parenting time, child support, spousal support or alimony, property division, modifications, enforcement, adoption, prenuptial and postnuptial agreements and protective orders, if you handle them. A single "Family Law Services" page with a bulleted list leaves most of those questions unanswered.
+3. **Attorney pages** with real biographies: where each lawyer is admitted, how long they have handled family cases, the courts they appear in, and a plain photo. Clients are about to share the hardest details of their lives, so they want to see who they are trusting.
+4. **A "What to expect" or "How it works" page** describing your first consultation, what to bring, how fees work (flat, hourly, retainer) and how quickly you respond.
+5. **A safety page** for people experiencing abuse, with the National Domestic Violence Hotline's information and practical tips on using devices safely (more on this below).
+6. **An office and contact page** with your address, parking or transit notes, the courthouses you are near and your hours.
+7. **A privacy page** that explains what the contact form collects and who sees it.
+
+If you'd like to see these pages built from your current content before you change anything, you can [request a free redesign](/redesign) of your existing site and compare the two side by side.
+
+![A painted pedestrian sign of an adult holding a child’s hand on gray paving stones](https://images.unsplash.com/photo-1618548685060-84790e8344b5?auto=format&fit=crop&w=1200&q=75)
+
+## Why is a family law website different from other law firm sites?
+
+Most practice areas have one client and a clear opponent. Family law has two spouses or parents who often know each other's phones, passwords and routines, children whose interests sit at the center of the case, and outcomes that go on for years through support orders and parenting schedules. That changes the website in four practical ways.
+
+**Two people may contact you about the same case.** Both spouses in a divorce may search for a lawyer the same week, sometimes on the same shared laptop. Your form needs to identify the other party before anyone shares their story.
+
+**The reader is often in crisis.** People rarely browse family law sites for fun. They arrive after a separation, a filing, a missed child support payment or a frightening night. Short sentences, clear next steps and a phone number that works on the first tap matter more here than clever design.
+
+**Safety is a real design requirement.** Someone researching divorce or a protective order may be watched by the person they are trying to leave. Confirmation emails, automatic texts and browser history can all give them away.
+
+**The law is local.** Child support follows each state's guidelines, custody follows state statutes and court rules, and many counties have their own family court procedures, forms and parenting class requirements. Generic national copy cannot answer the questions a client in your county actually has.
+
+## How should the contact form handle conflicts and confidential details?
+
+The ABA's Model Rule 1.18, which most states have adopted in some form, governs duties to prospective clients. Its comment speaks directly to websites. In the version North Dakota adopted, which follows the Model Rule wording, comment [2] says a consultation is likely to have occurred if a lawyer, through advertising in any medium, "specifically requests or invites the submission of information about a prospective representation without clear and reasonably understandable warnings and cautionary statements that limit the lawyer's obligations, and a person provides information in response" ([North Dakota Rule 1.18 and comments](https://www.ndcourts.gov/legal-resources/rules/ndrprofconduct/1-18)). Comment [4] adds that a lawyer considering a new matter "should limit the initial consultation to only such information as reasonably appears necessary" to decide whether to take it.
+
+For a family law firm, that comment is a design brief for your consultation form:
+
+- **Ask for the other party's name first or near the top.** It is the single most useful field for a conflict check, and it lets your intake team stop before reading anything that could disqualify the firm from representing an existing client.
+- **Keep the first form short.** Name, safe contact details, the type of matter, whether children are involved, the county, any upcoming court date and the other party's name are usually enough to decide whether to call back.
+- **Put a plain warning beside the submit button.** For example: "Sending this form doesn't create an attorney-client relationship. Please leave out confidential details until we've spoken." Your state may require or recommend specific wording, so check it.
+- **Skip the open "Tell us your story" box,** or label it clearly as optional and limited to a sentence or two.
+- **Route forms to a person who runs conflicts,** not to every lawyer in the firm.
+
+> **Tip:** Ask about upcoming court dates on the form. A hearing next week changes who should call back and how fast, and it is not a detail people think to volunteer.
+
+## How do you make the site safer for someone leaving an abusive relationship?
+
+The National Domestic Violence Hotline warns survivors that "your computer and cell phone use can be monitored without you knowing it," and that history "can never be completely erased from a computer or device, even if you browse in 'private' or 'incognito' mode." It suggests using safer computers, such as those at a library, shelter or workplace, when researching legal issues and safety plans ([The Hotline: internet safety](https://www.thehotline.org/plan-for-safety/internet-safety/)). The Hotline's own site lets visitors leave quickly with a red "X" or by pressing Escape twice.
+
+A family law website can borrow from that approach:
+
+- **A quick-exit link** on pages about protective orders and abuse, fixed in a corner, that sends the visitor to a neutral page such as a weather site. Explain on the safety page that it does not erase history.
+- **A link to the Hotline's guide** on [clearing search history and other tech-safety tips](https://www.thehotline.org/resources/how-to-clear-search-history-and-other-tech-safety-tips/) instead of writing your own technical instructions.
+- **A "safe way to reach you" question** on the form: call, text, email or "please call only during these hours," plus a box to say a number or email isn't safe.
+- **Discreet automatic replies.** If your form sends an instant email or text, keep it neutral: "Thanks, we got your message and will reply soon," signed with the firm's name only if the person agreed to that. Don't repeat the details they typed.
+- **No tracking surprises.** Review any analytics or advertising scripts on safety and protective order pages. A page about leaving an abuser is the last place for third-party ad pixels.
+
+None of this replaces a safety plan or the advice a client gets from an advocate. It simply keeps your website from adding risk.
+
+## Which practice area pages should a family law firm build?
+
+Each page should answer the questions a person in that situation asks, in the order they ask them. A good structure for each one is: who this page is for, how the process works in your state and county, what decisions the client will face, how long it tends to take, what it costs to work with you, and what to do next.
+
+### Divorce
+
+Separate contested and uncontested divorce if you handle both, and explain your state's residency requirement, waiting period and the main steps from filing to a final decree. If you offer mediation or collaborative divorce, say what it involves and who it suits.
+
+### Child custody and parenting time
+
+Use your state's own terms (some say "custody," others "parental responsibility," "conservatorship" or "parenting time") and explain the factors courts consider. If you handle interstate cases or relocation, say so. Most states use the Uniform Law Commission's [Child Custody Jurisdiction and Enforcement Act](https://www.uniformlaws.org/committees/community-home?CommunityKey=4cc1b0be-d6c5-4bc2-b157-16b0baf2c56d) for questions about which state's court decides custody, and parents who have moved are often searching for exactly that answer.
+
+### Child support
+
+Every state must have one set of child support guidelines, review them at least once every four years and make them available to the public under federal rules ([45 CFR 302.56](https://www.ecfr.gov/current/title-45/subtitle-B/chapter-III/part-302/section-302.56)). Link to your state's official guidelines or calculator, explain in plain words what goes into the number, and describe how modification and enforcement work. The federal Office of Child Support Services keeps a [list of state child support agencies](https://www.acf.hhs.gov/css/contact-information/state-and-tribal-child-support-agency-contacts) if you want to point readers to their agency too.
+
+### Spousal support, property and debts
+
+Explain how your state treats marital and separate property, retirement accounts, the family home and debts, and when support may be awarded. These are the pages where people with businesses, pensions or significant assets decide whether you can handle their case, so be specific about the kinds of assets you work with.
+
+### Modifications and enforcement
+
+Many family law clients come back years later because a job changed, a parent moved or support stopped arriving. A page on changing an existing order, and another on enforcing one, catches searches that a divorce page never will.
+
+### Adoption, agreements and protective orders
+
+Stepparent and relative adoptions, prenuptial agreements and protective orders each have their own audience and process. If you handle them, give each a page. If you don't, leave them off rather than listing services you refer out.
+
+![A lawyer in glasses smiling across a desk at a client in a dark suit as they talk through documents](https://images.unsplash.com/photo-1714974528703-e5ad41abc259?auto=format&fit=crop&w=1200&q=75)
+
+## What can a family law site say about results, reviews and expertise?
+
+Every state's version of Rule 7.1 forbids false or misleading communications about a lawyer's services, and most states add rules on testimonials, past results and specialization. Family law raises a few recurring questions.
+
+**"Specialist" and "certified."** Many states let a lawyer say they are a certified specialist only if they are certified by an approved body. California's Board of Legal Specialization, for example, lists Family Law among the areas in which it certifies specialists ([State Bar of California: legal specialty areas](https://www.calbar.ca.gov/legal-professionals/legal-specialization/legal-specialty-areas)). If you hold a certification, name the certifying body exactly. If you don't, describe your experience in plain terms ("I have handled divorce and custody cases in Harris County since 2011") instead of using the word.
+
+**Case results.** "Won full custody" or "secured a favorable settlement" means little without context and can create expectations no lawyer can promise. If your state permits past results, add the disclaimers it requires and avoid presenting outcomes as typical.
+
+**Reviews and testimonials.** Family clients often don't want their divorce associated with their name online. Never write or edit reviews for clients, never pay for them unless your state's rules allow it with disclosure, and respect a client's choice to stay anonymous. Link to your Google Business Profile reviews rather than copying them selectively.
+
+**Fees.** If you publish flat fees for uncontested divorces or consultations, say exactly what is included and what isn't (filing fees, mediation, trial). A price that changes once the client calls will feel like bait to someone already under strain.
+
+## How do people search for a family lawyer, and what does Google look for?
+
+People rarely search "family law attorney" in the abstract. They search the situation and the place: "divorce lawyer near me," "custody lawyer [county]," "how to modify child support [state]," "uncontested divorce cost." Your pages should use the same words people use, and they should name the counties and courthouses you actually serve.
+
+Google's guidance on [creating helpful, reliable, people-first content](https://developers.google.com/search/docs/fundamentals/creating-helpful-content) asks whether a page shows first-hand expertise and leaves the reader feeling they have learned enough to reach their goal. For family law, first-hand expertise looks like specific local detail: which court hears family cases in each county you serve, whether parenting classes are required, how long a typical uncontested case takes there, what to bring to the first meeting.
+
+If you want county pages, build them only where you have something real to say about each county. Google's [spam policies](https://developers.google.com/search/docs/essentials/spam-policies) treat near-identical pages made to rank for many places (doorway pages) as spam, and a county page with only the name swapped helps no one.
+
+For local results, Google says rankings are based mainly on relevance, distance and prominence ([Google Business Profile: how local ranking works](https://support.google.com/business/answer/7091)). Keep your firm's name, address and phone number identical on your site and your Business Profile, choose categories that match what you actually do, and follow Google's [Business Profile guidelines](https://support.google.com/business/answer/3038177). Mark up the site with [local business structured data](https://developers.google.com/search/docs/appearance/structured-data/local-business) so Google can read your address, hours and phone reliably.
+
+Google's AI features, such as AI Overviews, draw on pages that answer questions clearly, and Google says there are no special requirements to appear in them beyond being indexed and eligible for a snippet ([Google: AI features and your website](https://developers.google.com/search/docs/appearance/ai-features)). A page with a clear question heading ("How is child support calculated in Ohio?") and a direct answer underneath is easier for people and search features to use.
+
+## Should a family law site offer Spanish or other languages?
+
+If you or your staff can genuinely serve clients in another language, say so near the top of the home page and on the contact page, and consider translated pages written or reviewed by a fluent speaker. Family law clients need to understand every word of what they are agreeing to, so machine-translated pages with no human review are a risk. If no one in the office speaks the language, don't imply that anyone does. Saying "We can arrange an interpreter for consultations" is fine if it is true.
+
+![Two women talking across a white conference table with notebooks and pens in a bright office](https://images.unsplash.com/photo-1573496267526-08a69e46a409?auto=format&fit=crop&w=1200&q=75)
+
+## A family law website checklist
+
+- [ ] Home page says what you handle, which counties you serve and how to reach you today
+- [ ] A separate page for each type of matter you take, written for your state and courts
+- [ ] Attorney bios with admissions, years in family law and courts appeared in
+- [ ] Consultation form asks for the other party's name and keeps the first step short
+- [ ] A plain note by the submit button that the form doesn't create an attorney-client relationship
+- [ ] A question about the safest way and time to contact the person
+- [ ] Neutral automatic replies that don't repeat what the person wrote
+- [ ] Quick-exit link and a safety page linking to the National Domestic Violence Hotline
+- [ ] No "specialist" or "certified" wording unless you hold that certification
+- [ ] Fee information that says exactly what is and isn't included
+- [ ] Name, address and phone identical on the site and Google Business Profile
+- [ ] Local business structured data and fast pages on a phone
+- [ ] County pages only where you have something real and specific to say
+
+For the wider picture, our [law firm website checklist](/blog/law-firm-website-checklist) covers what every firm site needs, our guide to [writing a practice area page that earns calls](/blog/practice-area-page-that-earns-calls) goes deeper on page structure, and [what a law firm website costs](/blog/law-firm-website-cost) helps you budget.
+
+## How can SaySites help a family law firm build this site?
+
+SaySites builds law firm sites with these pieces in place, and you write and approve every word. A Law Firm Starter site includes a page for each practice area, attorney profiles, office pages and a consultation request form. Law firm forms carry the note "Sending this form doesn't create an attorney-client relationship. Please leave out confidential details until we've spoken."
+
+You can turn on a family law question set for that form. It asks what the matter is about (divorce, custody, child support, adoption or something else), whether children are involved, any upcoming court date, and the name of the other person involved, so your team can run a conflict check before anything else. Requests land in a leads pipeline with alerts and follow-up reminders, staff can have their own logins, and leads can go to Clio Grow, HubSpot, Salesforce or Pipedrive. The site is marked up as a legal business, with each attorney and practice area described in structured data, and every page has to pass a 95+ speed check before it goes live.
+
+Changes happen when you say them. Tell Sofie, the built-in assistant, "add a page on modifying child support in our county" or "add a safety page that links to the National Domestic Violence Hotline," and each change waits as a draft until you approve it. Sofie never invents results, reviews or credentials, and SaySites never promises rankings or a number of clients.
+
+Law Firm Starter is $79 a month or $790 a year, with no setup fee and no contract. See every plan on the [pricing page](/pricing) and what a firm site includes on our [websites for law firms](/websites-for/law-firms) page. Then [start a 7-day free trial](/signup) and build your family law site yourself, or [request a free redesign](/redesign) to see your current site rebuilt with your own content before you spend anything.`,
+    faq: [
+      { q: 'What pages should a family law attorney website have?', a: 'At minimum: a clear home page, a separate page for each type of matter you handle (divorce, custody, child support, spousal support, property, modifications, adoption, protective orders), attorney bios, a page explaining how consultations and fees work, a safety page for abuse survivors, and an office and contact page. Each matter page should describe your state’s actual process, not generic national copy.' },
+      { q: 'Should a family law contact form ask for the other party’s name?', a: 'Yes. Both spouses or parents may contact firms about the same case, so the other party’s name is the most useful field for a conflict check. Ask for it near the top, keep the first form short, and add a note that sending the form does not create an attorney-client relationship and that confidential details should wait until you have spoken.' },
+      { q: 'What is a quick-exit button on a family law website?', a: 'It is a link, usually fixed in a corner of the page, that immediately sends the visitor to a neutral site such as a weather page. It helps someone researching divorce or a protective order leave quickly if the person they fear walks in. It does not erase browser history, so explain that on your safety page and link to the National Domestic Violence Hotline’s tech-safety tips.' },
+      { q: 'Can a family lawyer call themselves a specialist on their website?', a: 'Usually only if they are certified by a body their state recognizes. California, for example, certifies specialists in Family Law through its Board of Legal Specialization. If you are certified, name the certifying organization exactly. If not, describe your experience in plain terms, such as how many years you have handled divorce and custody cases in your county, instead.' },
+      { q: 'Should a family law firm publish flat fees online?', a: 'It can, if the price is accurate and complete. Say exactly what a flat fee covers and what it leaves out, such as court filing fees, mediation or a contested hearing. A clear price helps people who are comparing firms, but a figure that changes once they call feels like bait to someone already under financial and emotional strain.' },
+      { q: 'Do family law firms need a separate page for each county they serve?', a: 'Only where you have something genuinely different to say about each county, such as which court hears family cases, local parenting class requirements or typical timelines. Google treats near-identical pages made for many places as doorway pages, which its spam policies prohibit. One strong page with real local detail beats ten pages with only the county name swapped.' },
+      { q: 'How much does a SaySites family law website cost?', a: 'Law Firm Starter is $79 a month or $790 a year, with a 7-day free trial, no setup fee and no contract. It includes practice area and attorney pages, a consultation form with a family law question set that asks for the other party’s name, a leads pipeline, legal business structured data and hosting. You can request a free redesign of your current site first.' },
+    ],
+    about: ['Family law attorney website', 'Law firm websites', 'Legal intake', 'Attorney advertising rules'],
+    published: '2026-12-02',
+    status: 'published',
+  },
+  {
+    slug: 'san-diego-dental-practice-website-design',
+    title: 'San Diego Dental Website Design: What California Allows',
+    description: 'Build a San Diego dental website that fits California law: exact prices, labeled before-and-afters, specialty wording, name permits and Medi-Cal Dental.',
+    kind: 'guide',
+    summary: [
+      'California’s healing arts advertising law, Business and Professions Code 651, covers dental websites and bans price phrases such as “as low as,” “and up” and “lowest prices.”',
+      'Before-and-after photos must name the procedures and say the same results may not occur for all patients; model photos must be labeled as models.',
+      'The Dental Board deleted its old specialty advertising regulations in 2016, so section 651’s general rules now decide what “specialist” and “board certified” claims are allowed.',
+      'A practice brand such as “Harbor Smiles” needs a Dental Board Fictitious Name Permit containing words like “dental group” or “dental office”; a county business name filing is not enough.',
+      'Say clearly whether you accept Medi-Cal Dental and which languages your team speaks; 39% of San Diego city residents speak a language other than English at home.',
+    ],
+    hero: { src: 'https://images.unsplash.com/photo-1717206172187-17efd8637c3f?auto=format&fit=crop&w=1600&q=75', alt: 'Yachts moored in a San Diego marina in front of downtown hotel and office towers under a clear blue sky' },
+    body: `A San Diego dental website is an advertisement under California law, and the law is specific about what it can say. Section 651 of the Business and Professions Code applies to every healing arts licensee, including dentists, and names the internet as one of the places it reaches. It requires exact prices, labeled model photos, honest before-and-after galleries and claims you can back up. On top of that, the Dental Board of California requires a permit for most practice brand names, and San Diego's patients bring their own needs: many speak Spanish or another language at home, many rely on Medi-Cal Dental, and most will find you on a phone.
+
+This guide takes each of those rules and turns it into decisions for your website, with links to the Dental Board, the code and the state agencies behind them. It is general information, not legal advice. Have a California health care attorney review your site if you are unsure how a rule applies to your practice.
+
+## Which California law governs a San Diego dental website?
+
+Section 651 makes it unlawful for a licensed healing arts practitioner to disseminate "any form of public communication containing a false, fraudulent, misleading, or deceptive statement, claim, or image" to induce the use of their services, and it defines public communication to include the "Internet, or other electronic communication" ([B&P Code 651](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=BPC&sectionNum=651)). Dentists are licensed under Division 2 of the code, so the section covers your home page, service pages, offers, galleries and anything else on the site.
+
+Subdivision (b) lists what counts as false or misleading. For dental websites, the ones that matter most are statements that:
+
+- leave out material facts (651(b)(2)),
+- create "false or unjustified expectations of favorable results," including altered photos (651(b)(3)(A)),
+- relate to fees without "fully and specifically disclosing all variables and other material factors," other than a standard consultation fee or a range of fees for specific services (651(b)(4)),
+- claim professional superiority unless the claim "can be substantiated with objective scientific evidence" (651(b)(6)),
+- make scientific claims that can't be backed by "reliable, peer reviewed, published scientific studies" (651(b)(7)), or
+- include testimonials likely to mislead because of a failure to disclose material facts (651(b)(8)).
+
+Violations are a misdemeanor and grounds for discipline under subdivisions (f) and (g), so this is worth getting right before launch rather than after a complaint.
+
+![Aerial view across San Diego Bay toward the downtown skyline, with a boat leaving a curved wake in the water](https://images.unsplash.com/photo-1519954352454-2d5a7353e277?auto=format&fit=crop&w=1200&q=75)
+
+## What can a dental website say about prices and offers?
+
+Price pages are where California dental sites most often go wrong. Section 651(c) says "any price advertisement shall be exact, without the use of phrases, including, but not limited to, 'as low as,' 'and up,' 'lowest prices,' or words or phrases of similar import." It also says price advertising must not be misleading, "including statements or advertisements of bait, discount, premiums, gifts, or any statements of a similar nature," and "the price for each product or service shall be clearly identifiable."
+
+In practice:
+
+- **New-patient specials** should state one exact price and list exactly what it includes, for example "$99 new-patient visit: exam, four bitewing X-rays and a routine cleaning." Say what is not included, such as a deep cleaning if the dentist finds gum disease.
+- **"Starting at" pricing for implants, veneers or aligners** is out. Publish an exact price for a defined service, or explain that the fee depends on the treatment plan and give the real variables, as 651(b)(4) requires.
+- **Comparison claims** ("lower than most San Diego dentists") need "verifiable data substantiating the comparison," and you must be prepared to show it, under 651(c). Most practices are better off leaving comparisons out.
+- **Free whitening with a cleaning** and similar giveaways fall under the "premiums, gifts" language. Have counsel look at any promotion before it goes on the site.
+
+Section 651(h) also lists things you clearly may advertise, including office hours, addresses and phone numbers, "the charges or fees for services," and "a statement that the practitioner regularly accepts installment payments of fees." Publishing honest prices and payment plans is allowed and often helpful. It just has to be exact.
+
+> **Watch out:** Price phrases hide in templates. Search your site for "as low as," "from," "starting at," "and up" and "lowest" before you publish, including button text and image captions.
+
+## How should a San Diego dental practice handle before-and-after photos?
+
+Section 651(b)(3) is unusually specific about images:
+
+1. **Model photos must say so.** Using a photo of a model "without clearly stating in a prominent location in easily readable type the fact that the photograph or image is of a model" violates the section. A model is anyone other than an actual patient of yours who had the procedure advertised. Stock photos of smiling people on a veneers page need a visible "Model" label.
+2. **Before-and-afters must name the procedures** performed on that patient "in a prominent location in easily readable type size."
+3. **The two photos must be comparable** "so that the results are not distorted by favorable poses, lighting, or other features of presentation."
+4. **Each set needs the statement** "that the same 'before' and 'after' results may not occur for all patients."
+5. **No altered images.** Photos that don't accurately show the result, or that have been altered from the actual patient, create false expectations under 651(b)(3)(A).
+
+Get written consent from every patient whose photos you use, and keep it with the image. A gallery built this way is more persuasive anyway, because patients can see exactly what was done.
+
+![Dental implant models showing a crown on a titanium post beside natural tooth models on a dark tabletop](https://images.unsplash.com/photo-1593022356769-11f762e25ed9?auto=format&fit=crop&w=1200&q=75)
+
+## Can a general dentist say "specialist" or "board certified" in California?
+
+California used to answer this in its own regulations. Title 16 sections 1054, 1054.1 and 1054.2 named the dental specialty boards the Board recognized, required disclaimers for other credentials and limited the word "specialist." In 2016 the Dental Board filed an order deleting all three sections as a change without regulatory effect ([Dental Board order deleting sections 1054 to 1054.2](https://www.dbc.ca.gov/formspubs/1054_orderofadoption.pdf)).
+
+That leaves section 651. Subdivision (h)(5)(A) says advertising may include "a statement that the practitioner is certified by a private or public board or agency or a statement that the practitioner limits his or her practice to specific fields." Everything else is judged by the general rule against misleading claims, including the bar on superiority claims that can't be substantiated with objective scientific evidence.
+
+A practical approach for your website:
+
+- **If a dentist is certified,** name the certifying board in full ("Diplomate, American Board of Periodontology") rather than only "board certified."
+- **If your practice is limited** to orthodontics, endodontics or pediatric dentistry, you may say so.
+- **If you are a general dentist who offers implants, Invisalign or root canals,** describe the training and experience ("Dr. Rivera has placed implants since 2015 and completed a year-long implant continuum") instead of calling yourself an implant specialist. A reader could reasonably take "specialist" to mean a completed specialty residency.
+- **Skip "best dentist in San Diego."** It is a superiority claim with no objective scientific evidence behind it.
+
+## Does your practice name need a Dental Board Fictitious Name Permit?
+
+Probably, if you practice under anything other than your own name. The Dental Board issues a Fictitious Name Permit to licensed dentists who practice "under any false, assumed or fictitious name" and own the practice, under B&P Code section 1701.5 ([Dental Board: Fictitious Name Permit](https://www.dbc.ca.gov/licensees/dds/permits/fictitious_name.shtml)). The Board's page makes three points every website owner should know:
+
+- **A county filing isn't enough.** The permit is required for each office practicing under a fictitious name, and "this requirement is not met by obtaining a Fictitious Business Name Statement through the county office."
+- **The name needs a designation.** The fictitious name must contain at least one of "dental group," "dental practice," "dental office" or "dental corporation." The Board's examples include a brand on one line and "Dental Office of Dr. John Doe" on the next, which is a format that works well in a website header.
+- **Your own name with a practice area needs no permit,** for example "Dr. Terry Jones, General Dentistry."
+
+The permit costs $650 to apply for, is tied to the address, and must be renewed every two years. If you open a second location in Chula Vista or Escondido, each office needs its own. Make sure the name on your website, your Google Business Profile and your signage matches the permitted name.
+
+## What should you say about Medi-Cal Dental and insurance?
+
+Section 651(h)(6) lets you advertise "that the practitioner provides services under a specified private or public insurance plan or health care plan." For many San Diego patients, the first question is whether you take Medi-Cal Dental, so answer it on the home page or a clear insurance page, and list the PPO plans you are in-network with by name.
+
+Medi-Cal Dental is in the middle of a change that affects some adults, and patients may ask you about it. The Department of Health Care Services says that starting January 1, 2026, some adults are not eligible for full-scope Medi-Cal because of their immigration status, and that the change ending regular dental coverage for some adult members, except emergencies, has been delayed to July 1, 2027. Children under 19 and people who are pregnant or within a year after pregnancy keep full Medi-Cal with dental ([DHCS: Medi-Cal Dental benefit changes FAQ](https://www.dhcs.ca.gov/services/medi-cal-dental-benefit-changes/medi-cal-dental-benefit-changes-frequently-asked-questions/)).
+
+Your website shouldn't try to explain eligibility. Instead:
+
+- Say plainly whether you are a Medi-Cal Dental provider, and for which ages if you limit it.
+- Link to [Smile, California](https://smilecalifornia.org/), the state's Medi-Cal Dental site, for coverage questions.
+- If you see dental emergencies, say how a patient reaches you the same day.
+
+## How do San Diego patients choose a dentist online?
+
+San Diego is spread out, and patients usually want a dentist close to home or work. Name the neighborhood and the cross streets in your address block, describe parking or the nearest trolley stop, and give each office its own page with its own hours if you have more than one.
+
+Languages matter here more than in most U.S. cities. The Census Bureau reports that 39.0% of people age 5 and older in the city of San Diego, and 37.3% across San Diego County, speak a language other than English at home ([Census QuickFacts: San Diego County and city](https://www.census.gov/quickfacts/fact/table/sandiegocountycalifornia,sandiegocitycalifornia/PST045225)). Section 651(h)(4) expressly allows "a statement of languages, other than English, fluently spoken by the practitioner or a person in the practitioner's office." So list the languages your team speaks fluently, put Spanish pages online if your team serves Spanish-speaking patients, and have a fluent speaker write or review them. Don't list a language no one in the office speaks fluently.
+
+Patients also check credentials. The Department of Consumer Affairs offers a public [license search](https://search.dca.ca.gov/) for California dentists. Put each dentist's license number on their bio page so patients can confirm it in seconds.
+
+![A gloved hand pointing at a 3D dental scan displayed on a tablet screen](https://images.unsplash.com/photo-1600170311833-c2cf5280ce49?auto=format&fit=crop&w=1200&q=75)
+
+## What does Google need from a San Diego dental website?
+
+Google says local results are based mainly on relevance, distance and prominence ([Google Business Profile: how local ranking works](https://support.google.com/business/answer/7091)). Distance is out of your hands, but the other two are shaped by what you publish.
+
+- **Match your Business Profile to your permitted name.** Google's [Business Profile guidelines](https://support.google.com/business/answer/3038177) ask you to use your real-world business name, the same one on your signage. If your Fictitious Name Permit says "Harbor Smiles Dental Office," that is your name in both places.
+- **One page per service** (cleanings, fillings, crowns, implants, aligners, emergency dentistry, pediatric care) that explains the treatment, who it suits, what to expect and an exact price or the real variables behind it.
+- **Structured data.** Describe the practice as a [Dentist](https://schema.org/Dentist) using Google's [local business structured data](https://developers.google.com/search/docs/appearance/structured-data/local-business) guidance, with address, phone and hours that match the page.
+- **People-first content.** Google's guidance on [helpful, reliable content](https://developers.google.com/search/docs/fundamentals/creating-helpful-content) rewards pages written from real experience. A page about what happens at your emergency visits, written by your team, beats a generic article on tooth pain.
+
+## A San Diego dental website checklist
+
+- [ ] Every price is exact, with no "as low as," "starting at" or "and up"
+- [ ] Specials list exactly what's included and what isn't
+- [ ] Model photos are labeled "Model" in readable type
+- [ ] Before-and-afters name the procedures, match in lighting and pose, and say results may not occur for all patients
+- [ ] Written consent on file for every patient photo and testimonial
+- [ ] "Board certified" only with the full board name; no unsupported "specialist" or "best" claims
+- [ ] Practice name matches the Dental Board Fictitious Name Permit for that address
+- [ ] Medi-Cal Dental and in-network PPO plans stated clearly
+- [ ] Languages fluently spoken by the team listed, with real translated pages if you serve those patients
+- [ ] License numbers on dentist bios, with a link to the state license search
+- [ ] Name, address, phone and hours identical on the site and Google Business Profile
+- [ ] Dentist structured data and fast pages on a phone
+
+For more, see our [medical practice website checklist](/blog/medical-practice-website-checklist), our guide to [structured data for local businesses](/blog/structured-data-for-local-businesses), and how section 651 applies to aesthetics in our [Los Angeles med spa website guide](/blog/los-angeles-med-spa-website-design).
+
+## How can SaySites help a San Diego dental practice?
+
+SaySites gives dentists a fast site built around how patients choose: a home page with your services, location and hours, a page for each service, team pages with real bios and photos, an insurance page, a gallery you fill from your phone, a testimonials section for real reviews, and an appointment request form. The site is marked up for Google as a Dentist with your address, phone and hours, and every page has to pass a 95+ speed check before it goes live.
+
+You can turn on a new patient question set for the appointment form. It asks whether they are new or returning, their insurance provider and the best time for an appointment, and it carries a note asking patients not to include detailed medical information. Requests land in a leads pipeline with instant replies and follow-up reminders, and your front desk can have their own logins. If many of your patients prefer Spanish, a site can be set to Spanish: Sofie, the built-in assistant, rewrites the pages, and the buttons, forms and labels switch with them.
+
+You stay in control of every word. Tell Sofie "add a Model label under the photo on our veneers page" or "change our new-patient special to $99 for exam, X-rays and cleaning," and each change waits as a draft until you approve it. Sofie never invents reviews, results or credentials, and SaySites never promises rankings or a number of new patients.
+
+The Site plan is $15 a month or $150 a year, with no setup fee and no contract. See everything included on the [pricing page](/pricing) and what a dental site looks like on our [websites for dentists](/websites-for/dentists) page. Then [start a 7-day free trial](/signup) and build your practice's site yourself, or [request a free redesign](/redesign) to see your current site rebuilt with your own content before you spend anything.`,
+    faq: [
+      { q: 'Can a California dentist advertise “as low as” prices on a website?', a: 'No. Business and Professions Code 651(c) says any price advertisement must be exact, without phrases such as “as low as,” “and up” or “lowest prices,” and the price for each service must be clearly identifiable. Publish an exact price for a defined service, list what it includes and excludes, or explain the real variables that set the fee.' },
+      { q: 'Do California dental websites need to label stock photos as models?', a: 'Yes. Section 651(b)(3)(B) treats any photo of a model as misleading unless the page clearly states, in a prominent location and easily readable type, that the image shows a model. A model is anyone who is not an actual patient of yours who had the advertised procedure, so stock smiles on a veneers or whitening page need a visible label.' },
+      { q: 'What do before-and-after photos need on a San Diego dental website?', a: 'Under section 651(b)(3)(C), each set must name the procedures performed on that patient in a prominent place, the two photos must be comparable in pose and lighting so results are not distorted, and the page must say the same results may not occur for all patients. Get written consent from each patient pictured and never alter the images.' },
+      { q: 'Does a San Diego dental practice need a Fictitious Name Permit?', a: 'If you practice under a name other than your own, usually yes. The Dental Board of California issues Fictitious Name Permits under B&P Code 1701.5, and a county Fictitious Business Name Statement does not meet the requirement. The name must include “dental group,” “dental practice,” “dental office” or “dental corporation.” Practicing as “Dr. Name, General Dentistry” needs no permit.' },
+      { q: 'Can a general dentist in California call themselves an implant specialist?', a: 'Be careful. The Dental Board deleted its specialty advertising regulations in 2016, so section 651 now governs. It allows a statement of certification by a board or that your practice is limited to specific fields, but bars misleading or unsupported superiority claims. Describing your implant training and experience is safer than “specialist,” which many patients read as a specialty residency.' },
+      { q: 'Should our dental website mention Medi-Cal Dental?', a: 'Yes, if you accept it. Section 651(h)(6) lets you say which public or private plans you take, and many San Diego patients look for that first. DHCS says dental changes for some adult members are delayed to July 1, 2027, so link patients to Smile, California for coverage questions rather than explaining eligibility yourself.' },
+      { q: 'How much does a SaySites dental website cost?', a: 'The Site plan is $15 a month or $150 a year, with a 7-day free trial, no setup fee and no contract. It includes service and team pages, an insurance page, a gallery, an appointment request form with a new patient question set, a leads pipeline, Dentist structured data and hosting. You can also request a free redesign of your current site first.' },
+    ],
+    about: ['Dental practice website', 'San Diego', 'California Business and Professions Code 651', 'Dental advertising'],
+    published: '2026-12-02',
+    status: 'published',
+  },
   // The pillar guides, one a day after these (lib/articles-pillars).
   ...PILLAR_ARTICLES,
 ]
