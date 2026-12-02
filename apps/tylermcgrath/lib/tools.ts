@@ -4,8 +4,8 @@
 //
 // status: "live" opens the tool; "offline" still shows the card but says it's
 // coming back instead of sending visitors to an error page. Flip it back to
-// "live" once the host is serving again (RankForge, Citation Gap and North Star
-// HQ sit on Vercel, which is paused until the account's billing is settled).
+// "live" once the host is serving again. RankForge, Citation Gap and North Star
+// HQ are back on Vercel; Competitor Intel's Vercel project serves a 404.
 export type Tool = {
   key: string;
   name: string;
@@ -44,7 +44,7 @@ const tools: Tool[] = [
     body: "RankForge audits a WordPress site, writes the fixes, deploys them through Yoast, Rank Math or AIOSEO with a safe diff and rollback, then measures whether rankings moved.",
     list: ["Site audits with prioritised recommendations", "Fixes deployed to WordPress, with rollback", "Internal linking and content opportunities", "Search Console and Analytics connected"],
     url: "https://tmac-nu.vercel.app/",
-    status: "offline",
+    status: "live",
     home: "tmac-nu.vercel.app",
   },
   {
@@ -57,7 +57,7 @@ const tools: Tool[] = [
     body: "Citation Gap scores your page against the live top 10 and Google's AI Overview, then hands back a ranked work order. Every fix is costed and comes with a prompt to paste into Claude.",
     list: ["Live top 10 and AI Overview comparison", "A ranked, costed work order", "Ready-to-paste prompts for every fix", "Free on your own search key"],
     url: "https://citation-gap.vercel.app/",
-    status: "offline",
+    status: "live",
     home: "citation-gap.vercel.app",
   },
   {
@@ -99,7 +99,7 @@ export const hub: Tool =
     body: "A live 3D mission-control dashboard with a Compass, agent roster, mission queue, command bar and executive brief, for watching coordinated AI SEO agents work a site.",
     list: ["Live agent roster and mission queue", "Command bar for directing the team", "Executive brief of what changed and why"],
     url: "https://north-star-hq.vercel.app/",
-    status: "offline",
+    status: "live",
     home: "north-star-hq.vercel.app",
   };
 
