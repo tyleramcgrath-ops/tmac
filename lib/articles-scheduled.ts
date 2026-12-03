@@ -16268,6 +16268,366 @@ The Site plan is $15 a month or $150 a year, with no setup fee and no contract. 
     published: '2026-12-02',
     status: 'published',
   },
+  {
+    slug: 'estate-planning-attorney-website',
+    title: 'Estate Planning Attorney Websites: What Builds Trust',
+    description: 'What an estate planning attorney website needs: the right pages, intake that asks who the client is, current tax figures and careful credential claims.',
+    kind: 'guide',
+    summary: [
+      'An estate planning site is judged on trust: a plain list of what you prepare, who does the work, what it costs and how the first meeting goes.',
+      'Many inquiries come from adult children calling about a parent. Your form and intake copy should make clear who the client will be and that the person making decisions has to take part.',
+      'Tax figures go stale. The IRS lists a $15,000,000 basic exclusion for 2026 under Public Law 119-21, so pages still warning about a 2026 “sunset” now mislead readers.',
+      'Words like “specialist” and “certified” depend on your state’s rules and on real certifications, such as The Florida Bar’s Wills, Trusts and Estates certification or the CELA credential.',
+      'Google’s quality guidelines treat money and legal topics as needing a very high standard, so named authors, dates and sources matter more here than on most sites.',
+    ],
+    hero: { src: 'https://images.unsplash.com/photo-1554224155-6726b3ff858f?auto=format&fit=crop&w=1600&q=75', alt: 'Seen from above, a person sorting printed tax forms and envelopes beside a calculator and a pen on a white wooden table' },
+    body: `An estate planning attorney website works when a careful, often older reader can tell within a minute what you prepare (wills, trusts, powers of attorney, health care directives, probate and trust administration), who will actually do the work, roughly what it costs, and how to book a first meeting without feeling sold to. Everything else, from the design to the blog, supports those four answers.
+
+Estate planning is different from most practice areas in one important way: nobody is in a hurry, and almost everybody is cautious. People put off a will for years, then compare two or three firms closely. They read the attorney bio twice. They forward the link to a spouse or a sibling. A site that is calm, specific and current wins that comparison more often than one that is loud.
+
+This guide covers the pages to build, how to handle inquiries from family members, how to keep tax and legal facts accurate, what you can say about credentials, and what Google expects from pages about money and the law. It is general information for firms planning a website, not legal or ethics advice. Rules vary by state, so check your own state's rules before publishing.
+
+## What should an estate planning attorney website include?
+
+Build the site around the decisions a visitor is trying to make. A good starting set of pages:
+
+1. **A home page** that names your state and the counties you serve, lists the documents and services you handle in plain words, and shows a phone number and a way to request a consultation.
+2. **One page per service you actually offer:** wills, revocable living trusts, powers of attorney, health care directives, special needs planning, planning for blended families, probate and estate administration, trust administration, and elder law or long-term care planning if you do it. Each page should explain what the document does, who usually needs it, what it does not do, and what working with you on it looks like.
+3. **Attorney pages** with admissions, years in practice, the kinds of plans each lawyer drafts most often, any real certifications, and a straightforward photo.
+4. **A fees page.** Many estate planning firms quote flat fees for common plans. If you do, say what the fee covers (number of documents, signing meeting, funding help for a trust) and what costs extra. If you bill hourly for probate, say that, and explain what drives the cost.
+5. **A "How it works" page** walking through the steps: first conversation, information gathering, design meeting, drafts, signing, and what happens afterward (funding a trust, storing originals, reviewing the plan).
+6. **A "What to bring" page or checklist** for the first meeting: a list of assets and how they are titled, existing documents, beneficiary designations, and the names of the people the client is considering as executor, trustee or guardian.
+7. **A probate help page for families** who have just lost someone, written for a reader who is grieving and confused, with the first practical steps in your state and a direct way to reach you.
+
+> **Tip:** Write the probate page in a different voice from the planning pages. A person planning ahead wants options. A person whose parent died last week wants to know what to do on Monday.
+
+If you want to see what these pages would look like built from the content you already have, you can [request a free redesign](/redesign) of your current site and compare the two before deciding anything.
+
+![A father and his young child walking hand in hand along the shore at sunset](https://images.unsplash.com/photo-1516733725897-1aa73b87c8e8?auto=format&fit=crop&w=1200&q=75)
+
+## Who is the client when a family member fills out the form?
+
+A large share of estate planning inquiries are not from the person whose plan it is. An adult daughter writes in about her father's will. A son asks how to get power of attorney for a mother with memory loss. A spouse books a meeting for both of them. Your website is where that first contact happens, so it should set expectations before anyone shares sensitive details.
+
+Most states base their ethics rules on the ABA Model Rules of Professional Conduct, with local changes. Three of those rules shape estate planning intake. We link to North Dakota's versions here because they are published one rule per page; check your own state's text.
+
+- **Prospective clients.** Rule 1.18 treats a person who consults a lawyer about possibly forming a client-lawyer relationship as a prospective client, with confidentiality duties even if no engagement follows. Its comment explains that someone who sends information in response to advertising that only describes the lawyer is not a prospective client, which is why so many firms put a short notice on their contact forms ([North Dakota Rule 1.18](https://www.ndcourts.gov/legal-resources/rules/ndrprofconduct/1-18)).
+- **Clients with diminished capacity.** Rule 1.14 says that when a client's capacity to make adequately considered decisions is limited, the lawyer should, as far as reasonably possible, maintain a normal client-lawyer relationship ([North Dakota Rule 1.14](https://www.ndcourts.gov/legal-resources/rules/ndrprofconduct/1-14)). In practice, the parent is the client, not the child who called.
+- **Couples and family members.** The comments to Rule 1.7 note that conflict questions can arise when a lawyer prepares wills for several family members, such as spouses, and that the lawyer should make clear the lawyer's relationships to the parties ([North Dakota Rule 1.7](https://www.ndcourts.gov/legal-resources/rules/ndrprofconduct/1-7)).
+
+What that means for the website:
+
+- **Ask "Is this for you or for a family member?"** on the form. It costs one tap and tells you how to open the first call.
+- **Say plainly on the contact page and the family-member page** that the person whose plan it is will need to meet with you, and that you will speak with them directly. Families appreciate knowing this early rather than at the first meeting.
+- **Explain how you work with couples.** A short paragraph on joint planning for spouses, written with your own engagement practice, heads off surprises.
+- **Keep the first form short.** Name, best way to reach them, what they need help with and whether it is for them or someone else. Leave asset values, health details and family conflicts for the conversation.
+- **Add the usual notice** near the submit button: sending the form does not create an attorney-client relationship, and please do not include confidential details until you have spoken.
+
+Rule 1.8 is worth a mention too. Most versions bar a lawyer from preparing an instrument that gives the lawyer, or a person related to the lawyer, a substantial gift from a client, including a testamentary gift, unless the client is related to the person receiving it ([North Dakota Rule 1.8](https://www.ndcourts.gov/legal-resources/rules/ndrprofconduct/1-8)). That is an ethics point, not a website feature, but it is the kind of thing a careful reader respects when a firm explains it on a "How we protect your plan" page.
+
+## How do you keep tax and law facts on the site accurate?
+
+Estate planning content ages faster than most legal content, and old numbers can quietly mislead readers for years. The clearest example right now is the federal estate and gift tax exclusion.
+
+For years, many estate planning sites told readers that the higher exemption would "sunset" at the end of 2025 and urged them to act before then. That changed. The IRS's [What's new: estate and gift tax](https://www.irs.gov/businesses/small-businesses-self-employed/whats-new-estate-and-gift-tax) page says that Public Law 119-21, signed on July 4, 2025, increased the basic exclusion amount to $15,000,000 for calendar year 2026. The same page lists the annual gift exclusion as $19,000 per recipient for 2026. A page that still says the exemption will drop by half in 2026 is now wrong, and an AI answer that quotes it would be wrong too.
+
+Some practical habits keep a site honest:
+
+- **Put the year next to every figure** ("for 2026, the IRS lists...") and link the number to the IRS page it came from.
+- **Keep figures on one page** (for example, a "Key numbers" section on your federal tax page) and link to it from other pages, so you update one place when the IRS posts new amounts.
+- **Review the site each January** and after any major tax or probate law change. Change the "updated" date only when you actually change content.
+- **Separate federal and state rules.** State estate or inheritance taxes, probate thresholds and small-estate procedures are set by your state. Say which state's rules a page describes.
+- **Explain rules that changed recently, not just the result.** Beneficiaries inheriting retirement accounts are a good example: the IRS's [retirement topics page on beneficiaries](https://www.irs.gov/retirement-plans/plan-participant-employee/retirement-topics-beneficiary) describes the 10-year rule and who counts as an "eligible designated beneficiary." A page that explains why beneficiary designations need a review is more useful than one that just says "update your beneficiaries."
+
+The same goes for portability between spouses. The IRS notes that the estate of a person survived by a spouse may elect to pass unused exclusion to the surviving spouse on a timely filed estate tax return. That is exactly the kind of fact a widow or widower searches for, and a short, sourced explanation on your probate or estate administration page helps them more than a general "contact us."
+
+## What can you say about certifications and specialization?
+
+Estate planning is one of the areas where formal certification exists, so it is also one where loose wording causes trouble. State bars limit how lawyers use words such as "specialist," "expert" and "certified," and the rules differ.
+
+- **State certification programs.** Some states certify lawyers in this field. The Florida Bar, for example, runs a [board certification program](https://www.floridabar.org/about/cert/) that includes Wills, Trusts and Estates Law, under standards in Chapter 6 of the [Rules Regulating The Florida Bar](https://www.floridabar.org/rules/rrtfb/) that include years of practice, substantial involvement in the field, peer review, continuing education and an exam. If a lawyer at your firm holds a state certification, name it exactly as the certifying body does.
+- **National certification.** The [National Elder Law Foundation](https://www.nelf.org/) describes itself as the only national organization accredited by the American Bar Association to certify attorneys in elder and special needs law, through the Certified Elder Law Attorney (CELA) designation. Use the credential's full name and link to the certifying body.
+- **Everything else.** If no lawyer at the firm holds a certification, describe experience in concrete terms instead: "Ellen has drafted trusts for families in [county] since 2009" says more than "trust expert" and does not raise a rules question.
+
+Apply the same care to results and reviews. Estate planning rarely has "case results" in the litigation sense, but probate and trust litigation pages sometimes do. Anything you publish must be truthful and not misleading under your state's version of Rule 7.1 ([North Dakota Rule 7.1](https://www.ndcourts.gov/legal-resources/rules/ndrprofconduct/7-1)), so use real outcomes, the client's permission and your state's required disclaimers.
+
+![A bronze statue of blindfolded Lady Justice holding scales against a plain gray wall](https://images.unsplash.com/photo-1589994965851-a8f479c573a9?auto=format&fit=crop&w=1200&q=75)
+
+## Why does Google hold estate planning pages to a higher standard?
+
+Google's [Search Quality Rater Guidelines](https://services.google.com/fh/files/misc/hsw-sqrg.pdf) describe topics that could significantly affect a person's health, financial stability or safety as "Your Money or Your Life" (YMYL) topics, and say raters apply very high page quality standards to them. Wills, trusts, probate and taxes sit squarely in that group. Raters don't rank pages themselves, but their guidelines describe what Google's systems are trying to reward.
+
+Google's own guide to [creating helpful, reliable, people-first content](https://developers.google.com/search/docs/fundamentals/creating-helpful-content) asks site owners to think about "who, how and why": who created the content, how it was made and why it exists. For an estate planning firm, that translates into specific choices:
+
+- **Name the author** of every guide and link to that lawyer's bio, with admissions and experience.
+- **Show the date** a guide was written and the date it was last reviewed, and keep them honest.
+- **Link to primary sources** (IRS pages, your state's statutes and court self-help pages) for every rule or number.
+- **Write about your state.** A national article about "how probate works" competes with every legal publisher in the country. A page on how probate works in your county's court, with the forms and timelines your clients actually face, has far fewer rivals and helps the reader more.
+- **Skip the mass-produced pages.** Google's [spam policies](https://developers.google.com/search/docs/essentials/spam-policies) name scaled content abuse and doorway pages. Twenty "Estate Planning Lawyer in [Town]" pages with only the town name swapped are exactly what those policies describe. One strong page per office, with real directions, staff and local court information, is better.
+
+The same habits help with AI answers. Tools such as Google's AI Overviews and chat assistants tend to quote pages that state a fact plainly, with a date and a source. "For 2026, the IRS lists the annual gift tax exclusion as $19,000 per recipient" is quotable. "Gifting strategies can be a powerful tool" is not. Our guide to [Google AI Overviews for law firms](/blog/google-ai-overviews-for-law-firms) goes further on this.
+
+## How should the site work for older visitors and their families?
+
+Many estate planning clients are in their sixties, seventies or older, and many read on a phone or a tablet held at arm's length. Small decisions make a large difference:
+
+- **Readable text.** Body text that is comfortable to read without zooming, strong contrast and plenty of space between lines.
+- **Tap targets that are easy to hit.** A large "Call" button and form fields that are not crowded together.
+- **No surprises.** No pop-ups, no auto-playing video, no countdown timers on a "free seminar" offer.
+- **A phone number everywhere.** Some clients will never use the form, and that is fine.
+- **Accessibility basics.** The Justice Department's [guidance on web accessibility under the ADA](https://www.ada.gov/resources/web-guidance/) points businesses to recognized standards such as the Web Content Accessibility Guidelines. Alt text on images, labeled form fields, keyboard navigation and captions on videos help everyone, not only visitors who use assistive technology.
+- **Photos that look like your clients' lives.** Real photos of your office, your team and your town do more than stock images of smiling grandparents on a beach.
+
+Families matter too. Give adult children a page written for them ("Helping a parent plan") that explains what they can do (help gather documents, drive a parent to the meeting) and what the parent has to do personally. It answers their question and respects the parent's role.
+
+![Portrait of a smiling woman with curly hair in a striped blazer, standing in a bright office](https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?auto=format&fit=crop&w=1200&q=75)
+
+## What about fees, workshops and online document tools?
+
+**Fees.** Estate planning is one of the few practice areas where many firms publish prices, and readers notice. If you publish a flat fee, list what is included and excluded and keep it current. If you don't publish prices, explain how fees are set and offer a range or a typical example you can stand behind. Vague fee language is one of the main reasons cautious readers leave.
+
+**Workshops and seminars.** If you hold educational seminars, give each one its own page with the date, place, topic, who is presenting and how to register, and remove it when it has passed. Invitations sent by mail or email are lawyer advertising in most states, and some states add labeling or filing requirements, so check your state's rules before you send them.
+
+**Online tools.** Questionnaires that clients fill in before a meeting can save time, but treat them as sensitive: collect them through a secure method and only after the client has engaged you. A public "Do you need a trust?" quiz that gives legal conclusions is riskier than a page that explains the factors and invites a conversation.
+
+## Which pages should you build first?
+
+If you are starting from scratch or rebuilding a thin site, this order gets the most important answers online quickly:
+
+1. Home page with your state, counties, services, phone and consultation request.
+2. Attorney bios with admissions, experience and any real certification.
+3. Wills, trusts and powers of attorney pages, each written for your state.
+4. Probate and estate administration page for families after a death.
+5. Fees and "How it works" pages.
+6. A dated "Key numbers" section linked to the IRS, reviewed every January.
+7. Office pages with address, parking and hours, matching your Google Business Profile.
+8. Guides that answer the questions your clients ask most, one question per guide, each signed by a lawyer.
+
+For the details of building each service page, see our guide to [writing a practice area page that earns calls](/blog/practice-area-page-that-earns-calls), and for a firm-wide list, our [law firm website checklist](/blog/law-firm-website-checklist).
+
+## Estate planning website checklist
+
+- [ ] State and counties served are named on the home page
+- [ ] A separate page for each service you actually offer
+- [ ] Attorney bios with admissions, experience and exact certification names
+- [ ] Fees page that says what is included and excluded
+- [ ] Contact form asks whether the inquiry is for the visitor or a family member
+- [ ] Contact page explains that the person whose plan it is will meet with you
+- [ ] Notice near the form that sending it does not create an attorney-client relationship
+- [ ] Every tax figure shows its year and links to the IRS page
+- [ ] No pages still describing a 2026 exemption "sunset"
+- [ ] Each guide shows an author, a written date and a reviewed date
+- [ ] No near-identical town pages
+- [ ] Large text, easy tap targets, no pop-ups
+- [ ] Office details match your Google Business Profile
+
+If you are weighing costs, our guide to [what a law firm website should cost](/blog/law-firm-website-cost) breaks down what you should get at each price point, and our [family law attorney website guide](/blog/family-law-attorney-website) covers intake for another area where sensitive details arrive early.
+
+## How can SaySites help an estate planning firm build this site?
+
+SaySites builds law firm sites with these pieces in place, and you write and approve every word. A Law Firm Starter site includes a page for each practice area, attorney profiles, office pages and a consultation request form. Law firm sites start with a note on the contact page saying that sending a message does not create an attorney-client relationship and asking people not to include confidential details until you have spoken.
+
+You can turn on an estate planning and probate question set for any page with a form. It asks three optional questions: what they need help with (a will, a trust, power of attorney, probate after a death, or not sure yet), whether it is for them or a family member, and whether they own a home or other property. The answers arrive with the lead, so you know before you call whether you are speaking with the client or with their family.
+
+Leads land in a pipeline with instant replies, alerts and follow-up reminders; your assistant can have their own login; and leads can go to Clio Grow, HubSpot, Salesforce or Pipedrive. Every page has to pass a 95+ speed check before it goes live, which helps the reader holding a tablet at arm's length. The site is marked up as a legal business, with each attorney and each practice area described in structured data.
+
+Changes happen when you say them. Tell Sofie, the built-in assistant, "add a Key numbers section with the 2026 IRS figures and links" or "add a page for adult children helping a parent plan," and each change waits as a draft until you approve it. Sofie never invents results, reviews or credentials; those come from you. SaySites never promises rankings or a number of clients.
+
+Law Firm Starter is $79 a month or $790 a year, with no setup fee and no contract. See every plan on the [pricing page](/pricing) and what a firm site includes on our [websites for law firms](/websites-for/law-firms) page. Then [start a 7-day free trial](/signup) and build your estate planning site yourself, or [request a free redesign](/redesign) to see your current site rebuilt with your own content before you spend anything.`,
+    faq: [
+      { q: 'What pages does an estate planning law firm website need?', a: 'Start with a home page naming your state and counties, one page for each service you offer (wills, trusts, powers of attorney, health care directives, probate and trust administration), attorney bios, a fees page, a "How it works" page, a probate page for families after a death, and office pages. Each service page should explain the document, who needs it and how you work.' },
+      { q: 'Should an estate planning website publish flat fees?', a: 'Many firms do, and cautious readers appreciate it. If you publish a flat fee, say exactly what it covers, such as the documents, the signing meeting and help funding a trust, and what costs extra. If you prefer not to publish prices, explain how fees are set and give a typical example you can stand behind.' },
+      { q: 'How should our website handle a son or daughter asking about a parent’s will?', a: 'Ask on the form whether the inquiry is for the visitor or a family member, and say plainly that the person whose plan it is will need to meet with you. Most states’ versions of ABA Model Rule 1.14 expect lawyers to keep as normal a relationship as possible with a client whose capacity may be limited, so the parent remains the client.' },
+      { q: 'Is the federal estate tax exemption still going down in 2026?', a: 'No. The IRS says Public Law 119-21, signed on July 4, 2025, set the basic exclusion amount at $15,000,000 for 2026, and it lists the annual gift exclusion as $19,000 per recipient for 2026. Pages that still warn of a 2026 sunset are out of date and should be corrected, with a link to the IRS page.' },
+      { q: 'Can an estate planning lawyer call themselves a specialist on their website?', a: 'Only if your state’s rules allow it, which usually means holding a certification from your state or from a body accredited by the ABA. The Florida Bar certifies lawyers in Wills, Trusts and Estates Law, and the National Elder Law Foundation awards the CELA credential. Without one, describe your experience in concrete terms instead.' },
+      { q: 'Do separate town pages help an estate planning firm rank in nearby cities?', a: 'Not if they are copies with the town name swapped. Google’s spam policies name doorway pages and scaled content abuse. A real page for each office you staff, with directions, the team who works there and local court details, is helpful. For towns you serve without an office, mention them on your service area or probate pages.' },
+      { q: 'How much does a SaySites website for an estate planning firm cost?', a: 'Law Firm Starter is $79 a month or $790 a year, with a 7-day free trial, no setup fee and no contract. It includes practice area pages, attorney profiles, office pages, a consultation form with an optional estate planning question set, a leads pipeline and legal structured data. You can also request a free redesign of your current site first.' },
+    ],
+    about: ['Estate planning attorney website', 'Law firm website design', 'Federal estate and gift tax', 'Lawyer advertising rules'],
+    published: '2026-12-03',
+    status: 'published',
+  },
+  {
+    slug: 'new-york-city-dental-practice-website-design',
+    title: 'Dental Website Design NYC: What New York Rules Allow',
+    description: 'Build an NYC dental website that fits New York’s rules: specialty claims under 29.5, testimonial conditions, price ads, record keeping and privacy notices.',
+    kind: 'guide',
+    summary: [
+      'New York dentists follow the Board of Regents’ unprofessional conduct rules in 8 NYCRR Part 29, and they reach your website as much as any print ad.',
+      'Section 29.5 limits claims of special abilities: “practice limited to” and specialty titles are for dentists with specialty training the Department accepts, so a general dentist should describe procedures, not claim a specialty.',
+      'Testimonials are allowed for dentists only with the patient’s written authorization, identity disclosures and reasonable disclaimers; fictional patient testimonials are not permitted.',
+      'Advertised prices must name any related integral charges and the period the price is in effect, offers beyond a discount count as improper inducements, and you must keep an exact copy of each ad for a year.',
+      'For NYC patients, make the practical details easy: borough and neighborhood, floor and suite, insurance and Medicaid, hours and the languages your team speaks.',
+    ],
+    hero: { src: 'https://images.unsplash.com/photo-1643660526741-094639fbe53a?auto=format&fit=crop&w=1600&q=75', alt: 'A dental treatment room with a white and blue patient chair, an overhead light, a monitor and a stool, with a bright painting on the wall' },
+    body: `A New York City dental website has to do two things at once: help a patient in a crowded market choose you quickly, and stay inside New York's rules for how licensed professionals advertise. Those rules are stricter in some places than people expect. They limit how a general dentist can describe implant or orthodontic work, they set conditions on testimonials, and they say what a price ad must include. The good news is that a site built around plain facts (who you are, what you do, what it costs, where you are and how to book) fits the rules and converts better than one built around superlatives.
+
+This guide explains the New York rules that touch a dental website, then walks through what NYC patients need to see and how to set up the pages. It is general information for practices planning a website, not legal advice. Rules change, so read the current text and talk to your own counsel before publishing.
+
+## Which New York rules apply to a dental practice website?
+
+Dentistry in New York is licensed under Title VIII of the Education Law, and the Board of Regents defines unprofessional conduct for those professions in Part 29 of its rules. Three sections matter for your website:
+
+- **Section 29.1, general provisions.** Subdivision (b)(12) lists advertising or soliciting that is not in the public interest. That includes advertising that is false, fraudulent, deceptive or misleading; that guarantees any service; that makes claims about services, products or prices you cannot substantiate; that makes claims of professional superiority you cannot substantiate; or that offers bonuses or inducements other than a discount or reduction in an established fee ([8 NYCRR 29.1](https://www.law.cornell.edu/regulations/new-york/8-NYCRR-29.1)).
+- **Section 29.2, health professions.** Among other things, it requires practices operating under an assumed name to post conspicuously at the practice site the names and licensure field of the principal licensees ([8 NYCRR 29.2](https://www.law.cornell.edu/regulations/new-york/8-NYCRR-29.2)).
+- **Section 29.5, dentistry and dental hygiene.** It applies everything in 29.1 and 29.2 to dentists and adds dental-specific rules, most importantly on claims of special abilities ([8 NYCRR 29.5](https://www.law.cornell.edu/regulations/new-york/8-NYCRR-29.5)).
+
+A website is advertising. Your home page, service pages, specials page, blog and the text on your Google Business Profile should all be written as if the Education Department might read them, because the burden of proof for your claims sits with you.
+
+![Looking down a tree-lined Manhattan avenue toward the Chrysler Building, with a yellow taxi in the street below](https://images.unsplash.com/photo-1500916434205-0c77489c6cf7?auto=format&fit=crop&w=1200&q=75)
+
+## Can a general dentist advertise implants, Invisalign or orthodontics in New York?
+
+Yes, you can say you provide those services, but be careful how you describe yourself. Section 29.5(b) treats claiming professional superiority or special professional abilities, attainments, methods or resources as unprofessional conduct, with one exception: a dentist who has completed a program of specialty training approved by the Board of Regents, in a specialty the Board recognizes, or who can show the Department the substantial equivalent, may advertise that specialty.
+
+Two more details in the same subdivision matter for websites:
+
+- **"Practice limited to" counts as a claim of special abilities.** The rule says that phrase may be used only by dentists who have completed specialty training satisfactory to the Department, or who restricted their practice to a dental specialty before January 1, 1979.
+- **Almost-finished specialists.** A dentist who has completed all requirements for specialty qualification except an examination may advertise the additional training they have acquired.
+
+In practice, that leads to some simple wording choices for a general practice:
+
+| Instead of | Consider |
+|---|---|
+| "Implant specialist" | "We place and restore dental implants" plus the dentist's actual training |
+| "Orthodontic expert" | "Clear aligner treatment for adults and teens" with who provides it |
+| "Practice limited to cosmetic dentistry" | "Our general dentistry practice focuses on cosmetic work" |
+| "Brooklyn's best dentist" | Facts a patient can check: hours, languages, insurance, years at the address |
+
+Specialists should say exactly which specialty they practice and, on their bios, where they trained. If your practice includes both general dentists and specialists, put the right title on each person's bio rather than one label for the whole practice. Patients can check any New York license on the Office of Professions [online verification search](https://eservices.nysed.gov/professions/verification-search), and a link to it from your team page signals that you have nothing to hide.
+
+![Close-up of a person pressing a clear aligner tray onto their upper teeth against a yellow background](https://images.unsplash.com/photo-1609840114035-3c981b782dfe?auto=format&fit=crop&w=1200&q=75)
+
+## Are patient testimonials and before-and-after photos allowed?
+
+For dentists, yes, with conditions. Section 29.1(b)(12)(iv) says testimonials, demonstrations, dramatizations and other portrayals of professional practice are permissible if they otherwise comply with the rules and if:
+
+1. The patient expressly authorizes the portrayal in writing.
+2. Appropriate disclosure is included to prevent misleading information or imagery about the patient's identity.
+3. Reasonable disclaimers are included about statements made or results achieved in a particular matter.
+4. Fictional situations or characters are used only if no testimonials are included.
+5. Fictional patient testimonials are never used.
+
+This is a real difference from physicians. New York's Education Law treats physician advertising that uses testimonials as misconduct, which we covered in our [New York medical practice website guide](/blog/new-york-medical-practice-website-design). A practice that offers both medical and dental services should check which rule applies to each page.
+
+For a dental site, that means:
+
+- **Keep a signed authorization** for every testimonial, before-and-after photo and patient video, and store it with the date and the page it appears on.
+- **Label stock photos.** A smiling model on your veneers page is a portrayal; if it is not your patient, say so in the caption.
+- **Add a results line** near before-and-after photos and patient stories, such as "Individual results vary. Your treatment plan depends on your own exam."
+- **Do not write patient stories yourself.** Even a "composite" story built from real cases is a fictional testimonial if it is presented as a patient speaking.
+
+Reviews on Google are the patients' own words, not your advertising, and Google does not allow businesses to solicit personal or confidential information through a profile. When you reply to a review, never confirm that the reviewer is your patient or mention their treatment. Thank them and invite them to call the office.
+
+## How do New York rules treat prices, specials and free offers?
+
+New patient specials are common in NYC, and the rules allow price advertising. Section 29.1(b)(12)(ii) lists advertising fixed prices, or a stated range of prices, for specified routine services (in a newspaper, periodical, professional directory, radio or television) as an appropriate way to inform the public. The rule's text predates websites, but its conditions are the safest standard for a price on your site:
+
+- **Related charges are stated.** If there is an additional charge for related services that are an integral part of the overall service, the rule says the ad must say so. A "$99 cleaning" that requires a separately billed exam or X-rays should say that next to the price.
+- **The time period is shown.** The rule asks the ad to indicate the period of time during which the advertised price is in effect. "New patient exam, X-rays and cleaning, $149, through March 31" meets that; an undated special that sits on the site for three years does not.
+
+Three other items in the same rule shape specials pages:
+
+- **No guarantees.** "Pain-free guaranteed" or "perfect smile guaranteed" guarantees a service.
+- **No unprovable claims.** "Lowest prices in Manhattan" or "most advanced technology in Queens" are claims you would have to substantiate.
+- **No inducements beyond a discount.** The rule allows a discount or reduction in an established fee. A free electric toothbrush, a gift card or a raffle for new patients is an inducement in another form, so keep offers to price reductions.
+
+> **Watch out:** Old specials pages are one of the most common problems on dental sites. Give every offer an end date on the page itself, and take it down when it ends.
+
+## What records should you keep of your dental website?
+
+Section 29.1(b)(12)(iii) requires every licensee who places advertisements to keep an exact copy of each advertisement, in a form suited to the medium, for one year after its last appearance, and to make it available to the Education Department on demand.
+
+Websites change constantly, so build a small habit around this:
+
+1. **Save a dated PDF** of every page that makes a claim or shows a price each time you change it. Most browsers can "print to PDF."
+2. **Keep the PDFs for at least a year** after a page or offer comes down, in a folder named by year and month.
+3. **Save ad variants too.** Paid search ads, social posts and email offers that point to the site are advertisements in their own right.
+4. **Note who approved each change.** It takes seconds and answers the first question anyone will ask.
+
+## What privacy items belong on a dental website?
+
+Two sets of rules matter here, one federal and one from New York.
+
+**Your HIPAA Notice of Privacy Practices.** If your practice is a HIPAA covered entity, the privacy rule says a covered entity that maintains a website providing information about its customer services or benefits must prominently post its notice on the website and make it available electronically through the website ([45 CFR 164.520](https://www.law.cornell.edu/cfr/text/45/164.520)). Link it in the footer of every page, not only in the patient forms section.
+
+**New York's SHIELD Act.** The New York Attorney General explains that the [SHIELD Act](https://ag.ny.gov/resources/organizations/data-breach-reporting/shield-act), signed in 2019, expanded the private information covered by New York's breach notification law and requires companies to develop, implement and maintain reasonable safeguards to protect that information.
+
+For the website itself, a few choices reduce the risk:
+
+- **Keep the appointment form short.** Name, phone or email, new or returning, insurance and a preferred time are enough to book. Ask patients not to describe symptoms or medical history in the form.
+- **Use secure intake for clinical forms.** Medical history, medications and insurance card images belong in a secure patient portal or forms system, not an ordinary contact form.
+- **Be careful with tracking scripts.** Advertising pixels on appointment pages can send visit details to third parties. Ask whoever runs your ads exactly what each script collects.
+
+## What do NYC patients need to find on a dental website?
+
+New York City patients choose dentists by very local, practical facts. Put these near the top of the home page and on a contact page, and keep them identical everywhere:
+
+- **Borough and neighborhood.** "Astoria, Queens" or "Upper West Side, Manhattan" means more to a patient than a ZIP code. Name the neighborhood the way locals do.
+- **Building, floor and suite.** Many NYC practices are in mixed-use buildings. Say which entrance to use, which floor, whether there is an elevator and whether the building has a doorman who will ask for the practice name.
+- **Transit.** Name the nearest subway stations and lines, and bus routes if they matter. Patients plan the trip before they book.
+- **Accessibility.** Say whether the entrance and treatment rooms are step-free. If they are not, say that too, so a patient who uses a wheelchair can plan.
+- **Hours that fit commuters.** If you open early, stay late or see patients on Saturday, say so prominently.
+- **Insurance and Medicaid.** List the plans you are in network with and update the list when contracts change. If you accept Medicaid, say so clearly. The New York State Department of Health's [Medicaid dental member page](https://www.health.ny.gov/health_care/medicaid/program/dental/member/index.htm) says that as of January 31, 2024, Medicaid expanded coverage for crowns and root canals in certain circumstances, and that replacement dentures and implants no longer require a letter from a physician. Link patients there for coverage questions instead of explaining eligibility yourself.
+- **Languages.** List the languages your dentists and front desk speak fluently, by name. If you serve many patients in another language, build real translated pages rather than an automatic translation widget.
+- **Who practices here.** Under section 29.2(a)(11), a practice operating under an assumed name must post the names and licensure field of its principal licensees at the practice site. That rule is about your office, but putting the same names on the website builds trust at no cost.
+
+![A clinic waiting area with turquoise sofas along two walls, a wall clock, a framed painting and a wood-slatted partition](https://images.unsplash.com/photo-1629909614456-6b1c5c94cecc?auto=format&fit=crop&w=1200&q=75)
+
+## How should an NYC dental practice set up its Google Business Profile?
+
+Your Google Business Profile is often the first thing a patient sees, so it should match the website exactly. Google's [guidelines for representing your business](https://support.google.com/business/answer/3038177) ask businesses to represent themselves as they are known in the real world across signage and branding, to make the address accurate and precise, to choose the fewest categories that describe the core business, and to keep one profile per business.
+
+For a dental office in the city:
+
+- **Use your real practice name**, exactly as it appears on your door and letterhead. Adding "Best Dentist Midtown" to the name goes against Google's guideline to represent your business as it is known in the real world.
+- **Include the suite or floor** in the address so patients find you inside the building.
+- **Pick categories carefully.** A general practice and an orthodontic office have different primary categories. Choose what you actually are, which also keeps the profile consistent with your 29.5 wording.
+- **One profile per location.** If you have offices in two boroughs, each needs its own profile with its own address and phone number, and each should link to its own location page on the site, not the home page.
+
+Google's help article on [how local results are ranked](https://support.google.com/business/answer/7091) names relevance, distance and prominence. In a dense city, distance does a lot of the work, which is another reason to make your neighborhood and transit details explicit.
+
+## NYC dental website checklist
+
+- [ ] Every page reviewed against 8 NYCRR 29.1(b)(12): no guarantees, unprovable claims or superiority claims
+- [ ] Specialty titles and "practice limited to" used only by dentists who qualify under 29.5(b)
+- [ ] General dentists describe procedures and training instead of claiming a specialty
+- [ ] Written authorization on file for each testimonial and before-and-after photo
+- [ ] Results disclaimers beside patient stories and photos; stock models labeled
+- [ ] Prices show related integral charges and the dates they are in effect
+- [ ] Offers are discounts only, with no gifts or raffles
+- [ ] Dated copies of every advertising page kept for at least one year
+- [ ] Notice of Privacy Practices linked from every page
+- [ ] Short appointment form with no clinical questions
+- [ ] Borough, neighborhood, floor, suite, transit and step-free access stated
+- [ ] Insurance plans and Medicaid status current
+- [ ] Languages spoken listed by name
+- [ ] Google Business Profile name, address and categories match the site
+
+For a wider list, see our [medical practice website checklist](/blog/medical-practice-website-checklist), and for the markup that helps Google read your hours and address, our guide to [structured data for local businesses](/blog/structured-data-for-local-businesses). If reviews are a weak spot, read [how to ask for Google reviews the right way](/blog/ask-for-google-reviews-the-right-way).
+
+## How can SaySites help an NYC dental practice?
+
+SaySites gives dentists a fast site built around how patients choose: a home page with your services, location and hours, a page for each service, team pages with real bios and photos, an insurance page, a gallery you fill from your phone, a testimonials section for the real words of patients who authorized them, and an appointment request form. The site is marked up for Google as a Dentist with your address, phone and hours, and every page has to pass a 95+ speed check before it goes live, which matters when a patient is checking you on a phone between subway stops.
+
+You can turn on the new patient question set for your appointment form. It asks whether they are a new or returning patient, their insurance provider and the best time for an appointment, and it shows a note asking patients not to include detailed medical information. Requests land in a leads pipeline with instant replies and follow-up reminders, and your front desk can have their own logins to the leads. If many of your patients prefer Spanish, a site can be set to Spanish: Sofie, the built-in assistant, rewrites the pages, and the buttons, forms and labels switch with them.
+
+You stay in control of every word, which is what New York's rules expect of a licensee. Tell Sofie "change 'implant specialist' to 'we place and restore implants' on the implants page" or "add 'offer ends March 31; X-rays billed separately' under our new patient special," and each change waits as a draft until you approve it. Sofie never invents reviews, results or credentials, and SaySites never promises rankings or a number of new patients.
+
+The Site plan is $15 a month or $150 a year, with no setup fee and no contract. See everything included on the [pricing page](/pricing) and what a dental site looks like on our [websites for dentists](/websites-for/dentists) page. Then [start a 7-day free trial](/signup) and build your practice's site yourself, or [request a free redesign](/redesign) to see your current site rebuilt with your own content before you change anything.`,
+    faq: [
+      { q: 'Can a general dentist in New York say they specialize in implants?', a: 'Not as a specialty claim. Under 8 NYCRR 29.5(b), claiming special professional abilities is unprofessional conduct unless the dentist completed specialty training in a specialty the Board of Regents recognizes, or its substantial equivalent. A general dentist can say the practice places and restores implants and describe the training the dentist has completed.' },
+      { q: 'Who can use “practice limited to” on a New York dental website?', a: 'Section 29.5(b) treats “practice limited to” as a claim of special professional abilities. It may be used only by dentists who completed specialty training satisfactory to the Education Department, or who restricted their practice to a dental specialty before January 1, 1979. Other dentists should describe the services they provide instead.' },
+      { q: 'Are patient testimonials allowed on a New York dental website?', a: 'Yes, if they meet 8 NYCRR 29.1(b)(12)(iv). The patient must authorize the portrayal in writing, the page needs appropriate disclosure about the patient’s identity and reasonable disclaimers about results, and fictional patient testimonials are not permitted. Keep each signed authorization on file with the date and the page where the testimonial appears.' },
+      { q: 'What should a New York dental price ad include?', a: 'Section 29.1(b)(12)(ii) recognizes advertising fixed prices or a stated range for specified routine services, on the condition that the ad states any extra charge for related services that are an integral part of the overall service and shows the period during which the price is in effect. Apply both conditions to every price on your website.' },
+      { q: 'Can we offer a free gift to new dental patients in New York?', a: 'Be careful. Section 29.1(b)(12)(i)(e) lists offering bonuses or inducements in any form other than a discount or reduction in an established fee as advertising that is not in the public interest. A lower price for a new patient exam is a discount; a free toothbrush, gift card or prize drawing is an inducement in another form.' },
+      { q: 'How long must a New York dental practice keep copies of its website ads?', a: 'Section 29.1(b)(12)(iii) requires licensees to keep an exact copy of each advertisement for one year after its last appearance and to make it available to the Education Department on demand. For a website, save a dated PDF of each page that makes claims or shows prices every time you change it, and keep it for at least a year.' },
+      { q: 'How much does a SaySites website for an NYC dental practice cost?', a: 'The Site plan is $15 a month or $150 a year, with a 7-day free trial, no setup fee and no contract. It includes service and team pages, an insurance page, a gallery, a testimonials section, an appointment form with a new patient question set, a leads pipeline, Dentist structured data and hosting. You can also request a free redesign first.' },
+    ],
+    about: ['Dental practice website', 'New York City', '8 NYCRR Part 29', 'Dental advertising'],
+    published: '2026-12-03',
+    status: 'published',
+  },
   // The pillar guides, one a day after these (lib/articles-pillars).
   ...PILLAR_ARTICLES,
 ]
