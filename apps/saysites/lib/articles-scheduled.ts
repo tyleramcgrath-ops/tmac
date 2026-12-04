@@ -16628,6 +16628,334 @@ The Site plan is $15 a month or $150 a year, with no setup fee and no contract. 
     published: '2026-12-03',
     status: 'published',
   },
+  {
+    slug: 'immigration-lawyer-website',
+    title: 'Immigration Lawyer Website: What to Include and Avoid',
+    description: 'What an immigration lawyer website needs: case-type pages, bilingual pages done right, honest credential claims, safe intake and clear warnings about notarios.',
+    kind: 'guide',
+    summary: [
+      'An immigration lawyer website has one job above all: show a worried reader, often in their second language, that you are a licensed attorney who handles their exact kind of case.',
+      'Federal rules apply on top of your state bar rules. 8 CFR 1003.102(f) treats false or misleading claims about your qualifications as misconduct before the immigration courts, and it limits “specialist” claims to real state-approved certification.',
+      'Many readers have been warned about notarios. Say clearly who you are, where you are licensed and how to check, and link to the USCIS and FTC pages that explain who can legally help.',
+      'For Spanish or other languages, Google recommends a separate URL for each language version, one language per page and no automatic redirects based on a guess about the visitor.',
+      'Link to official status tools, such as USCIS processing times and EOIR case information, instead of quoting wait times that go stale.',
+    ],
+    hero: { src: 'https://images.unsplash.com/photo-1558730009-afd269dcf373?auto=format&fit=crop&w=1600&q=75', alt: 'The flag of the United States flying from a pole against a pale blue sky' },
+    body: `An immigration lawyer website works when a nervous reader can confirm three things fast: that you are a licensed attorney (not a consultant or notario), that you handle their kind of case, and how to reach you in a language they read comfortably. After that come the details that earn the consultation: a page for each case type, a plain account of how the first meeting works, what it costs, and honest warnings about what nobody can promise. This guide walks through each piece, the federal and state rules that shape the wording, and the setup mistakes we see most often.
+
+It is general information for firms planning a site, not legal advice. Rules change and vary by state, so check the current text and your own bar's guidance before you publish.
+
+## Who reads an immigration lawyer website, and what are they afraid of?
+
+Picture the people who actually land on your home page. A spouse who just learned a petition was denied. A worker whose employer mentioned an H-1B lottery. A family member searching at night after a relative received a notice to appear. A student trying to understand a change of status. Most are under time pressure, many are reading in a second language, and a large share has heard stories about people who paid a “consultant” and lost a case or a deadline.
+
+That fear shapes what your site must do. Flashy claims make a cautious reader more suspicious, not less. What calms them is specific, checkable information: your name, your bar admission, the courts and agencies you appear before, your office address, and a clear path to a consultation.
+
+The Census Bureau reported that among U.S. residents who speak a language other than English at home, Spanish accounts for 61.1 percent, and that the country had about 45.3 million foreign-born residents in its 2018 to 2022 estimates ([Census Bureau release](https://www.census.gov/newsroom/press-releases/2023/language-at-home-acs-5-year.html)). Your own client base may lean toward other languages entirely, and that is exactly why the language question deserves real planning rather than a translation plugin.
+
+## What pages should an immigration law firm website have?
+
+Build the site around the cases you take, not around a generic “Services” list. A reader looking for help with a removal case does not want to scroll past student visas. A sensible structure for most firms:
+
+1. **Home page.** Your name, where you are licensed, the case types you handle, the languages your team speaks, your office location and a consultation button. Keep it scannable on a phone.
+2. **One page per case type.** Family-based petitions, marriage green cards, naturalization, removal defense, asylum, employment visas, DACA renewals, waivers, consular processing: only the ones you actually handle. Each page explains who it is for, the general steps, the documents people usually gather and what your role is.
+3. **Attorney profiles.** Bar admissions with states and years, courts and agencies you practice before, languages, education and any real certification. Add a clear photo.
+4. **Fees and consultations.** How the first meeting works, whether it is paid, how long it takes, whether it can be by phone or video, and how fees are structured for common matters.
+5. **“How to check a lawyer” page.** A short page explaining how to verify your bar license and who can legally give immigration advice, with links to official sources. More on this below.
+6. **Contact and locations.** Address, parking or transit notes, hours, phone, and a form. If you have more than one office you staff, give each its own page.
+7. **Resources.** Links to the official status tools clients use, plus articles that answer questions you hear every week.
+
+For the craft of writing each case page so it actually earns calls, see our guide on [writing a practice area page](/blog/practice-area-page-that-earns-calls). For a firm-wide audit, the [law firm website checklist](/blog/law-firm-website-checklist) covers what every firm site needs.
+
+![Two professionals reviewing paperwork together at a conference table](https://images.unsplash.com/photo-1775163024488-e88e4a71179f?auto=format&fit=crop&w=1200&q=75)
+
+## What do federal rules say about immigration lawyer advertising?
+
+Your state's rules of professional conduct govern your advertising as a lawyer, as they do for any practice area. Immigration practice adds a federal layer. The Executive Office for Immigration Review's practitioner conduct rule, [8 CFR 1003.102](https://www.law.cornell.edu/cfr/text/8/1003.102), lists grounds for discipline of attorneys and accredited representatives who appear before the immigration courts and the Board of Immigration Appeals. The Department of Homeland Security applies the same grounds to practice before DHS through [8 CFR 292.3](https://www.law.cornell.edu/cfr/text/8/292.3), and sanctions can include suspension or expulsion from practice before either or both.
+
+Three parts of 1003.102 matter most for a website:
+
+- **False or misleading communications, (f).** It is a ground for discipline to knowingly or with reckless disregard make a false or misleading communication about your qualifications or services. The rule counts a communication as misleading if it contains a material misrepresentation, omits a fact needed to keep it from misleading, or contains an assertion about you or your services “that cannot be substantiated.”
+- **Specialist claims, also (f).** You may not state or imply that you have been recognized or certified as a specialist in immigration or nationality law unless the certification comes from the appropriate state regulatory authority or an organization it has approved.
+- **Solicitation, (d).** The rule addresses in-person and live telephone solicitation, requires “Advertising Material” labeling on certain written communications, and bars distributing solicitation materials in or around buildings that house an immigration court. Your website itself is not direct solicitation, but the rule is a reminder to keep follow-up outreach, flyers and texts within these limits.
+
+In practice, the “cannot be substantiated” language is the one that reshapes copy. Phrases like “the best immigration lawyer in the state,” “guaranteed approval” or “we never lose” are assertions you could not prove. Replace them with facts you can show: years in practice, the courts you appear in, the languages you speak and the kinds of cases you handle.
+
+> **Watch out:** Success stories are a common trouble spot. If you publish case outcomes, describe them accurately, avoid implying that a past result predicts the reader's result, and follow your state bar's rules on past results and client consent.
+
+## Can an immigration lawyer call themselves a specialist?
+
+Only if the certification is real and comes from the right body. Several states run certification programs that include immigration law. The State Bar of California lists Immigration and Nationality Law among its [legal specialty areas](https://www.calbar.ca.gov/legal-professionals/legal-specialization/legal-specialty-areas). The Texas Board of Legal Specialization includes Immigration and Nationality Law among its [specialty areas](https://www.tbls.org/specialtyareas). The Florida Bar runs a [board certification program](https://www.floridabar.org/about/cert/) with an Immigration and Nationality Law area. North Carolina's rule says a lawyer who meets its standards may say they are a “[Board Certified Specialist in Immigration Law](https://www.ncbar.gov/for-lawyers/ethics-and-governing-rules/governing-rules/1d-rules-of-the-standing-committees-of-the-north-carolina-state-bar/2600-certification-standards-for-the-immigration-law-specialty/2603-recognition-as-a-specialist-in-immigration-law/).”
+
+If you hold one of these, use the program's exact title on your profile and link to the program. If you do not, describe what you do instead: “Our practice is limited to immigration law” may be fine in some states and not in others, so check your own bar's version of its rules before using it. Concrete descriptions such as “I represent clients in removal proceedings before the immigration courts in [your city]” are both safer and more persuasive.
+
+## How should your website deal with notario fraud?
+
+Readers arrive having been warned, sometimes by people who were harmed. Turn that into trust by being the site that explains the rules clearly.
+
+USCIS's [legal services page](https://www.uscis.gov/scams-fraud-and-misconduct/avoid-scams/legal-services) states that “notarios” or “notario público” are attorneys with special credentials in some foreign countries, but that in the United States notary publics are not attorneys and cannot represent anyone in legal matters, including immigration cases. It lists who can represent someone before USCIS: an attorney in good standing with a U.S. state or territory bar or the District of Columbia, a Department of Justice accredited representative working for a recognized organization, and a few narrow categories. The Federal Trade Commission's guide on [avoiding immigration scams](https://consumer.ftc.gov/articles/how-avoid-immigration-scams-and-get-real-help) says that only an immigration attorney or someone authorized by the Department of Justice can give immigration advice.
+
+The federal rule on who may represent others, [8 CFR 292.1](https://www.law.cornell.edu/cfr/text/8/292.1), ends with a blunt line: except as set out in that section, no other person may represent others in any case. Accredited representatives are legitimate, but EOIR's [Recognition and Accreditation program](https://www.justice.gov/eoir/recognition-and-accreditation-program) explains that they work only through recognized nonprofit organizations. EOIR publishes [rosters of recognized organizations and accredited representatives](https://www.justice.gov/eoir/recognition-accreditation-roster-reports).
+
+States add their own rules for non-lawyers. California's immigration consultant law bars consultants from literally translating titles like “notary public” into words that imply they are lawyers, and it [expressly prohibits](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=BPC&sectionNum=22442.3) translating “notary public” as “notario publico” or “notario.” Texas makes it an offense for a notary to [use “notario” or “notario publico”](https://statutes.capitol.texas.gov/Docs/GV/htm/GV.406.htm) to advertise notary services, and Illinois requires non-attorney notaries who advertise in another language to post a [notice that they are not attorneys](https://www.ilga.gov/legislation/ilcs/fulltext.asp?DocName=000503120K3-103).
+
+What to put on your site:
+
+- A short “Is your helper allowed to help?” section on your consultation page, written in plain words in each language you serve.
+- Your bar number and a link to your state bar's lawyer lookup, so anyone can check you in a minute.
+- Links to the USCIS and FTC pages above, so you are pointing to neutral sources, not just asking for trust.
+- A note that you will never ask for payment in gift cards or by wire to a personal account, if that is your policy.
+
+Keep the tone helpful. The goal is to show you are the safe choice, not to frighten people.
+
+## Should an immigration website be in Spanish, and how should translations work?
+
+If your team serves clients in Spanish (or Mandarin, Haitian Creole, Vietnamese, Arabic or any other language), your website should speak it too, and the translated pages should be real pages, not a widget that swaps words in the browser.
+
+Google's guidance on [multilingual sites](https://developers.google.com/search/docs/specialty/international/managing-multi-regional-sites) is direct about the setup:
+
+- Use **different URLs for each language version** rather than cookies or browser settings.
+- Google determines a page's language from its **visible content**, not from code-level hints, so keep **one language per page** and avoid side-by-side translations.
+- **Do not automatically redirect** visitors to a language version based on a guess about their language. Give them a clear link to switch instead.
+
+If you publish matching pages in several languages, Google's page on [localized versions](https://developers.google.com/search/docs/specialty/international/localized-versions) explains hreflang annotations, and notes the most common mistake: each version must link back to the others.
+
+Translation quality matters more here than almost anywhere. Legal terms like “adjustment of status,” “removal,” “parole” and “waiver” have specific meanings, and a loose machine translation can mislead a reader about their options. Have a fluent team member or professional translator review every translated page, and name the languages your staff actually speak on the attorney profiles. Do not imply that the attorney speaks a language if only a staff member does.
+
+## What should immigration intake forms ask, and what should they avoid?
+
+The first form a prospective client fills out should be short and safe. Ask for what you need to call them back and route the inquiry:
+
+- Name and the best way to reach them (phone, text, email, WhatsApp if you use it)
+- Preferred language
+- The general type of matter (a dropdown matching your case pages)
+- Whether there is a deadline or a scheduled hearing date
+- How they heard about you
+
+Avoid asking for an A-Number, passport details, immigration history or a full narrative on a public web form. Sensitive details belong in the consultation, where you can explain confidentiality and conflicts properly. Put a sentence near the submit button saying that sending the form does not create an attorney-client relationship and that urgent deadline questions should be raised by phone.
+
+> **Tip:** If someone mentions an upcoming hearing, your form's thank-you message can tell them exactly what to do next, such as calling a specific number during business hours, rather than waiting for an email reply.
+
+![A passport lying on a desk next to a pair of earphones and a phone](https://images.unsplash.com/photo-1473213183008-891c09fe6404?auto=format&fit=crop&w=1200&q=75)
+
+## Should your website publish processing times?
+
+It is better to link than to quote. Processing times change often, vary by form and office, and a stale number on your site can mislead a reader or set expectations you cannot meet. Instead, point clients to the official tools:
+
+- USCIS [processing times](https://egov.uscis.gov/processing-times/), searchable by form and office
+- USCIS [case status online](https://egov.uscis.gov/), using the 13-character receipt number
+- EOIR's [Automated Case Information](https://acis.eoir.justice.gov/en/) portal, searchable by A-Number, which EOIR describes as provided for convenience only
+- EOIR's [immigration court finder](https://www.justice.gov/eoir/find-immigration-court-and-access-internet-based-hearings) for court addresses and internet-based hearing information
+
+A “Check your case” page with these links, a short explanation of each and a reminder to call you if something looks wrong is useful to current clients and a quiet trust signal for new ones.
+
+## How do immigration clients find a lawyer on Google?
+
+People search in several ways, and your site should match each one with a real page:
+
+- **Case type plus place:** “marriage green card lawyer Houston,” “abogado de inmigración en Phoenix,” “asylum attorney near me.” These are served by case-type pages and a strong Google Business Profile.
+- **Questions:** “can I adjust status after overstaying,” “how long does naturalization take,” “what happens at a master calendar hearing.” These are served by articles that answer the question honestly, with sources, and explain when a lawyer is needed.
+- **Your name:** clients who were referred will search for you directly, and they will look at reviews, your bar profile and your photos.
+
+For local results, Google says it ranks Business Profiles mainly on [relevance, distance and prominence](https://support.google.com/business/answer/7091). Follow the [Business Profile guidelines](https://support.google.com/business/answer/3038177?hl=en): use your firm's real-world name without added keywords, create only one profile per location, and do not set up a profile for an address where you do not actually meet clients. Lawyers may have individual practitioner profiles, but the guidelines say a practitioner should not have multiple profiles to cover each specialty. Our [Google Business Profile setup guide](/blog/google-business-profile-setup-guide) walks through the rest.
+
+Many immigration firms serve clients across a state or the whole country, since federal immigration law does not depend on where your bar license is. That can tempt a firm into publishing a page for every city with the name swapped. Google's [spam policies](https://developers.google.com/search/docs/essentials/spam-policies) call out doorway pages and scaled content abuse. A single, honest page explaining that you represent clients nationwide by video, plus real pages for the courts and offices where you actually appear, is the better path.
+
+## How do you make an immigration site quotable in AI answers?
+
+AI search tools like Google's AI Overviews pull short, clear passages from pages that answer a question directly. Google's [AI optimization guide](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide) says you don't need special files or markup to appear in its generative AI features, and that foundational SEO practices still apply. In practice that favors pages that:
+
+- Open each section with a direct answer, then give the detail
+- Use question-style headings that match how people ask
+- Name sources and link to official pages
+- Show who wrote the page and when it was reviewed
+
+For legal topics, those signals matter more, not less. Google's guidance on [helpful, reliable content](https://developers.google.com/search/docs/fundamentals/creating-helpful-content) asks whether content is written by someone with clear expertise and whether it would leave a reader feeling they learned enough. An article on “What to bring to your naturalization interview,” signed by an attorney and linking to USCIS, fits that bill. For more on structure, see our checklist on [writing pages AI answers can quote](/blog/write-pages-ai-answers-can-quote).
+
+## Immigration lawyer website checklist
+
+- [ ] Attorney name, bar admissions and bar number on every profile
+- [ ] One page for each case type you handle, and none for cases you do not
+- [ ] No “guaranteed,” “best” or unsupported superlatives
+- [ ] Specialist wording only with a real state-approved certification, named exactly
+- [ ] A short section on who can legally give immigration advice, with USCIS and FTC links
+- [ ] Separate URLs for each language, reviewed by a fluent speaker, with a visible language switch
+- [ ] Intake form that skips A-Numbers and case details, with a no-relationship notice
+- [ ] Links to USCIS processing times, case status and EOIR case information instead of quoted wait times
+- [ ] Google Business Profile with your real name and one profile per staffed office
+- [ ] Fees and consultation details stated plainly
+
+## How can SaySites help an immigration practice?
+
+SaySites gives law firms a fast site built around exactly this structure: a home page, a page for each practice area, attorney profiles, office pages, a consultation form and legal structured data that describes your firm and attorneys to search engines. Every page passes a 95+ speed check, which matters when many of your readers are on a phone.
+
+You build and change it yourself by saying what you want. Tell Sofie “add a page for marriage-based green cards” or “change ‘best immigration lawyer’ to ‘immigration attorney since 2011’ on the home page,” and the change happens. A site can be written in English or in Spanish, and Sofie rewrites every page, button and form label in the language you choose. You stay in control of every word, which matters when your bar holds you responsible for every claim.
+
+Wondering what you would get before committing? [Request a free redesign](/redesign) and we will rebuild your current site with your own content so you can compare. Or see what a firm site includes on our [websites for law firms](/websites-for/law-firms) page.
+
+Law Firm Starter is $79 a month or $790 a year, with no setup fee and no contract, and every plan is on the [pricing page](/pricing). If your practice also takes injury or criminal matters, our guides to a [personal injury lawyer website](/blog/personal-injury-lawyer-website) and a [criminal defense lawyer website](/blog/criminal-defense-lawyer-website) cover those pages. When you are ready, [start your 7-day free trial](/signup) and have your case pages written by the end of the afternoon.`,
+    faq: [
+      { q: 'What should an immigration lawyer website include?', a: 'At minimum: a home page naming your bar admissions, case types and languages; one page for each type of case you handle; attorney profiles with bar numbers; a fees and consultation page; a short page on how to verify a lawyer; contact and office details; and links to official tools like USCIS processing times and EOIR case information.' },
+      { q: 'Can an immigration attorney advertise as a specialist?', a: 'Only with a real certification. Federal rule 8 CFR 1003.102(f) says a practitioner may not claim to be certified as an immigration specialist unless the certification comes from the state regulatory authority or an organization it approves. California, Texas, Florida and North Carolina all offer immigration law certification. Without one, describe your experience in concrete terms.' },
+      { q: 'Do immigration law firms need a Spanish website?', a: 'If your team serves Spanish speakers, a Spanish version helps them read about their options in their own language. Google recommends a separate URL for each language, one language per page, and no automatic redirects based on a guess about the visitor. Have a fluent speaker review legal terms, since loose translations can mislead.' },
+      { q: 'Should an immigration lawyer website mention notarios?', a: 'A short, calm explanation helps. USCIS says notary publics in the U.S. are not attorneys and cannot represent anyone in immigration cases, and the FTC says only attorneys and people authorized by the Department of Justice can give immigration advice. Link to both pages and show how to check your own bar license.' },
+      { q: 'What should an immigration intake form ask?', a: 'Keep it short: name, contact method, preferred language, the general type of matter, whether there is a deadline or hearing date, and how they found you. Skip A-Numbers, passport details and full case histories on a public form, and add a note that sending the form does not create an attorney-client relationship.' },
+      { q: 'Should a law firm post USCIS processing times on its website?', a: 'It is safer to link to them. Processing times change often and vary by form and office, so a number copied onto your site can go stale and mislead. Link to the USCIS processing times tool, USCIS case status and the EOIR Automated Case Information portal, with a short note on what each one does.' },
+      { q: 'How much does a SaySites website for an immigration law firm cost?', a: 'Law Firm Starter is $79 a month or $790 a year, with a 7-day free trial, no setup fee and no contract. It includes practice area pages, attorney profiles, office pages, a consultation form, a leads pipeline and legal structured data. Your site can be written in English or Spanish, and you can request a free redesign first.' },
+    ],
+    about: ['Immigration lawyer website', 'Law firm website design', 'Notario fraud', 'Multilingual websites'],
+    published: '2026-12-04',
+    status: 'published',
+  },
+  {
+    slug: 'nashville-roofing-website-design',
+    title: 'Nashville Roofing Websites: Tennessee License Rules',
+    description: 'Build a Nashville roofing website that follows Tennessee rules: license numbers, the insurance-claim roofing law, Metro permits and storm-season pages.',
+    kind: 'guide',
+    summary: [
+      'Davidson County is one of the Tennessee counties where residential jobs from $3,000 to $24,999 need a home improvement license, and roofing is on the list. Jobs of $25,000 and up need a state contractor license with the roofing classification.',
+      'Tennessee’s home improvement ad rule requires your name and license number in printed and broadcast ads, and bars false or misleading claims. It does not name websites, but showing the number online costs nothing and answers the homeowner’s first question.',
+      'If your work is paid from insurance, Tennessee’s residential roofing law requires written disclosures, gives homeowners three business days to cancel after a coverage denial, and bars acting as a public adjuster without a license. Your website copy should not promise otherwise.',
+      'Metro Codes requires a permit for a new layer or for replacing more than a third of a roof on a one- or two-family home, which makes a good, honest trust point on your site.',
+      'Write storm pages from real local experience, not copied city lists. Google treats near-identical town pages as doorway pages.',
+    ],
+    hero: { src: 'https://images.unsplash.com/photo-1608258598684-3118606cfdaa?auto=format&fit=crop&w=1600&q=75', alt: 'The Nashville skyline in autumn seen across the Cumberland River, with fall trees along the bank' },
+    body: `A Nashville roofing website earns calls when a homeowner can see, in the first screen, that you are licensed in Tennessee for the size of job they need, that you work in their part of Davidson County, and that you will handle a storm claim honestly. Photos of real roofs, a fast phone number and a simple estimate form do the rest. Tennessee has specific rules about how contractors advertise and how insurance-paid roofing contracts work, and a site written with those rules in mind reads as more trustworthy, not less.
+
+This guide covers those rules, what Nashville homeowners look for, how to set up storm and service-area pages without tripping Google's spam policies, and a checklist to finish with. It is general information, not legal advice. Check the current rules with the Tennessee Board for Licensing Contractors or your own attorney before publishing.
+
+## Which Tennessee license does a Nashville roofer need to show?
+
+It depends on the size of the job, and your website should make your level obvious.
+
+**Home improvement license (residential, $3,000 to $24,999).** The Tennessee Board for Licensing Contractors says a [home improvement license](https://www.tn.gov/commerce/regboards/contractors/license/get/home-improvement.html) is required for residential remodeling projects from $3,000 to $24,999, but only in counties that have adopted the law. Davidson County is one of them, along with Bradley, Hamilton, Haywood, Knox, Marion, Robertson, Rutherford and Shelby. Roofing is named in the list of covered improvements. The license calls for a $10,000 surety bond (or another allowed form of financial responsibility), general liability and workers' compensation insurance.
+
+**Contractor license ($25,000 and up).** The board's [contractor license page](https://www.tn.gov/commerce/regboards/contractors/license/get/contractor.html) says a license is required before bidding, offering or negotiating a price on projects of $25,000 or more as a prime contractor. Roofing has its own classification, BC-21 (“Roofing over $25K, including gutters and vinyl siding”), in the board's [classification outline](https://www.tn.gov/commerce/regboards/contractors/license/classification-outline.html). Under [Rule 0680-01-.24](https://www.law.cornell.edu/regulations/tennessee/Tenn-Comp-R-Regs-0680-01-.24), a roofing subcontractor must also be licensed when its portion reaches $25,000.
+
+What this means for your site:
+
+- If you hold a home improvement license only, say so, and make clear you handle residential work in the range it covers. Do not imply you can take a $40,000 commercial reroof.
+- If you hold a contractor license with roofing, show the classification and your monetary limit, because larger customers and general contractors will check it.
+- Link to the state's [Verify a License](https://verify.tn.gov/) search so anyone can confirm your number in seconds.
+
+## What do Tennessee's advertising rules say for roofers?
+
+The home improvement advertising rule, [Tenn. Comp. R. & Regs. 0680-07-.04](https://www.law.cornell.edu/regulations/tennessee/Tenn-Comp-R-Regs-0680-07-.04), has three parts:
+
+1. A licensed home improvement contractor may not solicit business through an ad in a newspaper, magazine, circular or other printed document, or on television or radio, unless the contractor's name and license number are in the ad.
+2. No advertising about home improvements, including finance or credit terms, may contain a false, deceptive or misleading statement.
+3. Phrases like “Factory to You,” “Direct to You” or “Save the Middleman's Profit” may not be used unless you actually make the product you are selling.
+
+The rule's list of media does not mention websites. Still, there are good reasons to put your exact licensed name and number in your site footer and on your estimate page anyway. Printed items you hand out (yard signs, door hangers, truck wraps) usually point to the website, and a homeowner comparing three roofers will trust the one that answers the license question without being asked.
+
+Two other board rules affect how you present your business online. [Rule 0680-01-.25](https://www.law.cornell.edu/regulations/tennessee/Tenn-Comp-R-Regs-0680-01-.25) says a licensee must contract and operate under the name in which it is licensed, and treats contracting under a different name as a violation. If your trucks and website use a trade name that differs from the name on your license, make sure the trade name is registered properly and show the licensed name too. And [Rule 0680-01-.27](https://www.law.cornell.edu/regulations/tennessee/Tenn-Comp-R-Regs-0680-01-.27) lists allowing an unlicensed or improperly licensed contractor to use your license number as misconduct, so never let a partner or a lead-generation page borrow your number.
+
+> **Watch out:** Rule 2 above covers finance terms. If your site advertises “0% financing” or monthly payment examples, the terms have to be accurate and complete enough not to mislead. Copy the lender's approved wording rather than writing your own.
+
+![Roofing workers using a power drill while fastening material on a roof](https://images.unsplash.com/photo-1743610350670-db2f1cc54620?auto=format&fit=crop&w=1200&q=75)
+
+## What does Tennessee's insurance roofing law mean for your website?
+
+Tennessee has a law aimed squarely at roofers who work on insurance claims. It is in Title 62, Chapter 6, Part 6 of the Tennessee Code, “[Residential Roofing Services](https://law.justia.com/codes/tennessee/title-62/chapter-6/part-6/).” It applies to roof repair or replacement contracts on one- to four-family homes when the roofer [represents that the job will be or is likely to be paid](https://law.justia.com/codes/tennessee/title-62/chapter-6/part-6/section-62-6-601/), in whole or in part, from a property insurance policy.
+
+The key requirements:
+
+- **Disclosures before signing.** Under [section 62-6-603](https://law.justia.com/codes/tennessee/title-62/chapter-6/part-6/section-62-6-603/), you must give the homeowner, in writing, your mailing address and phone number, the number of any contractor, home improvement or public adjuster license you hold in Tennessee or elsewhere, a description of the damage, a cancellation statement in 10-point bold type and a detachable notice of cancellation form.
+- **Three business days to cancel after a denial.** [Section 62-6-602](https://law.justia.com/codes/tennessee/title-62/chapter-6/part-6/section-62-6-602/) lets a homeowner who receives written notice from the insurer that all or part of the claim is not covered cancel the contract until midnight of the third business day after receiving that notice.
+- **No payment up front in most cases.** [Section 62-6-604](https://law.justia.com/codes/tennessee/title-62/chapter-6/part-6/section-62-6-604/) says you may not require payment until the homeowner has written notice that the claim is fully covered or the three-day cancellation period has passed. Emergency repairs the homeowner acknowledges in writing are an exception, but you may not misrepresent that emergency repairs are needed.
+- **No acting as a public adjuster.** [Section 62-6-605](https://law.justia.com/codes/tennessee/title-62/chapter-6/part-6/section-62-6-605/) bars a roofer from acting or holding out as a public adjuster unless licensed as one.
+
+A violation is treated as an unfair or deceptive act under the Tennessee Consumer Protection Act ([section 62-6-606](https://law.justia.com/codes/tennessee/title-62/chapter-6/part-6/section-62-6-606/)).
+
+Look hard at your storm damage page with these rules in mind. Phrases like “we handle your insurance claim for you,” “we negotiate with your adjuster” or “we'll fight the insurance company” can read as holding yourself out as a public adjuster. Safer, accurate wording describes what you actually do: “We inspect the roof, document the damage with photos, and meet your insurance adjuster on site if you'd like us there.” Then explain the homeowner's cancellation right in plain words. A roofer who explains the protections up front looks like the honest one in a field where homeowners have been burned.
+
+Door-to-door work adds another layer. Tennessee's Home Solicitation Sales Act gives buyers the right to cancel a sale made at their home [until midnight of the third business day](https://law.justia.com/codes/tennessee/title-47/chapter-18/part-7/section-47-18-703/) after signing, with a narrow emergency exception. If your crews knock on doors after storms, the leave-behind should send people to a page that explains who you are, shows your license and states those rights.
+
+## Do Nashville roof replacements need a permit?
+
+Often, yes. Metro Nashville Codes' guide to [renovating a single-family residence](https://www.nashville.gov/departments/codes/construction-and-permits/building-permits-central/renovate-single-family-residence) says a permit is required for one- and two-family homes when roofing involves a new layer or replacing more than one third of the roof, and for replacing more than 64 square feet of roof decking. Gutters and downspouts alone do not need one. Registered contractors apply through Metro's online permit system.
+
+That makes a simple, honest trust point for your site. A line on your roof replacement page such as “We pull the Metro Codes permit when your job needs one and schedule the inspection” answers a question careful homeowners have, and it sets you apart from crews who skip the step. Do not claim you handle permits unless you actually do.
+
+## What do Nashville homeowners want to see on a roofer's site?
+
+Beyond the license, homeowners compare roofers on a short list of things. Make each one easy to find on a phone:
+
+- **Real photos of your jobs.** Before and after shots from Nashville homes beat stock images every time. Label them with the type of work and the neighborhood if the owner agrees, such as “architectural shingle replacement, Inglewood.”
+- **Services split by need.** Leak repair, full replacement, storm damage, gutters, flat or low-slope roofs and inspections each deserve their own page, because a homeowner with a drip over the kitchen and one planning a new roof want different answers.
+- **Where you work.** Name the parts of Davidson County and nearby counties you actually serve. If you also work in Williamson, Sumner, Wilson or Rutherford counties, say so, and remember that the home improvement license only covers counties that have adopted the law, so check the rules for each county you list.
+- **What to expect.** Inspection, estimate, scheduling, tear-off, cleanup, final walk-through. A short numbered list removes anxiety.
+- **Warranty details.** Separate the manufacturer's material warranty from your workmanship warranty, and state your workmanship terms exactly.
+- **A way to reach you that fits the moment.** A tap-to-call button for leaks, and a form with photo upload for estimates.
+- **Language.** If someone on your team handles estimates in Spanish, say so on the contact page. A homeowner who is more comfortable in Spanish will choose the roofer they can talk to easily.
+
+For a wider list that applies to every trade, see our [home service website checklist](/blog/home-service-website-checklist).
+
+![Close view of a metal rain gutter running along the edge of a shingled roof](https://images.unsplash.com/photo-1634853982486-c06f0e17940f?auto=format&fit=crop&w=1200&q=75)
+
+## How should a Nashville roofer write storm damage pages?
+
+Middle Tennessee storms are real and recent. The National Weather Service office in Nashville documented the [March 3, 2020 tornado](https://www.weather.gov/ohx/20200303) as an EF-3 with estimated peak winds of 165 mph and a path of about 60 miles, crossing Germantown, East Nashville and Five Points, Donelson and Hermitage. Five people died and 220 were injured. Homeowners in those neighborhoods remember.
+
+That history is a reason for care, not for scare copy. A good storm damage page:
+
+- Explains what to do right after a storm (stay safe, photograph damage from the ground, cover openings if it is safe, call your insurer) before it ever mentions your company.
+- Describes your inspection honestly, including that some damage is not covered and that you will say so.
+- States the homeowner's rights under the residential roofing law in plain language.
+- Links to the National Weather Service for official storm reports rather than making claims about hail size or wind speed on specific streets you cannot back up.
+- Avoids countdown timers, “act now before your claim expires” banners and fear tactics. They read as the pressure homeowners are trying to avoid.
+
+When a storm hits, update the page with real information: which areas your crews are working in, how quickly you are scheduling inspections, and whether you are doing emergency tarping. Date the update. Do not change the date on a page that has not actually changed, which Google treats as an attempt to look fresh rather than be fresh.
+
+## Should you make a page for every Nashville neighborhood?
+
+Not if they are copies. A set of pages titled “Roofer in Antioch,” “Roofer in Bellevue,” “Roofer in Madison” with the same text and a swapped name is exactly what Google's [spam policies](https://developers.google.com/search/docs/essentials/spam-policies) describe as doorway pages, and large batches of thin pages can fall under scaled content abuse.
+
+What works instead:
+
+1. **One honest service area page** that names the neighborhoods and nearby towns you cover, with a map or plain description and your typical response time.
+2. **Project pages** for real jobs, with photos, the roof type, what went wrong and how you fixed it, and the general area. A page about a hail-damaged roof replaced in Hermitage is genuinely useful and naturally mentions the place.
+3. **A Google Business Profile** set up correctly. Most roofers are service-area businesses. Google's [guidance for service-area businesses](https://support.google.com/business/answer/9157481) explains how to list the areas you serve and hide your address if customers do not visit you. Our article on [showing Google where you work without a storefront](/blog/service-area-business-google) walks through it.
+
+Reviews matter more than town pages. Ask every customer, the same way each time, and never pay for or filter reviews. Our guide on [asking for Google reviews the right way](/blog/ask-for-google-reviews-the-right-way) covers what Google allows.
+
+## Nashville roofing website checklist
+
+- [ ] Exact licensed business name and license number in the footer and on the estimate page
+- [ ] License type and, for contractor licenses, classification and monetary limit
+- [ ] Link to the state's Verify a License search
+- [ ] Separate pages for repair, replacement, storm damage, gutters and inspections
+- [ ] Storm page that describes inspections and adjuster meetings accurately and explains cancellation rights
+- [ ] No “we handle your claim” or public adjuster wording unless you hold that license
+- [ ] Finance offers copied from the lender's approved terms
+- [ ] Permit line on the replacement page, only if you pull permits
+- [ ] Real job photos with helpful alt text
+- [ ] One service area page, no copied neighborhood pages
+- [ ] Google Business Profile set up as a service-area business if you do not meet customers at your office
+- [ ] Languages your estimators speak listed on the contact page
+
+## How can SaySites help a Nashville roofer?
+
+SaySites builds roofers a fast site around the way homeowners choose: a home page with your services, the areas you cover and a call button, a page for each kind of job, a gallery for your phone photos (resized automatically so the site stays fast), a service area page and an estimate form that sends requests straight to you. It also describes your business to search engines as a roofing contractor with your address, phone and hours.
+
+You build it and change it by saying what you want, in your own words. Tell Sofie “put our license number in the footer,” “add a storm damage page that explains the three-day cancellation right” or “add these photos from the Donelson job to the gallery,” and it happens. Every word on the site is yours to approve, which matters when the state holds you responsible for your ads. You can also turn on the home services question set for your estimate form.
+
+Want to see it before you spend anything? [Request a free redesign](/redesign) and we will rebuild your current site with your own content so you can compare side by side. You can also see what a roofing site includes on our [websites for roofers](/websites-for/roofers) page, or compare how the rules differ in another storm-prone market in our [Miami roofing website guide](/blog/miami-roofing-website-design).
+
+The Site plan is $15 a month or $150 a year, no setup fee and no contract; details are on the [pricing page](/pricing). If you are ready to get your license number, photos and storm page live before the next spring storm season, [start your 7-day free trial](/signup) today.`,
+    faq: [
+      { q: 'Does a roofer need a license in Nashville, Tennessee?', a: 'For most residential jobs, yes. Davidson County is one of the counties where residential work from $3,000 to $24,999, including roofing, needs a home improvement license from the Tennessee Board for Licensing Contractors. Projects of $25,000 or more need a state contractor license, and roofing has its own classification, BC-21.' },
+      { q: 'Does a Tennessee roofer have to put a license number on their website?', a: 'The home improvement ad rule, 0680-07-.04, requires your name and license number in newspaper, magazine, printed, television and radio ads, and it does not name websites. Even so, putting your licensed name and number in your site footer is a good idea, because printed materials point to the site and homeowners check licenses before calling.' },
+      { q: 'Can a Tennessee roofer say they handle the insurance claim?', a: 'Be careful. Tennessee Code section 62-6-605 bars residential roofers from acting or holding out as public adjusters unless licensed as one. Describe what you actually do instead, such as inspecting the roof, documenting damage with photos and meeting the adjuster on site if the homeowner wants you there.' },
+      { q: 'What is the three-day cancellation rule for Tennessee roofing contracts?', a: 'Under section 62-6-602, if a homeowner’s roofing contract is expected to be paid from insurance and the insurer gives written notice that all or part of the claim is not covered, the homeowner may cancel until midnight of the third business day after receiving that notice. Section 62-6-604 limits taking payment before then.' },
+      { q: 'Is a permit required to replace a roof in Nashville?', a: 'For one- and two-family homes, Metro Nashville Codes requires a permit when roofing involves a new layer or replacing more than one third of the roof, and when more than 64 square feet of roof decking is replaced. Gutters and downspouts alone do not need a permit. If you pull permits, say so on your site.' },
+      { q: 'Should a Nashville roofer make pages for each neighborhood?', a: 'Not copies with the name swapped. Google’s spam policies treat those as doorway pages. Use one honest service area page that lists where you work, plus project pages for real jobs with photos and details. Those naturally mention places like Donelson or Bellevue and are useful to homeowners.' },
+      { q: 'How much does a SaySites website for a Nashville roofing company cost?', a: 'The Site plan is $15 a month or $150 a year, with a 7-day free trial, no setup fee and no contract. It includes service pages, a photo gallery, a service area page, an estimate form, roofing contractor structured data and Sofie, who makes changes when you say what you want. You can also request a free redesign first.' },
+    ],
+    about: ['Roofing website design', 'Nashville, Tennessee', 'Tennessee contractor licensing', 'Residential roofing and insurance claims'],
+    published: '2026-12-04',
+    status: 'published',
+  },
   // The pillar guides, one a day after these (lib/articles-pillars).
   ...PILLAR_ARTICLES,
 ]
