@@ -16956,6 +16956,367 @@ The Site plan is $15 a month or $150 a year, no setup fee and no contract; detai
     published: '2026-12-04',
     status: 'published',
   },
+  {
+    slug: 'bankruptcy-attorney-website',
+    title: 'Bankruptcy Attorney Website: Debt Relief Agency Rules',
+    description: 'What a bankruptcy attorney website needs: the debt relief agency statement, Chapter 7 and 13 pages, honest fee details and an intake form that stays safe.',
+    kind: 'guide',
+    summary: [
+      'Federal law treats a consumer bankruptcy lawyer as a “debt relief agency,” and 11 U.S.C. § 528 requires ads for bankruptcy help to carry a clear statement saying so. The Supreme Court upheld that rule for attorneys in Milavetz (2010).',
+      'Section 526 bars misleading a prospective client about the services you will provide or the benefits and risks of filing, so “stop foreclosure today” style promises need care.',
+      'Build one page each for Chapter 7, Chapter 13 and the problems people actually search for (foreclosure, garnishment, lawsuits), and link to official sources for anything that changes, like means test figures and court fees.',
+      'Keep the intake form short: no Social Security numbers or account numbers, a field for urgent dates, and a note that sending it does not create an attorney-client relationship.',
+      'Write for a stressed reader on a phone: plain answers first, real attorney profiles and a calm path to a consultation.',
+    ],
+    hero: { src: 'https://images.unsplash.com/photo-1664302164682-be32cf487b4e?auto=format&fit=crop&w=1600&q=75', alt: 'The white marble columns of the U.S. Supreme Court building in Washington, seen across a green lawn on a sunny day' },
+    body: `A bankruptcy attorney website has to do two things at once. It has to reach a frightened person who is searching late at night because a foreclosure notice, a wage garnishment or a lawsuit just arrived. And it has to follow a set of federal advertising rules that apply to bankruptcy help specifically, on top of your state bar's rules. The short version: carry the debt relief agency statement the Bankruptcy Code requires, explain Chapter 7 and Chapter 13 honestly, never promise an outcome the law does not guarantee, and make the first step to a consultation easy and private.
+
+This guide covers the federal rules that shape your wording, the pages a consumer bankruptcy practice needs, how to talk about fees and timing, and the intake and local search setup that brings the right calls. It is general information for firms planning a website, not legal advice. Rules and court practices change, so check the current text and your own bar's guidance before you publish.
+
+## Who searches for a bankruptcy lawyer, and what do they need to see first?
+
+Most people do not search for “bankruptcy” as their first move. They search for the problem in front of them: how to stop a foreclosure sale, what to do about a garnishment, whether a creditor can take their car, whether medical bills can be wiped out. By the time they reach a bankruptcy firm's site, many have already tried calling creditors, borrowing from family or a debt settlement program. They are embarrassed, short on time and suspicious of anyone who sounds like a salesperson.
+
+That reader needs to see four things in the first screen on a phone:
+
+1. **That you are a licensed attorney who files consumer cases.** Your name, the states where you are admitted and the bankruptcy courts you file in.
+2. **That you handle their exact problem.** Plain links to foreclosure, garnishment, Chapter 7 and Chapter 13 pages.
+3. **What the first conversation is like.** Free or paid, how long, by phone or in person, what to bring.
+4. **One obvious way to reach you.** A call button and a short form, with your hours and whether you return calls the same day.
+
+Everything else on the site supports those four answers. Long firm histories, stock photos of gavels and walls of practice areas you rarely handle get in the way.
+
+![A worried young man reads a letter at his kitchen table while his partner leans over his shoulder to support him](https://images.unsplash.com/photo-1758523418820-a492bf647c63?auto=format&fit=crop&w=1200&h=800&q=75)
+
+## Does a bankruptcy law firm website need the debt relief agency statement?
+
+This is the rule that sets bankruptcy marketing apart from almost every other practice area. The Bankruptcy Code defines a “debt relief agency” as any person who provides bankruptcy assistance to an assisted person for payment, with a short list of exceptions ([11 U.S.C. § 101(12A)](https://www.law.cornell.edu/uscode/text/11/101)). In [Milavetz, Gallop & Milavetz v. United States](https://www.law.cornell.edu/supremecourt/text/08-1119), the Supreme Court held that attorneys who give bankruptcy assistance to assisted persons are debt relief agencies, and it upheld the advertising disclosure rules as applied to the law firm in that case because they are reasonably related to preventing consumer deception.
+
+The disclosure rules themselves are in [11 U.S.C. § 528](https://www.law.cornell.edu/uscode/text/11/528). A debt relief agency must, in any advertisement of bankruptcy assistance services or of the benefits of bankruptcy directed to the general public, “whether in general media, seminars or specific mailings, telephonic or electronic messages, or otherwise”:
+
+- clearly and conspicuously disclose that the services or benefits are with respect to bankruptcy relief under the Code, and
+- clearly and conspicuously use this statement, or a substantially similar one: “We are a debt relief agency. We help people file for bankruptcy relief under the Bankruptcy Code.”
+
+Two parts of the section catch firms by surprise. First, subsection (b)(1) says an advertisement of bankruptcy assistance includes descriptions of help with a Chapter 13 plan even if Chapter 13 is never named, and statements like “federally supervised repayment plan” or “Federal debt restructuring help” that could make a reasonable consumer think they are getting debt counseling. Second, subsection (b)(2) covers ads directed to the general public that say you help with credit defaults, mortgage foreclosures, eviction proceedings, excessive debt, debt collection pressure or inability to pay consumer debt. Those ads must disclose clearly and conspicuously that the help may involve bankruptcy relief, and include the same debt relief agency statement.
+
+So a foreclosure landing page that never says the word “bankruptcy” is exactly the kind of page the statute reaches. Whether every page of a website counts as an advertisement is a question to settle with your own reading of the law and your bar's guidance, but the cautious, common approach is simple: show the statement on every page in the site footer, and repeat it near the top of pages built around foreclosure, garnishment, lawsuits or debt problems. “Clearly and conspicuously” is the statute's phrase, so do not hide it in light gray text or behind a click.
+
+> **Tip:** Put the exact statutory sentence in your footer rather than a paraphrase. “Substantially similar” is allowed, but the exact words remove any argument about whether yours was similar enough.
+
+## What else does the Bankruptcy Code say about how you describe your services?
+
+Section 528 is the visible rule. [Section 526](https://www.law.cornell.edu/uscode/text/11/526) is the one that shapes your copy. Among other things, it says a debt relief agency shall not:
+
+- fail to perform any service it told an assisted person or prospective assisted person it would provide,
+- misrepresent, directly or by leaving something out, the services it will provide or the benefits and risks that may result if the person files, or
+- advise a person to incur more debt in contemplation of filing.
+
+The Supreme Court in Milavetz read that last item narrowly: it bars advice to take on more debt because the person is filing for bankruptcy, not advice to borrow for a valid purpose. For a website, the practical lesson is in the middle bullet. Every page that describes a benefit of filing should be honest about the limits and trade-offs too. A page that lists only upsides, with no mention of what a filing involves or what it may not fix, is the kind of omission the statute talks about.
+
+Two more provisions matter for your consultation and fee pages. [Section 527](https://www.law.cornell.edu/uscode/text/11/527) requires written disclosures to assisted persons, including a notice titled “Important Information About Bankruptcy Assistance Services from an Attorney or Bankruptcy Petition Preparer.” Section 528(a) requires a written contract that explains the services, fees and payment terms within 5 business days after you first provide bankruptcy assistance services, and before the petition is filed. Your website does not replace any of that paperwork, but your “What happens at a consultation” page can tell readers to expect it, which builds trust and sets expectations.
+
+It also helps to explain who can legally help. A bankruptcy petition preparer is not a lawyer, and [11 U.S.C. § 110(f)](https://www.law.cornell.edu/uscode/text/11/110) bars preparers from using the word “legal” or any similar term in their advertisements. A short, neutral explanation of the difference between an attorney and a petition preparer helps readers who have seen cheap document services online understand what they are choosing between.
+
+## What pages should a bankruptcy attorney website have?
+
+Build the site around the problems people search for and the chapters you file. A structure that works for most consumer practices:
+
+1. **Home page.** Who you help, where you file, your bar admissions, languages spoken, and a call button and short form near the top.
+2. **Chapter 7 page.** What it is, who it tends to fit, the general steps from credit counseling to discharge, and what it does not do.
+3. **Chapter 13 page.** How a repayment plan works, how long it usually lasts, and the situations where people choose it, such as catching up on a mortgage.
+4. **Problem pages.** Foreclosure, wage garnishment, vehicle repossession, creditor lawsuits, medical debt, tax debt. Each one explains the options in general terms and where bankruptcy fits, with the § 528(b)(2) disclosure.
+5. **“Is bankruptcy right for me?”** An honest page on alternatives. Readers trust a firm that admits filing is not always the answer.
+6. **Fees and payment.** How consultations work, how fees are typically structured for each chapter, and a link to the court's official fee schedule.
+7. **What to bring.** A checklist of documents for the first meeting: recent pay stubs, tax returns, a list of debts, notices from creditors.
+8. **Credit counseling and debtor education.** What the two required courses are and where to find approved providers.
+9. **Life after bankruptcy.** Credit reports, rebuilding credit, keeping a car or home. Factual, not salesy.
+10. **Attorney profiles and contact.** Real bios, photos, bar numbers, office addresses, hours and directions.
+
+For the craft of writing each chapter or problem page so it earns calls, see our guide on [writing a practice area page](/blog/practice-area-page-that-earns-calls). For a firm-wide review, the [law firm website checklist](/blog/law-firm-website-checklist) covers what every firm site needs.
+
+## How should you explain Chapter 7 and Chapter 13 without overpromising?
+
+Start from the official descriptions and add your experience on top. The federal courts' [Chapter 7 overview](https://www.uscourts.gov/court-programs/bankruptcy/bankruptcy-basics/chapter-7-bankruptcy-basics) describes it as liquidation: the sale of a debtor's nonexempt property and distribution of the proceeds to creditors. The [Chapter 13 overview](https://www.uscourts.gov/court-programs/bankruptcy/bankruptcy-basics/chapter-13-bankruptcy-basics) says it lets a debtor keep property and pay debts over time, usually three to five years, and that whether the plan runs three or five years depends on how the debtor's current monthly income compares with the applicable state median.
+
+Linking to those pages does two jobs. It shows readers you are giving them the real picture, and it gives search engines and AI tools a clear signal about the accuracy of your page.
+
+Be careful with numbers that change. The U.S. Trustee Program publishes the [means testing data](https://www.justice.gov/ust/means-testing) used in consumer cases, including state median family income figures from the Census Bureau and IRS expense standards. Those figures update on a schedule: the program's page notes updated median income data that applies to cases filed on or after December 1, 2026. A median income table pasted into your Chapter 7 page last year is now wrong. Link to the official page, explain in plain words what the means test is for, and invite readers to a consultation for their own numbers.
+
+The same goes for the automatic stay. Filing a petition generally stops collection actions under [11 U.S.C. § 362](https://www.law.cornell.edu/uscode/text/11/362), which is why foreclosure pages lean on it. But the stay has exceptions and limits. For example, when an individual files a new case within a year after a prior case was dismissed, the stay can end on the 30th day unless the court extends it. A headline that says “Stop your foreclosure today, guaranteed” ignores those limits. Here are safer ways to say what readers need to hear:
+
+| Instead of | Try |
+|---|---|
+| Stop foreclosure today, guaranteed | Filing for bankruptcy generally pauses a foreclosure. Call us to find out what applies to your case. |
+| Wipe out all your debt | Chapter 7 can discharge many kinds of debt. Some, such as child support, alimony and certain taxes, are not discharged. |
+| Keep everything you own | Many people keep their home and car. What you keep depends on the exemptions that apply to you and on your case. |
+| Fresh start in 30 days | Every case has steps and deadlines. We explain the timeline for yours at the consultation. |
+| No credit damage | A bankruptcy appears on credit reports. We explain how long and how people rebuild. |
+
+On that last row, the federal Fair Credit Reporting Act bars consumer reporting agencies from reporting bankruptcy cases that are more than 10 years old ([15 U.S.C. § 1681c](https://www.law.cornell.edu/uscode/text/15/1681c)). That is a fact worth stating plainly on a “life after bankruptcy” page, with the source linked.
+
+## Can a bankruptcy lawyer call themselves a specialist?
+
+Only with a real certification, and only as your state allows. The American Board of Certification offers [separate certification programs](https://www.abcworld.org/) in business bankruptcy, consumer bankruptcy and creditors' rights law. Some state bars run their own certification programs or recognize outside ones, and most states have a rule limiting when a lawyer may claim to be a specialist or certified.
+
+If you hold a certification, use its exact title on your profile and name the organization that granted it. If you do not, describe your practice concretely instead: “I have represented consumers in Chapter 7 and Chapter 13 cases in the Northern District since 2014” is both more persuasive and safer than “bankruptcy expert.” Avoid “best,” “top” and “number one” unless your bar's rules allow the claim and you can back it up.
+
+## Should a bankruptcy firm publish its fees?
+
+Readers in financial trouble care about cost more than almost anyone else who visits a law firm site, and a page that dodges the question loses them. You do not have to publish exact prices, but you should explain:
+
+- whether the first consultation is free and how long it lasts,
+- how fees are typically structured for a Chapter 7 case and for a Chapter 13 case, and whether any part can be paid through the plan where your court allows it,
+- that court filing fees are separate, with a link to the federal courts' [bankruptcy fee schedule](https://www.uscourts.gov/services-forms/fees/bankruptcy-court-miscellaneous-fee-schedule) rather than a number that may change, and
+- that bankruptcy fees are reviewed by the court. Under [11 U.S.C. § 329](https://www.law.cornell.edu/uscode/text/11/329), an attorney representing a debtor must file a statement of compensation paid or agreed to be paid, and the court can cancel an agreement or order a return if the fee exceeds the reasonable value of the services.
+
+That last point is a trust builder. Telling a nervous reader that the court sees and can review what you charge is reassuring, and it is true.
+
+> **Note:** Mention the two required courses on your fee page too. The U.S. Trustee Program explains that [credit counseling](https://www.justice.gov/ust/credit-counseling-debtor-education-information) must be completed before filing, with very limited exceptions, and a separate debtor education course after filing before most debtors can receive a discharge. Link to its lists of approved providers instead of recommending one.
+
+## What should the intake form ask, and what should it leave out?
+
+Your intake form is often the first thing a reader trusts you with, and people in debt trouble are frequent targets of scams. Keep it short and safe:
+
+- **Ask for:** name, best phone or email, preferred language, the general problem (foreclosure, garnishment, lawsuit, too much debt), whether there is a sale date, court date or garnishment already in place, and a short message.
+- **Leave out:** Social Security numbers, bank and card account numbers, full lists of debts and income. Collect those later through secure channels.
+- **Say clearly:** that sending the form does not create an attorney-client relationship, and not to send confidential details through it.
+- **Answer fast:** say when you reply. Someone with a sale date next week will move on if they hear nothing for days.
+
+Put the call button next to the form. Many readers in this situation would rather talk than type.
+
+![A woman in a black shirt types on a laptop at a small round table in a bright lobby with tall windows](https://images.unsplash.com/photo-1573162915851-0af01102b7be?auto=format&fit=crop&w=1200&h=800&q=75)
+
+## How do bankruptcy firms show up in local search?
+
+Bankruptcy is filed in federal court, but clients still look for a lawyer nearby, and many search on a phone with “near me” in the query. Google says local results are based mainly on [relevance, distance and prominence](https://support.google.com/business/answer/7091). Follow the [Business Profile guidelines](https://support.google.com/business/answer/3038177): use your firm's real name without added keywords, list only addresses where you actually meet clients, and keep hours accurate. The guidelines also include specific rules for individual practitioners, such as lawyers, if your attorneys want profiles of their own.
+
+On your website, describe the bankruptcy districts and courthouses you actually file in, and say which offices are staffed. That is useful local detail a reader can act on. What you should not do is publish a near-identical page for every town in your state with the name swapped. Google's [spam policies](https://developers.google.com/search/docs/essentials/spam-policies) treat pages made to rank for many similar searches that lead users to intermediate, less useful pages as doorway abuse, and mass-produced pages with little original value as scaled content abuse. One honest page per real office, plus genuinely different pages for each district where the court's local practices differ, is the better route.
+
+Structured data helps search engines read your details. A [LegalService](https://schema.org/LegalService) description with your name, address, phone and hours, built following Google's [local business guidance](https://developers.google.com/search/docs/appearance/structured-data/local-business), is the standard choice. Keep it consistent with what the page shows.
+
+If your clients include Spanish speakers, a real Spanish version of your key pages is worth more than a translation widget. Google recommends [separate URLs for each language version](https://developers.google.com/search/docs/specialty/international/localized-versions), and a fluent reviewer should check terms like “discharge” and “exemption,” where a loose translation can mislead.
+
+## How do you write bankruptcy pages that AI answers can quote?
+
+AI search features pull short, clear passages from pages that answer a question directly. Google's [guide to its AI features](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide) says foundational SEO practices still apply and no special markup is needed. Pages that tend to work well:
+
+- open each section with a one or two sentence answer, then give the detail,
+- use headings phrased the way people ask, such as “Can I keep my car in Chapter 7?”,
+- link to the statute or official page behind each fact, and
+- show which attorney wrote or reviewed the page and when.
+
+Bankruptcy is a topic where mistakes can hurt people, so accuracy matters even more. Google's guidance on [helpful, reliable content](https://developers.google.com/search/docs/fundamentals/creating-helpful-content) says content on topics that can significantly affect people's lives must be highly accurate and consistent with expert consensus, and it encourages making clear who created the content. A signed, dated page that links to the Code beats an anonymous one every time.
+
+## Bankruptcy attorney website checklist
+
+- [ ] Debt relief agency statement in the footer of every page
+- [ ] Bankruptcy disclosure near the top of foreclosure, garnishment and debt pages
+- [ ] Attorney names, bar admissions and courts you file in on every profile
+- [ ] Separate pages for Chapter 7, Chapter 13 and each problem you handle
+- [ ] Honest limits on every benefit you describe, with no guaranteed outcomes
+- [ ] Links to official means test data and court fees instead of pasted numbers
+- [ ] Credit counseling and debtor education explained, with links to approved provider lists
+- [ ] Short intake form with no Social Security or account numbers
+- [ ] Call button and response time next to the form
+- [ ] Specialist claims only with a real certification, named exactly
+- [ ] One Business Profile per real office, with accurate hours
+- [ ] Spanish pages on their own URLs if you serve Spanish speakers
+- [ ] Every page fast on a phone
+
+## How SaySites helps bankruptcy firms
+
+SaySites gives law firms a fast site built around this structure: a home page, a page for each practice area, attorney profiles, office pages, a consultation form and LegalService structured data that describes your firm to search engines. Every page has to pass a 95+ speed check before it goes live, which matters when your readers are on a phone at midnight.
+
+You change the site by saying what you want. Tell Sofie “add the debt relief agency statement to the footer of every page” or “write a Chapter 13 page for catching up on a mortgage,” and you see the change as a draft first, then publish it or undo it. Sofie never invents results, credentials or reviews, and because your bar holds you responsible for every word, the final wording is always yours to review. A site can also be written in Spanish.
+
+Curious what your current site would look like rebuilt? [Request a free redesign](/redesign) and we will rebuild it with your own content so you can compare side by side. Or see everything a firm site includes on our [websites for law firms](/websites-for/law-firms) page.
+
+Law Firm Starter is $79 a month or $790 a year, with no setup fee and no long contract, and every plan is on the [pricing page](/pricing). If you are weighing costs more broadly, our guide to [law firm website cost](/blog/law-firm-website-cost) breaks down what to budget, and if your firm also takes criminal matters, see our guide to a [criminal defense lawyer website](/blog/criminal-defense-lawyer-website). When you are ready, [start your 7-day free trial](/signup) and have your Chapter 7 and Chapter 13 pages drafted this week.`,
+    faq: [
+      { q: 'Does a bankruptcy attorney have to say “We are a debt relief agency” on their website?', a: 'Section 528 of the Bankruptcy Code requires that statement, or a substantially similar one, in ads for bankruptcy help directed to the general public, including electronic messages. The Supreme Court upheld the rule for attorneys in Milavetz. Most firms show it on every page in the footer and near the top of foreclosure and debt pages.' },
+      { q: 'What pages should a bankruptcy law firm website have?', a: 'A home page, separate Chapter 7 and Chapter 13 pages, pages for the problems people search for such as foreclosure and wage garnishment, an honest page on alternatives, a fees and consultation page, a what-to-bring checklist, a page on the required courses, attorney profiles and contact details for each staffed office.' },
+      { q: 'Can a bankruptcy lawyer website say it will stop a foreclosure?', a: 'Be careful. Filing generally triggers the automatic stay under section 362, but the stay has exceptions and limits, including for some repeat filers. Section 526 also bars misrepresenting the benefits and risks of filing. Say that filing generally pauses a foreclosure and invite the reader to a consultation about their own situation.' },
+      { q: 'Should bankruptcy attorneys post the means test income limits?', a: 'It is safer to link to them. The U.S. Trustee Program publishes the median income figures and expense standards used in the means test and updates them on a schedule, most recently for cases filed on or after December 1, 2026. A table copied onto your site goes stale. Explain what the test is for and link to the official page.' },
+      { q: 'Can a bankruptcy lawyer advertise as board certified?', a: 'Only with a real certification and only as your state bar allows. The American Board of Certification offers programs in consumer bankruptcy, business bankruptcy and creditors’ rights law, and some state bars run their own. Use the exact title and name the certifying body. Without one, describe your experience in concrete terms instead.' },
+      { q: 'What should a bankruptcy intake form ask for?', a: 'Name, best contact method, preferred language, the general problem, any sale date, court date or garnishment already scheduled, and a short message. Leave out Social Security and account numbers, and add a note that sending the form does not create an attorney-client relationship. Put a call button beside it for readers who would rather talk.' },
+      { q: 'How much does a SaySites website for a bankruptcy law firm cost?', a: 'Law Firm Starter is $79 a month or $790 a year, with a 7-day free trial, no setup fee and no long contract. It includes practice area pages, attorney profiles, office pages, a consultation form, your leads pipeline and LegalService structured data. You can request a free redesign of your current site first to compare.' },
+    ],
+    about: ['Bankruptcy attorney website', 'Law firm website design', 'Debt relief agency disclosure', 'Consumer bankruptcy'],
+    published: '2026-12-05',
+    status: 'published',
+  },
+  {
+    slug: 'how-to-choose-a-dental-practice-website',
+    title: 'How to Choose a Dental Website: 12 Questions to Ask',
+    description: 'Choosing a dental practice website? Ask these 12 questions about ownership, contracts, speed, HIPAA, reviews, ADA ethics rules and switching safely.',
+    kind: 'guide',
+    summary: [
+      'Choose a dental website by its answers, not its demo: who owns the domain and content, what it costs after year one, and whether you can leave without a rebuild.',
+      'Ask how forms and tracking tools handle patient information. HHS says vendors that receive protected health information through tracking technology need a business associate agreement.',
+      'Make sure the content follows the ADA Code: section 5.F bars false or misleading advertising, 5.F.6 applies that to websites and SEO, and specialist claims are limited to the 12 recognized specialties.',
+      'The FTC rule on consumer reviews, effective October 21, 2024, bans fake reviews and paying for reviews that express a particular sentiment. Ask how a vendor gathers and shows reviews.',
+      'Before switching, get a written plan for redirects from every old page address so the move does not throw away what Google already knows about your site.',
+    ],
+    hero: { src: 'https://images.unsplash.com/photo-1643660527083-5149b75387ca?auto=format&fit=crop&w=1600&q=75', alt: 'A dental treatment room with a lavender patient chair, matching stool, instrument tray and a monitor beside a window with pale blinds' },
+    body: `The best way to choose a dental practice website is to judge every option by the same short list of questions, and to get the answers in writing before you sign. A good website for a dentist is fast on a phone, answers new-patient questions clearly, handles patient information carefully, follows dental advertising ethics, and belongs to the practice, not the vendor. A slick demo tells you almost none of that. The twelve questions below do.
+
+They work whether you are comparing a do-it-yourself builder, a dental marketing company, a local designer or a service like ours. Each one explains why it matters and what a good answer sounds like. This is general information to help you compare options, not legal advice. For HIPAA and advertising questions specific to your practice, check with your own advisers and your state dental board.
+
+## What should a dental practice website actually do?
+
+Before comparing vendors, agree internally on the job. For most general and family practices, the website has to help a stranger decide to call. That stranger usually wants to know a handful of things: whether you are accepting new patients, whether you take their insurance, where you are and when you are open, what a first visit is like, whether you can see them soon for a toothache, and who the dentists are.
+
+A site that answers those questions quickly, on a phone, in plain words, is doing its job. Animations, award badges and long welcome messages are extras. Keep that picture in mind as you go through the questions, because a lot of website selling happens around features that do not move a patient closer to booking.
+
+## 1. Who owns the domain, the content and the photos?
+
+This is the question that decides how hard it will be to leave later. Ask, in writing:
+
+- **Is the domain registered in the practice's name** and on an account the practice controls? You can check the registrant details for your domain with [ICANN's lookup tool](https://lookup.icann.org/), although many registrars hide owner details for privacy.
+- **Who owns the words and photos** on the site, including pages the vendor wrote for you?
+- **If you leave, what do you take with you?** Your text and images at minimum, in a usable form, and your domain without a transfer fee or delay.
+
+A good answer is short: the practice owns the domain, the content and the patient photos, and you can take them all with you. Be wary of any agreement where the vendor owns the domain, or where content written for you is licensed only while you keep paying.
+
+## 2. What does it cost after year one, and how long is the contract?
+
+Dental websites are sold in a few common ways: a monthly subscription that includes hosting, a one-time build fee plus hosting, or an agency retainer that bundles the site with marketing services. None of these is wrong. The trouble comes from not knowing the full cost over the time you will actually use the site.
+
+Ask for the total for three years, including setup, hosting, edits, renewals and the cost of cancelling. Ask how long the contract runs, whether it renews automatically, and how much notice you must give. Ask what is extra: new pages, new team members, a second location, a Spanish version. A clear vendor can answer all of this in one email.
+
+## 3. Can your team make changes without filing a ticket?
+
+Your website changes more than you think. Hours shift for holidays, a hygienist joins, an insurance plan is added or dropped, a new service starts. If each change means a support request and a wait, the site drifts out of date, and an out-of-date insurance list causes real problems at the front desk.
+
+Ask the vendor to show you, live, how a front desk team member would update the insurance list and add a new dentist's photo. Ask whether you can preview a change before it goes live and undo a mistake.
+
+## 4. How fast is it on a phone?
+
+Most people look for a dentist on a phone, and many of them are in pain when they do. Google measures real-world page experience with [Core Web Vitals](https://web.dev/articles/vitals): how quickly the main content loads, how quickly the page responds when someone taps, and how much the layout jumps around while it loads.
+
+Ask the vendor for the addresses of three live dental sites they built and test them yourself on [PageSpeed Insights](https://pagespeed.web.dev/). Look at the mobile results. Heavy video headers, chat widgets and large image sliders are the usual reasons a dental site is slow.
+
+![A dentist with a headlamp and an assistant in teal scrubs treat a patient reclining under a blue bib](https://images.unsplash.com/photo-1581585004042-bca38021ce1e?auto=format&fit=crop&w=1200&h=800&q=75)
+
+## 5. How do the forms and tracking tools handle patient information?
+
+This is where a website choice can turn into a compliance problem. HIPAA applies to dental practices that are covered entities, and to the vendors that handle protected health information for them. HHS explains that a vendor performing functions involving protected health information on a covered entity's behalf is a [business associate](https://www.hhs.gov/hipaa/for-professionals/privacy/guidance/business-associates/index.html), and the HIPAA Rules require a business associate agreement with it.
+
+Website tracking is the less obvious risk. HHS guidance on [online tracking technologies](https://www.hhs.gov/hipaa/for-professionals/privacy/guidance/hipaa-online-tracking/index.html) says that when tracking technology vendors receive protected health information, for example through a page where a patient books an appointment, regulated entities must make sure the disclosure is permitted and have a business associate agreement in place. The page also notes that on June 20, 2024, a federal court in Texas vacated part of that guidance, the part about tracking on unauthenticated public pages that connects a visitor's IP address with a visit to a page about specific health conditions or providers. The rest of the guidance still stands.
+
+Questions to ask:
+
+- What does the contact or appointment form collect, and where does it go?
+- Does the vendor sign a business associate agreement for anything that handles patient information?
+- Which tracking scripts, ad pixels or chat tools does the site load, and on which pages?
+- Does the form tell patients not to send medical details?
+
+A simple, safe setup keeps the website form to contact details and a short note, and handles anything clinical through your practice management system or patient portal.
+
+## 6. Will the content follow dental advertising ethics?
+
+Your website is advertising, and the American Dental Association's Code applies to members' websites the same way it applies to a mailer. Section 5.F of the [ADA Code's veracity principle](https://www.ada.org/about/principles/code-of-ethics/veracity) says no dentist shall advertise in a manner that is false or misleading in any material respect. Its advisory opinion 5.F.2 lists what to avoid, including statements likely to create an unjustified expectation about results, and claims that your services are superior to other dentists' that cannot be reasonably substantiated. Advisory opinion 5.F.6 addresses websites and search engine optimization directly: websites must be truthful, and any SEO techniques used for them should comport with the Code.
+
+Specialty claims are the other trouble spot. Section 5.H allows announcing as a specialist only in specialties recognized by the National Commission on Recognition of Dental Specialties and Certifying Boards, which currently lists [12 recognized dental specialties](https://ncrdscb.ada.org/recognized-dental-specialties), and only with the required education. Section 5.I says general dentists who announce services must avoid implying specialization and state that the services are provided by general dentists. That matters for an implant or orthodontics page written by a vendor who does not know the rule.
+
+State dental boards have their own advertising rules, which can be stricter. Ask the vendor who writes your treatment pages, whether they know your state's rules, and whether you approve every page before it goes live. The right answer is that nothing about credentials, results or specialties goes live without your review.
+
+## 7. How will patient reviews be collected and shown?
+
+Reviews matter to patients, and the rules around them tightened recently. The Federal Trade Commission's [rule on consumer reviews and testimonials](https://www.federalregister.gov/documents/2024/08/22/2024-18519/trade-regulation-rule-on-the-use-of-consumer-reviews-and-testimonials) took effect October 21, 2024. Among other things it prohibits fake or false consumer reviews and testimonials, offering compensation or incentives conditioned on a review expressing a particular sentiment, and using unfounded legal threats or intimidation to stop a review from being posted.
+
+Ask any vendor that offers "reputation management" exactly how it works. Asking every patient for honest feedback is fine. Writing reviews, sending only happy patients to Google, or rewarding five-star ratings is not. For more on doing this well, see our guide to [asking for Google reviews the right way](/blog/ask-for-google-reviews-the-right-way).
+
+There is also a structured data point. Google's [review snippet guidelines](https://developers.google.com/search/docs/appearance/structured-data/review-snippet) limit review markup for local businesses to sites that capture reviews about other businesses, which means star markup for your own practice's reviews on your own site is treated as self-serving. Showing real reviews on the page is fine. Adding markup to try to win stars in search results is not.
+
+## 8. Is the site accessible to patients with disabilities?
+
+The Department of Justice's [guidance on web accessibility](https://www.ada.gov/resources/web-guidance/) describes how businesses open to the public can make their websites accessible to people with disabilities as required by the Americans with Disabilities Act. The widely used technical standard is the W3C's [Web Content Accessibility Guidelines](https://www.w3.org/WAI/standards-guidelines/wcag/).
+
+Ask the vendor how they handle alt text on photos, color contrast, keyboard navigation and form labels. Ask whether your team can add alt text when uploading new photos. A dental site with low-contrast gray text on a white background, or a booking button that only works with a mouse, shuts out patients you want to see.
+
+## 9. What local search setup comes with it?
+
+Your Google Business Profile and your website work together. Ask whether the site describes your practice with [Dentist structured data](https://schema.org/Dentist), following Google's [local business guidance](https://developers.google.com/search/docs/appearance/structured-data/local-business), and whether your name, address, phone and hours on the site match your profile exactly.
+
+Google's [Business Profile guidelines](https://support.google.com/business/answer/3038177) also have specific rules for individual practitioners, such as doctors, so ask how the vendor handles profiles for associate dentists and whether they know those rules. A vendor that suggests adding keywords to your practice name on Google is suggesting something the guidelines prohibit.
+
+## 10. What happens to your search visibility when you switch?
+
+A new website can lose the ground your old one earned if page addresses change and nothing points the old addresses to the new ones. Google's documentation on [site moves with URL changes](https://developers.google.com/search/docs/crawling-indexing/site-move-with-url-changes) recommends mapping old URLs to new ones and using permanent server-side redirects.
+
+Ask the vendor for their migration plan: how they will list every page on your current site, which addresses will stay the same, where redirects will go, and how they will check that nothing was missed. A vague "we'll handle it" is not a plan.
+
+![A woman with glasses sits on a mustard sofa researching on a laptop in a relaxed living room](https://images.unsplash.com/photo-1543270123-5b5c73132cdf?auto=format&fit=crop&w=1200&h=800&q=75)
+
+## 11. Who writes the pages, and will they be original?
+
+Many dental website packages come with the same treatment pages used on hundreds of other practices' sites, sometimes with the city name changed. Those pages rarely help. Google's guidance on [helpful, reliable content](https://developers.google.com/search/docs/fundamentals/creating-helpful-content) asks whether content offers original information and whether it is clear who created it, and its [spam policies](https://developers.google.com/search/docs/essentials/spam-policies) warn against scaled content abuse and doorway pages built to rank for many similar searches.
+
+Ask whether your treatment pages will be written for your practice: your technology, your dentists' approach, your actual insurance and payment options, real photos where you have them. A page on dental implants that explains how your team handles consultations and follow-up visits is more useful to a patient than a generic explanation they could read anywhere.
+
+## 12. What about online booking and other integrations?
+
+Online booking can be convenient, but it is a separate system with its own privacy questions, and not every practice needs it. Ask which booking or practice management tools the website connects to, how, and whether the vendor signs a business associate agreement for that connection. If a vendor does not offer booking, a clear phone number, posted hours and a short appointment request form still work well, especially for nervous patients who would rather talk to a person.
+
+## How do the common ways to get a dental website compare?
+
+| Option | Usually best for | Watch for |
+|---|---|---|
+| Do-it-yourself builder | A practice with time and a team member who enjoys design | Speed, structured data and accessibility are left to you |
+| Dental marketing company | A practice that wants one vendor for site and marketing | Long contracts, shared template content, who owns the domain |
+| Local designer or agency | A practice that wants a custom look | Cost of edits after launch, who hosts it, handover if they move on |
+| Website service you edit yourself | A practice that wants control at a fixed monthly price | What is included, what is extra and whether you can leave easily |
+
+Whichever route you pick, run it through the twelve questions above.
+
+## Red flags when choosing a dental website company
+
+- The vendor registers the domain in its own name.
+- The contract renews automatically for a year or more with long notice periods.
+- Treatment pages are "included" but identical to other practices' sites.
+- The vendor offers to "boost" reviews or filter out unhappy patients.
+- No one can say which tracking scripts the site loads.
+- A guaranteed first-page ranking or a promised number of new patients. Nobody controls Google's results.
+
+For a broader review of what any practice site needs, our [medical practice website checklist](/blog/medical-practice-website-checklist) covers the essentials page by page, and our guide to [dental website design in New York City](/blog/new-york-city-dental-practice-website-design) shows how one state's advertising rules shape the details.
+
+## Dental website buyer's checklist
+
+- [ ] Domain registered to the practice, in an account the practice controls
+- [ ] Written statement that the practice owns its content and photos
+- [ ] Three-year total cost, contract length and cancellation terms in writing
+- [ ] Front desk can update hours, insurance and team members without a ticket
+- [ ] Live dental sites tested on PageSpeed Insights for mobile
+- [ ] Forms collect contact details only, with a note not to send medical details
+- [ ] List of every tracking script, and a business associate agreement where needed
+- [ ] Specialist and credential claims reviewed against the ADA Code and your state board
+- [ ] Review collection that follows the FTC rule, with no self-serving review markup
+- [ ] Accessibility basics: alt text, contrast, keyboard access, labeled forms
+- [ ] Dentist structured data that matches your Google Business Profile
+- [ ] Written redirect plan for every old page address
+- [ ] Original treatment pages written for your practice
+
+## How SaySites answers these questions
+
+Here is how we answer the twelve questions ourselves. The Site plan is $15 a month or $150 a year, with hosting, your domain, your leads pipeline and SEO included. There is no setup fee and no contract, and your site, content and domain stay yours. Your team changes the site by asking Sofie in plain words, such as “add Cigna to our insurance list” or “add Dr. Patel to the team page with this photo,” and every change appears as a draft you check first and can undo.
+
+Every page has to pass a 95+ speed check before it goes live. Your practice is described to Google with Dentist structured data, and each treatment gets its own page written for your practice, never invented credentials, results or reviews. When you move an existing site, SaySites imports your pages, keeps the same page addresses wherever it can and sets permanent redirects where one changes. To be clear about what we do not do: there is no online booking system, and the appointment request form is for contact details and a short note only. It asks patients not to send medical details.
+
+You can see the result before deciding. [Request a free redesign](/redesign) and we will rebuild your current site with your own content so you can compare. The [websites for dentists](/websites-for/dentists) page shows what a practice site includes, and every plan is on the [pricing page](/pricing). When you are ready, [start a 7-day free trial](/signup) and put these twelve questions to the test on your own site.`,
+    faq: [
+      { q: 'What should I look for when choosing a dental website company?', a: 'Get written answers on who owns the domain and content, the three-year cost and contract terms, how your team makes changes, mobile speed, how forms and tracking handle patient information, review practices, accessibility, structured data and the redirect plan for switching. A vendor that answers all of these clearly in writing is usually a safer choice than one with the slickest demo.' },
+      { q: 'Does a dental website need to be HIPAA compliant?', a: 'Any part of the site that collects or shares protected health information on a practice’s behalf brings HIPAA into play, and HHS says vendors handling that information need a business associate agreement. The simplest approach is to keep the website form to contact details and a short note, avoid ad pixels on appointment pages, and handle clinical details through your patient portal or practice software.' },
+      { q: 'Should my practice own its dental website domain?', a: 'Yes. Register the domain in the practice’s name, in an account the practice controls, and keep the login. If a vendor owns the domain, leaving can mean losing the address patients and Google know. Ask for a written statement that the domain, the content and your patient photos belong to the practice and go with you if you switch.' },
+      { q: 'Can a general dentist’s website mention implants or orthodontics?', a: 'Yes, but carefully. The ADA Code lets general dentists announce the services they offer as long as they avoid implying specialization and state that the services are provided by general dentists. Specialist claims are limited to the 12 recognized specialties and the required training. State dental boards may add rules, so review every treatment page before it goes live.' },
+      { q: 'Can we offer patients a reward for leaving a Google review?', a: 'Not for a positive one. The FTC rule on reviews and testimonials, effective October 21, 2024, prohibits offering compensation or incentives conditioned on a review expressing a particular sentiment, as well as fake reviews. Asking every patient for honest feedback is fine. Check Google’s own review policies too before offering any incentive at all, and never write or filter reviews.' },
+      { q: 'Will switching dental website providers hurt our Google rankings?', a: 'It can if old page addresses stop working. Google recommends mapping every old URL to its new one and using permanent server-side redirects. Ask the new vendor for a written migration plan that lists your current pages, keeps addresses where possible and redirects the rest. Then check your most visited pages yourself after the switch.' },
+      { q: 'How much does a SaySites dental website cost?', a: 'The Site plan is $15 a month or $150 a year, with a 7-day free trial, no setup fee and no contract. It includes hosting, your domain, treatment pages, a team page, an appointment request form, Dentist structured data and your leads pipeline. There is no online booking system. You can request a free redesign of your current site first to compare.' },
+    ],
+    about: ['Dental website design', 'Choosing a website provider', 'HIPAA and websites', 'Dental advertising ethics'],
+    published: '2026-12-05',
+    status: 'published',
+  },
   // The pillar guides, one a day after these (lib/articles-pillars).
   ...PILLAR_ARTICLES,
 ]
