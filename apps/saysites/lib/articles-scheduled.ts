@@ -17317,6 +17317,316 @@ You can see the result before deciding. [Request a free redesign](/redesign) and
     published: '2026-12-05',
     status: 'published',
   },
+  {
+    slug: 'employment-lawyer-website',
+    title: 'Employment Law Firm Website Guide: Deadlines and Intake',
+    description: 'How to build an employment lawyer website: deadline pages, a private intake form, worker or employer focus, ad rules and arbitration questions answered.',
+    kind: 'guide',
+    summary: [
+      'An employment lawyer website should say on the first screen whether you represent workers, employers or both, because a visitor who guesses wrong wastes a call and you may face a conflict.',
+      'Deadlines drive these cases. The EEOC says most discrimination charges must be filed within 180 days, extended to 300 days in many places, and some retaliation complaints have just 30 days. Explain them and link the official source.',
+      'Build the intake form for someone who may still work there: personal email and phone only, a "safe to call?" choice, the date of the key event and the employer name for a conflict check.',
+      'Write practice pages around the problems people search for (fired after a complaint, unpaid overtime, a severance agreement to sign) and keep every claim within your state bar’s advertising rules.',
+      'Answer the questions workers ask about arbitration agreements and NDAs, citing the federal laws that limit them for sexual harassment and assault disputes.',
+    ],
+    hero: { src: 'https://images.unsplash.com/photo-1511376979163-f804dff7ad7b?auto=format&fit=crop&w=1600&h=1000&q=75', alt: 'A woman with her hair in a bun sits across a table from a man in a gray T-shirt, seen through a glass office wall in warm afternoon light' },
+    body: `An employment lawyer website has a harder job than most law firm sites. The person reading it may have been fired yesterday, may still be working for the company they want to sue, or may be a business owner who just received a demand letter. Each of them is short on time, and many face a filing deadline they have never heard of. The short answer: say plainly who you represent, explain the deadlines that matter with links to the official sources, give each common problem its own page, and make the first contact private and easy. Everything below shows how to do that within the advertising rules that apply to lawyers.
+
+This guide is general information for firms planning a website, not legal advice. Deadlines and rules vary by state and change over time, so check the current text and your own bar's guidance before you publish.
+
+## Who visits an employment lawyer's website, and what do they need first?
+
+Most visitors arrive in one of four situations, and each needs something different from your first screen:
+
+- **Recently fired or laid off.** They want to know whether what happened was illegal and how fast they need to act.
+- **Still employed and being treated badly.** They are worried about retaliation and about their employer finding out they called a lawyer.
+- **Handed a severance agreement.** They have a signing deadline and want someone to read it before they give up rights.
+- **An employer or HR manager.** They need help with a charge, a demand letter, a policy or a layoff, and they want to see that you advise businesses.
+
+A worker who lands on a page written for HR directors, or a business owner who lands on "Fired? Fight back!", leaves. Put one sentence near the top that settles it, such as "We represent employees in discrimination, retaliation and wage cases" or "We advise employers on hiring, discipline, investigations and claims." If you do both, give each side its own section of the site with its own navigation, and explain that you check for conflicts before any consultation.
+
+Under that sentence, the first screen on a phone needs a call button, a short form, the states where your lawyers are admitted and a line on what the first conversation costs and how long it takes.
+
+## What deadlines should an employment law website explain?
+
+Deadlines are the most useful content you can publish, because a missed one can end a case before it starts, and most workers do not know they exist. They are also easy to get wrong, so state them carefully, link to the official source and tell readers to call rather than calculate.
+
+| Claim type | General deadline | Official source |
+|---|---|---|
+| Discrimination charge with the EEOC | 180 calendar days, extended to 300 where a state or local agency enforces a similar law; age claims follow a narrower rule | [EEOC time limits](https://www.eeoc.gov/time-limits-filing-charge) |
+| Federal employees and applicants | Generally contact an agency EEO counselor within 45 days | [EEOC time limits](https://www.eeoc.gov/time-limits-filing-charge) |
+| Unpaid minimum wage or overtime (FLSA) | Two years, or three for a willful violation | [29 U.S.C. § 255](https://www.law.cornell.edu/uscode/text/29/255) |
+| Unfair labor practice charge (NLRA) | Generally six months | [29 U.S.C. § 160(b)](https://www.law.cornell.edu/uscode/text/29/160) |
+| Retaliation for a workplace safety complaint | Complaint within 30 days | [29 U.S.C. § 660(c)](https://www.law.cornell.edu/uscode/text/29/660) |
+| Sarbanes-Oxley whistleblower retaliation | 180 days from the violation or from when the employee became aware of it | [18 U.S.C. § 1514A](https://www.law.cornell.edu/uscode/text/18/1514A) |
+
+The age discrimination nuance is a good example of why you link instead of summarizing too tightly. The EEOC explains that the 300-day extension for age claims applies only when a state law prohibits age discrimination and a state agency enforces it; a local law alone does not extend the deadline.
+
+On your site, add your own state's deadlines for state-law claims, which can be longer or shorter than the federal ones, and the agency that handles them. Then repeat one plain message on every deadline page: the clock may already be running, and the safest step is to talk to a lawyer now.
+
+> **Watch out:** Do not turn a deadline table into a promise. "You have 300 days" is wrong for many readers. "In many states the EEOC deadline is 300 days; call us and we will check yours" is accurate and still useful.
+
+![Five coworkers with laptops and headphones sit around a long wooden table under a hanging light in a bright office](https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=1200&h=800&q=75)
+
+## Which practice area pages does an employment law firm need?
+
+Give each problem people search for its own page. One "Employment Law" page that lists twelve topics in bullet points cannot answer any of them well, and it gives search engines and AI tools nothing specific to quote. For a firm that represents workers, a solid set looks like this:
+
+1. **Discrimination**, with sections for the protected traits you handle most, such as race, sex, pregnancy, age and disability.
+2. **Sexual harassment**, including what to do if a complaint to HR went nowhere.
+3. **Retaliation**, the page for people punished after complaining, taking leave or reporting a safety issue.
+4. **Wrongful termination**, which should explain at-will employment honestly. Most firings are legal; the page earns trust by explaining which ones are not.
+5. **Unpaid wages and overtime**, covering misclassification as exempt or as an independent contractor.
+6. **Whistleblower retaliation**, naming the kinds of reports you handle.
+7. **Severance agreement review**, with your turnaround time and what you look for.
+8. **Family and medical leave and disability accommodation**, if you take these cases.
+
+Each page should follow the same reliable shape. Start with a two-sentence answer to the question the reader typed ("Can my employer fire me for complaining about harassment?"). Then explain the law in plain words, list the evidence worth saving (emails, texts, schedules, pay stubs, the names of witnesses), describe what happens after they call, and end with the deadline reminder and a contact button. Link to the official agency page for the claim, such as the EEOC's page on [retaliation](https://www.eeoc.gov/retaliation), so readers can check you.
+
+A firm that represents employers needs a different set: charge and lawsuit defense, internal investigations, handbooks and policies, wage and hour audits, separation agreements and layoffs, and training. Write those pages for a business owner who wants to know what you will do this week, not for another lawyer.
+
+Want to see how this structure would look with your firm's own words? [Request a free redesign](/redesign) and we will rebuild your current site so you can compare.
+
+## How should an employment lawyer website talk about arbitration agreements and NDAs?
+
+Many workers believe that an arbitration clause or a nondisclosure agreement means they cannot talk to a lawyer at all. A short, accurate page on this topic answers a real fear, and it is a question AI search tools field often.
+
+Three federal laws are worth explaining, each linked to its text:
+
+- **Sexual harassment and sexual assault disputes.** Under [9 U.S.C. § 402](https://www.law.cornell.edu/uscode/text/9/402), at the election of the person alleging the conduct, a predispute arbitration agreement or joint-action waiver is not valid or enforceable for a case relating to a sexual harassment or sexual assault dispute.
+- **Nondisclosure and nondisparagement clauses.** Under [42 U.S.C. § 19403](https://www.law.cornell.edu/uscode/text/42/19403), such clauses agreed to before a sexual assault or sexual harassment dispute arises are not judicially enforceable where the conduct is alleged to have violated federal, tribal or state law. State laws that protect speech at least as much still apply.
+- **Sarbanes-Oxley whistleblowers.** [18 U.S.C. § 1514A](https://www.law.cornell.edu/uscode/text/18/1514A) says the rights it provides cannot be waived by agreement, and a predispute arbitration agreement is not valid if it requires arbitration of a dispute under that section.
+
+Outside those areas, arbitration agreements are often enforced, and that is worth saying too. The honest message is "an arbitration clause changes where a claim is heard, and some claims are exempt; bring us the agreement and we will tell you what it means for you."
+
+Link this page from your severance review page, because the two questions usually arrive together.
+
+## What can an employment lawyer's website say under the advertising rules?
+
+Your state's version of the lawyer advertising rules governs every page. Most states base theirs on the American Bar Association's Model Rules of Professional Conduct ([overview at Cornell's Legal Information Institute](https://www.law.cornell.edu/wex/model_rules_of_professional_conduct)), with local changes, so check your own bar's version. Under the Model Rules, the points that matter most for employment sites are:
+
+- **Rule 7.1, no false or misleading communications.** Case results, settlement amounts and testimonials can create unjustified expectations unless they are presented with context. If you publish results, describe them accurately and add the disclaimer your state requires.
+- **Rule 7.2, specialist claims and responsible lawyer.** Do not say you are a "certified specialist" in employment law unless an approved organization certified you, and name it. Each communication must include the name and contact information of at least one responsible lawyer or firm.
+- **Rule 7.3, solicitation.** Live person-to-person contact to seek employment is restricted. A website that a visitor chooses to read is not that kind of contact, but follow-up texts and calls to people who filled in a form should respect your state's rule.
+
+Two employment-specific cautions:
+
+- **Fee language.** Many plaintiff firms work on contingency. If you say "no fee unless we win," check whether your state requires you to explain who pays costs, and say it next to the claim, not in a footer.
+- **Collective and class actions.** If you run an overtime collective action, courts supervise how potential members are notified. In [Hoffmann-La Roche Inc. v. Sperling](https://www.law.cornell.edu/supremecourt/text/493/165), the Supreme Court recognized that trial courts have discretion to manage notice to potential plaintiffs in these cases. Before you publish a "join our lawsuit" page, check what the court in your case has authorized.
+
+![A man in a plaid shirt gestures with both hands while talking at a wooden conference table beside a laptop and notebook](https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=1200&h=800&q=75)
+
+## How do you build an intake form for employment cases?
+
+The intake form is where employment sites most often lose good cases, usually because it is long, cold or unsafe for someone who still works for the company. Design it for a worried person on a phone during a lunch break.
+
+Ask for:
+
+1. **Name and a personal phone number or email**, with a short note: "Please do not use a work email, work phone or work computer."
+2. **Is it safe to call or leave a voicemail?** A yes or no choice, plus the best time to reach them.
+3. **The employer's name**, so you can check for conflicts before anyone shares details.
+4. **Are you still employed there?** Yes, no, or on leave.
+5. **The date of the key event**, such as the firing, the complaint or the date a severance offer must be signed.
+6. **The state where they work.**
+7. **A short description**, with a prompt that keeps it brief: "Two or three sentences is enough. Please do not attach company documents yet."
+
+Add a clear note that sending the form does not create an attorney-client relationship. Under Model Rule 1.18, information from a prospective client is generally protected even if you never take the case, which is another reason to keep the first form short and to run the conflict check early.
+
+Put a call button beside the form, and show your actual response time. If you serve workers who are more comfortable in another language, say which languages your staff speak and consider separate pages in those languages, linked the way Google describes for [localized versions](${HREFLANG}). The EEOC itself publishes material in Spanish and many other languages, so readers may expect the same from you. Only promise a language someone at your firm can answer the phone in.
+
+Every form submission should land somewhere you will see it within hours, not in a shared inbox that nobody checks on Friday afternoon. A severance deadline or a 30-day retaliation window does not wait for Monday.
+
+## How do employment law firms show up in local search and AI answers?
+
+People search for employment lawyers by problem and by place: "wrongful termination lawyer near me," "overtime attorney in Dallas," "can I sue for being fired after FMLA leave." Three things help your site appear and be quoted.
+
+**A complete Google Business Profile for each real office.** Use your real firm name with no added keywords, the correct category, accurate hours and a phone that is answered. Google's [Business Profile guidelines](${GBP_GUIDELINES}) set the rules, and Google explains that local results are based mainly on relevance, distance and prominence in its guide to [local ranking](${LOCAL_RANKING}). Ask satisfied clients for reviews in a way that follows Google's [policy on fake engagement](${MAPS_POLICY}), and remember that some clients will not want their name tied to an employment dispute.
+
+**Pages that answer one question clearly.** Google's guidance on [helpful, people-first content](${HELPFUL}) and on [AI features in Search](https://developers.google.com/search/docs/appearance/ai-features) points the same way: write for the person, answer the question directly, and show who wrote it. A retaliation page that opens with a plain answer, names the reviewing attorney and links to the EEOC is far easier to cite than a page of slogans.
+
+**Structured data that matches the page.** Describe your firm, offices and lawyers with [local business structured data](${LOCAL_SD}), and keep it identical to what visitors can read. Markup that claims practice areas or reviews the page does not show breaks Google's guidelines and helps no one.
+
+## Employment law firm website checklist
+
+- [ ] First screen says whether you represent workers, employers or both
+- [ ] Call button, short form and states of admission visible on a phone
+- [ ] Deadline page with official links and a "call us to check yours" message
+- [ ] One page per problem: discrimination, harassment, retaliation, wages, severance and the rest you handle
+- [ ] Arbitration and NDA page linked from the severance page
+- [ ] Results and testimonials presented within your state's rules, with required disclaimers
+- [ ] Fee language that explains costs where your state requires it
+- [ ] Intake form that asks for personal contact details, a safe-to-call choice, the employer name and key dates
+- [ ] Note that the form does not create an attorney-client relationship
+- [ ] Languages offered only where staff can answer
+- [ ] One accurate Business Profile per staffed office
+- [ ] Structured data that matches what the page shows
+
+## How SaySites helps employment law firms
+
+SaySites builds law firm sites with this structure from the start: a home page, a page for each practice area, attorney profiles, office pages, a consultation form and LegalService structured data. You can switch on the employment question set for the form, which asks what happened, whether the person still works there and the employer's name for a conflict check, and every request goes into a leads pipeline where you can call, add notes and track what happened. Every page has to pass a 95+ speed check before it goes live, which matters when your reader is on a phone in a parking lot after a hard conversation with HR.
+
+You change the site by saying what you want. Tell Sofie "add a deadline section to the retaliation page" or "write a severance agreement review page for workers in Illinois," and each change waits as a draft until you approve it. Results, credentials and reviews come only from you. SaySites never invents them, and because your bar holds you responsible for every word, the final wording is yours to review. A site can also be written in Spanish.
+
+Law Firm Starter is $79 a month or $790 a year, with no setup fee and no long contract. See what a firm site includes on our [websites for law firms](/websites-for/law-firms) page and every plan on the [pricing page](/pricing). Planning the budget? Our guide to [law firm website cost](/blog/law-firm-website-cost) breaks it down, and our guide to [writing a practice area page that earns calls](/blog/practice-area-page-that-earns-calls) goes deeper on the page structure above. For the full list of what any firm site needs, see the [law firm website checklist](/blog/law-firm-website-checklist).
+
+Ready to see your own pages? [Start your 7-day free trial](/signup) and have your deadline and retaliation pages drafted this week, or [ask for a free redesign](/redesign) of the site you have now.`,
+    faq: [
+      { q: 'What should an employment lawyer website include?', a: 'A clear statement of whether you represent workers or employers, a page for each problem you handle, a deadline page linked to official sources, attorney profiles with states of admission, an honest page on fees and the first consultation, an arbitration and NDA page, and a short private intake form with a call button beside it.' },
+      { q: 'Should an employment law firm represent both employees and employers on one website?', a: 'It can, but each audience needs its own section, navigation and language, and the home page should make the split obvious. A worker and an HR manager search for different things and trust different signals. Explain that you check for conflicts before a consultation, and collect the employer’s name early in the intake form.' },
+      { q: 'Can an employment lawyer website list filing deadlines?', a: 'Yes, and it should, as long as they are accurate and linked. The EEOC says most charges must be filed within 180 days, extended to 300 in many places, with a narrower rule for age claims. Present deadlines as general information, add your state’s rules, and tell readers to call so you can check their exact date.' },
+      { q: 'What should an employment law intake form ask?', a: 'Name, a personal phone or email, whether it is safe to call or leave a voicemail, the employer’s name for a conflict check, whether they still work there, the date of the key event, the state and a short description. Ask them not to use work devices or attach company documents, and note that the form does not create an attorney-client relationship.' },
+      { q: 'Can an employment lawyer advertise as a specialist?', a: 'Under ABA Model Rule 7.2, a lawyer should not state or imply certification as a specialist unless certified by an approved organization that is clearly named. States adopt their own versions, so check your bar’s rule. Without certification, describe your focus in concrete terms, such as the kinds of cases you take and the courts and agencies you appear before.' },
+      { q: 'Does an arbitration agreement stop a worker from suing for sexual harassment?', a: 'Not if the worker chooses court. Under 9 U.S.C. § 402, at the election of the person alleging sexual harassment or sexual assault, a predispute arbitration agreement or joint-action waiver is not valid or enforceable for that case. Other claims may still go to arbitration, so a website should invite readers to bring the agreement for review.' },
+      { q: 'How much does a SaySites website for an employment law firm cost?', a: 'Law Firm Starter is $79 a month or $790 a year after a 7-day free trial, with no setup fee and no long contract. It includes practice area pages, attorney profiles, office pages, a consultation form with optional employment intake questions, a leads pipeline and LegalService structured data. You can request a free redesign of your current site first.' },
+    ],
+    about: ['Employment lawyer website', 'Law firm website design', 'Employment law', 'Legal intake'],
+    published: '2026-12-06',
+    status: 'published',
+  },
+  {
+    slug: 'charlotte-hvac-website-design',
+    title: 'HVAC Website Design in Charlotte: What NC Requires',
+    description: 'Plan a Charlotte HVAC website around NC heating licenses, Mecklenburg permits, South Carolina jobs and 2026 changes to tax credits and R-410A rules.',
+    kind: 'guide',
+    summary: [
+      'North Carolina licenses heating and air contractors through its Board of Examiners of Plumbing, Heating and Fire Sprinkler Contractors, and G.S. 87-21(e) requires the license number on every proposal, contract and permit request. Show it on the site too.',
+      'Most Charlotte homes need a Heating Group 3 license (forced air systems of 15 tons or less), so say which group and class you hold and what that covers.',
+      'Mecklenburg County lets contractors pull trade permits for change-outs online. A page explaining that you pull permits answers a question homeowners are told to ask.',
+      'Fort Mill, Rock Hill and Indian Land are South Carolina, where residential HVAC work over $500 needs a South Carolina license. List those towns only if you hold it.',
+      'Update old copy: the federal 25C credit ended for equipment placed in service after December 31, 2025, and EPA removed the January 1, 2026 installation deadline for pre-2025 R-410A residential systems.',
+    ],
+    hero: { src: 'https://images.unsplash.com/photo-1789152733543-55ab2a319fb2?auto=format&fit=crop&w=1600&h=900&q=75', alt: 'Uptown Charlotte towers under a cloudy evening sky, with a blue construction crane rising over low-rise buildings in the foreground' },
+    body: `A Charlotte HVAC website should answer the questions a homeowner in Mecklenburg County asks before letting a stranger replace a heat pump: are you licensed in North Carolina for this kind of system, will you pull the permit, do you come to my town, and what will this really cost. The short version: show your North Carolina heating license group and number, explain how permits and inspections work for change-outs, list only the towns you are licensed and staffed to serve (South Carolina suburbs need a South Carolina license), and remove claims that 2025 and 2026 changes made out of date. Then make it fast to call or request a visit from a phone.
+
+This guide walks through each of those parts with links to the official sources, checked for this article. It is general information, not legal advice; rules change, so confirm anything you publish with the licensing board or the county.
+
+## Which North Carolina license should a Charlotte HVAC website show?
+
+North Carolina licenses heating and air conditioning contractors through the [State Board of Examiners of Plumbing, Heating and Fire Sprinkler Contractors](https://nclicensing.org/board-laws-and-rules/). Its laws are in Chapter 87, Article 2 of the General Statutes, and its rules are in 21 NCAC Chapter 50. Heating licenses come in three groups, and the Board's [contractor license definitions](https://nclicensing.org/wp-content/uploads/2026/05/License-Definitions-Contractor-2026-06.pdf) describe them like this:
+
+| License | What it covers |
+|---|---|
+| H1-I and H1-II | "Wet" or water-based comfort heating; Class II is limited to single-family detached homes |
+| H2 | Forced air heating and cooling systems with more than 15 tons of cooling capacity, in any building |
+| H3-I | Forced air heating and cooling systems of 15 tons or less, in any building |
+| H3-II | Forced air heating and cooling systems of 15 tons or less, in single-family detached homes only |
+
+Board rule [21 NCAC 50 .0508](https://nclicensing.org/wp-content/uploads/2022/07/21-ncac-50-.0508.pdf) says a Heating Group 3 license is required to install or replace a furnace, air handler, heat pump, package unit, ductwork or condenser in a Group 3 system. For a typical Charlotte house, that is the license that matters, so name it exactly: "Licensed North Carolina Heating Group 3, Class I contractor, license no. ____."
+
+Why put the number on the website when the law is specific about where it must appear? Under [G.S. 87-21(e)](https://www.ncleg.gov/EnactedLegislation/Statutes/PDF/BySection/Chapter_87/GS_87-21.pdf), the current license must be posted at the business location and its number must appear on all proposals or contracts and on requests for permits. Your quote form and your estimates already carry it, so showing it in the site footer and on the "about" page costs nothing and lets a homeowner check you on the Board's [public license search](https://public.nclicensing.org/Public/Search) in under a minute.
+
+Two more details belong on the page:
+
+- **Whose license it is.** Under [G.S. 87-26](https://www.ncleg.gov/EnactedLegislation/Statutes/PDF/BySection/Chapter_87/GS_87-26.pdf), a license can be issued to a corporation, partnership or trade name when a licensed officer, partner, owner or full-time employee supervises the work. Name the qualifying licensee on the about page, so the license search result matches what the site says.
+- **What you do not do.** Electrical contractors are licensed by a separate board, which the heating board points out on its [consumer awareness page](https://nclicensing.org/consumer-awareness/). If your crews only do the electrical work that comes with an equipment swap, describe it that way rather than advertising electrical services you are not licensed for.
+
+## What should the site say about permits in Mecklenburg County?
+
+Homeowners in Charlotte are told by the county itself to make sure permits are pulled. A Mecklenburg County Code Enforcement [blog post on home improvement permits](https://blog.mecknc.gov/permit-home-improvement/) lists switching out or upgrading major appliances like HVAC units among projects that typically require one, and says the homeowner is responsible for making sure all necessary permits are obtained before work begins.
+
+The county also makes the contractor's side straightforward. Its [Trade Internet Permitting (TIP)](https://code.mecknc.gov/permitting/tip) page explains that the primary contractor can submit, pay for and print a permit for projects such as change-outs online, 24 hours a day, and can request inspections as soon as the work is done. It adds that the mechanical contractor is considered the primary contractor when a project needs mechanical, electrical and plumbing work, and should apply for the sub-trades.
+
+That gives you an easy, honest section for every replacement page:
+
+1. **We pull the permit.** Say it plainly, and say that the permit fee is included in your quote if it is.
+2. **What the inspection is.** A county inspector checks the installation for code compliance after the work.
+3. **What the homeowner needs to do.** Usually just give the inspector access, and keep the paperwork for when they sell the house.
+
+Do not overstate this. You cannot promise an inspection date or that a job will pass, so describe your own process rather than the county's timelines.
+
+![Uptown Charlotte's towers rise beyond a rail yard, seen from the top of a freight car under a blue sky with scattered clouds](https://images.unsplash.com/photo-1534030140-adc4567b85a2?auto=format&fit=crop&w=1200&h=800&q=75)
+
+## Serving Fort Mill, Rock Hill or Indian Land? Check South Carolina's rules first
+
+Charlotte's service area does not stop at the state line. Many homeowners who search for "HVAC company Charlotte" live in York or Lancaster County, South Carolina, and a site that lists those towns invites calls from them.
+
+South Carolina licenses that work separately. Its Residential Builders Commission says on its [residential HVAC license page](https://www.llr.sc.gov/res/reshvac.aspx) that residential HVAC work exceeding $500 requires a license, and that commercial HVAC work over $10,000 falls under the South Carolina Contractor's Licensing Board. A North Carolina license alone does not cover a Fort Mill heat pump replacement.
+
+So on the website:
+
+- **List South Carolina towns only if you hold the South Carolina license**, and show that number on those pages too.
+- **Give each state its own service area page.** "Heating and air in Fort Mill and Rock Hill, SC" with your South Carolina license, and "Heating and air in Charlotte, Matthews and Huntersville, NC" with your North Carolina license. Write each one about the work you actually do there, not the same text with the town name swapped.
+- **Set your Google Business Profile service area to match.** Google lets service-area businesses that visit customers list the areas they serve and hide their address if customers do not come to them, as its [service area guidance](${SERVICE_AREAS}) explains. Draw the area around places you can reach in a reasonable time.
+
+## What should Charlotte HVAC websites stop saying in 2026?
+
+Three things changed recently, and old pages that still repeat the earlier versions can mislead customers.
+
+**The federal 25C tax credit ended.** Many HVAC sites still promise a federal credit for a qualifying heat pump or high-efficiency system. The IRS [FAQ on the One, Big, Beautiful Bill](https://www.irs.gov/newsroom/faqs-for-modification-of-sections-25C-25D-25E-30C-30D-45L-45W-and-179D-under-public-law-119-21-139-stat-72-july-4-2025-commonly-known-as-the-one-big-beautiful-bill-obbb) says the energy efficient home improvement credit will not be allowed for any property placed in service after December 31, 2025. Take the promise down, or rewrite it as past information for customers filing for work done before that date, and point them to a tax professional.
+
+**The R-410A installation deadline moved.** In 2025 a lot of copy told homeowners they had to replace older systems before January 1, 2026. On May 21, 2026, EPA finalized a rule that, according to its [fact sheet](https://www.epa.gov/system/files/documents/2026-05/fact-sheet-san-12166-technology-transitions-frm.pdf), removes the January 1, 2026 installation compliance date for residential and light commercial air conditioning and heat pump systems above the refrigerant limit that were manufactured in or imported into the United States before January 1, 2025, and allows that pre-2025 inventory to be installed until supply runs out. If your site sells urgency around the old deadline, replace it with a plain explanation of the refrigerant your installs use and why you recommend it.
+
+**The new North Carolina building code is not in effect yet.** The licensing board's [December 1, 2026 code update](https://nclicensing.org/wp-content/uploads/2026/12/2026-12-01-Code-Update.pdf) says the effective date of the 2024 North Carolina State Building Code has been postponed several times, that the earliest possible date is January 2028 and that it may be delayed further. Until then, license exams are based on the 2018 codes. Avoid copy that says new installs "must meet the 2024 code."
+
+> **Tip:** Put a "last checked" note on any page that mentions credits, rebates or refrigerant rules, and review those pages whenever a rule changes. Google's guidance on [helpful, reliable content](${HELPFUL}) asks whether a page would leave a reader feeling they had been given trustworthy information; stale incentives fail that test fast.
+
+## What pages turn Charlotte searches into booked calls?
+
+People search for the job, not the company: "heat pump replacement Charlotte," "AC not cooling Matthews," "furnace repair near me." A site that gives each job its own page can answer each one.
+
+A practical set for a residential heating and air company:
+
+1. **Heat pump repair and replacement.** Say which brands you service and how you size a replacement.
+2. **Air conditioning repair.** Lead with what to check before calling (breaker, filter, thermostat setting) and when to stop and call.
+3. **Gas furnace repair and replacement**, if you work on gas systems, noting the licenses that requires.
+4. **Ductwork**, including repairs and replacements, which also fall under the Group 3 license.
+5. **Maintenance plans**, with exactly what a visit includes and what it costs.
+6. **Indoor air quality**, only for products you install and support.
+7. **Service area pages** for each part of the metro you really cover, as described above.
+
+On every page, put the phone number and a short request form at the top, your hours and whether you answer after hours, and a line on what a diagnostic visit costs if you charge one. If your technicians hold EPA [Section 608](https://www.epa.gov/section608) certification for handling refrigerants, say so; it is a requirement for that work and homeowners like seeing it.
+
+A short request form works better than a long one. Ask how soon they need you, the ZIP code of the job, whether they own or rent, and a sentence about the problem. Owners can approve work; renters usually need their landlord, and knowing that early saves a wasted trip.
+
+The licensing board's consumer page warns homeowners to beware of a contractor who arrives at the door announcing a "serious" problem that must be fixed immediately, and to get a second opinion. Write your copy so it never sounds like that. "Our technician will show you what they found and give you a written price before any work starts" is the kind of sentence that earns a call.
+
+![Headlight and taillight trails stream along a multi-lane highway toward Uptown Charlotte's lit towers at dusk](https://images.unsplash.com/photo-1638645666021-da0c4f0f72ec?auto=format&fit=crop&w=1200&h=800&q=75)
+
+## How should reviews and your Business Profile work?
+
+Your Google Business Profile often gets seen before your website. Keep it in line with Google's [Business Profile guidelines](${GBP_GUIDELINES}): your real business name with no added keywords, the right primary category, accurate hours and a phone number that is answered. Google says local results are based mainly on relevance, distance and prominence in its explanation of [how local ranking works](${LOCAL_RANKING}), so a complete, accurate profile matters more than tricks.
+
+Ask every customer for a review after a finished job, the same way, and never offer something in return for a positive one. Google's [policy on fake engagement](${MAPS_POLICY}) prohibits paid or incentivized content. Reply to reviews, including the critical ones, with facts and a way to reach you.
+
+On the website, link to your profile instead of copying reviews into the page as if they were your own markup. Google's [review snippet guidelines](https://developers.google.com/search/docs/appearance/structured-data/review-snippet) support local business review markup only for sites that capture reviews about other businesses, so let the profile do that job.
+
+## Charlotte HVAC website checklist
+
+- [ ] North Carolina heating license group, class and number in the footer and on the about page
+- [ ] Qualifying licensee named, matching the Board's license search
+- [ ] South Carolina license number on any South Carolina town page, or no South Carolina towns listed
+- [ ] "We pull the permit" section on every replacement page
+- [ ] No 25C tax credit promises for current work
+- [ ] No January 1, 2026 R-410A deadline urgency
+- [ ] No claims that the 2024 North Carolina code is in effect
+- [ ] One page per job type, each with a phone button and short request form
+- [ ] Hours, after-hours policy and diagnostic fee stated plainly
+- [ ] Section 608 certification mentioned only if your technicians hold it
+- [ ] Business Profile name, category, hours and service area accurate
+- [ ] Every page fast on a phone
+
+## How SaySites builds a Charlotte HVAC website
+
+SaySites gives heating and air companies the pages this guide describes: a page for each service, service area pages, a tap-to-call button and a request form on every page. Switch on the job request questions and the form asks how soon the customer needs you, the ZIP code of the job and whether they own or rent. Every request lands in a leads pipeline where you call back, add notes and follow up. Every page has to pass a 95+ speed check before it goes live, because a homeowner with no cooling in July is not waiting for a slow page.
+
+You make changes by saying what you want, for example "add our Heating Group 3 license number next to the phone number on every page" or "write a Fort Mill page that shows our South Carolina license." Each change waits as a draft until you approve it. License numbers, reviews and prices come only from you; SaySites never invents them.
+
+The Site plan is $15 a month, with hosting, your own domain and the leads pipeline. See what is included on our [websites for HVAC companies](/websites-for/hvac-companies) page and compare plans on the [pricing page](/pricing). For the full list of pages every trade site needs, read our [home service website checklist](/blog/home-service-website-checklist), and if you run without a storefront, our guide to [showing Google where you work](/blog/service-area-business-google) covers service areas in more depth. Working in Georgia too? Compare its rules in our [Atlanta HVAC website guide](/blog/atlanta-hvac-website-design).
+
+[Start a 7-day free trial](/signup) and have your license, permit and service area pages live this week, or [ask for a free redesign](/redesign) to see your current site rebuilt with your own content first.`,
+    faq: [
+      { q: 'Which license does a Charlotte HVAC contractor need?', a: 'For most homes, a North Carolina Heating Group 3 license from the State Board of Examiners of Plumbing, Heating and Fire Sprinkler Contractors. It covers forced air heating and cooling systems of 15 tons or less. Class II is limited to single-family detached homes. Water-based heating needs Group 1, and larger forced air systems need Group 2.' },
+      { q: 'Does an HVAC company have to put its license number on its website in North Carolina?', a: 'G.S. 87-21(e) requires the license to be posted at the business location and the number to appear on all proposals, contracts and permit requests. It does not spell out websites, but showing the number in the footer and on quote pages is simple, consistent with your paperwork and lets homeowners check you on the Board’s license search.' },
+      { q: 'Does replacing an HVAC unit in Charlotte need a permit?', a: 'Mecklenburg County lists switching out or upgrading HVAC units among projects that typically require a permit, and says the homeowner is responsible for making sure permits are pulled. Contractors can apply for change-out permits online through the county’s Trade Internet Permitting system and request inspections when the work is done.' },
+      { q: 'Can a Charlotte HVAC company work in Fort Mill or Rock Hill?', a: 'Only with South Carolina licensing. South Carolina’s Residential Builders Commission says residential HVAC work over $500 requires a license, and commercial HVAC work over $10,000 falls under the Contractor’s Licensing Board. If you hold the South Carolina license, give those towns their own page that shows it.' },
+      { q: 'Is there still a federal tax credit for a new heat pump?', a: 'Not for new installations. The IRS says the energy efficient home improvement credit under section 25C is not allowed for property placed in service after December 31, 2025. HVAC websites that still promise it should remove or update that copy and suggest customers ask a tax professional about work done earlier.' },
+      { q: 'Can contractors still install R-410A air conditioners after January 1, 2026?', a: 'In some cases. EPA’s May 2026 final rule removed the January 1, 2026 installation compliance date for residential and light commercial systems manufactured in or imported into the United States before January 1, 2025, and allows that inventory to be installed until supply runs out. Check EPA’s current rules for any specific system.' },
+      { q: 'How much does a SaySites website for a Charlotte HVAC company cost?', a: 'The Site plan is $15 a month after a 7-day free trial, with hosting, your own domain, service and service area pages, a request form on every page and a leads pipeline. You can ask for a free redesign first to see your current website rebuilt with your own content before you decide.' },
+    ],
+    about: ['HVAC website design', 'Charlotte, North Carolina', 'North Carolina heating contractor licensing', 'Mecklenburg County permits'],
+    published: '2026-12-06',
+    status: 'published',
+  },
   // The pillar guides, one a day after these (lib/articles-pillars).
   ...PILLAR_ARTICLES,
 ]
