@@ -17627,6 +17627,347 @@ The Site plan is $15 a month, with hosting, your own domain and the leads pipeli
     published: '2026-12-06',
     status: 'published',
   },
+  {
+    slug: 'workers-compensation-lawyer-website',
+    title: 'Workers’ Compensation Lawyer Website: What to Include',
+    description: 'How to build a workers’ comp lawyer website: state deadlines, the fee rules clients ask about, pages for denied claims, a safe intake form and Google basics.',
+    kind: 'guide',
+    summary: [
+      'A workers’ compensation lawyer website should open with the two questions injured workers ask first: do I have a deadline, and what will a lawyer cost me? In this practice area, both answers are set by state law, so say which state you practice in and link the official source.',
+      'Deadlines are short and they differ. New York says to notify your employer in writing within 30 days and the Board within two years; California warns that missing the 30-day report can cost you your benefits.',
+      'Fees are regulated, not negotiated. Florida sets a percentage formula a judge must approve, New York requires Board approval, and Minnesota caps fees at 20% of the first $130,000, up to $26,000 per injury.',
+      'Build one page per problem (denied claim, cut-off benefits, treatment denial, settlement and Medicare, retaliation), plus an intake form that asks for the injury date, the report date and the employer name for a conflict check.',
+      'Call yourself a specialist only where your state allows it. California certifies specialists in workers’ compensation law; most states limit the word to certified lawyers.',
+    ],
+    hero: { src: 'https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=1600&h=1000&q=75', alt: 'Seen from above, construction workers in orange vests and hard hats stand among stacks of steel rebar on a concrete deck under construction' },
+    body: `A workers' compensation lawyer website has one job above all others: help a hurt worker understand, in a few minutes, whether they are running out of time and what hiring you would cost. Those two answers are set by state law, not by your firm, which makes this one of the few practice areas where your website can be specific and factual from the first line. The short answer: say which state's system you practice in, explain the reporting and filing deadlines with links to the official agency, describe how fees are set and approved there, build a page for each problem people search for, and give them an intake form they can fill out from a phone in a waiting room.
+
+This guide is general information for firms planning a website, not legal advice. Deadlines, fee rules and advertising rules vary by state and change, so check the current text before you publish anything.
+
+## Who visits a workers' comp lawyer's website?
+
+Most visitors are in one of five situations, and each one needs something different from the first screen:
+
+- **Just hurt and still working.** They want to know if they should report the injury, to whom, and whether talking to a lawyer will cost them their job.
+- **Claim denied or benefits stopped.** They have a letter in hand and want to know if it is worth fighting.
+- **Treatment refused.** The insurer will not approve the surgery, the MRI or the specialist their doctor wants.
+- **Offered a settlement.** They want someone to tell them whether the number is fair and what happens to their medical care afterward.
+- **A family member of a badly hurt worker.** They are calling on someone else's behalf and need to know what you will need from them.
+
+Write your home page for the first two groups and give the others a clear path in your menu. A line such as "We represent injured workers in [state] workers' compensation claims. We do not represent employers or insurers" settles the most important question before anyone calls. If your firm does defense work, say that instead; a worker who calls an insurance defense firm wastes their time and yours.
+
+## How is a workers' comp website different from a personal injury website?
+
+Many firms run both, and the temptation is to reuse the personal injury pages. That causes real confusion, because the systems work differently:
+
+- **No fault, and no pain and suffering.** California's Division of Workers' Compensation says plainly that benefits are designed to provide medical treatment, partially replace lost wages and help you return to work, and that they [do not include damages for pain and suffering or punitive damages](https://dir.ca.gov/DWC/InjuredWorker.htm). Copy that promises "maximum compensation for your pain" on a comp page misstates what the claim can recover.
+- **An agency, not a jury.** Most claims run through a state board, commission or division with its own forms and judges. Name it. The U.S. Department of Labor keeps a [directory of state workers' compensation officials](https://www.dol.gov/agencies/owcp/wc) that links to every state's agency, which is a good source to cite on your own site.
+- **Some workers are not in the state system at all.** The Labor Department runs separate federal programs, including one for [federal employees](https://www.dol.gov/agencies/owcp/FECA) and the [Longshore program](https://www.dol.gov/agencies/owcp/dlhwc) for maritime workers. If you handle those cases, give each its own page; if you don't, say so.
+- **Coverage is not universal everywhere.** In Texas, the Department of Insurance explains that [private employers can choose whether to carry workers' compensation coverage](https://www.tdi.texas.gov/wc/employer/coverage.html), and it is not required in most cases. A Texas firm needs a page for workers whose employer is a non-subscriber, because those cases follow different rules.
+
+Where a third party caused the injury (a negligent driver, a defective machine), the worker may have a separate personal injury claim. Explain that on its own page and link to it, rather than blending the two systems. Our guide to a [personal injury lawyer website](/blog/personal-injury-lawyer-website) covers that side.
+
+![A long warehouse aisle with tall metal shelving packed with boxes on both sides under bright ceiling lights](https://images.unsplash.com/photo-1553413077-190dd305871c?auto=format&fit=crop&w=1200&h=800&q=75)
+
+## Which deadlines should the website explain?
+
+Deadlines are the most useful thing you can publish, and the most dangerous thing to get wrong. Two state agencies show how they are framed:
+
+| State | Tell the employer | Notify the agency | Source |
+|---|---|---|---|
+| New York | In writing, as soon as possible but within 30 days | Notify the Board within two years | [NY Workers' Compensation Board](https://www.wcb.ny.gov/content/main/Workers/HowSystemWorks.jsp) |
+| California | As soon as possible; not reporting within 30 days could cost you benefits | Complete the DWC 1 claim form your employer provides | [California DWC](https://dir.ca.gov/DWC/InjuredWorker.htm) |
+
+Write the deadline section for your own state in the same plain way: what the worker must do, by when, and what happens if they miss it, with a link to the agency page that says so. Then add three things that most firm websites leave out:
+
+1. **Gradual injuries.** California tells workers whose condition developed over time to report it as soon as they learn or believe it was caused by the job. Repetitive strain and occupational illness clients often think they are too late when they are not, or think they have more time than they do.
+2. **Retaliation.** California's DWC says it is [illegal for an employer to punish or fire you](https://dir.ca.gov/DWC/InjuredWorker.htm) for having a job injury or requesting benefits, and other states have their own protections. A worker fired after reporting an injury may also have a separate complaint with a much shorter clock. OSHA says whistleblower complaint deadlines run [30 to 180 days depending on the statute](https://www.osha.gov/workers/file-complaint). If you handle retaliation, say so on its own page; if you refer it out, say that too.
+3. **"Call us before the deadline, not after."** End the section with a direct line: the date you need from them is the date they were hurt and the date they told their employer.
+
+> **Watch out:** Do not publish one national list of deadlines. A visitor in another state will take it as true for them. Keep each deadline on a page about the state where you are licensed, and date the page when you last checked it.
+
+## What should the fee page say?
+
+"How much does a workers' comp lawyer cost?" is one of the first questions injured workers ask, and the honest answer is unusually concrete because the law sets it. A few examples:
+
+- **Florida.** Section 440.34 of the Florida Statutes says no fee may be paid unless [approved by the judge of compensation claims](http://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0400-0499/0440/Sections/0440.34.html), and sets the fee at 20 percent of the first $5,000 of benefits secured, 15 percent of the next $5,000, 10 percent of the remaining amount for the first 10 years and 5 percent after that.
+- **New York.** The Board tells workers that an attorney or licensed representative [may not charge them directly](https://www.wcb.ny.gov/content/main/Reps/findRep.jsp); any fee comes out of a money award, must be approved by the Board and is paid by the insurance carrier. Section 24 of the Workers' Compensation Law requires a [written fee application](https://nysenate.gov/legislation/laws/WKC/24) for fees over $1,000.
+- **Minnesota.** The Department of Labor and Industry's information sheet says the maximum fee for injuries on or after October 1, 2013 is [20% of the first $130,000 of compensation, with a $26,000 cap](https://www.dli.mn.gov/sites/default/files/pdf/infosheet_attorney_fees_in_wc.pdf) for fees related to the same injury, and that a compensation judge reviews fees before they are paid.
+- **California.** The state's injured worker guide notes that if you hire an attorney, [the fee will be taken out of some of your benefits](https://www.dir.ca.gov/dwc/IWGuides/IWGuide01.pdf), and that most attorneys offer one free consultation.
+
+Your fee page should do three things: state the rule in your state in one or two sentences, link the official source, and explain what the worker pays out of pocket (often nothing up front) and what they do not pay for. If your state has no fixed formula, say how your fee is calculated and that it is in a written agreement before you start. Avoid "no fee unless you win" if your state's rules make the phrase misleading for medical-only cases or for costs; spell out exactly what is and is not charged.
+
+> **Tip:** A short table on the fee page, "What you pay / When / Who approves it", answers the question better than a paragraph and is easy for AI answers to quote accurately.
+
+If you want to see how this page and the rest of a firm site look with your own details, [ask for a free redesign](/redesign) and we will rebuild your current site so you can compare side by side.
+
+## Which practice pages should a workers' comp firm build?
+
+Build pages around the problems people describe, in their words, rather than around statute sections. A practical set:
+
+1. **Denied claims.** What a denial letter means, the common reasons insurers give, and what the next step is in your state.
+2. **Benefits cut off or reduced.** Temporary disability ending, a return-to-work release the worker disagrees with, a reduced rate.
+3. **Medical treatment disputes.** In California, for example, a denied treatment request goes to [independent medical review](https://www.dir.ca.gov/dwc/IWGuides/IWGuide01.pdf), which the state guide says takes about 40 days or fewer. Explain your state's process.
+4. **Permanent disability and settlements.** How ratings work, the settlement options in your state, and what to ask before signing.
+5. **Settlements and Medicare.** CMS describes a Workers' Compensation Medicare Set-Aside Arrangement as a financial agreement that [allocates part of a settlement to future injury-related medical care](https://www.cms.gov/medicare/coordination-benefits-recovery/workers-comp-set-aside-arrangements), and says those funds must be used up before Medicare pays for that treatment. Workers on or near Medicare need to read that before they settle.
+6. **Retaliation and job loss after an injury,** if you handle it.
+7. **Third-party claims,** linked to your personal injury pages.
+8. **Federal, longshore or non-subscriber cases,** only if you take them.
+
+Give each page a direct answer in the first paragraph, a short "what to do this week" list, the documents to gather, and a request form. Our guide on [how to write a practice area page that earns calls](/blog/practice-area-page-that-earns-calls) walks through that structure in more detail.
+
+## How should the intake form work for injured workers?
+
+Many of your visitors are still employed by the company whose insurer is paying their claim. Some are filling out your form on a work phone or a shared family computer. Design for that:
+
+- **Ask only what you need to call them back.** Name, a personal phone number, the best time to call and whether it is safe to leave a message.
+- **The injury date and the date they reported it.** Those two dates tell you more about urgency than anything else on the form.
+- **The employer's name, and the insurer if they know it.** That is your conflict check, and it should be labeled that way so the worker understands why you ask.
+- **A claim number, optional.** Many workers have one from a letter; many do not.
+- **Still working, on light duty or off work.** One tap, three choices.
+- **Preferred language.** Only list languages your office can actually speak.
+
+Leave out medical records, Social Security numbers and anything they would not want sitting in an email inbox. You will collect those after you have a signed agreement, through a secure channel. Add a line under the form saying that sending it does not create an attorney-client relationship and that they should not include confidential details yet.
+
+![A health worker takes an older woman's blood pressure at a table while other people wait in the background](https://images.unsplash.com/photo-1631815589968-fdb09a223b1e?auto=format&fit=crop&w=1200&h=800&q=75)
+
+## Can you call yourself a workers' comp specialist?
+
+Only if your state allows it. Many state bars limit "specialist" and "certified" to lawyers certified by an approved body, so read your own state's rule on communicating fields of practice before using either word. California is a clear example: its Board of Legal Specialization certifies specialists in a list of areas that includes [Workers' Compensation Law](https://calbar.ca.gov/Attorneys/Legal-Specialization/Legal-Specialty-Areas). A certified California lawyer can say so, following the bar's rules on how; an uncertified one should say "our practice is limited to workers' compensation" or "we represent injured workers" instead.
+
+New York adds a twist worth knowing: the Board [licenses non-attorneys to represent claimants](https://www.wcb.ny.gov/content/main/Reps/findRep.jsp) after an exam. If you are a law firm in New York, say "attorneys" plainly so visitors comparing options know what they are getting, and never blur the line in either direction.
+
+Two more rules matter for comp firms in particular:
+
+- **Results and testimonials.** Settlement amounts in comp cases depend heavily on wage rates and disability ratings, so a past number can mislead. Follow your state's rule on past results, usually a disclaimer and no implication that the result predicts another.
+- **Solicitation.** A website aimed at the public is advertising, not solicitation, in most states. Trouble starts with targeted follow-up. Some states set waiting periods for contacting injured people about their claim; Tennessee, for example, has a 30-day rule that names workers' compensation, which our [Nashville law firm website guide](/blog/nashville-law-firm-website-design) explains. Check your state before you build any email or text sequence.
+
+## Should the site be in Spanish or other languages?
+
+If your team can serve clients in another language, a real translated version of your key pages is one of the most useful things you can build, and state agencies show the need. New York's Board publishes its [claims process page](https://www.wcb.ny.gov/content/main/Workers/HowSystemWorks.jsp) in 12 languages besides English, including Spanish, Haitian Creole, Bengali and Chinese. California's DWC says its [fact sheets and claim forms](https://dir.ca.gov/DWC/InjuredWorker.htm) are available in Chinese, Hmong, Korean, Spanish, Tagalog and Vietnamese, and OSHA offers its [complaint forms](https://www.osha.gov/workers/file-complaint) in Spanish.
+
+Translate properly, with a person who knows the legal terms, rather than an automatic widget. Put each language on its own address and connect them the way Google describes in its guide to [localized versions of a page](${HREFLANG}), so the right version shows up for the right search. Only offer a language if someone at your firm can take the call in it.
+
+## How do injured workers find a lawyer in Google and AI answers?
+
+Most start with a phone search for "workers comp lawyer near me" or a question like "can I be fired for filing a workers' comp claim in [state]". Three things help your firm show up honestly:
+
+- **A complete Google Business Profile.** Use your real firm name with no added keywords, the right category, accurate hours and a phone number someone answers, following Google's [Business Profile guidelines](${GBP_GUIDELINES}). Google says local results are based mainly on [relevance, distance and prominence](${LOCAL_RANKING}).
+- **Pages that answer the question.** Google's guidance on [helpful, people-first content](${HELPFUL}) rewards pages written by people who know the subject, for the reader. A deadline page with a source link and a date checked is exactly that. Google says the same practices apply to its [AI features](${GOOGLE_AI}); there is no separate trick for AI Overviews.
+- **Structured data that matches the page.** Describe the firm with LegalService or Attorney markup following Google's [local business structured data guide](${LOCAL_SD}), with the same name, address and phone shown on the page. Mark up only what visitors can see.
+
+Ask every client for an honest review when the case ends, the same way each time, and never offer anything for a positive one; Google's [policy on fake engagement](${MAPS_POLICY}) prohibits it.
+
+## Workers' compensation lawyer website checklist
+
+- [ ] First screen says which state system you practice in and whether you represent workers or employers
+- [ ] Deadline page for your state, with links to the agency and the date you last checked it
+- [ ] Fee page that states your state's fee rule and who approves the fee
+- [ ] Separate pages for denied claims, cut-off benefits, treatment disputes and settlements
+- [ ] Medicare set-aside explained on the settlement page
+- [ ] Third-party claims and retaliation on their own pages, or a note that you refer them out
+- [ ] Intake form with injury date, report date, employer name for the conflict check and a safe-to-call choice
+- [ ] No medical records or Social Security numbers on the web form
+- [ ] "Specialist" used only if you are certified where your state allows it
+- [ ] Past results shown only with your state's required wording
+- [ ] Translated pages only for languages your staff speaks
+- [ ] Business Profile name, category and hours accurate
+- [ ] Every page fast and easy to use on a phone
+
+For the pages every firm site needs beyond this practice area, see our [law firm website checklist](/blog/law-firm-website-checklist), and if you are setting a budget, read [what a law firm website should cost](/blog/law-firm-website-cost).
+
+## How SaySites builds a workers' compensation firm website
+
+SaySites builds the pages this guide describes: a page for each practice area, attorney profiles, office pages and a consultation form on every page. The form can ask for the other party's name for a conflict check, which on a comp case is the employer. Every request lands in your leads pipeline, where you or your staff call back, add notes and set follow-ups. Your firm is described to Google with LegalService structured data that matches what is on the page, and every page has to pass a 95+ speed check before it goes live.
+
+You change the site by saying what you want in plain words, for example "add the 30-day reporting rule to the deadline page with a link to the Board" or "add a Medicare set-aside section to the settlements page." Each change waits as a draft until you approve it. Results, reviews and credentials come only from you; SaySites never invents them.
+
+The Law Firm Starter plan is $79 a month. See what a firm site includes on our [websites for law firms](/websites-for/law-firms) page and compare every plan on the [pricing page](/pricing). [Start a 7-day free trial](/signup) and build your workers' comp site yourself, or [request a free redesign](/redesign) to see your current site rebuilt with your own content first. If your firm also handles workplace discrimination, our [employment law firm website guide](/blog/employment-lawyer-website) covers those pages.`,
+    faq: [
+      { q: 'What should a workers’ compensation lawyer website include?', a: 'Start with which state system you practice in and whether you represent workers or employers. Then add a deadline page with links to the state agency, a fee page that explains how fees are set and approved, one page for each problem such as denied claims or treatment disputes, a short phone-friendly intake form and accurate contact details.' },
+      { q: 'Should a workers’ comp lawyer publish filing deadlines on the website?', a: 'Yes, for the state where you are licensed, with a link to the official source and the date you last checked it. Deadlines differ: New York says to notify the employer in writing within 30 days and the Board within two years. Avoid a single national list, because readers in other states will assume it applies to them.' },
+      { q: 'How should a workers’ comp firm explain its fees online?', a: 'State the rule in your state and link the source. Many states regulate these fees: Florida sets a percentage formula a judge must approve, New York requires Board approval and bars charging the worker directly, and Minnesota caps fees at 20% of the first $130,000. Then say plainly what the client pays and when.' },
+      { q: 'Can a workers’ compensation attorney call themselves a specialist?', a: 'Only where the state allows it, which usually means certification by an approved body. California’s Board of Legal Specialization certifies specialists in workers’ compensation law. A lawyer who is not certified can still say the practice is limited to workers’ compensation or that the firm represents injured workers, as long as that is true.' },
+      { q: 'What should a workers’ comp intake form ask?', a: 'Ask for a name, a personal phone number, whether it is safe to leave a message, the injury date, the date it was reported, the employer’s name for a conflict check, an optional claim number and whether the person is still working. Leave out medical records and Social Security numbers until there is a signed agreement.' },
+      { q: 'Should a workers’ comp website mention Medicare set-asides?', a: 'Yes, on the settlement page, if you handle settlements for workers on or near Medicare. CMS describes a Workers’ Compensation Medicare Set-Aside Arrangement as part of a settlement set aside for future injury-related medical care, and says those funds must be used up before Medicare pays for that treatment. Link the CMS page.' },
+      { q: 'How much does a SaySites website for a workers’ comp firm cost?', a: 'The Law Firm Starter plan is $79 a month after a 7-day free trial. It includes practice area pages, attorney profiles, office pages, a consultation form with a conflict-check question, LegalService structured data, hosting and a leads pipeline. You can also request a free redesign to see your current site rebuilt with your own content first.' },
+    ],
+    about: ['Workers’ compensation lawyer website', 'Law firm website design', 'Workers’ compensation attorney fees', 'Attorney advertising rules'],
+    published: '2026-12-07',
+    status: 'published',
+  },
+  {
+    slug: 'columbus-electrician-website-design',
+    title: 'Columbus Electrician Websites: Ohio OH LIC# Rules',
+    description: 'Columbus electrician website guide: Ohio’s OH LIC# ad rule, city registration, permits, AEP vs. City Power, EV charger pages and home sales law.',
+    kind: 'guide',
+    summary: [
+      'Ohio requires licensed electrical contractors to show their license number in advertising in the format OH LIC#, and your website is advertising. Put it in the footer of every page and next to your phone number.',
+      'To pull permits in Columbus, an electrical contractor registers with Building and Zoning Services, which asks for a current state OCILB license and a $25,000 bond. Say on the site that you are registered and that you pull the permit.',
+      'Columbus has two electric utilities, AEP Ohio and the city’s own Division of Power, and the city requires contractors to complete training before working on City Power. Service upgrade pages should ask which one the customer has.',
+      'The federal home EV charger credit covered property placed in service through June 30, 2026, so remove any copy that promises it for new installs.',
+      'If you sell in customers’ homes, Ohio’s Home Solicitation Sales Act gives them three business days to cancel. Write pages that invite a calm decision, not pressure.',
+    ],
+    hero: { src: 'https://images.unsplash.com/photo-1555963966-b7ae5404b6ed?auto=format&fit=crop&w=1600&h=1000&q=75', alt: 'A line worker in a red hard hat and face shield works on hardware at the top of a utility pole against a blue sky' },
+    body: `A Columbus electrician's website has to do two jobs at once: convince a homeowner or property manager to call, and show the details Ohio and the city expect a licensed electrical contractor to show. The short answer: put your Ohio license number on every page in the exact OH LIC# format, say that you are registered with the City of Columbus and pull your own permits, explain how electrical permits and inspections work for the jobs you do, ask which electric utility serves the property, and build one page per job with a phone button and a short request form. This guide walks through each part, with links to the state and city sources.
+
+This is general information for electrical contractors planning a website, not legal advice. Rules and city procedures change, so check the current versions with the Ohio Construction Industry Licensing Board and Columbus Building and Zoning Services before you publish.
+
+## What does Ohio require on an electrician's advertising?
+
+Ohio's rule is unusually specific. Under Ohio Administrative Code [rule 4101:16-2-05](https://codes.ohio.gov/ohio-administrative-code/rule-4101:16-2-05), anyone holding a license under Chapter 4740 of the Revised Code must display the license number on items associated with the contracting business. The rule lists business cards, vehicles, contracts and advertisements, and says the list is not limited to those. It then sets the format: the number must appear as **OH LIC#** followed by the number.
+
+The same rule adds two details that matter for your site and your trucks:
+
+- **Vehicles.** On any vehicle that shows your business name, the number must appear on at least two sides, in characters at least two inches tall. If your website shows photos of your vans, make sure the photos match the rule too.
+- **One number, one name.** No license number may be advertised for more than one business name. If you run two brands, or you are in the middle of a rename, do not put the same OH LIC# under both names on your site.
+
+A website is a form of advertising, so treat it as one. In practice that means:
+
+1. Put "OH LIC# [number]" in the footer of every page, written exactly that way.
+2. Repeat it next to the phone number at the top of the home page and on every service page, where people decide to call.
+3. Show the licensed individual's name on the about page, matching the name on the state license.
+4. Keep the number as text, not inside an image, so people and search engines can read it and copy it into the state's license lookup.
+
+> **Tip:** Write the line once and reuse it everywhere: "OH LIC# 12345 · Registered electrical contractor, City of Columbus." Replace the example number with your real one; a wrong digit is worse than none.
+
+## Who needs a state license, and how does Columbus registration work?
+
+The Ohio Construction Industry Licensing Board (OCILB) issues licenses to electrical, HVAC, plumbing, hydronics and refrigeration contractors. Section [4740.01 of the Revised Code](https://codes.ohio.gov/ohio-revised-code/section-4740.01) ties that licensing to construction projects on buildings covered by the state building code, and excludes residential buildings as defined elsewhere in the code. Residential work is where cities come in.
+
+Columbus licenses and registers contractors itself. Its [contractor licenses page](https://www.columbus.gov/Business-Development/Business-Licenses-Resources/Contractor-Licenses) says that under Columbus City Code Chapter 4114, all contractors performing work within the city must obtain the appropriate license or registration before they can apply for permits and begin the job. For the electrical trade, the city's [OCILB contractor application](https://www.columbus.gov/files/sharedassets/city/v/6/building-and-zoning/document-library/ohio-construction-industry-licensing-board-2026.pdf) asks for:
+
+- A current OCILB license, with the registration assigned to the business name on that license.
+- A $25,000 bond on the city's own form.
+- The individual name and company name listed identically on every document.
+
+The same contractor licenses page says a Columbus general contractor working on existing one, two and three family homes must subcontract work to city-licensed home improvement, mechanical, electrical and plumbing contractors. That gives you a second audience: general contractors and remodelers looking for a registered electrician to bring onto their jobs. A short "For contractors and remodelers" page that lists your registration and how to send you a job is worth building.
+
+On the website, the registration is a trust signal homeowners understand. "Registered with the City of Columbus. We pull the electrical permit for every job that needs one" says more than a paragraph about quality.
+
+## How should the site explain permits and inspections?
+
+Homeowners rarely know which jobs need a permit, and many have been burned by someone who skipped one. Columbus's [electrical permit application](https://www.columbus.gov/files/sharedassets/city/v/4/bzs/document-library/electric-permit-application-2026.pdf) shows how the city frames the work, and you can mirror it in plain words:
+
+- **Type of building.** The form separates one family, two to three family, four or more family dwellings and commercial structures.
+- **Minor work.** There is a Minor Work Permit for items on the city's approved minor work list.
+- **Full permit.** A full permit includes two inspections, and more can be purchased.
+- **Specific scopes.** The form has check boxes for plug-in electric vehicle charging stations and renewable energy sources such as solar panels.
+- **Who holds the permit.** Either a contractor with a City of Columbus registration number, or the property owner, who must also complete a separate homeowner's affidavit.
+
+That last point is worth explaining honestly. Some homeowners will choose to pull their own permit. Your page can say what you include instead: you apply for the permit, schedule the inspections, meet the inspector and fix anything they flag. That is a real reason to hire a registered electrician, and it is true.
+
+![Seen from above, a person sketches technical drawings at a desk covered with plans, a toolbox and small parts](https://images.unsplash.com/photo-1581092160562-40aa08e78837?auto=format&fit=crop&w=1200&h=800&q=75)
+
+## Why does it matter which electric utility serves the property?
+
+Columbus has two electric utilities. The city's [Division of Power FAQ](https://www.columbus.gov/Services/Columbus-Water-Power/About-Columbus-Water-Power/Division-of-Power/Power-FAQs) explains that the city sells electricity to nearly 17,000 customers, mostly residential, and that in many areas residential and commercial customers can choose between AEP and the Columbus Division of Power. The city publishes a [service area map](https://www.columbus.gov/Services/Columbus-Water-Power/About-Columbus-Water-Power/Division-of-Power/Connecting-to-City-Power/Connect-to-City-Power-Service-Area-Map) so owners can check.
+
+For an electrician, this changes service upgrades, meter work and new service. The city's page on [getting certified to work on city utilities](https://www.columbus.gov/Services/Columbus-Water-Power/Information-for-Customers/Water-Power-Contractors/Get-Certified-to-Work-on-City-Utilities) says contractors need authorization before working on City Power: they complete Contractor Awareness Training, sign a Power Contractor Training Verification Form and send it to the division, which then lists the certified employees.
+
+What that means for your website:
+
+1. **Ask on the form.** Add one question to the request form for panel and service upgrades: "Who is your electric company? AEP / City of Columbus / Not sure." It saves a call and shows you know the city.
+2. **Say you are certified only if you are.** If your team has completed the City Power training, say so on the service upgrade page. If not, do not imply it.
+3. **Explain the sequence.** Many owners do not realize a service upgrade involves the utility as well as the city inspector. A short "what happens and in what order" list sets expectations and reduces calls asking why the power is not back on yet.
+
+> **Note:** The city's outage line and downed-line advice are for its own customers; AEP customers call AEP. If you publish storm or outage tips, link each utility's own instructions rather than writing your own.
+
+## What should EV charger and solar pages say now?
+
+EV charger installs are one of the most searched residential electrical jobs, and a lot of contractor copy is out of date. The IRS page on the [alternative fuel vehicle refueling property credit](https://www.irs.gov/credits-deductions/alternative-fuel-vehicle-refueling-property-credit) says the credit for individuals covers property bought and placed in service at a main home from January 1, 2023 to June 30, 2026, and only in eligible census tracts. A charger installed today does not qualify, so take down "get 30% back" banners and point anyone asking about earlier installs to a tax professional.
+
+A useful EV charger page answers what owners actually need to know:
+
+- Whether their panel has room, and what a load calculation is, in one paragraph.
+- That a charging station install is a permitted job in Columbus, as the city's permit form shows, and that you handle the permit.
+- Which charger brands you install and whether the customer can supply their own.
+- What a typical visit involves, from the site check to the inspection.
+- A price range only if you can stand behind it; otherwise "free estimate after a photo of your panel" is honest and quick.
+
+![Close-up of a charging cable plugged into the open charging port on the side of a silver car](https://images.unsplash.com/photo-1593941707882-a5bba14938c7?auto=format&fit=crop&w=1200&h=800&q=75)
+
+Solar and battery pages follow the same pattern. If you only do the electrical tie-in for another installer, say so clearly rather than implying you sell systems.
+
+## What if you sell in the customer's home?
+
+Panel replacements, whole-home generators and rewiring jobs are often sold at the kitchen table. Ohio's Home Solicitation Sales Act covers many of those sales. The Ohio Attorney General's [business guide to door-to-door sales](https://ohioattorneygeneral.gov/Business/Services-for-Business/Business-Guide/Door-To-Door-Sales) explains that for home solicitation sales of $25 or more, the buyer has until midnight of the third business day to cancel, the seller must give a written agreement and a notice of cancellation form, and the seller may not begin the service until the three-day period ends.
+
+Your website cannot replace the paperwork, but it can set the right tone. The Attorney General's [home improvement advice to consumers](https://ohioattorneygeneral.gov/Media/Newsletters/Consumer-Advocate/April-2024/Watch-out-for-home-improvement-scams) tells homeowners to get written estimates from several contractors, ask about licensing, pay in stages rather than large amounts up front, and get every promise in writing. Write your pages so a careful homeowner following that advice picks you: show the license number, describe your written estimate, explain your payment schedule, and never use "today only" pricing on a job that legally cannot start for three business days.
+
+## Which service area pages should a Columbus electrician build?
+
+Central Ohio customers search by suburb as often as by city. Build a page for each place you really serve, and make each one useful on its own: who issues permits there, which utility serves most of it, and the jobs you do most often in that kind of housing. Do not publish a page for a town you do not work in, and do not copy the same page with a new name; Google's [spam policies](${SPAM}) call out doorway pages built that way.
+
+Before writing a suburb page, call or check the website of that town's building department and ask who issues electrical permits there and whether contractors must register. A Columbus registration is a Columbus registration; list only the ones you actually hold.
+
+In your Google Business Profile, set a service area instead of showing a home address if customers do not come to you, as Google explains in its help on [service-area businesses](${SERVICE_AREAS}).
+
+## Should the site offer other languages?
+
+Columbus's own website offers translation into languages including Spanish, Somali, French, Russian, Pashto and Amharic. If someone on your team speaks one of them, a translated version of your main service pages and a note on the contact page ("Hablamos español") can be the reason a family calls you. Use a real translation, put each language on its own address, and connect them as Google describes for [localized versions of a page](${HREFLANG}). Only offer the languages your office can answer the phone in.
+
+![Electric cars plugged into charging posts in a brightly lit parking garage with yellow painted floor markings](https://images.unsplash.com/photo-1617886322168-72b886573c35?auto=format&fit=crop&w=1200&h=800&q=75)
+
+## Which pages should a Columbus electrician's website have?
+
+A practical set for a residential and light commercial electrical contractor:
+
+1. **Panel and service upgrades,** with the utility question on the form.
+2. **EV charger installation,** updated for the end of the federal credit.
+3. **Troubleshooting and repairs:** tripping breakers, dead outlets, flickering lights, with a short "check this first, then call" list.
+4. **Lighting and ceiling fans.**
+5. **Generators and transfer switches,** if you install them.
+6. **Remodels and additions,** written for both homeowners and general contractors.
+7. **Commercial work,** if you do it, naming the types of buildings.
+8. **Service area pages** for the places you really cover.
+9. **About,** with the licensed individual, OH LIC#, Columbus registration and insurance.
+
+On every page, put the phone number and a short request form near the top: the job type, the ZIP code, how soon they need you and a sentence about the problem. Owners and property managers can approve work; tenants usually cannot, so ask which they are.
+
+## How should reviews and your Business Profile work?
+
+Your Google Business Profile is often the first thing a homeowner sees. Keep it within Google's [Business Profile guidelines](${GBP_GUIDELINES}): your real business name, the right primary category, accurate hours and a phone that is answered. Google explains that local results are based mainly on [relevance, distance and prominence](${LOCAL_RANKING}), so a complete, accurate profile beats any shortcut.
+
+Ask every customer for a review the same way after a finished job, and never offer anything in exchange for a positive one; Google's [policy on fake engagement](${MAPS_POLICY}) forbids it. Describe your business on the website with LocalBusiness structured data, as in Google's [local business guide](${LOCAL_SD}), using the same name, phone and address the page shows.
+
+## Columbus electrician website checklist
+
+- [ ] "OH LIC# [number]" in the footer of every page and next to the phone number
+- [ ] Licensed individual named on the about page, matching the state license
+- [ ] Only one business name shown with your license number
+- [ ] City of Columbus registration stated, plus "we pull the permit"
+- [ ] Permit and inspection steps explained for each major job
+- [ ] Utility question (AEP or City Power) on service upgrade requests
+- [ ] City Power training mentioned only if your team has completed it
+- [ ] No federal EV charger credit promised for new installs
+- [ ] No pressure pricing on in-home sales; three-day cancellation respected
+- [ ] Suburb pages only where you work and hold any required registration
+- [ ] Business Profile name, category, hours and service area accurate
+- [ ] Every page fast on a phone, with a call button and short form
+
+For the pages every trade website needs, see our [home service website checklist](/blog/home-service-website-checklist), and if you have no storefront, our guide to [showing Google where you work](/blog/service-area-business-google) goes deeper on service areas. To compare how another state handles electrician advertising, read our [Austin electrician website guide](/blog/austin-electrician-website-design).
+
+## How SaySites builds a Columbus electrician website
+
+SaySites gives electrical contractors the pages this guide describes: a page for each service, service area pages, a tap-to-call button and a request form on every page. Switch on the job request questions and the form asks how soon the customer needs you, the ZIP code of the job and whether they own or rent. Every request lands in a leads pipeline where you call back, add notes and follow up. Every page has to pass a 95+ speed check before it goes live.
+
+You change the site by saying what you want in plain words, for example "put OH LIC# and our license number in the footer of every page" or "add a question to the panel upgrade form asking if they have AEP or City Power." Each change waits as a draft until you approve it. License numbers, reviews and prices come only from you; SaySites never invents them.
+
+The Site plan is $15 a month, with hosting, your own domain and the leads pipeline. See what is included on our [websites for electricians](/websites-for/electricians) page and compare plans on the [pricing page](/pricing). [Start a 7-day free trial](/signup) and build it yourself, or [ask for a free redesign](/redesign) and see your current site rebuilt with your own content before you decide.`,
+    faq: [
+      { q: 'Does an Ohio electrician have to put a license number on their website?', a: 'Ohio Administrative Code rule 4101:16-2-05 requires holders of a Chapter 4740 license to display their license number on items associated with the business, including advertisements, in the format OH LIC# followed by the number. A website is advertising, so the safest approach is to show it in the footer of every page and next to your phone number.' },
+      { q: 'What does an electrician need to work in Columbus, Ohio?', a: 'Columbus requires contractors to obtain the appropriate license or registration from Building and Zoning Services before applying for permits. The city’s electrical contractor registration asks for a current OCILB license, a $25,000 bond on the city’s form and matching individual and company names on every document. Check the city’s contractor licenses page for current details.' },
+      { q: 'Does an EV charger installation need a permit in Columbus?', a: 'The City of Columbus electrical permit application includes a check box for plug-in electric vehicle charging stations, so the city treats it as permitted electrical work. Either a registered contractor or the property owner, with a homeowner’s affidavit, can hold the permit. An electrician’s website should say that it pulls the permit and schedules the inspections.' },
+      { q: 'Is there still a federal tax credit for installing a home EV charger?', a: 'Not for new installs. The IRS says the individual credit covered charging property bought and placed in service at a main home from January 1, 2023 to June 30, 2026, and only in eligible census tracts. Electricians should remove copy promising the credit and suggest customers ask a tax professional about earlier installs.' },
+      { q: 'Why should a Columbus electrician’s form ask about the electric company?', a: 'Columbus has two electric utilities. The city’s Division of Power serves nearly 17,000 customers and many areas can choose it or AEP. The city requires contractors to complete training before working on City Power. Knowing the utility in advance helps you plan service upgrades and meter work and explain the steps to the owner.' },
+      { q: 'Can a Columbus customer cancel an electrical job sold at their home?', a: 'Often, yes. The Ohio Attorney General explains that under the Home Solicitation Sales Act, home sales of $25 or more can be cancelled until midnight of the third business day. The seller must give a written agreement and cancellation notice and cannot start work until the period ends. Your website should never pressure a same-day decision.' },
+      { q: 'How much does a SaySites website for a Columbus electrician cost?', a: 'The Site plan is $15 a month after a 7-day free trial, with hosting, your own domain, service and service area pages, a request form on every page and a leads pipeline. You can ask for a free redesign first to see your current website rebuilt with your own content before you decide.' },
+    ],
+    about: ['Electrician website design', 'Columbus, Ohio', 'Ohio Construction Industry Licensing Board', 'Columbus electrical permits'],
+    published: '2026-12-07',
+    status: 'published',
+  },
   // The pillar guides, one a day after these (lib/articles-pillars).
   ...PILLAR_ARTICLES,
 ]
