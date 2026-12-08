@@ -17968,6 +17968,388 @@ The Site plan is $15 a month, with hosting, your own domain and the leads pipeli
     published: '2026-12-07',
     status: 'published',
   },
+  {
+    slug: 'social-security-disability-lawyer-website',
+    title: 'Social Security Disability Lawyer Website: What to Show',
+    description: 'How to build an SSDI lawyer website: the federal fee cap, 60-day appeal deadlines, Section 1140 ad limits, accessible pages and a simple intake form.',
+    kind: 'guide',
+    summary: [
+      'A Social Security disability lawyer website should answer three questions on the first screen: can you help at my stage of the claim, how much will it cost, and how fast do I need to act?',
+      'Fees are set by federal rules, not by your firm. Under the fee agreement process the fee is the lesser of 25% of past-due benefits or $9,200, and SSA must approve it. Say so plainly.',
+      'Deadlines are short: SSA generally gives 60 days after a notice is received to appeal, and it assumes the notice arrived five days after its date. Put that on your appeals page.',
+      'Section 1140 of the Social Security Act bars ads that suggest a connection to SSA, and the SSA Inspector General says a disclaimer does not cure it. Keep agency names out of your logo, domain and headlines.',
+      'Your readers live with disabilities, so build to WCAG 2.2: readable text, keyboard access, captions and a short form that works with a screen reader.',
+    ],
+    hero: { src: 'https://images.unsplash.com/photo-1633466158216-d1c0e8b1b0b4?auto=format&fit=crop&w=1600&h=1000&q=75', alt: 'A woman in a wheelchair works at a computer on a desk adjusted to her height, with a child beside her in a sunny home office' },
+    body: `A Social Security disability lawyer website has a different reader from almost any other law firm site. The person on the other end is often sick, worn out, short on money and holding a denial letter they do not fully understand. They are not comparing firms on design. They want to know, quickly and in plain words, whether you can help at the stage they are in, what it will cost them, and how much time they have left. The short answer for a firm planning its site: state which claims you handle (SSDI, SSI or both) and at which levels, explain the federal fee rules with a link to SSA, publish the appeal deadline on an appeals page, keep every trace of a government look out of your branding, and build the whole site so people with low vision, limited hand movement or brain fog can use it without help.
+
+This guide is general information for firms planning a website. It is not legal advice, and federal rules and your state's lawyer advertising rules change, so check the current text before you publish.
+
+## Who reads a Social Security disability lawyer's website?
+
+Most visitors fall into one of four groups, and each needs a different first step:
+
+- **People about to apply.** They have stopped working, or are about to, and want to know if they qualify and whether they need a lawyer to file.
+- **People holding a denial.** This is the largest group. They want to know what an appeal means, whether it is too late and whether a lawyer will take a case that has already been turned down.
+- **People waiting for a hearing.** They have filed an appeal and want someone to prepare them for the judge.
+- **Family members.** A spouse, adult child or caregiver is searching on someone else's behalf and needs to know what you will need from them.
+
+Write the home page for the first two groups. A headline such as "We help people in [state] who were denied Social Security disability benefits" tells a reader in one line that they are in the right place. Then give each group its own path in the menu: Applying, Denied? Appeal, Hearings, and For Family.
+
+## What should the first screen of an SSDI lawyer website say?
+
+Four things, above the fold on a phone:
+
+1. **What you handle.** SSDI, SSI or both, and whether you take cases at the application stage, at reconsideration, at the hearing, at the Appeals Council or in federal court.
+2. **What it costs.** A one-line fee statement, with a link to a fuller fees page. For most clients the answer is that they pay nothing up front and the fee comes out of back benefits only if they win. Only say that if it is how your firm works.
+3. **What to do now.** A phone number that is a tap-to-call link, and a short form.
+4. **Who you are.** Your name, the office address and the state where you practice.
+
+Skip stock photos of gavels and handshakes on the first screen. A plain sentence about the problem you solve does more for this reader than a picture of a courthouse.
+
+## How do you explain disability lawyer fees on a website?
+
+Fees in this practice area are set by federal rules, which is good news for your website: you can be precise. SSA's page on [fee agreements](https://www.ssa.gov/representation/fee_agreements.htm) says the fee in the agreement can be no more than "the lesser of 25 percent of the past-due benefits" or the dollar cap, and that "The current maximum fee amount allowed is $9,200 when a favorable decision is issued on or after November 30, 2024." SSA confirmed in a [Federal Register notice of May 6, 2025](https://www.govinfo.gov/content/pkg/FR-2025-05-06/html/2025-07813.htm) that "the $9,200 fee cap will remain in effect" and that it will publish a new notice only when it raises the cap. So check the SSA page before every update to your fees page, and put the date you checked it at the bottom.
+
+Federal court work is different. Under [42 U.S.C. 406(b)](https://www.law.cornell.edu/uscode/text/42/406), a court can allow a reasonable fee "not in excess of 25 percent of the total of the past-due benefits" from a judgment. If you take cases to federal court, give that its own short section so nobody assumes the $9,200 cap applies to everything.
+
+A good fees page answers, in this order:
+
+- Do I pay anything to start? (Your real answer.)
+- How is the fee calculated, and who approves it? (The 25% or $9,200 rule, and SSA's approval, with the link.)
+- What if I lose? (Your real answer about fees and about costs such as copies of medical records.)
+- Does SSA pay you directly? SSA's rules let it pay an approved fee "directly to the attorney or eligible non-attorney out of the past-due benefits" ([20 CFR 404.1720](https://www.law.cornell.edu/cfr/text/20/404.1720)).
+- What about costs that are not fees? Say whether you charge for records and how.
+
+Write it as answers, not as a block of legal text. This is also the page an AI answer is most likely to quote when someone asks "how much does a disability lawyer cost," so short, direct sentences with the source linked are worth the effort.
+
+![A woman sits at a table reading through a printed letter, her face out of focus behind the page](https://images.unsplash.com/photo-1695388474402-ed805a890d8d?auto=format&fit=crop&w=1400&q=75)
+
+## Should a disability lawyer's website list appeal deadlines?
+
+Yes. Many of your readers are already on the clock and do not know it. SSA's [disability appeals page](https://www.ssa.gov/benefits/disability/appeal.html) says, "Generally, you have 60 days after you receive the notice of our decision to ask for any type of appeal." The regulations explain what "receive" means: under [20 CFR 404.901](https://www.law.cornell.edu/cfr/text/20/404.901), the date you receive a notice "means 5 days after the date on the notice, unless you show us that you did not receive it within the 5-day period." SSA's [SSI appeals page](https://www.ssa.gov/ssi/text-appeals-ussi.htm) uses the same five-day assumption.
+
+Turn that into something a tired reader can use:
+
+1. Find the date printed on your letter.
+2. Add five days.
+3. Count 60 days from there. That is roughly your deadline.
+4. If you are close to it, call today, because an appeal can be filed before the full case is ready.
+
+Then lay out the four levels SSA lists, each with one or two plain sentences and a link to a deeper page on your site: reconsideration, a hearing by an administrative law judge, review by the Appeals Council, and federal court. Readers searching "what happens at a disability hearing" will land on your hearing page, not your home page, so each level deserves a page that stands on its own and links back to the deadline explanation.
+
+> **Tip:** Put a short "Got a denial letter? Here's your deadline" box on every page, linking to the appeals page. It is the single most useful thing on the site for the biggest group of visitors.
+
+## What do claimants want to know about waiting times?
+
+Almost everyone asks how long this will take. Do not guess, and do not promise. SSA publishes its own numbers on its [performance page](https://www.ssa.gov/ssa-performance), which said, when last updated on October 26, 2026, that the average processing time for initial disability claims "decreased from 209 days in September 2025 to 185 days in September 2026," and that in fiscal year 2026 it "issued hearings decisions with an average processing time of 270 days."
+
+The honest way to use those figures is to quote them with the date and link, say they are national averages, and add what you actually do while a client waits: request records, keep in touch with treating doctors, and call with updates. That last part matters. SSA's [rules of conduct for representatives](https://www.law.cornell.edu/cfr/text/20/404.1740) require representatives to "Maintain prompt and timely communication with the claimant." If your firm has a routine, such as a call every month while a case is pending, say so. It answers the fear behind the question.
+
+## What can't a disability lawyer's website say?
+
+Three sets of rules shape the wording.
+
+**Section 1140 of the Social Security Act.** [42 U.S.C. 1320b-10](https://www.law.cornell.edu/uscode/text/42/1320b-10) limits how anyone uses the words "Social Security," "Social Security Administration," "SSA" or "SSI," and SSA's emblems, in any "advertisement, solicitation, circular, book, pamphlet, or other communication (including any Internet or other electronic communication)." The SSA Office of the Inspector General explains on its [Section 1140 page](https://oig.ssa.gov/fraud-reporting/consumer-protection-section-1140/) that the law targets "misleading consumers by giving a false impression of association with, or authorization or endorsement by, the Social Security Administration." The penalty is "currently set at $13,132 for each violative communication," and the OIG notes that "each viewing of the website is subject to a separate penalty." It also says a violation is judged "without regard to any inclusion of a disclaimer of affiliation."
+
+You can still describe your work. Saying you represent people in Social Security disability claims is the plain truth. What to avoid is anything that looks like the agency: a seal or eagle-style logo, red-white-and-blue federal styling, a domain that reads like a government address, headlines such as "Official SSA Disability Help," or form names presented as if your site were where you file them. When you link to SSA, label the link as SSA's own website so readers know they are leaving yours.
+
+**SSA's rules of conduct for representatives.** [20 CFR 404.1740](https://www.law.cornell.edu/cfr/text/20/404.1740) says representatives "must be forthright in their dealings with us and with the claimant," and bars misleading "a claimant, or prospective claimant or beneficiary, about the representative's services and qualifications." Your website is where most prospective claimants first meet you, so treat it as covered. No guaranteed approvals, no "we win 9 out of 10" unless you can document it and your state bar allows it, and no hint that you can speed up SSA.
+
+**Your state's lawyer advertising rules.** Every state has its own version of the rule against false or misleading communications, plus its own rules on words such as "specialist," on past results and on client testimonials. Read your state bar's current rules before you publish, and keep a copy of the published site, since many states require you to retain advertising.
+
+## Should the site say whether the firm uses non-attorney representatives?
+
+If you do, yes, in plain words. SSA lets a claimant appoint "any attorney in good standing" or, under conditions, a person "who is not an attorney" ([20 CFR 404.1705](https://www.law.cornell.edu/cfr/text/20/404.1705)). SSA's page on [non-attorney representatives](https://ssa.gov/representation/nonattyrep.htm) lists what a non-attorney needs before SSA will pay them directly, including passing "a written examination that we administer," keeping "continuous professional liability insurance or equivalent insurance," and passing "our criminal background investigation."
+
+Many firms have both lawyers and experienced non-attorney representatives on cases. Your team page should say who is who, with each person's real title. Under the rules above, calling a non-attorney "counsel" or implying that every hearing is handled by a lawyer when it is not is exactly the kind of statement about "services and qualifications" you should avoid. Clear titles also help readers: some want to know they will speak with an attorney, and some only want to know someone experienced will be there.
+
+## How should you explain SSDI and SSI?
+
+Most people do not know there are two programs, and the difference decides a lot. Use SSA's own language and link to it. SSA's [overview of its disability programs](https://www.ssa.gov/redbook/eng/overview-disability.htm) says "SSDI provides benefits to people who have developed a disability" and who have worked long enough under Social Security, while "The SSI program makes cash payments to people who are aged, blind, or have developed a disability" and who have limited income and resources.
+
+A simple comparison table on your site helps:
+
+| | SSDI | SSI |
+|---|---|---|
+| Based on | Your work history | Financial need |
+| Income and savings limits | No | Yes |
+| Who it often fits | People who worked for years before becoming disabled | People with little work history or low income |
+| What we handle | (Your answer) | (Your answer) |
+
+Then point to the two SSA resources readers ask about. The [Compassionate Allowances](https://www.ssa.gov/compassionateallowances/index.htm) program is SSA's "way to quickly identify diseases and other medical conditions" that meet its disability standards. The so-called Blue Book, [Disability Evaluation Under Social Security](https://www.ssa.gov/disability/professionals/bluebook/index.htm), contains the Listing of Impairments, whose criteria "contain medical criteria that are usually sufficient to establish disability." A short paragraph on each, with the link, is more useful than a page that lists every condition. If you have real experience with certain conditions, such as mental health claims or claims for people under 50, write a page for each and explain what evidence those cases tend to need.
+
+## What should an SSDI intake form ask?
+
+Ask only what you need to decide whether to call and to check for urgency:
+
+- Name and a phone number, and whether it is OK to leave a message
+- Best time to call, since many readers have medical appointments and good and bad days
+- Stage of the claim: not filed yet, waiting on the first decision, denied, waiting for a hearing, denied after a hearing
+- The date on the most recent letter from SSA, so you can see how close the deadline is
+- SSDI, SSI, both, or not sure
+- Whether they are working now
+- A short message box
+
+Leave out Social Security numbers, medical records and diagnoses. You will collect those after a signed agreement and through a secure channel, along with [Form SSA-1696](https://www.ssa.gov/forms/ssa-1696.html), the claimant's appointment of a representative. Add a note under the form that sending it does not create an attorney-client relationship.
+
+Keep the form short enough to finish in a minute on a phone. Every extra field costs you some of the people who are too tired to finish it.
+
+![A man's hands signing a printed form with a pen at a desk under warm light](https://images.unsplash.com/photo-1763729805496-b5dbf7f00c79?auto=format&fit=crop&w=1400&q=75)
+
+## Why does accessibility matter more on a disability law website?
+
+Because your readers are, by definition, people with disabilities, and many of them reach you on a phone. The Department of Justice's [guidance on web accessibility](https://www.ada.gov/resources/web-guidance/) says "A website with inaccessible features can limit the ability of people with disabilities to access a public accommodation's goods, services, and privileges." The guidance itself is not binding, but its point holds for any firm: a site that a blind reader cannot navigate, or that a reader with a tremor cannot fill out, loses the exact clients you want.
+
+The working standard is the W3C's [Web Content Accessibility Guidelines 2.2](https://www.w3.org/TR/WCAG22/). In practice, for a firm website:
+
+- Body text at a comfortable size, with strong contrast between text and background
+- Every page usable with a keyboard alone, with a visible focus outline
+- Form fields with real labels, clear error messages and no time limits
+- Large tap targets for the call button and the form's send button
+- Captions on any video, and a transcript for anything spoken
+- Descriptive alt text on photos, and no text baked into images
+- Plain language: short sentences, one idea per paragraph, and headings that are questions
+
+Test it yourself. Turn on your phone's screen reader and try to reach your phone number and send the form. Zoom the page to 200% and see if anything breaks. Ten minutes of this will find most problems.
+
+![An older man with long gray hair, a plaid jacket and a walking cane walks along a busy pedestrian street](https://images.unsplash.com/photo-1778513598741-3912412e44dc?auto=format&fit=crop&w=1400&q=75)
+
+## How do people find a Social Security disability lawyer online?
+
+Mostly through local searches and plain questions. People search "disability lawyer near me," "how to appeal SSDI denial" and "do I need a lawyer for a disability hearing." Some ask an AI assistant the same questions. Three things help your site show up for those searches.
+
+**Pages that answer the question well.** Google says its systems are "designed to prioritize helpful, reliable information that's created to benefit people" ([creating helpful content](https://developers.google.com/search/docs/fundamentals/creating-helpful-content)). A page that answers "what happens at a disability hearing" with real detail, written by someone who has sat through hundreds, is the kind of page those systems are built to reward. Our guide to [writing pages AI answers can quote](/blog/write-pages-ai-answers-can-quote) covers the format.
+
+**An accurate local presence.** Hearings are held in set places, and clients want someone they can reach. Keep your Google Business Profile name, address, hours and category accurate, and make sure they match the website. If you serve clients across a whole state, say which hearing offices you appear at, on a page for each region you really cover.
+
+**Structured data that matches the page.** Describe the firm to search engines with LocalBusiness markup, using the most specific type, such as LegalService, as Google's [local business structured data guide](https://developers.google.com/search/docs/appearance/structured-data/local-business) recommends. Mark up only what readers can see on the page.
+
+If you also handle workers' compensation, link the two practice areas: many of your readers were hurt at work, and our [workers' compensation lawyer website guide](/blog/workers-compensation-lawyer-website) covers that side.
+
+## What pages should a Social Security disability firm website have?
+
+A complete site for most disability practices:
+
+- **Home:** who you help, at which stages, the fee line, and the deadline box
+- **Applying for disability:** what the application involves and whether you help at that stage
+- **Denied? How to appeal:** the 60-day rule, the five-day assumption and the four levels
+- **Disability hearings:** what happens, who is in the room and how you prepare clients
+- **Appeals Council and federal court:** only if you take those cases
+- **SSDI vs. SSI:** the comparison and the SSA links
+- **Fees:** the federal rules, who approves the fee and what happens if you lose
+- **Conditions we see often:** one page per condition group where you have real experience
+- **Our team:** real titles for attorneys and non-attorney representatives
+- **For family members and caregivers:** what you need from them and how to help
+- **Contact:** phone, form, address, hours and directions, including accessible parking or entrances
+
+For the pages every firm site needs regardless of practice area, see our [law firm website checklist](/blog/law-firm-website-checklist), and for how to write each practice page so it turns readers into calls, read [the practice area page that earns calls](/blog/practice-area-page-that-earns-calls).
+
+## Social Security disability lawyer website checklist
+
+- [ ] First screen says SSDI, SSI or both, and which stages you handle
+- [ ] Fee page explains the lesser of 25% or $9,200 rule with SSA's link and the date checked
+- [ ] Federal court fees explained separately, if you handle those cases
+- [ ] Appeals page with the 60-day rule, the five-day assumption and all four levels
+- [ ] "Got a denial letter?" deadline box on every page
+- [ ] Waiting times quoted only from SSA's own page, with the date
+- [ ] No seals, federal styling, government-looking domain or "official" wording
+- [ ] Links to SSA clearly labeled as SSA's website
+- [ ] Team page with real titles for attorneys and non-attorney representatives
+- [ ] Intake form asks for claim stage and letter date, not Social Security numbers or medical records
+- [ ] Every page works with a keyboard and a screen reader and passes a 200% zoom test
+- [ ] Your state bar's advertising rules checked, and a copy of the site kept
+- [ ] Business Profile accurate and matching the site
+- [ ] Every page fast on a phone
+
+## How SaySites builds a disability law firm website
+
+SaySites is a website builder made for small firms, and it gives a disability practice the structure in this guide without a long project. A Law Firm Starter site comes with a home page, a page for each practice area, attorney and team profiles, office pages and a consultation form on every page. The firm is described to search engines with LegalService structured data that matches what the page shows, and no page goes live until it passes a 95+ speed check, which matters for readers on older phones and slow connections. Requests from the form land in a leads pipeline where you or your staff call back, add notes and set follow-ups. A site can also be written in Spanish, if your team serves Spanish-speaking clients.
+
+You edit by saying what you want in plain words, such as "add a deadline box to every page that links to the appeals page" or "change Maria's title to non-attorney representative." Each change appears as a draft for you to approve. Fees, results, credentials and reviews come only from you, and SaySites never invents them, which is the only safe way to work under the rules above.
+
+The Law Firm Starter plan is $79 a month. See what a firm site includes on our [websites for law firms](/websites-for/law-firms) page and compare every plan on the [pricing page](/pricing). If you already have a site, [request a free redesign](/redesign) to see it rebuilt with your own content and a cleaner fee and appeals structure. Or [start a 7-day free trial](/signup) and build your disability practice's site yourself this week. Firms that also take injury cases can compare notes with our [personal injury lawyer website guide](/blog/personal-injury-lawyer-website).`,
+    faq: [
+      { q: 'What should a Social Security disability lawyer website include?', a: 'Start with whether you handle SSDI, SSI or both and at which stages, then a fees page that explains the federal rules, an appeals page with the 60-day deadline, a hearings page, an SSDI vs. SSI explainer, a team page with real titles, and a short intake form. Every page should be easy to use with a screen reader and on a phone.' },
+      { q: 'How much can a Social Security disability lawyer charge?', a: 'Under SSA’s fee agreement process, the fee can be no more than the lesser of 25% of past-due benefits or $9,200, for favorable decisions issued on or after November 30, 2024, and SSA must approve it. Fees for federal court work fall under a separate rule, capped at 25% of past-due benefits from the judgment. Check SSA’s fee page before publishing numbers.' },
+      { q: 'Can a disability law firm use “Social Security” in its website or ads?', a: 'You can describe your work truthfully, for example that you represent people in Social Security disability claims. Section 1140 of the Social Security Act bars communications that give a false impression of a connection to SSA, and the SSA Inspector General says a disclaimer does not cure that. Avoid seals, agency styling, government-looking domains and “official” wording.' },
+      { q: 'Should a disability lawyer’s website publish the appeal deadline?', a: 'Yes. SSA says you generally have 60 days after receiving a notice to appeal, and its rules assume the notice arrived five days after the date printed on it. Explaining that on an appeals page, with a link to SSA, helps the many readers who are already holding a denial letter and do not know how much time is left.' },
+      { q: 'What should an SSDI intake form ask?', a: 'Ask for a name, a phone number, whether it is safe to leave a message, the best time to call, the stage of the claim, the date on the most recent SSA letter, whether it is SSDI, SSI or both, and whether the person is working. Leave out Social Security numbers and medical records until there is a signed agreement.' },
+      { q: 'Why does accessibility matter for a disability lawyer website?', a: 'Your readers live with disabilities. The Justice Department’s guidance says inaccessible websites can keep people with disabilities from a business’s services. Build to WCAG 2.2: readable text, strong contrast, keyboard access, labeled form fields and captions. Then test the site yourself with a phone screen reader and at 200% zoom.' },
+      { q: 'How much does a SaySites website for a disability law firm cost?', a: 'The Law Firm Starter plan is $79 a month after a 7-day free trial. It includes practice area pages, team profiles, office pages, a consultation form on every page, LegalService structured data, hosting and a leads pipeline. You can also request a free redesign to see your current site rebuilt with your own content before you decide.' },
+    ],
+    about: ['Social Security disability lawyer website', 'Law firm website design', 'Social Security representative fees', 'Web accessibility'],
+    published: '2026-12-08',
+    status: 'published',
+  },
+  {
+    slug: 'los-angeles-plumber-website-design',
+    title: 'Los Angeles Plumber Websites: CSLB and LADBS Rules',
+    description: 'Build a Los Angeles plumber website that shows your CSLB number, explains LADBS permits, water heater strapping, gas shutoff valves and LADWP rebates.',
+    kind: 'guide',
+    summary: [
+      'California requires a contractor’s license number in all forms of advertising, and CSLB says that includes a website. Put your C-36 number in the footer of every page and next to your phone number.',
+      'In the City of Los Angeles, replacing a gas water heater needs a plumbing permit unless the contractor holds an LADBS Certified Licensed Contractor registration. Say who pulls the permit on your water heater page.',
+      'State law requires water heaters to be strapped against earthquakes, and LA requires a seismic gas shutoff valve before a building with gas piping is sold and on alterations over $10,000. These are jobs people search for; give each its own page.',
+      'LADWP lists a $250 toilet rebate and up to $2,500 for qualifying heat pump water heaters that need a final approved permit. Link the program pages instead of promising amounts.',
+      'Never ask for more than the legal down payment online: in California it can’t exceed $1,000 or 10% of the contract, whichever is less.',
+    ],
+    hero: { src: 'https://images.unsplash.com/photo-1551735105-d64e3b4b135a?auto=format&fit=crop&w=1600&h=1000&q=75', alt: 'Hillside homes and palm trees above the Los Angeles basin at sunrise, with the downtown skyline and the San Gabriel Mountains behind' },
+    body: `A Los Angeles plumber website has two jobs: get the call when a water heater floods a garage at 6 a.m., and prove to a careful homeowner that you are the licensed, permitted contractor they should trust inside their house. California and the City of Los Angeles give you a lot of specific material for the second job. The short answer: show your CSLB license number on every page, build a page for each job people search for (water heaters, repiping, sewer laterals, gas lines, earthquake valves, leak detection), explain the LADBS permit and inspection on each one, link LADWP and LA Sanitation programs instead of promising rebates, and keep your Google Business Profile honest about where you are and where you work.
+
+This guide is for plumbing company owners in Los Angeles building or rebuilding a site. It is general information, not legal advice, and the rules below change, so check the linked sources before you publish.
+
+## What must a California plumber show on a website?
+
+Your license number. [Business and Professions Code section 7030.5](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=BPC&sectionNum=7030.5) says a licensee "shall include his license number in: (a) all construction contracts; (b) subcontracts and calls for bid; and (c) all forms of advertising." The Contractors State License Board's [advertising guidelines for contractors](https://cslb.ca.gov/Resources/GuidesAndPublications/AdvertisingGuidelines.pdf) spell out that advertising includes "any website or post that solicits business on the Internet," and that "The civil penalty for not complying with this requirement is between $100 and $1,000 for a first offense."
+
+In practice:
+
+- Put "CSLB Lic. #" and your number in the footer of every page, so it appears on pages people reach straight from Google, not just the home page.
+- Repeat it next to the phone number at the top of your water heater, repipe and sewer pages, the ones most likely to be a customer's first page.
+- Make sure the business name on the site matches the name on the license exactly, since that is what a homeowner sees when they look you up on CSLB's site.
+- Link the number to CSLB's license lookup so a customer can check it in one tap.
+
+The same CSLB guide has two more rules that catch plumbers. C-36 plumbing contractors "must display their business name and address and license number on each side of every commercially-registered vehicle in letters at least 1 ½ inches high," so if your site shows photos of your trucks, make sure the trucks are compliant. And "The law prevents you from noting in your advertising or any presentation to the public that you are bonded." Remove "licensed, bonded and insured" from your header. "Licensed and insured" is fine if both are true, and the license number says the rest.
+
+## How does a licensed plumber stand apart from a handyman online?
+
+By being specific about what the license allows. CSLB's [C-36 Plumbing Contractor classification](https://www.cslb.ca.gov/about_us/library/licensing_classifications/Licensing_Classifications_Detail.aspx?Class=C36) describes a plumbing contractor as one who "provides a means for a supply of safe water, ample in volume and of suitable temperature for the purpose intended and the proper disposal of fluid waste," and lists work such as "Installation of any type of equipment to heat water" and the replacement of "gas earthquake valves, gas control valves, back flow preventers."
+
+Unlicensed workers can advertise in California only within narrow limits. Under [section 7027.2](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=BPC&sectionNum=7027.2), an unlicensed person may advertise only if the total contract price is "less than one thousand dollars ($1,000)" and the ad says the person is not licensed. The related minor-work exemption in [section 7048](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=BPC&sectionNum=7048) also requires that "the work or operation does not require a building permit." Most of the jobs on a plumber's site, like water heaters, repipes, sewer work and gas lines, need a permit in Los Angeles, which puts them outside that exemption.
+
+You do not need to say any of this in a negative way about anyone. Just be the plumber whose site makes the license, the permit and the inspection obvious. A short line on each service page, such as "We are a licensed C-36 plumbing contractor, we pull the permit, and we meet the inspector," does the work.
+
+![A dark water heater tank mounted on the outside wall of a house beside a heat pump unit and a window air conditioner](https://images.unsplash.com/photo-1780445392462-b7761551820c?auto=format&fit=crop&w=1400&q=75)
+
+## Does a water heater replacement need a permit in Los Angeles?
+
+Usually, yes, and saying so on your site builds trust. LADBS answers the question directly in its [FAQ on gas water heater permits](https://dbs.lacity.gov/node/2340): a plumbing permit is required to replace a gas water heater in a single-family home "unless the work is performed by a contractor that holds a valid Certificate of Registration from LADBS as a Certified Licensed Contractor (CLC)," a route limited to a same-size replacement. LADBS's [Express Permits bulletin](https://dbs.lacity.gov/sites/default/files/efs/forms/pc17/ib-p-gi-2020-003-express-permits_rev-5-28-2024.pdf) lists "Replacing water heaters" among the jobs that can get an express permit online, along with "Replacing plumbing fixtures," "Sewer alteration, repair or replacement" and "Low pressure gas piping systems with up to 10 outlets."
+
+Your water heater page should answer, in plain words:
+
+1. Do you pull the permit, or are you a CLC-registered contractor doing a same-size swap? Say which, truthfully.
+2. Who meets the inspector, and how long the customer can expect to wait for the inspection.
+3. What is included: removal and disposal of the old tank, strapping, the gas connection, venting and the expansion tank if needed.
+4. What changes when the customer wants a different size, a tankless unit or a heat pump water heater.
+
+Remember that LADBS covers the City of Los Angeles. Neighboring cities and unincorporated parts of the county have their own building departments, so if you serve them, say on each area page that you pull permits wherever the job is.
+
+## Why should an LA plumber's website talk about earthquakes?
+
+Because two of the most searched jobs in Los Angeles exist because of earthquakes, and both are rules a homeowner may not know about until escrow.
+
+**Water heater strapping.** [Health and Safety Code section 19211](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=HSC&sectionNum=19211) says "all new and replacement water heaters, and all existing residential water heaters, shall be braced, anchored, or strapped to resist falling or horizontal displacement due to earthquake motion." The section applies to water heaters of 120 gallons or less, and sellers must certify in writing that the heater is braced. That makes a "water heater strapping" page useful to two audiences: homeowners after a scare, and sellers trying to close.
+
+**Seismic gas shutoff valves.** The City's [general notes for single-family dwellings](https://dbs.lacity.gov/sites/default/files/efs/forms/pc17/general-notes-for-single-family-dwellings-ib-p-gi2020-022.pdf) require an approved seismic gas shutoff valve on the fuel gas line, downstream of the utility meter, "for work over $10,000," citing LAMC 94.1216. The [current ordinance text](https://dbs.lacity.gov/sites/default/files/efs/forms/pc17/26-ord-188797-260108.pdf) also requires one before a sale: "Prior to entering into an agreement of sale, or prior to the close of escrow," buildings with fuel gas piping "shall have a seismic gas shutoff valve or excess flow shutoff valve installed." It adds that the valves "shall be installed by a contractor licensed in the appropriate classification."
+
+Write one page per job, aimed at the person who needs it. The earthquake valve page should talk to sellers and their agents: what the valve is, when the City requires it, that a licensed contractor installs it, and how fast you can schedule it before escrow closes. Real estate agents bookmark plumbers who explain this clearly.
+
+> **Tip:** Add a "Selling your home?" page that groups the jobs that come up in escrow: water heater strapping, the gas shutoff valve and the fixture rules below. One clear page serves sellers, buyers and their agents.
+
+## What do LA sellers need to know about old plumbing fixtures?
+
+California's water-conserving fixture law gives you another escrow page. [Civil Code section 1101.4](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=1101.4) says that "On or before January 1, 2017, noncompliant plumbing fixtures in any single-family residential real property shall be replaced by the property owner with water-conserving plumbing fixtures." It also says that for permitted additions and alterations, "the permit applicant shall replace all noncompliant plumbing fixtures," and that sellers must disclose in writing whether the property has noncompliant fixtures.
+
+That last rule matters for remodel pages: a homeowner planning a permitted bathroom project should hear from you, before the inspection, that older high-flow toilets and fixtures may need to be replaced as part of the job. Saying so up front avoids a surprise later and makes your quote look honest.
+
+The City's plumbing code is also moving. The [ordinance adopting the new code](https://dbs.lacity.gov/sites/default/files/efs/forms/pc17/26-ord-188797-260108.pdf) says "The Los Angeles Plumbing Code adopts by indicated reference portions of the 2025 California Plumbing Code (CPC) of Title 24," in line with the state code that took effect on January 1, 2026. If your site quotes code sections, check that they are current.
+
+## Who pays to fix a sewer line in Los Angeles?
+
+The owner, for the whole private line. LA Sanitation's [sewer system page](https://sanitation.lacity.gov/programs/managing-and-protecting-las-underground-sewer-system) says "Property owners are responsible for maintaining and repairing their entire private sewer lateral line, from the building all the way to the street connection," and explains that the lateral includes an upper part from the building to the property line and a lower part "from your property line to the middle of the street."
+
+Many homeowners assume the City owns everything past the curb, so a sewer page that explains this, with the link, answers the question before they call. It is also a good place to mention LA Sanitation's [Sewer Lateral CCTV Rebate](https://sanitation.lacity.gov/services/sewer-lateral-cctv-rebate): "Have your sewer lateral televised by a licensed and bonded sewer contractor and you will be eligible for up to a $300 rebate," offered first-come, first-served until the year's funds run out. Describe it, link it, and tell readers to check that funds are still available. Don't fold the rebate into your price.
+
+![A tree-lined Los Angeles residential street with tall palms, trash bins at the curb and a peaked-roof house at the end of the road](https://images.unsplash.com/photo-1676945350507-24fe2fc422f6?auto=format&fit=crop&w=1400&q=75)
+
+## Should a plumber's website mention LADWP rebates?
+
+Yes, carefully. Rebates bring in customers who were planning a project anyway, but amounts and rules change, and promising a rebate that does not come through is a fast way to lose a review. Link the program, state what it says today, and tell the customer to confirm eligibility.
+
+What LADWP lists right now:
+
+| Program | What it says | Where to check |
+|---|---|---|
+| Toilet rebate (SoCal Water$mart) | "$250 per unit per household," upgrading from 1.6 gallons per flush or more to 1.1 or less | [LADWP Water$mart page](https://www.ladwp.com/residential-services/programs-and-rebates-residential/residential-socal-water-mart-water-rebate-program) |
+| Water flow monitoring or leak detection device | "Up to $150" | Same page |
+| Showerheads and aerators | Free to customers | Same page |
+| Heat pump water heaters | "Up to $2,500" per unit, purchased and installed on or after November 1, 2025 | [LADWP Consumer Rebate Program](https://www.ladwp.com/residential-services/assistance-programs/consumer-rebate-program) |
+
+The heat pump water heater rebate has conditions that a plumber's site should mention, because they involve you. The [2026 application](https://www.ladwp.com/sites/default/files/2026-04/2026_FORMS_CRP_Application_NoAtticRebate.pdf) requires an ENERGY STAR unit "at least 30 gallons in storage volume with a Uniform Energy Factor (UEF) of ≥ 3.3," and a final approved Building and Safety permit. So the permit you pull is part of how your customer gets paid. That is a strong line for your heat pump page: "We pull and finish the permit you need for the LADWP rebate."
+
+These programs are for LADWP customers. Some cities in the area run their own utilities, so on area pages, tell customers to check with their own utility.
+
+## How should a plumber handle deposits and the right to cancel online?
+
+Mostly by not overpromising. California limits down payments on home improvement contracts: under [section 7159.5](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=BPC&sectionNum=7159.5), "the downpayment shall not exceed one thousand dollars ($1,000) or 10 percent of the contract amount, whichever amount is less." If your site takes online deposits for larger jobs, keep them within that limit.
+
+Customers also have a right to cancel many home improvement contracts. CSLB's [guide to home improvement contracts](https://www.cslb.ca.gov/Consumers/Hire_A_Contractor/Home_Improvement_Contracts/Warnings_And_Exceptions.aspx) says that unless the contract is negotiated at the contractor's place of business or is under $25, "the buyer qualifies for a three-day right to cancel," and that "seniors (those 65 and older) will have five days to cancel." Service and repair contracts follow a different set of rules when the total is under $750. A repipe page that says "No pressure, take a few days to decide" fits the law and reads as confident.
+
+## How do Angelenos find a plumber on Google?
+
+Mostly through local results and a phone. Someone with a leak searches "plumber near me" or "water heater replacement Van Nuys," and Google shows nearby businesses first. Three things help a Los Angeles plumber show up honestly.
+
+**A Business Profile set up for a service-area business.** If customers don't come to your shop, Google's [service area guide](https://support.google.com/business/answer/9157481?hl=en) says "If you don't serve customers at your business address, remove your address from your Business Profile," and lets you set "up to 20 service areas based on the cities, postal codes, or other areas you serve." It adds that the boundaries shouldn't be more than about two hours of driving time from where the business is based. Google's [guidelines for representing your business](https://support.google.com/business/answer/3038177?hl=en) say "There should only be one profile per business" and that "P.O. boxes or mailboxes located at remote locations aren't acceptable." Don't create extra profiles for each neighborhood.
+
+**Area pages that are actually different.** Los Angeles is huge, and a plumber in the Valley sees different houses than one in Westchester or Eagle Rock. Write an area page only where you really work, and fill it with what is true there: the kinds of homes you see, the jobs that come up, how fast you can arrive and whether that area is inside or outside City of LA permitting. A page that only swaps the neighborhood name helps nobody, readers or Google. For more on this, read our guide to [service-area businesses on Google](/blog/service-area-business-google).
+
+**Structured data that names what you are.** Google's [local business structured data guide](https://developers.google.com/search/docs/appearance/structured-data/local-business) says to "Use the most specific LocalBusiness sub-type possible," and schema.org has a [Plumber](https://schema.org/Plumber) type for exactly this. Mark up only what is on the page: your name, phone, hours and service area.
+
+If your team speaks Spanish or another language, say so on the site and on the Business Profile, and translate the pages people need most (emergency service, water heaters and contact). Only offer a language your team can actually answer the phone in.
+
+## What pages should a Los Angeles plumbing website have?
+
+- **Home:** emergency number, license number, what you do and where you work
+- **Water heaters:** tank, tankless and heat pump; permits; strapping; LADWP rebate link
+- **Repiping:** copper and PEX, the permit and inspection, how long walls are open
+- **Sewer and drains:** camera inspection, the owner's responsibility and the CCTV rebate link
+- **Gas lines and earthquake valves:** the shutoff valve rule and who installs it
+- **Leak detection:** slab leaks, water bills and the flow monitor rebate
+- **Fixtures and remodels:** water-conserving fixtures and what the permit requires
+- **Selling your home:** strapping, the shutoff valve and the fixture disclosure in one place
+- **Areas we serve:** one honest page per area where you really work
+- **About:** license number, real photos of your team and trucks, and insurance
+- **Contact:** tap-to-call, a short job request form and your hours
+
+For the pages every home service site needs, see our [home service website checklist](/blog/home-service-website-checklist), and to compare how another big-city plumbing market handles licensing on the web, read our [NYC plumber website guide](/blog/new-york-city-plumber-website-design).
+
+## Los Angeles plumber website checklist
+
+- [ ] CSLB license number in the footer of every page and beside the phone number
+- [ ] Business name matches the license exactly
+- [ ] No "bonded" in advertising copy
+- [ ] Truck photos show compliant name, address and license number
+- [ ] Water heater page says who pulls the permit and meets the inspector
+- [ ] Strapping and seismic gas shutoff valve pages, written for homeowners and sellers
+- [ ] Fixture rules explained on remodel pages
+- [ ] Sewer page explains the owner's lateral responsibility and links the CCTV rebate
+- [ ] LADWP rebates linked, with no promised amounts
+- [ ] Online deposits within $1,000 or 10%, whichever is less
+- [ ] Business Profile shows a service area, not a fake storefront, with one profile only
+- [ ] Area pages only where you work, each with real local detail
+- [ ] Every page fast on a phone, with a call button and short form
+
+## How SaySites builds a Los Angeles plumber website
+
+SaySites gives plumbing companies the pages in this guide without a long design project. A site comes with a page for each service, service area pages, a tap-to-call button and a job request form on every page. Turn on the job request questions and the form asks how soon the customer needs you, the ZIP code of the job and whether they own or rent, so you know if it's an emergency before you call back. Your business is described to search engines as a Plumber, every page has to pass a 95+ speed check before it goes live, and requests land in a leads pipeline where you call, add notes and follow each one to a booked job. A site can also be written in Spanish.
+
+To change anything, you say it in plain words, like "put CSLB Lic. # and our number in the footer" or "write a page about seismic gas shutoff valves for home sellers." Each change shows up as a draft for you to approve. Your license number, photos, prices and reviews come only from you; SaySites never makes them up.
+
+The Site plan is $15 a month with hosting and your own domain. See what's included on our [websites for plumbers](/websites-for/plumbers) page and compare plans on the [pricing page](/pricing). [Start a 7-day free trial](/signup) and have your plumbing site live this week, or [ask for a free redesign](/redesign) and see your current site rebuilt with your license block and permit pages in place before you decide.`,
+    faq: [
+      { q: 'Does a Los Angeles plumber have to show a license number on their website?', a: 'Yes. California Business and Professions Code section 7030.5 requires a contractor’s license number in all forms of advertising, and CSLB’s advertising guidelines say that includes any website or post that solicits business online. The simplest approach is to show your CSLB license number in the footer of every page and next to your phone number.' },
+      { q: 'Do you need a permit to replace a water heater in Los Angeles?', a: 'For a gas water heater in a single-family home in the City of Los Angeles, LADBS says a plumbing permit is required unless the work is done by a contractor registered with LADBS as a Certified Licensed Contractor, which covers same-size replacements. Water heater replacement is also on LADBS’s list of jobs that can get an express permit online.' },
+      { q: 'When does Los Angeles require a seismic gas shutoff valve?', a: 'Under LAMC 94.1216, buildings with fuel gas piping need a seismic gas shutoff valve or excess flow shutoff valve before an agreement of sale or close of escrow, and LADBS notes call for one on work over $10,000. The ordinance says the valve must be installed by a contractor licensed in the appropriate classification.' },
+      { q: 'Who is responsible for a broken sewer line in Los Angeles?', a: 'LA Sanitation says property owners are responsible for maintaining and repairing their entire private sewer lateral, from the building all the way to the street connection, including the part between the property line and the middle of the street. LA Sanitation also offers a rebate of up to $300 for a camera inspection while funds last.' },
+      { q: 'What rebates can LA plumbing customers get from LADWP?', a: 'LADWP currently lists a $250 rebate for replacing a toilet of 1.6 gallons per flush or more with one of 1.1 or less, up to $150 for a flow monitoring or leak detection device, free showerheads and aerators, and up to $2,500 for a qualifying heat pump water heater with a final approved permit. Check LADWP’s pages for current rules.' },
+      { q: 'How much deposit can a California plumber take?', a: 'For home improvement contracts, section 7159.5 of the Business and Professions Code says the down payment cannot exceed $1,000 or 10% of the contract amount, whichever is less. Many contracts also come with a three-day right to cancel, or five days for buyers 65 and older, so online deposits should respect both limits.' },
+      { q: 'How much does a SaySites website for a Los Angeles plumber cost?', a: 'The Site plan is $15 a month after a 7-day free trial, with hosting, your own domain, service and service area pages, a job request form on every page and a leads pipeline. You can ask for a free redesign first to see your current website rebuilt with your own content before you decide.' },
+    ],
+    about: ['Plumber website design', 'Los Angeles, California', 'California Contractors State License Board', 'Los Angeles plumbing permits'],
+    published: '2026-12-08',
+    status: 'published',
+  },
   // The pillar guides, one a day after these (lib/articles-pillars).
   ...PILLAR_ARTICLES,
 ]
