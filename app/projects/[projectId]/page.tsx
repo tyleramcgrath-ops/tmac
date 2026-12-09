@@ -1,25 +1,36 @@
 'use client'
 
-// Project workspace entry. New projects land in the connect-first onboarding
-// (confirm site → run first audit → connect WordPress/Google); once a real
-// audit exists the project opens in the full Command Center dashboard. All data
-// is server-side and persisted — the dashboard derives its views from the
-// latest scan, never from localStorage.
+// Project workspace entry. A project opens directly in the Command Center —
+// there is no onboarding wizard in front of it. A brand-new project (no scan
+// rows at all) starts its first audit automatically, so creating a project from
+// a URL is the whole setup: enter the site, watch the audit, read the results.
+//
+// WordPress and Google are optional and live in the dashboard's Setup group, so
+// nothing has to be connected before the first audit can run.
+//
+// All data is server-side and persisted — the dashboard derives its views from
+// the latest scan, never from localStorage.
 
-import { use, useCallback, useEffect, useState } from 'react'
+import { use, useCallback, useEffect, useRef, useState } from 'react'
 import Link from 'next/link'
 import { api, ApiError, type ProjectDTO, type ScanSummary } from '../../lib/client'
 import { EmptyState, Spinner } from '../../lib/ui'
 import { ProjectDashboard } from './_components/ProjectDashboard'
-import { ConnectFirst } from './_components/ConnectFirst'
-
-type Mode = 'loading' | 'wizard' | 'dashboard'
 
 export default function ProjectDetailPage({ params }: { params: Promise<{ projectId: string }> }) {
   const { projectId } = use(params)
   const [project, setProject] = useState<ProjectDTO | null>(null)
   const [scans, setScans] = useState<ScanSummary[]>([])
-  const [mode, setMode] = useState<Mode>('loading')
+  const [loaded, setLoaded] = useState(false)
+  // Decided once, on first load, from the server's own record: a project with
+  // no scan rows has never been audited, so run the first one unprompted.
+  //
+  // This is deliberately "no rows at all", not "no COMPLETED scan". startScan
+  // writes a row before the crawl begins and a failure marks that row failed,
+  // so a site that cannot be crawled (a hosting firewall, say) is attempted
+  // exactly once and never re-attempted on every later visit.
+  const [autoStart, setAutoStart] = useState(false)
+  const decided = useRef(false)
   const [error, setError] = useState('')
 
   const load = useCallback(async () => {
@@ -27,15 +38,11 @@ export default function ProjectDetailPage({ params }: { params: Promise<{ projec
       const { project, scans } = await api.getProject(projectId)
       setProject(project)
       setScans(scans)
-      // Decide the entry mode only once, on first load: returning projects with
-      // a completed audit open straight into the dashboard; brand-new ones start
-      // in onboarding. Later reloads (after running an audit) never yank the user
-      // out of whichever surface they're on.
-      setMode((prev) => {
-        if (prev !== 'loading') return prev
-        const hasScan = scans.some((s) => s.status === 'completed' || s.status === 'complete')
-        return hasScan ? 'dashboard' : 'wizard'
-      })
+      if (!decided.current) {
+        decided.current = true
+        setAutoStart(scans.length === 0)
+      }
+      setLoaded(true)
     } catch (err) {
       if (err instanceof ApiError && err.status === 404) setError('Project not found, or you do not have access.')
       else setError(err instanceof ApiError ? err.message : 'Could not load project.')
@@ -51,10 +58,7 @@ export default function ProjectDetailPage({ params }: { params: Promise<{ projec
       </div>
     )
   }
-  if (!project || mode === 'loading') return <Spinner label="Loading project…" />
+  if (!project || !loaded) return <Spinner label="Loading project…" />
 
-  if (mode === 'wizard') {
-    return <ConnectFirst project={project} scans={scans} onReload={load} onEnter={() => setMode('dashboard')} />
-  }
-  return <ProjectDashboard project={project} scans={scans} onReload={load} />
+  return <ProjectDashboard project={project} scans={scans} onReload={load} autoStartAudit={autoStart} />
 }

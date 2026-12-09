@@ -2,6 +2,7 @@
 
 import { useEffect, useState } from 'react'
 import Link from 'next/link'
+import { useRouter } from 'next/navigation'
 import { api, ApiError, type ProjectDTO } from '../lib/client'
 import { AppHeader, EmptyState, Field, inputClass, Spinner } from '../lib/ui'
 import { PilotBar } from '../lib/PilotBar'
@@ -36,6 +37,7 @@ export default function ProjectsPage() {
 }
 
 function ProjectsInner({ projects, setProjects, error, creating, setCreating }: { projects: ProjectDTO[]; setProjects: React.Dispatch<React.SetStateAction<ProjectDTO[] | null>>; error: string; creating: boolean; setCreating: (v: boolean) => void }) {
+  const router = useRouter()
   return (
     <div className="space-y-6">
       <div className="flex items-center justify-between">
@@ -44,7 +46,7 @@ function ProjectsInner({ projects, setProjects, error, creating, setCreating }: 
           <p className="text-sm text-[var(--rf-muted)]">Each project is a real website you audit and optimize.</p>
         </div>
         <button onClick={() => setCreating(true)} className="rf-btn-primary rounded-lg px-4 py-2 text-sm font-semibold">
-          New project
+          Audit a website
         </button>
       </div>
 
@@ -56,7 +58,7 @@ function ProjectsInner({ projects, setProjects, error, creating, setCreating }: 
           detail="Create your first project to run a persistent audit. Your projects are stored server-side and survive logout, refresh, and switching devices."
           action={
             <button onClick={() => setCreating(true)} className="rf-btn-primary rounded-lg px-4 py-2 text-sm font-semibold">
-              Create a project
+              Audit a website
             </button>
           }
         />
@@ -79,6 +81,10 @@ function ProjectsInner({ projects, setProjects, error, creating, setCreating }: 
           onCreated={(p) => {
             setCreating(false)
             setProjects((prev) => [...(prev ?? []), p])
+            // Go straight to the project. It has no scan rows yet, so the
+            // dashboard starts the first audit on arrival — entering the URL
+            // is the whole flow.
+            router.push(`/projects/${p.id}`)
           }}
         />
       )}
@@ -92,6 +98,10 @@ function CreateProjectModal({ onClose, onCreated }: { onClose: () => void; onCre
   const [locations, setLocations] = useState('')
   const [error, setError] = useState('')
   const [saving, setSaving] = useState(false)
+  // Everything except the website is optional and starts out of the way. The
+  // extra fields still feed the recommendation engine when supplied, so they
+  // are collapsed, not deleted.
+  const [showDetails, setShowDetails] = useState(false)
 
   async function submit(e: React.FormEvent) {
     e.preventDefault()
@@ -123,37 +133,70 @@ function CreateProjectModal({ onClose, onCreated }: { onClose: () => void; onCre
         onSubmit={submit}
         className="rf-card max-h-[90vh] w-full max-w-lg space-y-4 overflow-y-auto p-6"
       >
-        <h2 className="text-lg font-semibold text-white">New project</h2>
-        <div className="grid gap-4 sm:grid-cols-2">
-          <Field label="Domain">
-            <input required placeholder="example.com" className={inputClass} value={form.domain} onChange={(e) => setForm({ ...form, domain: e.target.value })} />
-          </Field>
-          <Field label="Name">
-            <input placeholder="Acme Inc." className={inputClass} value={form.name} onChange={(e) => setForm({ ...form, name: e.target.value })} />
-          </Field>
-          <Field label="Industry">
-            <input className={inputClass} value={form.industry} onChange={(e) => setForm({ ...form, industry: e.target.value })} />
-          </Field>
-          <Field label="Primary conversion goal">
-            <input placeholder="Book a consultation" className={inputClass} value={goal} onChange={(e) => setGoal(e.target.value)} />
-          </Field>
-          <Field label="Target locations">
-            <input placeholder="Austin, TX" className={inputClass} value={locations} onChange={(e) => setLocations(e.target.value)} />
-          </Field>
+        <div>
+          <h2 className="text-lg font-semibold text-white">Audit a website</h2>
+          <p className="mt-1 text-sm text-[var(--rf-muted)]">
+            Enter the site and RankForge starts the audit straight away. Nothing else is required.
+          </p>
         </div>
-        <Field label="Business model / what they sell">
-          <textarea rows={2} className={inputClass} value={form.businessProfile} onChange={(e) => setForm({ ...form, businessProfile: e.target.value })} />
+
+        <Field label="Website">
+          <input
+            required
+            autoFocus
+            type="text"
+            inputMode="url"
+            autoComplete="url"
+            placeholder="example.com"
+            className={inputClass}
+            value={form.domain}
+            onChange={(e) => setForm({ ...form, domain: e.target.value })}
+          />
         </Field>
-        <Field label="Notes">
-          <textarea rows={2} className={inputClass} value={form.notes} onChange={(e) => setForm({ ...form, notes: e.target.value })} />
-        </Field>
+
+        {!showDetails ? (
+          <button
+            type="button"
+            onClick={() => setShowDetails(true)}
+            className="text-sm text-[var(--rf-blue-bright)] underline-offset-2 hover:underline"
+          >
+            Add details (optional)
+          </button>
+        ) : (
+          <div className="space-y-4 border-t border-[var(--rf-card-line)] pt-4">
+            <p className="text-xs text-[var(--rf-faint)]">
+              Optional. These sharpen the recommendations but are never needed to run an audit.
+            </p>
+            <div className="grid gap-4 sm:grid-cols-2">
+              <Field label="Name">
+                <input placeholder="Acme Inc." className={inputClass} value={form.name} onChange={(e) => setForm({ ...form, name: e.target.value })} />
+              </Field>
+              <Field label="Industry">
+                <input className={inputClass} value={form.industry} onChange={(e) => setForm({ ...form, industry: e.target.value })} />
+              </Field>
+              <Field label="Primary conversion goal">
+                <input placeholder="Book a consultation" className={inputClass} value={goal} onChange={(e) => setGoal(e.target.value)} />
+              </Field>
+              <Field label="Target locations">
+                <input placeholder="Austin, TX" className={inputClass} value={locations} onChange={(e) => setLocations(e.target.value)} />
+              </Field>
+            </div>
+            <Field label="Business model / what they sell">
+              <textarea rows={2} className={inputClass} value={form.businessProfile} onChange={(e) => setForm({ ...form, businessProfile: e.target.value })} />
+            </Field>
+            <Field label="Notes">
+              <textarea rows={2} className={inputClass} value={form.notes} onChange={(e) => setForm({ ...form, notes: e.target.value })} />
+            </Field>
+          </div>
+        )}
+
         {error && <p className="rounded-lg bg-red-500/10 px-3 py-2 text-sm text-red-300">{error}</p>}
         <div className="flex justify-end gap-2">
           <button type="button" onClick={onClose} className="rf-btn-ghost rounded-lg px-4 py-2 text-sm">
             Cancel
           </button>
           <button type="submit" disabled={saving} className="rf-btn-primary rounded-lg px-4 py-2 text-sm font-semibold disabled:opacity-60">
-            {saving ? 'Creating…' : 'Create project'}
+            {saving ? 'Starting…' : 'Start audit'}
           </button>
         </div>
       </form>
