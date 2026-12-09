@@ -92,8 +92,8 @@ const SECTION_IDS = ALL_SECTIONS.map((s) => s.id) as [SectionId, ...SectionId[]]
 // arbitrary partial sample.
 const ENTIRE_SITE_MAX_PAGES = 20_000
 
-export function ProjectDashboard({ project, scans, onReload, initialSection = 'command' }: {
-  project: ProjectDTO; scans: ScanSummary[]; onReload: () => void; initialSection?: SectionId
+export function ProjectDashboard({ project, scans, onReload, initialSection = 'command', autoStartAudit = false }: {
+  project: ProjectDTO; scans: ScanSummary[]; onReload: () => void; initialSection?: SectionId; autoStartAudit?: boolean
 }) {
   const router = useRouter()
   const { user, logout } = useAuth()
@@ -184,6 +184,18 @@ export function ProjectDashboard({ project, scans, onReload, initialSection = 'c
       setRunning(false); setProgress('')
     }
   }, [project.id, project.domain, maxPages, running, onReload])
+
+  // A project created from nothing but a URL has never been audited, so run its
+  // first audit without making the user find the button. Guarded by a ref so it
+  // fires once per mount even under StrictMode's double-invoked effects, and
+  // never again afterward: by then a scan row exists, so the parent stops
+  // passing autoStartAudit.
+  const autoFired = useRef(false)
+  useEffect(() => {
+    if (!autoStartAudit || autoFired.current) return
+    autoFired.current = true
+    void runAudit()
+  }, [autoStartAudit, runAudit])
 
   const status = running ? 'loading' : 'done'
   const go = (s: string) => setSection(s as SectionId)
