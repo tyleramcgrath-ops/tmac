@@ -21,7 +21,7 @@
   <nav>
     <a href="#how">How it works</a>
     <a href="#scale">The scale</a>
-    <a href="#pricing">Pricing</a>
+    <a href="#pricing">What it costs</a>
     <a href="/login" class="signin">Sign in</a>
     <a href="/login?start=1" class="btn btn-ink">Start free</a>
   </nav>
@@ -35,10 +35,10 @@
     <h1>Feel every Google update <em>before</em> your traffic does.</h1>
     <p class="lede">SERP Quake reads 48 keywords across 8 industries every six hours and turns how hard the results moved into a magnitude, like an earthquake. A normal day is M2. A core update is M7 and up. When the ground shakes, you know first.</p>
     <div class="cta-row">
-      <a class="btn btn-red" href="/login?start=1">Start your 7-day free trial</a>
+      <a class="btn btn-red" href="/login?start=1">Sign in and start</a>
       <a class="btn btn-ghost" href="/app?demo=1">See the dashboard →</a>
     </div>
-    <p class="fine mono">No card for the trial · Readings every 6 hours · Poisoned results filtered out</p>
+    <p class="fine mono">Free · No card · Readings every 6 hours · Poisoned results filtered out</p>
   </div>
 
   <aside class="reading" aria-live="polite">
@@ -154,29 +154,27 @@
   <p class="fine mono light">× = network shaking vs. a normal day. The class names are calibrated against Google's confirmed updates as readings build up.</p>
 </section>
 
-<!-- ============================================================ pricing -->
+<!-- ============================================================ what it costs
+     Everything is free. There is no Pro tier and no checkout: the access gate
+     is open (php/_lib/access.php). Keeping priced tiers on the page would sell
+     something the server hands out anyway. The #pricing id stays so existing
+     links and the nav still land here. -->
 <section class="pricing" id="pricing">
-  <p class="eyebrow mono">Pricing</p>
-  <h2>Know before your traffic does.</h2>
+  <p class="eyebrow mono">What it costs</p>
+  <h2>Nothing. Sign in and it's yours.</h2>
   <div class="tiers">
-    <div class="tier">
-      <h3>Free</h3>
-      <p class="price mono">$0</p>
-      <ul><li>The live magnitude on this page</li><li>Richter's mood</li><li>The last 7 days of the trace</li></ul>
-      <a class="btn btn-ghost" href="#top" onclick="scrollTo({top:0,behavior:'smooth'});return false">You're looking at it</a>
-    </div>
     <div class="tier tier-pro">
-      <span class="badge mono">7 days free</span>
-      <h3>Pro</h3>
-      <p class="price mono">$29<small>/month</small></p>
+      <span class="badge mono">Free</span>
+      <h3>Everything</h3>
+      <p class="price mono">$0</p>
       <ul><li>The full dashboard</li><li>Complete history and quake log</li><li>All 48 keywords at every reading</li><li>Fault lines by industry</li><li>The worked math behind every number</li></ul>
-      <a class="btn btn-red" href="/login?start=1">Start free trial</a>
+      <a class="btn btn-red" href="/login?start=1">Sign in and start</a>
     </div>
     <div class="tier">
-      <h3>Agency</h3>
+      <h3>Your own network</h3>
       <p class="price mono">Let's talk</p>
       <ul><li>Your own keyword network</li><li>Your markets and locations</li><li>Alerts to your Slack</li></ul>
-      <a class="btn btn-ghost" href="mailto:hello@serpquake.com?subject=SERP%20Quake%20Agency">Get in touch</a>
+      <a class="btn btn-ghost" href="mailto:hello@serpquake.com?subject=SERP%20Quake%20custom%20network">Get in touch</a>
     </div>
   </div>
 </section>
@@ -196,8 +194,8 @@
     <div class="richter-final" id="richter-final"></div>
     <div>
       <h2>Let Richter do the worrying.</h2>
-      <p class="lede light">Seven days free. No card.</p>
-      <a class="btn btn-red" href="/login?start=1">Start free trial</a>
+      <p class="lede light">Free. No card.</p>
+      <a class="btn btn-red" href="/login?start=1">Sign in and start</a>
     </div>
   </div>
 </section>
