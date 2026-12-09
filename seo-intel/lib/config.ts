@@ -12,6 +12,12 @@ export const KEY_NAMES = [
   'PAGESPEED_API_KEY',
   'DATAFORSEO_API_KEY',
   'PERPLEXITY_API_KEY',
+  // Render-proxy URL template, e.g. https://proxy.example/?api_key=KEY&url={url}
+  // It embeds the proxy's API key, so it lives on the same encrypted path as a key.
+  'SCRAPE_API_TEMPLATE',
+  // Used as the render proxy when no SCRAPE_API_TEMPLATE is set; Firecrawl's
+  // POST API cannot be expressed as a GET template.
+  'FIRECRAWL_API_KEY',
 ] as const
 
 export type KeyName = (typeof KEY_NAMES)[number]

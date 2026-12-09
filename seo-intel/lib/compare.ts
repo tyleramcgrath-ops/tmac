@@ -243,7 +243,9 @@ export function buildTechnicalIssues(user: PageAnalysis, keyword: string): Techn
   if (!page.https) push('https', 'critical', 'Page is not served over HTTPS', 'HTTPS is a confirmed ranking signal and required for user trust.')
   if (page.mixedContent) push('mixed-content', 'warning', 'Mixed content detected', 'HTTPS page loads images/scripts/styles over insecure http://, which browsers may block.')
   if (!page.indexable) push('noindex', 'critical', 'Page is not indexable', `Meta robots is "${page.metaRobots ?? ''}" — the page cannot rank while noindex is present.`)
-  if (page.redirectChain.length >= 2) push('redirect-chain', 'warning', `Redirect chain of ${page.redirectChain.length} hops`, `Each hop wastes crawl budget and dilutes link equity: ${page.redirectChain.map((r) => r.url).join(' → ')} → ${page.finalUrl}`)
+  // Skipped for a proxied page: its chain is only what the blocked direct
+  // attempt observed, not the hops a visitor would actually follow.
+  if (!page.viaProxy && page.redirectChain.length >= 2) push('redirect-chain', 'warning', `Redirect chain of ${page.redirectChain.length} hops`, `Each hop wastes crawl budget and dilutes link equity: ${page.redirectChain.map((r) => r.url).join(' → ')} → ${page.finalUrl}`)
 
   if (!page.title) push('missing-title', 'critical', 'Missing title tag', 'The title tag is the strongest on-page relevance signal.')
   else if (page.titleLength > 60) push('long-title', 'warning', `Title tag is ${page.titleLength} characters`, 'Titles over ~60 characters get truncated in search results.')

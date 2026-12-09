@@ -68,13 +68,34 @@ export interface RedirectHop {
 export interface CrawlResult {
   url: string
   finalUrl: string
+  /** Origin HTTP status. 0 means not observed — the request failed, or the page came via a proxy. */
   status: number
   redirectChain: RedirectHop[]
   html: string | null
   contentType: string | null
   fetchMs: number
   error: string | null
+  /** Machine-readable reason the page was unreadable. Undefined when `error` is null. */
+  blockedReason?: PageBlockReason
+  /**
+   * Set when the page could only be read through a render proxy because the
+   * direct fetch was blocked. The HTML is the real page, but `status` is 0 and
+   * `redirectChain` holds only what the blocked direct attempt saw — neither is
+   * a statement about what the origin returns. Checks that grade status codes
+   * or redirect hops must skip such a result rather than score it.
+   */
+  viaProxy?: boolean
 }
+
+/** Why a fetched page was rejected before analysis. */
+export type PageBlockReason =
+  | 'http_error'
+  | 'empty_response'
+  | 'waf_challenge'
+  | 'proxy_denial'
+  | 'not_html'
+  | 'no_content'
+  | 'transport_error'
 
 export interface HeadingNode {
   level: 1 | 2 | 3 | 4 | 5 | 6
@@ -106,9 +127,12 @@ export interface ImageInfo {
 export interface PageExtraction {
   url: string
   finalUrl: string
+  /** Origin HTTP status. 0 means not observed (request failed, or read via proxy). */
   status: number
   redirectChain: RedirectHop[]
   crawlError: string | null
+  /** See CrawlResult.viaProxy — status and redirectChain are not origin-observed when set. */
+  viaProxy?: boolean
 
   title: string | null
   titleLength: number
