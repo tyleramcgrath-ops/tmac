@@ -560,8 +560,6 @@ function browserHeaders(ua: string): Record<string, string> {
   }
 }
 
-const BLOCK_STATUSES = new Set([401, 403, 405, 406, 429, 503])
-
 export type FetchVia = 'browser' | 'googlebot' | 'proxy' | 'failed'
 
 export interface FetchResult {
@@ -583,11 +581,19 @@ export async function fetchHtml(
 
   let result = await fetchOnce(url, BROWSER_UA, timeoutMs, maxBytes)
 
-  // Retry as Googlebot if the site blocked the browser request.
-  if (BLOCK_STATUSES.has(result.status) || (!result.html && result.status === 0)) {
+  // Retry as Googlebot if the browser request did not yield a usable page.
+  //
+  // This triggers on the SAME validity check the caller applies afterward, not
+  // on BLOCK_STATUSES alone. A status list can never catch every block: SiteGround
+  // serves its CAPTCHA stub with HTTP 202 — a *success* code — so the old
+  // `BLOCK_STATUSES.has(status)` test skipped the retry entirely and the caller
+  // then reported the 170-byte stub as "document too small".
+  if (!assessPageValidity(result.html, result.status).ok) {
     try {
       const retry = await fetchOnce(url, GOOGLEBOT_UA, timeoutMs, maxBytes)
-      if (!BLOCK_STATUSES.has(retry.status) && retry.html) {
+      // Only take the retry if it is actually usable; otherwise keep the first
+      // result so the reported reason describes the site's real response.
+      if (assessPageValidity(retry.html, retry.status).ok) {
         result = retry
         via = 'googlebot'
       }
@@ -602,7 +608,7 @@ export async function fetchHtml(
   // placeholder, e.g. a ScraperAPI/ScrapingBee/Zyte endpoint including your key.
   //
   // Triggers on the SAME validity check the caller applies afterward — not
-  // just BLOCK_STATUSES/empty-body — so a WAF challenge served with HTTP 200,
+  // just a status list or an empty body — so a WAF challenge served with HTTP 200,
   // or a JS-rendered SPA's near-empty shell HTML (real content, just too
   // small to analyze), also gets a real retry through the render proxy
   // instead of silently skipping the fallback the error message promises.
