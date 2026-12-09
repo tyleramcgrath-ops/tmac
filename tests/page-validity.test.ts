@@ -76,3 +76,49 @@ describe('assessPageValidity — valid pages preserved', () => {
     expect(assessPageValidity(html, 200).ok).toBe(true)
   })
 })
+
+describe('assessPageValidity — SiteGround Anti-Bot AI (regression: tamarindomarketing.com)', () => {
+  // Captured verbatim from https://tamarindomarketing.com/ on 2026-12-09.
+  // SiteGround serves this with HTTP 202 — a SUCCESS code — and a ~170-byte body.
+  // Before the fix: 202 skipped the block-status retry, and the stub fell through
+  // to the MIN_MEANINGFUL_CHARS check, so the audit reported "document too small
+  // to contain meaningful content" for what is actually a hosting firewall.
+  const SG_STUB =
+    '<html><head><link rel="icon" href="data:;">' +
+    '<meta http-equiv="refresh" content="0;/.well-known/sgcaptcha/?r=%2F&y=ipr:34.122.148.211:1796837857.950"></meta>' +
+    '</head></html>'
+
+  it('classifies the 202 CAPTCHA stub as a WAF challenge, not as thin content', () => {
+    const v = assessPageValidity(SG_STUB, 202)
+    expect(v.ok).toBe(false)
+    expect(v.reason).toBe('waf_challenge')
+    expect(v.reason).not.toBe('no_content')
+  })
+
+  it('names SiteGround and the operator-side remedy so the cause is actionable', () => {
+    const detail = assessPageValidity(SG_STUB, 202).detail ?? ''
+    expect(detail).toMatch(/SiteGround/i)
+    expect(detail).toMatch(/Anti-Bot AI/i)
+    expect(detail).toMatch(/SCRAPE_API_TEMPLATE/)
+  })
+
+  it('catches the challenge whatever status it arrives with', () => {
+    for (const status of [200, 202, 403, 503]) {
+      expect(assessPageValidity(SG_STUB, status).reason).toBe('waf_challenge')
+    }
+  })
+})
+
+describe('assessPageValidity — empty responses explain themselves', () => {
+  it('status 0 names the likely cause instead of a bare status', () => {
+    const v = assessPageValidity('', 0)
+    expect(v.ok).toBe(false)
+    expect(v.reason).toBe('empty_response')
+    expect(v.detail).toMatch(/closed the connection/i)
+    expect(v.detail).toMatch(/bot protection|firewall/i)
+  })
+
+  it('an empty body with a real status reports that status', () => {
+    expect(assessPageValidity('', 204).detail).toMatch(/HTTP 204/)
+  })
+})

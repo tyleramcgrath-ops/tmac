@@ -69,8 +69,23 @@ let started = false, client = null;
     const mallory = await mk('mallory@example.com', 'practice');
     const free = await mk('free@example.com', null);
 
-    console.log('\n1. Only a paying plan can keep projects on the server');
+    console.log('\n1. By default every signed-in account keeps projects on the server');
     {
+      delete process.env.PAYWALL;
+      ok(store.canPersist(free), 'a free account can, because there is no paywall');
+      ok(store.canPersist({ plan: 'practice', plan_status: 'canceled' }), 'so can a cancelled one');
+      ok(store.canPersist({ plan: 'agency', plan_status: 'none' }), 'and a plan that was never started');
+      ok(!store.canPersist(null), 'but still nobody is nobody — this is sign-in, not payment');
+      for (const v of ['', 'off', 'true', '1', 'ON']) {
+        process.env.PAYWALL = v;
+        ok(store.canPersist(free), 'PAYWALL=' + JSON.stringify(v) + ' is not "on", so access stays open');
+      }
+      delete process.env.PAYWALL;
+    }
+
+    console.log('\n1b. With PAYWALL=on, only a paying plan can keep projects on the server');
+    {
+      process.env.PAYWALL = 'on';
       ok(store.canPersist(alice), 'an active Practice account can');
       ok(!store.canPersist(free), 'a free account cannot — its history lives in the browser');
       ok(!store.canPersist(null), 'and neither does nobody');
@@ -78,6 +93,7 @@ let started = false, client = null;
          'a past-due card still can: a failed payment on Tuesday should not stop Wednesday\'s work');
       ok(!store.canPersist({ plan: 'practice', plan_status: 'canceled' }), 'a cancelled one cannot');
       ok(!store.canPersist({ plan: 'agency', plan_status: 'none' }), 'a plan that was never started cannot');
+      delete process.env.PAYWALL;
     }
 
     console.log('\n2. A project belongs to the account that made it');
@@ -196,7 +212,8 @@ let started = false, client = null;
       ok(junk.error && junk.status === 404, 'a project id that is not a uuid reads as no such project', JSON.stringify(junk));
     }
 
-    console.log('\n8. The limits the pricing page promises are the limits enforced');
+    console.log('\n8. With PAYWALL=on, the limits the pricing page promises are enforced');
+    process.env.PAYWALL = 'on';
     {
       // The page says Practice includes 10 projects and Agency is unlimited. These assertions are
       // the page, restated: if someone edits one number without the other, this fails.
@@ -233,6 +250,8 @@ let started = false, client = null;
         refused ? 'stopped at ' + refused.i + ': ' + JSON.stringify(refused.r) : '');
       ok((await store.countProjects(db, ag.id)) === 30, 'thirty are held for an Agency account');
     }
+
+    delete process.env.PAYWALL;
 
     console.log('\n9. Deleting an account takes its projects and scans with it');
     {

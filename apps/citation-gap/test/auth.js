@@ -276,7 +276,15 @@ let started = false, client = null;
       const other = await sessionFor('someone-else@example.com');
       ok(other.plan === 'free' && other.plan_status === 'none' && !other.plan_override,
          'any other account is exactly as Stripe left it');
-      ok(!store.canPersist(other), 'and its gates stay shut');
+      // What matters here is that the override is NARROW: it must not reach any
+      // other account's row. Whether a non-overridden row can then persist is
+      // the paywall's business, not the override's — and the paywall is off, so
+      // that question is only meaningful with PAYWALL=on.
+      process.env.PAYWALL = 'on';
+      ok(!store.canPersist(other), 'and with the paywall on, its gates stay shut');
+      ok(store.canPersist(o), 'while the owner override still opens them');
+      delete process.env.PAYWALL;
+      ok(store.canPersist(other), 'with the paywall off, as shipped, it persists like everyone else');
       const lookalike = await sessionFor('x' + owner);
       ok(!lookalike.plan_override && lookalike.plan === 'free', 'a lookalike address is not matched');
 

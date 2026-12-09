@@ -24,19 +24,37 @@ export interface PageValidity {
 const ERROR_STATUS = (status: number) => status >= 400 || status === 0
 
 // Signatures of WAF / bot-challenge interstitials that can arrive with any
-// status code (Cloudflare sometimes serves challenges with 200/503).
-const CHALLENGE_PATTERNS: RegExp[] = [
-  /just a moment\.\.\./i, // Cloudflare JS challenge title
-  /attention required!?\s*\|\s*cloudflare/i,
-  /cf-browser-verification|cf_chl_|challenge-platform/i,
-  /checking your browser before accessing/i,
-  /ddos protection by/i,
-  /verify you are a human|are you a robot/i,
-  /<title>[^<]*access denied[^<]*<\/title>/i,
-  /pardon our interruption/i, // Distil/Imperva
-  /request unsuccessful\. incapsula/i,
-  /captcha-delivery\.com|geo\.captcha/i, // DataDome
-  /px-captcha|_px_/i, // PerimeterX
+// status code. Cloudflare sometimes serves challenges with 200/503; SiteGround
+// serves its CAPTCHA stub with 202, a *success* code, so a challenge can never
+// be recognised by status alone — only by body signature.
+//
+// `detail` names the specific vendor and the operator-side remedy where we can
+// identify it. A challenge misreported as "document too small" sends the user
+// hunting through their SEO settings for a hosting firewall problem.
+const GENERIC_CHALLENGE_DETAIL =
+  'The site served a bot-protection challenge instead of content. The real page could not be read.'
+
+const CHALLENGE_PATTERNS: { re: RegExp; detail?: string }[] = [
+  {
+    // SiteGround Anti-Bot AI. Served as HTTP 202 with a ~170-byte meta-refresh
+    // stub pointing at /.well-known/sgcaptcha/.
+    re: /sgcaptcha/i,
+    detail:
+      "SiteGround's bot protection (Anti-Bot AI) served a CAPTCHA redirect instead of the page. " +
+      'The site itself is fine — the host is blocking automated requests. ' +
+      'Turn off Anti-Bot AI for this site in SiteGround Site Tools → Security, or set SCRAPE_API_TEMPLATE to crawl through a render proxy.',
+  },
+  { re: /just a moment\.\.\./i }, // Cloudflare JS challenge title
+  { re: /attention required!?\s*\|\s*cloudflare/i },
+  { re: /cf-browser-verification|cf_chl_|challenge-platform/i },
+  { re: /checking your browser before accessing/i },
+  { re: /ddos protection by/i },
+  { re: /verify you are a human|are you a robot/i },
+  { re: /<title>[^<]*access denied[^<]*<\/title>/i },
+  { re: /pardon our interruption/i }, // Distil/Imperva
+  { re: /request unsuccessful\. incapsula/i },
+  { re: /captcha-delivery\.com|geo\.captcha/i }, // DataDome
+  { re: /px-captcha|_px_/i }, // PerimeterX
 ]
 
 // Signatures of egress/proxy denial bodies (e.g. corporate gateways).
@@ -50,7 +68,14 @@ const MIN_MEANINGFUL_CHARS = 200 // an HTML doc smaller than this has no analyza
 
 export function assessPageValidity(html: string, status: number): PageValidity {
   if (!html || html.trim().length === 0) {
-    return { ok: false, reason: 'empty_response', detail: `Empty response (status ${status || 'none'}).` }
+    // status 0 means the request threw before any response arrived — the
+    // connection was refused, reset or timed out. By far the most common cause
+    // is a host-level firewall dropping datacenter traffic, so say so rather
+    // than reporting a bare status the user cannot act on.
+    const detail = status
+      ? `The server returned an empty body with HTTP ${status}.`
+      : 'The server closed the connection without replying. This is usually host-level bot protection or a firewall dropping automated requests; a page that loads in your browser can still be unreachable from a datacenter IP.'
+    return { ok: false, reason: 'empty_response', detail }
   }
 
   const head = html.slice(0, 40_000)
@@ -65,13 +90,9 @@ export function assessPageValidity(html: string, status: number): PageValidity {
     }
   }
 
-  for (const re of CHALLENGE_PATTERNS) {
+  for (const { re, detail } of CHALLENGE_PATTERNS) {
     if (re.test(head)) {
-      return {
-        ok: false,
-        reason: 'waf_challenge',
-        detail: 'The site served a bot-protection challenge instead of content. The real page could not be read.',
-      }
+      return { ok: false, reason: 'waf_challenge', detail: detail ?? GENERIC_CHALLENGE_DETAIL }
     }
   }
 

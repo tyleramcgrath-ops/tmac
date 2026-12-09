@@ -50,7 +50,21 @@ function call(handler, { method = 'GET', cookie, query = {}, body } = {}) {
 
 const DAY = 864e5;
 
-test('access: trial for 7 days, then Pro only; past_due keeps access, canceled does not', () => {
+// Never let a test that switches the paywall on leak it into the next one.
+test.afterEach(() => { delete process.env.PAYWALL; });
+
+// The paywall is off unless PAYWALL=on, so this pins the default before the
+// two gate tests below switch it on.
+test('access: by default every signed-in account sees the full seismograph', () => {
+  delete process.env.PAYWALL;
+  const stale = { plan: 'pro', plan_status: 'canceled', created_at: new Date(Date.now() - 400 * 864e5).toISOString() };
+  assert.equal(access(stale).full, true);
+  assert.equal(access(stale).level, 'open');
+  assert.equal(access(null).full, false, 'but signing in is still required');
+});
+
+test('access: trial for 7 days, then Pro only; past_due keeps access, canceled does not — PAYWALL=on', () => {
+  process.env.PAYWALL = 'on';
   const now = Date.parse('2026-11-01T00:00:00Z');
   const fresh = { plan: 'free', plan_status: 'none', created_at: new Date(now - 2 * DAY).toISOString() };
   assert.equal(access(fresh, now).level, 'trial');
@@ -89,7 +103,8 @@ test('feed caches, and serves the last good copy when the source fails', async (
   await assert.rejects(feed.load({ fetchImpl: bad, now: 0 }), /503/);
 });
 
-test('/api/data: signed out 401, trial ended 402, trial and Pro get the seismograph', async () => {
+test('/api/data: signed out 401, trial ended 402, trial and Pro get the seismograph — PAYWALL=on', async () => {
+  process.env.PAYWALL = 'on';
   process.env.DATABASE_URL = 'postgres://fake';
   process.env.QUAKE_DATA_FILE = path.join(ROOT, 'demo-data.json');
   const now = Date.now();

@@ -180,7 +180,14 @@ let started = false, client = null;
       await scan(freeProject, 10, 10, F([]));
       const f2 = await scan(freeProject, 50, 50, F([]));
       r = await alerts.evaluate(db, f2, { send });
-      ok(!r.sent && r.why === 'plan', 'a free account is not mailed even with a rule on the books');
+      ok(r.sent, 'with the paywall off, as shipped, a free account is mailed like everyone else', JSON.stringify(r));
+      // The plan gate still exists; it is just switched off. Prove it still bites
+      // when PAYWALL=on, so the wiring is covered either way.
+      process.env.PAYWALL = 'on';
+      const f3 = await scan(freeProject, 10, 10, F([]));
+      r = await alerts.evaluate(db, f3, { send });
+      ok(!r.sent && r.why === 'plan', 'and with the paywall on, it is not mailed even with a rule on the books');
+      delete process.env.PAYWALL;
 
       await client.query(`INSERT INTO alerts (project_id, metric, direction, threshold) VALUES ($1,'rank','moves_by',1)`, [ownerProject]);
       await scan(ownerProject, 10, 10, F([]));
@@ -264,8 +271,14 @@ let started = false, client = null;
       r = await call({ method: 'GET', query: {}, headers: hdr });
       ok(r.code === 200 && Array.isArray(r.body.alerts) && r.body.alerts[0].rankMovesBy === 7, 'GET returns them beside the schedules');
       const fsid = await login('free@example.com');
-      r = await call({ method: 'PUT', query: { project: freeProject, action: 'alerts' }, headers: { cookie: 'cg_session=' + fsid }, body: { rankMovesBy: 7 } });
-      ok(r.code === 402, 'a free account is told alerts are a paid feature');
+      const freeReq = () => ({ method: 'PUT', query: { project: freeProject, action: 'alerts' },
+                               headers: { cookie: 'cg_session=' + fsid }, body: { rankMovesBy: 7 } });
+      r = await call(freeReq());
+      ok(r.code === 200, 'with the paywall off, as shipped, a free account can set alerts', JSON.stringify(r));
+      process.env.PAYWALL = 'on';
+      r = await call(freeReq());
+      ok(r.code === 402, 'and with the paywall on, it is told alerts are a paid feature');
+      delete process.env.PAYWALL;
       r = await call({ method: 'DELETE', query: { project: aliceProject, action: 'alerts' }, headers: hdr });
       ok(r.code === 200 && r.body.deleted >= 1, 'DELETE ?action=alerts stops them');
       try { await require(path.join(ROOT, 'lib', 'db.js')).pool().end(); } catch (e) {}
