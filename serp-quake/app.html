@@ -121,25 +121,28 @@
   const demo = q.has('demo');
 
   // ------------------------------------------------------------ account
+  // No checkout anywhere in here. The server gate is open (php/_lib/access.php
+  // returns level 'open' unless PAYWALL=on), so an Upgrade button would sell
+  // what every signed-in account already has. The Stripe *portal* link stays:
+  // it is how anyone still on an old subscription reaches Stripe to cancel.
   function acctHtml() {
     if (demo || !session || !session.user) {
-      return '<span class="plan demo mono">Demo</span><a class="btn btn-red" href="https://tylermcgrath.com/serp-quake/login.html?start=1" style="padding:10px 16px">Start free trial</a>';
+      return '<span class="plan demo mono">Demo</span><a class="btn btn-red" href="https://tylermcgrath.com/serp-quake/login.html?start=1" style="padding:10px 16px">Sign in</a>';
     }
     const a = session.access;
-    const chip = a.level === 'pro' ? '<span class="plan pro mono">Pro</span>'
+    const chip = a.level === 'open' ? '<span class="plan pro mono">Free</span>'
+      : a.level === 'pro' ? '<span class="plan pro mono">Pro</span>'
       : a.level === 'trial' ? '<span class="plan trial mono">Trial · ' + a.daysLeft + ' day' + (a.daysLeft === 1 ? '' : 's') + ' left</span>'
       : '<span class="plan mono">Trial ended</span>';
-    const up = a.level === 'pro' ? (session.user.hasBilling ? '<button class="linkbtn" id="portal">Billing</button>' : '')
-      : '<button class="btn btn-red" id="upgrade" style="padding:10px 16px">Upgrade · $29/mo</button>';
-    return chip + up + '<span class="email">' + esc(session.user.email) + '</span><button class="linkbtn" id="signout">Sign out</button>';
+    const po = session.user.hasBilling ? '<button class="linkbtn" id="portal">Billing</button>' : '';
+    return chip + po + '<span class="email">' + esc(session.user.email) + '</span><button class="linkbtn" id="signout">Sign out</button>';
   }
   function bindAcct() {
     const so = $('#signout'); if (so) so.onclick = async () => { await fetch(SQ.api('auth/session'), { method: 'DELETE' }); location.href = './'; };
-    const up = $('#upgrade'); if (up) up.onclick = () => billing('checkout');
     const po = $('#portal'); if (po) po.onclick = () => billing('portal');
   }
   async function billing(action) {
-    if (session && session.billing === false) { alert('Billing is not switched on yet. Your trial keeps working until then.'); return; }
+    if (session && session.billing === false) { alert('Billing is not switched on.'); return; }
     const r = await fetch(SQ.api('stripe?action=') + action, { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ plan: 'pro' }) });
     const j = await r.json().catch(() => ({}));
     if (j.url) location.href = j.url; else alert(j.error || 'Could not reach billing just now.');
@@ -170,10 +173,12 @@
     try { D = await (await fetch('demo-data.json')).json(); render(); } catch (e) {}
     const w = document.createElement('div');
     w.className = 'wall';
-    w.innerHTML = '<div class="box"><div id="rq-wall"></div><div><h2>Your free trial has ended.</h2><p>Richter is still watching Google every six hours. Upgrade to Pro to keep seeing the full seismograph, the quake log and every keyword.</p><button class="btn btn-red" id="wall-up">Upgrade to Pro · $29/mo</button></div></div>';
+    // Unreachable while the gate is open; it only fires if PAYWALL=on is set
+    // again. It points at a human rather than a checkout, because nothing on
+    // this site advertises a price any more.
+    w.innerHTML = '<div class="box"><div id="rq-wall"></div><div><h2>This account cannot see the full seismograph.</h2><p>Richter is still watching Google every six hours. Get in touch and we will switch your access back on.</p><a class="btn btn-red" href="mailto:hello@serpquake.com?subject=SERP%20Quake%20access">Get in touch</a></div></div>';
     document.body.appendChild(w);
     Richter.mount($('#rq-wall')).set(5.5);
-    $('#wall-up').onclick = () => billing('checkout');
   }
 
   // ------------------------------------------------------------ render
