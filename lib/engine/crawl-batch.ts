@@ -19,6 +19,7 @@ import {
   type FixItem,
 } from '../../app/api/seo-scan/analyze'
 import { assessPageValidity } from '../../app/api/seo-scan/page-validity'
+import { networkErrorDetail, proxyConfigured } from '../../app/api/seo-scan/render-proxy'
 import { isSafeFetchTarget } from '../../app/api/seo-scan/url-guard'
 
 // Safety ceiling on total pages per audit — not a target. Batched crawling
@@ -30,6 +31,32 @@ const BATCH = 10 // pages analyzed per call
 const CONCURRENCY = 6
 const REQUEST_BUDGET_MS = 38_000
 const PER_PAGE_TIMEOUT = 8_000
+
+function hostOf(url: string): string {
+  try {
+    return new URL(url).host
+  } catch {
+    return url
+  }
+}
+
+/**
+ * Closing advice for a blocked homepage.
+ *
+ * A render proxy gets past a firewall, so it is worth offering — but only for a
+ * block. It cannot conjure a DNS record, and it is already in use when one is
+ * configured, so promising it in either case is advice that cannot work.
+ */
+function blockedAdvice(homeBlock: BlockedResult | undefined): string {
+  if (homeBlock?.reason === 'dns_error') return ''
+  if (proxyConfigured()) {
+    return ' The render proxy was tried and could not read it either.'
+  }
+  return (
+    ' Set SCRAPE_API_TEMPLATE (a scraping-proxy URL containing {{url}}) or FIRECRAWL_API_KEY in the ' +
+    'environment to enable the render-proxy fallback, or try another domain.'
+  )
+}
 
 export interface BlockedResult {
   url: string
@@ -145,10 +172,10 @@ export async function runCrawlBatch(input: CrawlBatchInput): Promise<CrawlBatchR
     const results = await Promise.all(
       slice.map(async (pageUrl) => {
         try {
-          const { html, finalUrl, status } = await fetchHtml(pageUrl, PER_PAGE_TIMEOUT)
-          return { pageUrl, html, finalUrl, status }
+          const { html, finalUrl, status, netError } = await fetchHtml(pageUrl, PER_PAGE_TIMEOUT)
+          return { pageUrl, html, finalUrl, status, netError }
         } catch {
-          return { pageUrl, html: '', finalUrl: pageUrl, status: 0 }
+          return { pageUrl, html: '', finalUrl: pageUrl, status: 0, netError: undefined }
         }
       })
     )
@@ -158,11 +185,18 @@ export async function runCrawlBatch(input: CrawlBatchInput): Promise<CrawlBatchR
 
       const validity = assessPageValidity(r.html, r.status)
       if (!validity.ok) {
+        // When the request never produced a response, the transport error says
+        // precisely why; the validity gate can only guess from an empty body
+        // and defaults to blaming bot protection. A domain that does not
+        // resolve must not be reported as a firewall.
+        const detail = r.netError
+          ? networkErrorDetail(r.netError, hostOf(r.pageUrl))
+          : validity.detail ?? ''
         blocked.push({
           url: r.pageUrl,
           status: r.status,
-          reason: validity.reason ?? 'unknown',
-          detail: validity.detail ?? '',
+          reason: r.netError === 'dns' ? 'dns_error' : validity.reason ?? 'unknown',
+          detail,
         })
         if (r.pageUrl === stripHash(start)) blockedHome = true
         continue
@@ -233,7 +267,7 @@ export async function runCrawlBatch(input: CrawlBatchInput): Promise<CrawlBatchR
     const homeBlock = blocked.find((b) => b.url === stripHash(start))
     return {
       error: blockedHome
-        ? `This site could not be read: ${homeBlock?.detail ?? 'the homepage is blocked (403).'} No audit was generated — blocked pages are never scored. Set SCRAPE_API_TEMPLATE to enable the proxy fallback, or try another domain.`
+        ? `This site could not be read: ${homeBlock?.detail ?? 'the homepage is blocked (403).'} No audit was generated — blocked pages are never scored.${blockedAdvice(homeBlock)}`
         : 'Could not crawl that site. Check the domain and make sure it is publicly accessible.',
       blocked,
       status: 502,

@@ -22,6 +22,16 @@ import {
   type Signals,
 } from './analyze'
 import { assessPageValidity } from './page-validity'
+import { networkErrorDetail, proxyConfigured as isProxyConfigured } from './render-proxy'
+
+/** Host for a user-facing message; the raw input if it will not parse. */
+function hostOf(url: string): string {
+  try {
+    return new URL(url).host
+  } catch {
+    return url
+  }
+}
 
 export const runtime = 'nodejs'
 export const dynamic = 'force-dynamic'
@@ -78,19 +88,37 @@ export async function POST(request: Request) {
   let signalsDebug: { via: string; status: number; proxyConfigured: boolean } | null = null
   try {
     const fetched = await fetchHtml(url)
-    const { html, finalUrl, status, via, proxyConfigured } = fetched
+    const { html, finalUrl, status, via, proxyConfigured, netError } = fetched
     // INTEGRITY GATE: also catches WAF/bot challenges served with status 200 —
     // those bodies are interstitials, not the site, and must never be scored.
     const validity = assessPageValidity(html, status)
     if (!validity.ok) {
+      // A domain with no DNS record is not a block and no proxy can reach it,
+      // so it gets its own message instead of advice that cannot work.
+      if (netError === 'dns') {
+        return Response.json(
+          {
+            error: networkErrorDetail('dns', hostOf(url)),
+            blockedReason: 'dns_error',
+            ...(debug ? { debug: { via, status, proxyConfigured } } : {}),
+          },
+          { status: 502 }
+        )
+      }
       const blocked = status === 403 || status === 401 || status === 429 ||
-        validity.reason === 'waf_challenge' || validity.reason === 'proxy_denial'
+        validity.reason === 'waf_challenge' || validity.reason === 'proxy_denial' ||
+        netError === 'refused' || netError === 'timeout'
+      const detail = netError ? networkErrorDetail(netError, hostOf(url)) : validity.detail
       return Response.json(
         {
           error: blocked
-            ? `This page could not be read: ${validity.detail ?? 'the site blocks automated requests.'} No score was generated — blocked pages are never analyzed. Set SCRAPE_API_TEMPLATE to enable the proxy fallback, or try another page/domain.`
-            : `The site responded with ${validity.detail ?? `status ${status || 'no content'}`} Try a different page.`,
-          blockedReason: validity.reason,
+            ? `This page could not be read: ${detail ?? 'the site blocks automated requests.'} No score was generated — blocked pages are never analyzed.${
+                proxyConfigured
+                  ? ' The render proxy was tried and could not read it either.'
+                  : ' Set SCRAPE_API_TEMPLATE (a scraping-proxy URL containing {{url}}) or FIRECRAWL_API_KEY in the environment to enable the render-proxy fallback, or try another page/domain.'
+              }`
+            : `The site responded with ${detail ?? `status ${status || 'no content'}`} Try a different page.`,
+          blockedReason: netError ? 'transport_error' : validity.reason,
           ...(debug ? { debug: { via, status, proxyConfigured } } : {}),
         },
         { status: 502 }
@@ -103,7 +131,7 @@ export async function POST(request: Request) {
       {
         error:
           'We could not reach that site. Check the domain and make sure it is publicly accessible.',
-        ...(debug ? { debug: { via: 'failed', status: 0, proxyConfigured: !!process.env.SCRAPE_API_TEMPLATE } } : {}),
+        ...(debug ? { debug: { via: 'failed', status: 0, proxyConfigured: isProxyConfigured() } } : {}),
       },
       { status: 502 }
     )

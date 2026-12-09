@@ -74,6 +74,10 @@ export interface CrawlResult {
   contentType: string | null
   fetchMs: number
   error: string | null
+  /** True when the HTML came from the render proxy rather than a direct fetch. */
+  viaProxy?: boolean
+  /** Set when the request never produced a response; names the transport cause. */
+  netError?: 'dns' | 'timeout' | 'refused' | 'unknown'
 }
 
 export interface HeadingNode {
