@@ -146,7 +146,11 @@ export function extractPage(crawl: CrawlResult): PageExtraction {
     metaDescriptionLength: metaDescription?.length ?? 0,
     canonical,
     metaRobots,
-    indexable: crawl.status === 200 && !noindex,
+    // status 0 on the proxy path means the proxy disclosed no origin status
+    // (see CrawlResult.viaProxy); indexability then rests on the robots
+    // directives in the HTML we did read, rather than on a status we would be
+    // inventing. A proxy that DOES report the origin's status is graded on it.
+    indexable: !noindex && (crawl.status === 200 || (crawl.viaProxy === true && crawl.status === 0)),
     https,
     mixedContent,
     lang,
@@ -355,6 +359,7 @@ function emptyExtraction(crawl: CrawlResult): PageExtraction {
     status: crawl.status,
     redirectChain: crawl.redirectChain,
     crawlError: crawl.error,
+    viaProxy: crawl.viaProxy,
     title: null,
     titleLength: 0,
     metaDescription: null,
