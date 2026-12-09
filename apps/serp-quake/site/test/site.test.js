@@ -4,12 +4,10 @@ const test = require('node:test');
 const assert = require('node:assert/strict');
 const path = require('path');
 const fs = require('fs');
-const crypto = require('crypto');
 
 const ROOT = path.join(__dirname, '..');
 const { access } = require('../lib/access');
 const feed = require('../lib/feed');
-const stripe = require('../lib/stripe');
 
 // A stand-in for lib/db.js that answers the two queries auth.sessionUser makes.
 function fakeDb(users, sessions) {
@@ -50,17 +48,12 @@ function call(handler, { method = 'GET', cookie, query = {}, body } = {}) {
 
 const DAY = 864e5;
 
-test('access: trial for 7 days, then Pro only; past_due keeps access, canceled does not', () => {
+test('access: SERP Quake is free; any signed-in account gets everything, forever', () => {
   const now = Date.parse('2026-11-01T00:00:00Z');
-  const fresh = { plan: 'free', plan_status: 'none', created_at: new Date(now - 2 * DAY).toISOString() };
-  assert.equal(access(fresh, now).level, 'trial');
-  assert.equal(access(fresh, now).daysLeft, 5);
-  assert.equal(access({ ...fresh, created_at: new Date(now - 8 * DAY).toISOString() }, now).full, false);
-  const old = { created_at: new Date(now - 90 * DAY).toISOString(), plan: 'pro' };
-  assert.equal(access({ ...old, plan_status: 'active' }, now).level, 'pro');
-  assert.equal(access({ ...old, plan_status: 'past_due' }, now).full, true);
-  assert.equal(access({ ...old, plan_status: 'canceled' }, now).full, false);
-  assert.equal(access(null).full, false);
+  assert.deepEqual(access(null), { level: 'none', full: false });
+  assert.equal(access({ plan: 'free', plan_status: 'none', created_at: new Date(now - 2 * DAY).toISOString() }).full, true);
+  assert.equal(access({ plan: 'free', plan_status: 'none', created_at: new Date(now - 400 * DAY).toISOString() }).full, true);
+  assert.equal(access({ plan: 'pro', plan_status: 'canceled', created_at: new Date(now - 90 * DAY).toISOString() }).full, true);
 });
 
 test('pulse exposes the needle and mood only, not the instrument', () => {
@@ -89,7 +82,7 @@ test('feed caches, and serves the last good copy when the source fails', async (
   await assert.rejects(feed.load({ fetchImpl: bad, now: 0 }), /503/);
 });
 
-test('/api/data: signed out 401, trial ended 402, trial and Pro get the seismograph', async () => {
+test('/api/data: signed out 401; every signed-in account gets the seismograph, however old', async () => {
   process.env.DATABASE_URL = 'postgres://fake';
   process.env.QUAKE_DATA_FILE = path.join(ROOT, 'demo-data.json');
   const now = Date.now();
@@ -102,18 +95,17 @@ test('/api/data: signed out 401, trial ended 402, trial and Pro get the seismogr
     const data = require('../api/data.js');
     assert.equal((await call(data)).status, 401);
     assert.equal((await call(data, { cookie: 'nope' })).status, 401);
-    const expired = await call(data, { cookie: 's2' });
-    assert.equal(expired.status, 402);
-    assert.equal(expired.body.sweeps, undefined);
-    const trial = await call(data, { cookie: 's1' });
-    assert.equal(trial.status, 200);
-    assert.ok(trial.body.sweeps.length > 100);
+    const old = await call(data, { cookie: 's2' });
+    assert.equal(old.status, 200);
+    assert.ok(old.body.sweeps.length > 100);
+    assert.equal((await call(data, { cookie: 's1' })).status, 200);
     assert.equal((await call(data, { cookie: 's3' })).status, 200);
 
     const session = require('../api/auth/session.js');
     const s = await call(session, { cookie: 's1' });
     assert.equal(s.body.user.email, 'a@x.com');
-    assert.equal(s.body.access.level, 'trial');
+    assert.equal(s.body.access.level, 'member');
+    assert.equal(s.body.access.full, true);
     assert.equal((await call(session)).body.user, null);
   });
   delete process.env.DATABASE_URL;
@@ -128,18 +120,12 @@ test('without a database the site runs in demo mode instead of erroring', async 
   assert.equal((await call(require('../api/data.js'))).status, 503);
 });
 
-test('Stripe webhook signatures: valid accepted, tampered and stale refused', () => {
-  const secret = 'whsec_test';
-  const body = JSON.stringify({ type: 'customer.subscription.updated', data: { object: { status: 'active' } } });
-  const t = Math.floor(Date.now() / 1000);
-  const sig = (ts, b) => 't=' + ts + ',v1=' + crypto.createHmac('sha256', secret).update(ts + '.' + b).digest('hex');
-  assert.equal(stripe.verify(body, sig(t, body), secret).ok, true);
-  assert.equal(stripe.verify(body + ' ', sig(t, body), secret).ok, false);
-  assert.equal(stripe.verify(body, sig(t - 3600, body), secret).ok, false);
-  process.env.STRIPE_PRICE_PRO = 'price_pro';
-  assert.equal(stripe.planForPrice('price_pro'), 'pro');
-  assert.equal(stripe.priceFor('pro'), 'price_pro');
-  delete process.env.STRIPE_PRICE_PRO;
+test('no plan purchase anywhere: no pricing, trial or upgrade copy, and no billing endpoints', () => {
+  for (const page of ['index.html', 'login.html', 'app.html']) {
+    const html = fs.readFileSync(path.join(ROOT, page), 'utf8');
+    assert.doesNotMatch(html, /\$29|free trial|Upgrade|Trial ended|stripe/i, page + ' still sells a plan');
+  }
+  for (const f of ['api/stripe.js', 'api/stripe-webhook.js', 'php/stripe.php', 'php/stripe-webhook.php']) assert.ok(!fs.existsSync(path.join(ROOT, f)), f + ' should be gone');
 });
 
 test('pages only load local scripts and reference files that exist', () => {

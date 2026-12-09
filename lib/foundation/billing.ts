@@ -1,10 +1,5 @@
-// Self-serve billing decisions (Stripe). Pure logic, no Stripe SDK import
-// here — kept testable and separate from lib/foundation/billing/stripe.ts
-// (the actual Stripe API client). Gates ONE thing: whether this org may have
-// RankForge write changes to a live site (Operator deploy, WordPress tab
-// deploy, Internal Links auto-link). Audits, recommendations, diagnostics,
-// and rollback are never gated — a trial ending should never strand a user
-// unable to undo or even see their own site's problems.
+// Billing decisions. RankForge is free: every signed-in user gets every
+// feature, including automatic WordPress deploys. Nothing here blocks anyone.
 
 import type { Organization } from './types'
 
@@ -30,38 +25,14 @@ export interface AutomationGate {
   reason?: string
 }
 
-// Whether this org may auto-deploy a fix right now.
-//   - Billing not configured on this deployment at all (no STRIPE_SECRET_KEY)
-//     → always allowed. Matches every other optional integration: unset means
-//     unconfigured, not "block everyone."
-//   - No `billing` on the org (created before billing existed) → allowed.
-//     Never retroactively locks out an existing org from a field it never had.
-//   - `active` → allowed.
-//   - `trialing` → allowed while trialEndsAt is in the future (or absent).
-//   - `past_due` / `canceled`, or an expired trial → blocked, with an honest,
-//     specific reason (never a generic "forbidden").
-export function isAutomationAllowed(billing: OrgBilling | undefined, stripeConfigured: boolean, nowMs: number): AutomationGate {
-  if (!stripeConfigured) return { allowed: true }
-  if (!billing) return { allowed: true }
-
-  switch (billing.status) {
-    case 'active':
-      return { allowed: true }
-    case 'trialing': {
-      if (!billing.trialEndsAt || Date.parse(billing.trialEndsAt) > nowMs) return { allowed: true }
-      return { allowed: false, reason: 'Your 14-day trial has ended. Upgrade to keep auto-deploying fixes — you can still view every audit and recommendation for free.' }
-    }
-    case 'past_due':
-      return { allowed: false, reason: 'Your last payment failed. Update your payment method to resume automatic fixes.' }
-    case 'canceled':
-      return { allowed: false, reason: 'Your subscription is canceled. Upgrade to resume automatic fixes — your audits and recommendations are still here.' }
-  }
+// Whether this org may auto-deploy a fix right now. RankForge is free for
+// every signed-in user: no trial clock, no subscription, nothing to buy. The
+// signature stays so callers don't change; billing state is ignored.
+export function isAutomationAllowed(_billing?: OrgBilling, _stripeConfigured?: boolean, _nowMs?: number): AutomationGate {
+  return { allowed: true }
 }
 
-// Whole days left in the trial, for the UI banner. null when there's nothing
-// to count down (no trial, already active, billing not configured).
-export function trialDaysRemaining(billing: OrgBilling | undefined, nowMs: number): number | null {
-  if (!billing || billing.status !== 'trialing' || !billing.trialEndsAt) return null
-  const msLeft = Date.parse(billing.trialEndsAt) - nowMs
-  return Math.max(0, Math.ceil(msLeft / (24 * 60 * 60 * 1000)))
+// No trial to count down any more.
+export function trialDaysRemaining(_billing?: OrgBilling, _nowMs?: number): number | null {
+  return null
 }

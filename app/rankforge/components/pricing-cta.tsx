@@ -15,10 +15,10 @@ const TRUST_STRIP = [
 /* ================================================================== */
 
 const PLAN = {
-  name: 'RankForge Pro',
-  price: 49,
-  blurb: 'Everything, for every site you manage. No tiers, no seat limits.',
-  cta: 'Start your 14-day free trial',
+  name: 'RankForge',
+  price: 0,
+  blurb: 'Everything, for every site you manage. No tiers, no seat limits, nothing to buy.',
+  cta: 'Create your free account',
   features: [
     'Full-site audits — the entire site, sitemap-aware, not a capped sample',
     'Technical, content, schema & AI-readiness scoring',
@@ -49,19 +49,19 @@ export function Pricing({ heading = true }: { heading?: boolean } = {}) {
           <div className="mx-auto max-w-2xl text-center">
             <Reveal>
               <span className="rf-mono inline-block rounded-full border border-[var(--rf-card-line)] bg-white/[0.03] px-3 py-1 text-[11px] uppercase tracking-[0.18em] text-[var(--rf-blue-bright)]">
-                Pricing
+                Free
               </span>
             </Reveal>
             <Reveal delay={80}>
               <h2 className="mt-4 text-3xl font-semibold tracking-tight sm:text-4xl">
-                One plan.{' '}
-                <span className="rf-gradient-text">Ruthless ROI.</span>
+                Every feature.{' '}
+                <span className="rf-gradient-text">Free.</span>
               </h2>
             </Reveal>
             <Reveal delay={140}>
               <p className="mt-4 text-[var(--rf-muted)]">
-                Every feature, from day one. Audits, recommendations, and rollback are always free —
-                the trial and subscription only gate automatic WordPress deploys. Cancel anytime.
+                Sign up and everything is unlocked, including automatic WordPress deploys.
+                No trial clock, no card, no plan to buy.
               </p>
             </Reveal>
           </div>
@@ -71,13 +71,13 @@ export function Pricing({ heading = true }: { heading?: boolean } = {}) {
           <Reveal>
             <div className="rf-card rf-topline relative flex h-full flex-col border-[var(--rf-card-line-strong)] p-7 shadow-[0_40px_90px_-40px_rgba(47,107,255,0.6)]">
               <span className="absolute -top-3 left-1/2 -translate-x-1/2 rounded-full bg-gradient-to-r from-[var(--rf-blue-bright)] to-[var(--rf-cyan)] px-3 py-1 text-[11px] font-semibold text-[#04101f]">
-                14-day free trial
+                Free for everyone
               </span>
               <h3 className="text-lg font-semibold">{PLAN.name}</h3>
               <p className="mt-1 text-sm text-[var(--rf-muted)]">{PLAN.blurb}</p>
               <div className="mt-5 flex items-baseline gap-1">
                 <span className="text-4xl font-semibold text-white">${PLAN.price}</span>
-                <span className="text-sm text-[var(--rf-faint)]">/mo, after your trial</span>
+                <span className="text-sm text-[var(--rf-faint)]">forever, no card</span>
               </div>
 
               <a
@@ -152,14 +152,14 @@ export function FinalCTA() {
               <p className="mx-auto mt-5 max-w-xl text-[var(--rf-muted)]">
                 Run a full technical, content, schema, and AI-readiness audit —
                 your entire site, sitemap-aware. See your Fix List before you
-                ever enter a card.
+                connect anything.
               </p>
 
               <div className="mt-8">
                 <ScanForm cta="Run Free SEO Scan" />
               </div>
               <p className="mt-4 text-xs text-[var(--rf-faint)]">
-                No credit card required · Cancel anytime
+                Free · No credit card · Every feature included
               </p>
             </div>
           </div>
@@ -183,7 +183,7 @@ const FOOTER_COLS: {
       { label: 'Features', href: '/features' },
       { label: 'WordPress Deploy', href: '/wordpress' },
       { label: 'Competitor Compare', href: '/agency' },
-      { label: 'Pricing', href: '/pricing' },
+      { label: 'Free plan', href: '/pricing' },
     ],
   },
   {
@@ -197,7 +197,6 @@ const FOOTER_COLS: {
   {
     title: 'Company',
     links: [
-      { label: 'Pricing', href: '/pricing' },
       { label: 'Client area', href: '/projects' },
       { label: 'Start free', href: '/signup' },
     ],

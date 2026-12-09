@@ -7,7 +7,7 @@
 // pages there is no API, so the homepage reads the live payload straight from
 // the data branch, sign-in says accounts are coming, and /app shows the demo.
 // SiteGround: window.SQ_API points every call at api/<name>.php (php/ in this
-// folder), which does sign-in, trials, Stripe and the gated data on MySQL.
+// folder), which does sign-in and the members-only data (free accounts) on MySQL or SQLite.
 'use strict';
 const fs = require('fs');
 const path = require('path');
@@ -19,7 +19,7 @@ const out = path.resolve(outArg || path.join(__dirname, '..', siteground ? 'site
 const DATA_URL = process.env.QUAKE_DATA_URL || 'https://raw.githubusercontent.com/tyleramcgrath-ops/tmac/serp-quake-data/data.json';
 
 // Where real accounts live. The static Pages copy sends Sign in / Start free
-// trial there instead of to a sign-in page it can't power.
+// account there instead of to a sign-in page it can't power.
 const ACCOUNTS_URL = (process.env.SQ_ACCOUNTS_URL || 'https://tylermcgrath.com/serp-quake').replace(/\/$/, '');
 
 function rewrite(html) {

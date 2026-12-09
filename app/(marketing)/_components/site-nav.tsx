@@ -14,7 +14,7 @@ const LINKS = [
   { label: 'Features', href: '/features' },
   { label: 'WordPress', href: '/wordpress' },
   { label: 'Agency', href: '/agency' },
-  { label: 'Pricing', href: '/pricing' },
+  { label: 'Free', href: '/pricing' },
 ]
 
 export function SiteNav() {

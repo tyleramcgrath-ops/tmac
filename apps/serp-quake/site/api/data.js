@@ -1,4 +1,4 @@
-// GET /api/data — the full seismograph, for signed-in accounts on a trial or Pro.
+// GET /api/data — the full seismograph, for any signed-in account (SERP Quake is free).
 const db = require('../lib/db.js');
 const auth = require('../lib/auth.js');
 const { access } = require('../lib/access.js');
@@ -14,7 +14,7 @@ module.exports = async function handler(req, res) {
   catch (e) { console.error('data: session lookup failed:', e && e.message); res.status(500).json({ error: 'Could not read the session.' }); return; }
   if (!user) { res.status(401).json({ error: 'Sign in first.' }); return; }
   const a = access(user);
-  if (!a.full) { res.status(402).json({ error: 'Your free trial has ended.', access: a }); return; }
+  if (!a.full) { res.status(401).json({ error: 'Sign in first.' }); return; }
 
   try {
     res.status(200).json(await feed.load());

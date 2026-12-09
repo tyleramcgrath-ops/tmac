@@ -7,7 +7,6 @@
 const db = require('../../lib/db.js');
 const auth = require('../../lib/auth.js');
 const { access } = require('../../lib/access.js');
-const stripe = require('../../lib/stripe.js');
 
 module.exports = async function handler(req, res) {
   res.setHeader('Cache-Control', 'no-store');
@@ -16,11 +15,10 @@ module.exports = async function handler(req, res) {
     if (!process.env.DATABASE_URL) { res.status(200).json({ user: null, accounts: false }); return; }
     try {
       const user = await auth.sessionUser(db, auth.readCookie(req));
-      if (!user) { res.status(200).json({ user: null, accounts: true, billing: stripe.configured() }); return; }
+      if (!user) { res.status(200).json({ user: null, accounts: true }); return; }
       res.status(200).json({
         accounts: true,
-        billing: stripe.configured(),
-        user: { email: user.email, plan: user.plan, planStatus: user.plan_status, since: user.created_at, hasBilling: !!user.stripe_customer_id },
+        user: { email: user.email, since: user.created_at },
         access: access(user),
       });
     } catch (e) {

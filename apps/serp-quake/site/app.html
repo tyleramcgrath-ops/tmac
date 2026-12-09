@@ -122,26 +122,12 @@
   // ------------------------------------------------------------ account
   function acctHtml() {
     if (demo || !session || !session.user) {
-      return '<span class="plan demo mono">Demo</span><a class="btn btn-red" href="/login?start=1" style="padding:10px 16px">Start free trial</a>';
+      return '<span class="plan demo mono">Demo</span><a class="btn btn-red" href="/login?start=1" style="padding:10px 16px">Create free account</a>';
     }
-    const a = session.access;
-    const chip = a.level === 'pro' ? '<span class="plan pro mono">Pro</span>'
-      : a.level === 'trial' ? '<span class="plan trial mono">Trial · ' + a.daysLeft + ' day' + (a.daysLeft === 1 ? '' : 's') + ' left</span>'
-      : '<span class="plan mono">Trial ended</span>';
-    const up = a.level === 'pro' ? (session.user.hasBilling ? '<button class="linkbtn" id="portal">Billing</button>' : '')
-      : '<button class="btn btn-red" id="upgrade" style="padding:10px 16px">Upgrade · $29/mo</button>';
-    return chip + up + '<span class="email">' + esc(session.user.email) + '</span><button class="linkbtn" id="signout">Sign out</button>';
+    return '<span class="plan pro mono">Full access</span><span class="email">' + esc(session.user.email) + '</span><button class="linkbtn" id="signout">Sign out</button>';
   }
   function bindAcct() {
     const so = $('#signout'); if (so) so.onclick = async () => { await fetch(SQ.api('auth/session'), { method: 'DELETE' }); location.href = './'; };
-    const up = $('#upgrade'); if (up) up.onclick = () => billing('checkout');
-    const po = $('#portal'); if (po) po.onclick = () => billing('portal');
-  }
-  async function billing(action) {
-    if (session && session.billing === false) { alert('Billing is not switched on yet. Your trial keeps working until then.'); return; }
-    const r = await fetch(SQ.api('stripe?action=') + action, { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ plan: 'pro' }) });
-    const j = await r.json().catch(() => ({}));
-    if (j.url) location.href = j.url; else alert(j.error || 'Could not reach billing just now.');
   }
 
   async function boot() {
@@ -152,7 +138,6 @@
       if (!session || !session.user) { location.replace('/login'); return; }
     }
     $('#acct').innerHTML = acctHtml(); bindAcct();
-    if (!demo && !session.access.full) return paywall();
     try {
       const r = await fetch(demo ? 'demo-data.json' : SQ.api('data'), { cache: 'no-store' });
       if (!r.ok) throw new Error((await r.json().catch(() => ({}))).error || 'HTTP ' + r.status);
@@ -164,23 +149,11 @@
     if (!demo) setTimeout(boot, 5 * 60 * 1000);
   }
 
-  async function paywall() {
-    // Show the demo underneath so the wall has something worth paying to see.
-    try { D = await (await fetch('demo-data.json')).json(); render(); } catch (e) {}
-    const w = document.createElement('div');
-    w.className = 'wall';
-    w.innerHTML = '<div class="box"><div id="rq-wall"></div><div><h2>Your free trial has ended.</h2><p>Richter is still watching Google every six hours. Upgrade to Pro to keep seeing the full seismograph, the quake log and every keyword.</p><button class="btn btn-red" id="wall-up">Upgrade to Pro · $29/mo</button></div></div>';
-    document.body.appendChild(w);
-    Richter.mount($('#rq-wall')).set(5.5);
-    $('#wall-up').onclick = () => billing('checkout');
-  }
-
   // ------------------------------------------------------------ render
   function render() {
     const sw = D.sweeps; const latest = sw[sw.length - 1];
     const b = [];
     if (D.mode === 'simulated') b.push('<div class="banner sim"><b>Demo data.</b>This seismogram comes from SERP Quake\'s built-in simulator (a quiet month, a spam update, a poisoning storm and a core update) so you can see the instrument at work. Accounts see the live readings.</div>');
-    if (q.get('billing') === 'done') b.push('<div class="banner"><b>Thanks!</b>Your payment is processing. Pro switches on as soon as Stripe confirms it, usually within a minute.</div>');
     if (latest && latest.interference) b.push('<div class="banner warn"><b>Sensor interference.</b>' + pct(latest.rejectedShare) + ' of the last sweep was rejected as malformed or poisoned, so this sweep is held rather than alarmed on.</div>');
     if (latest && latest.calibrating) b.push('<div class="banner warn"><b>Calibrating.</b>Each keyword needs a few readings to learn its own normal. Magnitudes settle and quake alerts switch on after about two days.</div>');
     $('#banners').innerHTML = b.join('');

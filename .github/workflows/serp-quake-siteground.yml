@@ -1,7 +1,8 @@
 # Deploys the SERP Quake product site to tylermcgrath.com/serp-quake on
 # SiteGround over SSH — same keys and host as tylermcgrath-deploy.yml. The site
 # is static pages plus a PHP API (apps/serp-quake/site/php → serp-quake/api/)
-# that runs sign-in, free trials, Stripe and the gated dashboard on MySQL.
+# that runs sign-in and the members-only dashboard. SERP Quake is free: every
+# signed-in account gets full access, and there is no billing.
 #
 # Reuses the tylermcgrath.com SSH secrets: SG_SSH_HOST, SG_SSH_PORT, SG_SSH_USER,
 # SG_SSH_KEY, SG_SSH_PASSPHRASE, SG_DOC_ROOT (optional).
@@ -11,8 +12,6 @@
 # upgrades, as repo secrets:
 #   SQ_DB_NAME, SQ_DB_USER, SQ_DB_PASS   use a MySQL database instead (Site Tools → Site → MySQL)
 #   SQ_RESEND_API_KEY, SQ_MAIL_FROM      send sign-in links through Resend (more reliable inboxing)
-#   SQ_STRIPE_SECRET_KEY, SQ_STRIPE_PRICE_PRO, SQ_STRIPE_WEBHOOK_SECRET   billing (webhook URL:
-#                                        https://tylermcgrath.com/serp-quake/api/stripe-webhook.php)
 # They're written to serp-quake-config.php NEXT TO public_html, never inside it.
 name: SERP Quake site deploy (SiteGround)
 
@@ -58,9 +57,6 @@ jobs:
           SQ_DB_PASS: ${{ secrets.SQ_DB_PASS }}
           SQ_RESEND_API_KEY: ${{ secrets.SQ_RESEND_API_KEY }}
           SQ_MAIL_FROM: ${{ secrets.SQ_MAIL_FROM }}
-          SQ_STRIPE_SECRET_KEY: ${{ secrets.SQ_STRIPE_SECRET_KEY }}
-          SQ_STRIPE_PRICE_PRO: ${{ secrets.SQ_STRIPE_PRICE_PRO }}
-          SQ_STRIPE_WEBHOOK_SECRET: ${{ secrets.SQ_STRIPE_WEBHOOK_SECRET }}
         run: |
           node -e '
             const e = process.env;
@@ -70,12 +66,10 @@ jobs:
               resend_api_key: e.SQ_RESEND_API_KEY || "",
               mail_from: e.SQ_MAIL_FROM || "SERP Quake <noreply@tylermcgrath.com>",
               app_origin: e.SITE_URL, cookie_path: new URL(e.SITE_URL).pathname,
-              stripe_secret_key: e.SQ_STRIPE_SECRET_KEY || "", stripe_price_pro: e.SQ_STRIPE_PRICE_PRO || "",
-              stripe_webhook_secret: e.SQ_STRIPE_WEBHOOK_SECRET || "",
             };
             const b64 = Buffer.from(JSON.stringify(cfg)).toString("base64");
             require("fs").writeFileSync("serp-quake-config.php", "<?php return json_decode(base64_decode(\x27" + b64 + "\x27), true);\n");
-            console.log("accounts:", e.SQ_DB_NAME ? "MySQL" : "SQLite", "· email:", cfg.resend_api_key ? "Resend" : "SiteGround PHP mail", "· billing:", cfg.stripe_secret_key ? "on" : "off (no SQ_STRIPE_SECRET_KEY)");
+            console.log("accounts:", e.SQ_DB_NAME ? "MySQL" : "SQLite", "· email:", cfg.resend_api_key ? "Resend" : "SiteGround PHP mail");
           '
 
       - name: Set up SSH

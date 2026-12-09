@@ -464,10 +464,6 @@ export const api = {
 
   // ── Billing (Stripe) ──
   billingStatus: (orgId: string) => req<BillingStatusDTO>(`/api/billing/status?orgId=${encodeURIComponent(orgId)}`),
-  billingCheckout: (orgId: string) =>
-    req<{ url: string }>('/api/billing/checkout', { method: 'POST', body: JSON.stringify({ orgId }) }),
-  billingPortal: (orgId: string) =>
-    req<{ url: string }>('/api/billing/portal', { method: 'POST', body: JSON.stringify({ orgId }) }),
 
   // external intelligence (Phase G — Mission Atlas)
   listCompetitors: (projectId: string) =>

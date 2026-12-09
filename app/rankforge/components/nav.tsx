@@ -9,7 +9,7 @@ const LINKS = [
   { label: 'War Room', href: '#war-room' },
   { label: 'AI Readiness', href: '#ai-search' },
   { label: 'Agency', href: '#agency' },
-  { label: 'Pricing', href: '#pricing' },
+  { label: 'Free', href: '#pricing' },
 ]
 
 export function Nav() {

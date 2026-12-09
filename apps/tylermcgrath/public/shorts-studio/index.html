@@ -882,7 +882,7 @@ function renderScriptTab(){
   if(!D)return;
   document.getElementById('script-empty').style.display='none';
   document.getElementById('script-content').style.display='block';
-  document.getElementById('script-meta').innerHTML=`<div style="background:var(--bg3);border:1px solid var(--border);border-radius:8px;padding:10px 12px;margin-bottom:8px"><div style="font-size:15px;font-weight:800;margin-bottom:2px">${esc(D.title||'')}</div><div style="font-size:12px;color:var(--muted)">${esc(D.subtitle||'')} · ${D.duration_seconds}s · ${esc(D.tone||'')}</div></div>`;
+  document.getElementById('script-meta').innerHTML=`<div style="background:var(--bg3);border:1px solid var(--border);border-radius:8px;padding:10px 12px;margin-bottom:8px"><div style="font-size:15px;font-weight:800;margin-bottom:2px">${esc(D.title||'')}</div><div style="font-size:12px;color:var(--muted)">${[D.subtitle?esc(D.subtitle):'', (D.duration_seconds||dur)+'s', D.tone?esc(D.tone):''].filter(Boolean).join(' · ')}</div></div>`;
   document.getElementById('script-hook').innerHTML=`<div style="background:rgba(255,69,0,0.07);border:1px solid rgba(255,69,0,0.2);border-radius:7px;padding:9px 12px;font-size:13px"><span style="font-size:10px;color:var(--acc);font-weight:700;text-transform:uppercase;letter-spacing:1px">Hook</span><br>${esc(D.hook||'')}</div>`;
   let html='';
   (D.scenes||[]).forEach((s,i)=>{
@@ -939,7 +939,17 @@ async function stepFindFootage(){
   const scenes=D.scenes||[];
   const pxKey=getKey('pexelsKey');
   const pbKey=getKey('pixabayKey');
-  if(!pxKey&&!pbKey) toast('No Pexels or Pixabay key — using gradient backgrounds. Add a key in the top nav.','error');
+  const gradientOnly=(document.getElementById('bgModeSelect')?.value==='gradient')||(!pxKey&&!pbKey);
+  if(gradientOnly){
+    // Nothing to search: animated gradients need no footage, so skip straight to captions.
+    if(!pxKey&&!pbKey&&document.getElementById('bgModeSelect')?.value!=='gradient') toast('No Pexels or Pixabay key, so every scene uses an animated gradient. Add a key under API Keys for stock video.','info');
+    for(let i=0;i<scenes.length;i++){sceneVids.push(null);sceneThumbUrls.push(null);}
+    document.getElementById('footageProgress').style.width='100%';
+    wfStep=4;updateStepRail();unlockTabs();renderFootageTab();showCenter('footage-done');
+    setStatus('done','Footage ready');switchRightTab('footage');
+    document.getElementById('buildCaptionsBtn').disabled=false;
+    return;
+  }
 
   // Ask AI for precise visual search queries — separate task from script writing
   document.getElementById('cs-footage-sub').textContent='AI generating visual search terms...';

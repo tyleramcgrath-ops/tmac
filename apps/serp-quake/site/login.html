@@ -15,14 +15,14 @@
 <div class="grain" aria-hidden="true"></div>
 <header class="nav">
   <a class="brand" href="/"><span class="mark" aria-hidden="true"><svg viewBox="0 0 32 32"><path d="M3 17h6l2-6 4 12 3-9 2 3h9"/></svg></span>SERP&nbsp;Quake</a>
-  <nav><a href="/#pricing">Pricing</a><a href="/app?demo=1" class="signin">Demo</a></nav>
+  <nav><a href="/#free">Free access</a><a href="/app?demo=1" class="signin">Demo</a></nav>
 </header>
 <div class="auth">
   <div class="auth-main">
     <form class="auth-card" id="form" novalidate>
       <p class="eyebrow mono" id="eyebrow">Sign in</p>
       <h1 id="title">Welcome back to the observatory.</h1>
-      <p class="lede">Enter your email and we'll send a one-time sign-in link. No password to remember. New here? The same link starts your 7-day free trial, no card needed.</p>
+      <p class="lede">Enter your email and we'll send a one-time sign-in link. No password to remember. New here? The same link creates your free account. Full access, no card, no trial clock.</p>
       <div class="field">
         <label for="email">Email</label>
         <input id="email" name="email" type="email" autocomplete="email" required placeholder="you@company.com">
@@ -45,7 +45,7 @@
   const q = new URLSearchParams(location.search);
   const r = Richter.mount($('#richter')); r.set(1.2);
   Helicorder.mount($('#drum'), { rows: 4, magnitude: 1.5, ink: '#ff6a4d', oldInk: 'rgba(243,236,223,.4)', grid: 'rgba(243,236,223,.06)' });
-  if (q.get('start')) { $('#eyebrow').textContent = '7-day free trial'; $('#title').innerHTML = 'Start watching Google <em>shake</em>.'; }
+  if (q.get('start')) { $('#eyebrow').textContent = 'Free account'; $('#title').innerHTML = 'Start watching Google <em>shake</em>.'; }
 
   const say = (cls, text) => { $('#msg').innerHTML = '<div class="note ' + cls + '">' + text + '</div>'; };
   const reasons = { expired: 'That link expired. Ask for a new one below.', used: 'That link was already used. If you are not signed in, ask for a new one.', invalid: 'That link is not valid. Ask for a new one below.', error: 'Something went wrong signing you in. Try again.' };
