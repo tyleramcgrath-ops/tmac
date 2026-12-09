@@ -190,15 +190,19 @@ let started = false, client = null;
       await client.query('DELETE FROM schedules WHERE project_id=$1', [malloryProject]);
     }
 
-    console.log('\n6. A plan that cannot persist is advanced, not run');
+    console.log('\n6. A schedule that cannot run is advanced, not run');
     {
       await client.query('DELETE FROM schedules'); await client.query('DELETE FROM scans');
       const freeProject = await project(free, 'broke');
       await client.query(
         `INSERT INTO schedules (project_id, cadence, hour_utc, enabled, next_run_at)
          VALUES ($1,'daily',7,true, now() - interval '1 minute')`, [freeProject]);
+      // No paywall by default: the free account is skipped for the reason that
+      // actually stops the scan — no saved search key — not for its plan. What
+      // this section guards is that an unrunnable schedule is ADVANCED rather
+      // than run, which holds either way.
       const out = await schedule.promoteOne(db);
-      ok(out && !out.scanId && /Practice and Agency/.test(out.skipped || ''),
+      ok(out && !out.scanId && /key/i.test(out.skipped || ''),
          'a free account\'s schedule is skipped with the reason', JSON.stringify(out));
       const rows = (await client.query('SELECT next_run_at > now() AS future, enabled FROM schedules')).rows[0];
       ok(rows.future === true && rows.enabled === true,

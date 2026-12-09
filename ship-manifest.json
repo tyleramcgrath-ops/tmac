@@ -1,6 +1,6 @@
 {
   "note": "Written by `node build.js --seal`. build.js refuses to build if a shipped file is missing or does not match the hash here.",
-  "sealedAt": "2026-12-09T17:42:28.223Z",
+  "sealedAt": "2026-12-09T18:24:42.363Z",
   "files": {
     "index.html": {
       "sha256": "9823c5d9ad373b5b4c981698430edec1075a66fcc444e2546cc9738cba5108e8",
@@ -95,8 +95,8 @@
       "bytes": 2591
     },
     "lib/store.js": {
-      "sha256": "06deb0ae5544ae86b4bbbc5899715c032a03e5ba9dd0884f5d0388e08f0f95bc",
-      "bytes": 12395
+      "sha256": "1aa9666880007dc9efdf7e6482479c0de33743b8a9f830b14aabf49442f9a60b",
+      "bytes": 13062
     },
     "lib/keys.js": {
       "sha256": "d7b683fe0efbe54a5883b6d005b4d846a08006a23ff33338df8ed95ec32549a8",

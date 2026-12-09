@@ -124,6 +124,12 @@ let started = false, client = null;
     }
 
     console.log('\n3. A subscription event is what moves the plan');
+    // The canPersist assertions in here are about the paywall GATE responding to
+    // Stripe state, so they run with the gate switched on. Stripe bookkeeping
+    // itself (plan, status, renewal date) is unaffected by the switch; with the
+    // paywall off, every signed-in account persists regardless of plan, which
+    // test/store.js covers in both modes.
+    process.env.PAYWALL = 'on';
     {
       const sub = (status, price, extra) => ({
         type: 'customer.subscription.updated',
@@ -159,6 +165,8 @@ let started = false, client = null;
       ok(p.plan_renews_at === null, 'and clears the renewal date');
       ok(!store.canPersist(await rowFor(alice.id)), 'and the account stops persisting');
     }
+
+    delete process.env.PAYWALL;
 
     console.log('\n4. Events it cannot place change nothing');
     {
