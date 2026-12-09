@@ -602,7 +602,14 @@ export async function fetchHtml(
   // Checked here, once, before anything is spent on it.
   const safe = await isSafeFetchTarget(url)
   if (!safe.ok) {
-    return { html: '', finalUrl: url, status: 0, via: 'failed', proxyConfigured }
+    // The guard resolves the host itself, so a domain with no DNS record is
+    // refused HERE, by returning dns_failed — it never reaches fetch and never
+    // throws. Without this mapping a typo'd domain fell through to the generic
+    // "connection closed" wording and was reported as bot protection, which is
+    // the whole bug. A private address is a different refusal and stays silent
+    // about the cause.
+    const netError = safe.reason === 'dns_failed' ? ('dns' as const) : undefined
+    return { html: '', finalUrl: url, status: 0, via: 'failed', proxyConfigured, netError }
   }
 
   // A throw here means nothing was fetched at all. Catch it rather than let it
