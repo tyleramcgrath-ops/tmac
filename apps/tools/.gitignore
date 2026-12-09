@@ -1,0 +1,7 @@
+# This app builds standalone (its own lockfile, its own Vercel root
+# directory), so it carries its own ignores — the repo root's are anchored
+# with a leading slash and do not reach into apps/.
+node_modules/
+.next/
+next-env.d.ts
+*.tsbuildinfo
