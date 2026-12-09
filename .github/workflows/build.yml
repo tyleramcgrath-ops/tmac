@@ -19,6 +19,7 @@ jobs:
           - apps/north-star-hq
           - apps/reloop
           - apps/saysites
+          - apps/tools
           - seo-intel
           - shorts
     defaults:
