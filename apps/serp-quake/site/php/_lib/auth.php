@@ -3,10 +3,16 @@
 //   - only the sha256 of an emailed token is stored, so a table dump can't log anyone in
 //   - redemption is single-use: one conditional UPDATE wins, a second click finds it used
 //   - the cookie is HttpOnly, Secure, SameSite=Lax, scoped to the site's folder
+//   - signing in is a ONE-TIME step: the session slides forward on every visit
 declare(strict_types=1);
 
 const SQ_TOKEN_TTL = 15 * 60;
-const SQ_SESSION_TTL = 30 * 86400;
+// A year, and renewed on every request (see sq_session_user). Emailing a link is
+// how you GET an account, not a thing you redo on a schedule: at the old fixed
+// 30 days even someone using this daily was signed out and sent back to their
+// inbox, which is the friction this removes. Anyone who visits at all stays
+// signed in indefinitely; only a year of total silence ends it.
+const SQ_SESSION_TTL = 365 * 86400;
 const SQ_COOKIE = 'sq_session';
 
 function sq_normalise_email($raw): ?string {
@@ -59,10 +65,15 @@ function sq_redeem_login_token(PDO $db, string $token): array {
     return ['ok' => true, 'sessionId' => $sid, 'userId' => $row['user_id']];
 }
 
+// Resolving a session also RENEWS it: last_seen_at for telling a live session
+// from an abandoned one, and expires_at pushed a full TTL into the future so an
+// account in use never lapses. The renewal rides on the UPDATE that already had
+// to happen, so it costs no extra round trip. The guard stays `expires_at >
+// now`, so a session that has already lapsed is not resurrected by touching it.
 function sq_session_user(PDO $db, ?string $sid): ?array {
     if (!$sid || !preg_match('/^[0-9a-f]{32}$/', $sid)) return null;
-    $u = $db->prepare('UPDATE sessions SET last_seen_at = ? WHERE id = ? AND expires_at > ?');
-    $u->execute([sq_now(), $sid, sq_now()]);
+    $u = $db->prepare('UPDATE sessions SET last_seen_at = ?, expires_at = ? WHERE id = ? AND expires_at > ?');
+    $u->execute([sq_now(), sq_now() + SQ_SESSION_TTL, $sid, sq_now()]);
     if ($u->rowCount() < 1) return null;
     $s = $db->prepare('SELECT u.* FROM users u JOIN sessions s ON s.user_id = u.id WHERE s.id = ?');
     $s->execute([$sid]);

@@ -18,7 +18,12 @@
 const crypto = require('crypto');
 
 const TOKEN_TTL_MIN = 15;
-const SESSION_TTL_DAYS = 30;
+// A year, and renewed on every request (see sessionUser). Emailing a link is how
+// you GET an account, not a thing you redo on a schedule: at the old fixed 30
+// days even someone using this daily was signed out and sent back to their
+// inbox. Anyone who visits at all stays signed in indefinitely; only a year of
+// total silence ends it.
+const SESSION_TTL_DAYS = 365;
 const COOKIE = 'sq_session';
 
 const sha256 = (s) => crypto.createHash('sha256').update(s).digest();
@@ -87,15 +92,20 @@ async function redeemLoginToken(db, token) {
   });
 }
 
-// Resolving a session also renews last_seen_at, which is what makes an abandoned session
-// distinguishable from a live one later without a second write path.
+// Resolving a session also RENEWS it: last_seen_at keeps an abandoned session
+// distinguishable from a live one, and expires_at is pushed a full TTL into the
+// future so an account in use never lapses and never has to ask for another
+// email. Both ride on the UPDATE that already had to happen, so the renewal
+// costs no extra round trip. The guard stays `expires_at > now()`, so a session
+// that has already lapsed is not resurrected by touching it.
 async function sessionUser(db, sessionId) {
   if (!sessionId) return null;
   const r = await db.query(
-    `UPDATE sessions SET last_seen_at = now()
+    `UPDATE sessions SET last_seen_at = now(),
+                         expires_at = now() + ($2 || ' days')::interval
       WHERE id = $1 AND expires_at > now()
       RETURNING user_id`,
-    [sessionId]
+    [sessionId, String(SESSION_TTL_DAYS)]
   );
   if (!r.rows.length) return null;
   const u = await db.query(

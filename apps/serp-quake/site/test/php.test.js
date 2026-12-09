@@ -92,6 +92,29 @@ test('PHP API: sign-in, trial, paywall, Stripe webhook, sign-out', { skip: !hasP
     s = await (await fetch(base + 'auth/session.php', { headers: { cookie } })).json();
     assert.equal(s.access.level, 'pro');
 
+    // Signing in is a ONE-TIME step. The emailed link mints a session that is
+    // renewed on every visit, so an account in use never lapses back to the
+    // sign-in page. Age the row to the brink and prove a visit pushes it out
+    // again -- at the old fixed 30-day expiry this is exactly where a daily
+    // user got signed out and sent back to their inbox.
+    const sid = cookie.split('=')[1];
+    const expiryOf = () => Number(execFileSync('php', ['-r',
+      `$p=new PDO('sqlite:${db}');$s=$p->query("SELECT expires_at FROM sessions WHERE id='${sid}'");echo $s->fetchColumn();`]).toString());
+    const now = Math.floor(Date.now() / 1000);
+    sql(`UPDATE sessions SET expires_at = ${now + 60} WHERE id = '${sid}'`);
+    assert.ok(expiryOf() <= now + 60, 'session aged to one minute from lapsing');
+    const renewed = await fetch(base + 'auth/session.php', { headers: { cookie } });
+    assert.equal((await renewed.clone().json()).user.email, 'owner@example.com');
+    assert.ok(expiryOf() > now + 300 * 86400, 'a visit pushes the session a year out, so it never lapses in use');
+    // and the browser's copy slides with it, or the row would outlive the cookie
+    assert.match(renewed.headers.get('set-cookie') || '', /sq_session=[0-9a-f]{32};.*Max-Age=31536000/);
+
+    // A session that has ALREADY lapsed is not resurrected by touching it.
+    sql(`UPDATE sessions SET expires_at = ${now - 1} WHERE id = '${sid}'`);
+    assert.equal((await (await fetch(base + 'auth/session.php', { headers: { cookie } })).json()).user, null);
+    assert.equal((await fetch(base + 'data.php', { headers: { cookie } })).status, 401);
+    sql(`UPDATE sessions SET expires_at = ${now + 365 * 86400} WHERE id = '${sid}'`);
+
     // Sign out ends the session server-side, not just the cookie.
     await fetch(base + 'auth/session.php', { method: 'DELETE', headers: { cookie } });
     assert.equal((await fetch(base + 'data.php', { headers: { cookie } })).status, 401);
