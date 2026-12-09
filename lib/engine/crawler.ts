@@ -1,5 +1,13 @@
 import type { CrawlResult, RedirectHop } from './types'
 import { isPrivateHostname } from './validate'
+import { assessPageValidity } from '../../app/api/seo-scan/page-validity'
+import {
+  getRenderProxy,
+  classifyNetworkError,
+  networkErrorDetail,
+  type RenderProxy,
+  type ProxiedPage,
+} from '../../app/api/seo-scan/render-proxy'
 
 // Lightweight page crawler: follows redirects manually so the full chain is
 // recorded, enforces timeouts and a response-size cap, and degrades to a
@@ -16,7 +24,73 @@ const MAX_REDIRECTS = 8
 const MAX_BODY_BYTES = 3 * 1024 * 1024 // 3 MB of HTML is plenty for analysis
 const FETCH_TIMEOUT_MS = 25_000
 
-export async function crawlPage(url: string, device: 'desktop' | 'mobile' = 'desktop'): Promise<CrawlResult> {
+/**
+ * Crawl one page, falling back to the render proxy when a direct fetch cannot
+ * read it.
+ *
+ * Host-level bot protection (SiteGround Anti-Bot AI, Cloudflare and the rest)
+ * refuses datacenter IPs, so a page that loads in a browser can be completely
+ * unreadable from the server this runs on. Without the fallback the audit has
+ * nothing to score; with it, a configured proxy fetches the page from a
+ * residential IP. The proxy is only consulted when the direct attempt produced
+ * nothing usable, so a reachable site never incurs its cost.
+ */
+export async function crawlPage(
+  url: string,
+  device: 'desktop' | 'mobile' = 'desktop'
+): Promise<CrawlResult> {
+  const direct = await crawlDirect(url, device)
+  if (direct.html && assessPageValidity(direct.html, direct.status).ok) return direct
+
+  // No DNS record means there is no host to reach from anywhere, so the proxy
+  // cannot help and is not billed for a typo.
+  if (direct.netError === 'dns') return direct
+
+  // A private address is refused above. Sending it to an external fetcher
+  // instead would launder the request the guard just refused, so the proxy is
+  // not offered a target the direct path would not take.
+  try {
+    if (isPrivateHostname(new URL(url).hostname)) return direct
+  } catch {
+    return direct
+  }
+
+  const proxy = getRenderProxy()
+  if (!proxy) return direct
+
+  try {
+    const page = await fetchThroughProxy(proxy, url)
+    if (page) {
+      // The proxy's own success says nothing about the origin. Judge the page
+      // on the origin status where the proxy discloses it, and otherwise only
+      // on the validity gate that rejects challenge pages and error documents.
+      const status = page.originStatus ?? 200
+      if (assessPageValidity(page.html, status).ok) {
+        return {
+          ...direct,
+          status,
+          html: page.html,
+          contentType: 'text/html',
+          error: null,
+          viaProxy: true,
+          netError: undefined,
+        }
+      }
+    }
+  } catch {
+    /* keep the direct result */
+  }
+  return direct
+}
+
+async function fetchThroughProxy(proxy: RenderProxy, target: string): Promise<ProxiedPage | null> {
+  const { url, init } = proxy.request(target)
+  const res = await fetch(url, { ...init, signal: AbortSignal.timeout(FETCH_TIMEOUT_MS) })
+  if (!res.ok) return null
+  return proxy.readPage(res, MAX_BODY_BYTES)
+}
+
+async function crawlDirect(url: string, device: 'desktop' | 'mobile' = 'desktop'): Promise<CrawlResult> {
   const started = Date.now()
   const redirectChain: RedirectHop[] = []
   let currentUrl = url
@@ -77,11 +151,18 @@ export async function crawlPage(url: string, device: 'desktop' | 'mobile' = 'des
     }
     return failure(url, currentUrl, redirectChain, started, 'Too many redirects.')
   } catch (err) {
-    const message =
-      err instanceof Error && err.name === 'TimeoutError'
-        ? 'The page took too long to respond (timeout).'
-        : `Fetch failed: ${err instanceof Error ? err.message : String(err)}`
-    return failure(url, currentUrl, redirectChain, started, message)
+    // `fetch` reports a non-resolving domain and a dropped connection alike, as
+    // a bare "fetch failed", with the real cause on `err.cause`. Relaying that
+    // string told the user nothing; classify it so the reason is specific and,
+    // above all, so a typo'd domain is not reported as bot protection.
+    const kind = classifyNetworkError(err)
+    let host = currentUrl
+    try {
+      host = new URL(currentUrl).host
+    } catch {
+      /* keep the raw value */
+    }
+    return { ...failure(url, currentUrl, redirectChain, started, networkErrorDetail(kind, host)), netError: kind }
   }
 }
 

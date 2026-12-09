@@ -1,5 +1,11 @@
 import { isSafeFetchTarget } from './url-guard'
 import { assessPageValidity } from './page-validity'
+import {
+  getRenderProxy,
+  classifyNetworkError,
+  type RenderProxy,
+  type ProxiedPage,
+} from './render-proxy'
 // Reusable on-page SEO analysis used by /api/seo-scan.
 //
 // Pure functions over fetched HTML so the same extractor powers both the user's
@@ -562,12 +568,24 @@ function browserHeaders(ua: string): Record<string, string> {
 
 export type FetchVia = 'browser' | 'googlebot' | 'proxy' | 'failed'
 
+export type NetworkErrorKind = 'dns' | 'timeout' | 'refused' | 'unknown'
+
 export interface FetchResult {
   html: string
   finalUrl: string
   status: number
   via: FetchVia
   proxyConfigured: boolean
+  /**
+   * Set only when the request never produced a response at all.
+   *
+   * A domain with no DNS record and a host that drops the connection both
+   * arrive as a bare "fetch failed" with the cause buried on `err.cause`.
+   * Reporting the first as bot protection sends someone to their hosting panel
+   * to fix a spelling mistake, so the cause is carried through to the caller
+   * and the message is chosen from it.
+   */
+  netError?: NetworkErrorKind
 }
 
 export async function fetchHtml(
@@ -575,11 +593,35 @@ export async function fetchHtml(
   timeoutMs = 12_000,
   maxBytes = 3_000_000
 ): Promise<FetchResult> {
-  const template = process.env.SCRAPE_API_TEMPLATE
-  const proxyConfigured = !!template
+  const proxy = getRenderProxy()
+  const proxyConfigured = proxy !== null
   let via: FetchVia = 'browser'
 
-  let result = await fetchOnce(url, BROWSER_UA, timeoutMs, maxBytes)
+  // A target the SSRF guard refuses must not reach the proxy either: handing
+  // it to an external fetcher would launder the very request just refused.
+  // Checked here, once, before anything is spent on it.
+  const safe = await isSafeFetchTarget(url)
+  if (!safe.ok) {
+    return { html: '', finalUrl: url, status: 0, via: 'failed', proxyConfigured }
+  }
+
+  // A throw here means nothing was fetched at all. Catch it rather than let it
+  // escape (which discarded the cause) so the reason can be reported honestly.
+  let result: { html: string; finalUrl: string; status: number }
+  let netError: NetworkErrorKind | undefined
+  try {
+    result = await fetchOnce(url, BROWSER_UA, timeoutMs, maxBytes)
+  } catch (err) {
+    netError = classifyNetworkError(err)
+    result = { html: '', finalUrl: url, status: 0 }
+  }
+
+  // A domain that does not resolve cannot be rescued by another user agent or
+  // by a proxy — there is no host to reach. Stop here instead of spending a
+  // billable proxy call on a typo.
+  if (netError === 'dns') {
+    return { ...result, via: 'failed', proxyConfigured, netError }
+  }
 
   // Retry as Googlebot if the browser request did not yield a usable page.
   //
@@ -596,6 +638,7 @@ export async function fetchHtml(
       if (assessPageValidity(retry.html, retry.status).ok) {
         result = retry
         via = 'googlebot'
+        netError = undefined
       }
     } catch {
       /* keep the first result */
@@ -603,22 +646,43 @@ export async function fetchHtml(
   }
 
   // Final fallback: route through a scraping/render proxy (residential IPs +
-  // JS rendering) for sites behind Cloudflare/WAF bot protection that a direct
-  // datacenter fetch can't pass. Configure SCRAPE_API_TEMPLATE with a {{url}}
-  // placeholder, e.g. a ScraperAPI/ScrapingBee/Zyte endpoint including your key.
+  // JS rendering) for sites behind Cloudflare/WAF/SiteGround bot protection
+  // that a direct datacenter fetch cannot pass. Set SCRAPE_API_TEMPLATE (a GET
+  // URL carrying a {{url}} placeholder) or FIRECRAWL_API_KEY; see render-proxy.
   //
   // Triggers on the SAME validity check the caller applies afterward — not
   // just a status list or an empty body — so a WAF challenge served with HTTP 200,
   // or a JS-rendered SPA's near-empty shell HTML (real content, just too
   // small to analyze), also gets a real retry through the render proxy
   // instead of silently skipping the fallback the error message promises.
-  if (template && !assessPageValidity(result.html, result.status).ok) {
+  if (proxy && !assessPageValidity(result.html, result.status).ok) {
     try {
-      const proxied = template.replace('{{url}}', encodeURIComponent(url))
-      const viaProxy = await fetchOnce(proxied, BROWSER_UA, Math.max(timeoutMs, 25_000), maxBytes)
-      if (assessPageValidity(viaProxy.html, viaProxy.status).ok) {
-        // Keep the original target as finalUrl so link analysis stays correct.
-        return { html: viaProxy.html, finalUrl: url, status: 200, via: 'proxy', proxyConfigured }
+      const { url: proxyUrl, init } = proxy.request(url)
+      const page = await fetchThroughProxy(
+        proxy,
+        proxyUrl,
+        init,
+        Math.max(timeoutMs, 25_000),
+        maxBytes
+      )
+      if (page) {
+        // A proxy's own 200 says only that the PROXY answered; it resolves
+        // redirects and error pages itself. Where it discloses the origin's
+        // status (Firecrawl does), judge the page on THAT, so a 404 relayed
+        // inside a successful proxy reply is still rejected. Where it cannot
+        // be known, 200 stands only because the body passed the same validity
+        // gate that rejects challenge pages and error documents.
+        const originStatus = page.originStatus ?? 200
+        if (assessPageValidity(page.html, originStatus).ok) {
+          // Keep the original target as finalUrl so link analysis stays correct.
+          return {
+            html: page.html,
+            finalUrl: url,
+            status: originStatus,
+            via: 'proxy',
+            proxyConfigured,
+          }
+        }
       }
     } catch {
       /* keep the direct result */
@@ -626,7 +690,26 @@ export async function fetchHtml(
   }
 
   if (!result.html || result.status >= 400) via = 'failed'
-  return { ...result, via, proxyConfigured }
+  return { ...result, via, proxyConfigured, netError }
+}
+
+/** Run one request through the configured proxy, under its own timeout. */
+async function fetchThroughProxy(
+  proxy: RenderProxy,
+  url: string,
+  init: RequestInit,
+  timeoutMs: number,
+  maxBytes: number
+): Promise<ProxiedPage | null> {
+  const controller = new AbortController()
+  const timer = setTimeout(() => controller.abort(), timeoutMs)
+  try {
+    const res = await fetch(url, { ...init, signal: controller.signal })
+    if (!res.ok) return null
+    return await proxy.readPage(res, maxBytes)
+  } finally {
+    clearTimeout(timer)
+  }
 }
 
 async function fetchOnce(
@@ -640,22 +723,19 @@ async function fetchOnce(
 
   // SSRF guard (Phase D.6 P4): follow redirects MANUALLY, validating the
   // resolved address of every hop, so a public URL cannot redirect (or
-  // DNS-rebind) into an internal address. `isProxyUrl` skips the check for a
-  // configured scraping proxy endpoint (trusted, operator-supplied).
-  const isProxy = !!process.env.SCRAPE_API_TEMPLATE && url.startsWith(new URL(process.env.SCRAPE_API_TEMPLATE.replace('{{url}}', 'x')).origin)
+  // DNS-rebind) into an internal address. Every target reaching here is a
+  // caller-supplied site; proxy requests go through fetchThroughProxy, so
+  // there is no bypass to carve out and the guard always applies.
   let current = url
   let status = 0
   let finalUrl = url
   let res: Response
   try {
     for (let hop = 0; hop < 6; hop++) {
-      if (!isProxy) {
-        const safe = await isSafeFetchTarget(current)
-        if (!safe.ok) {
-          clearTimeout(timer)
-          // Surface as a network failure (status 0) — never fetched.
-          return { html: '', finalUrl: current, status: 0 }
-        }
+      const safe = await isSafeFetchTarget(current)
+      if (!safe.ok) {
+        // Surface as a network failure (status 0) — never fetched.
+        return { html: '', finalUrl: current, status: 0 }
       }
       res = await fetch(current, { redirect: 'manual', signal: controller.signal, headers: browserHeaders(ua) })
       status = res.status
