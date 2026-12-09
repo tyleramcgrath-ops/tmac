@@ -18350,6 +18350,354 @@ The Site plan is $15 a month with hosting and your own domain. See what's includ
     published: '2026-12-08',
     status: 'published',
   },
+  {
+    slug: 'real-estate-attorney-website',
+    title: 'Real Estate Attorney Website: Closings, Wire Fraud, Intake',
+    description: 'What a real estate attorney website needs: closing and title pages, a wire fraud warning, the FinCEN rule status, 1031 timing and an intake form that fits.',
+    kind: 'guide',
+    summary: [
+      'A real estate attorney website should tell a visitor in one screen which side of which deals you handle, where you are licensed, and how your fee works, then route buyers, sellers, investors and landlords to their own pages.',
+      'Wire fraud belongs on the site, not just in an email footer. The FBI says business email compromise schemes target everyone in a real estate deal, real estate attorneys included, so publish a plain wire safety page and a phone number clients can verify.',
+      'Time-sensitive federal rules change. FinCEN says a Texas federal court vacated its residential real estate reporting rule on March 19, 2026, and the government has appealed, so date anything you publish about it.',
+      'Explain timing in the reader\'s terms: the Closing Disclosure arrives three business days before closing, and a 1031 exchange has a 45-day identification window and a 180-day outer limit.',
+      'Keep the intake form short and free of bank details. Ask the client\'s role, the property\'s county, the contract and closing dates, and the other party\'s name for a conflict check.',
+    ],
+    hero: { src: 'https://images.unsplash.com/photo-1741156386380-0236c72eb6f9?auto=format&fit=crop&w=1600&h=1000&q=75', alt: 'A hand holds a set of house keys with a small house-shaped tag in the doorway of a bright, empty home' },
+    body: `A real estate attorney website works best when it does three jobs at once: it tells a buyer, seller or investor within seconds whether you handle their kind of deal in their county, it protects them from the wire fraud that targets closings, and it gives them a simple way to send you the facts you need before you call back. The short answer for a firm planning a site: build a separate page for each transaction you actually handle, publish a wire safety page and link it everywhere, explain the closing timeline in plain words with the federal sources linked, date anything you say about rules that are in flux, and keep the intake form to a handful of questions that never ask for account numbers.
+
+This is general information for firms planning a website, not legal advice. Federal rules and your state's lawyer advertising rules change, so check the current text before you publish.
+
+## Who looks for a real estate attorney online?
+
+Real estate clients arrive with very different problems, and a single "Real Estate Law" page cannot serve all of them. The usual groups:
+
+- **Buyers under contract.** They have signed, or are about to, and want someone to review the contract, handle title and run the closing.
+- **Sellers.** Some are working with an agent; some are selling on their own and need a lawyer to draft the contract and prepare the deed.
+- **Families selling an inherited home.** They have questions about who can sign and what the estate needs to do first.
+- **Landlords and tenants.** Leases, security deposits, nonpayment and evictions, depending on which side you represent.
+- **Investors.** Purchases through an LLC, commercial leases and, for some, 1031 exchanges.
+- **Real estate agents and loan officers.** They often check a firm's site before recommending it to a client, and they want to see who to call and how quickly you respond.
+
+Each group searches differently. A first-time buyer types "do I need a lawyer to buy a house," an investor types "1031 exchange attorney," and a landlord types "eviction lawyer for landlords." Give each a page written for that question and a menu that sends them there in one tap.
+
+## What should the first screen of a real estate law firm website say?
+
+Four things, above the fold on a phone:
+
+1. **Which deals you handle, and for whom.** "We represent buyers, sellers and lenders in residential closings across [county] and [county]" is far more useful than "Full-service real estate law."
+2. **Where you are licensed.** Real estate work is tied to the land, so a visitor needs to know right away whether you can handle a property in their state.
+3. **How your fee works.** If you charge flat fees for residential closings, say so and link to a fees page that lists what is included and what is not. If you bill by the hour for disputes, say that too.
+4. **How to reach you.** A tap-to-call phone number, a short form and your office address.
+
+Avoid using the hero for a stock photo of a gavel. A clear sentence about the work, with one photo of your real office or team, tells visitors more.
+
+## Which practice pages does a real estate attorney need?
+
+Only the ones you actually handle, each written to stand on its own:
+
+- **Residential purchases:** contract review, title search and insurance, the closing itself, and what the buyer needs to bring.
+- **Residential sales:** drafting or reviewing the contract, payoffs, the deed and what happens to the proceeds.
+- **Title problems:** liens, gaps in the chain of title, boundary questions and quiet title actions, if you litigate them.
+- **Commercial transactions and leases:** purchases, sales and lease negotiation for business owners.
+- **Landlord or tenant matters:** pick a side if your firm only represents one, and say so.
+- **1031 exchanges:** if you work on them, with the timing rules explained below.
+- **Inherited property:** how a sale works when the owner has died, with a link to your estate or probate pages if you have them.
+
+A page that names the problem in the heading ("Can I sell a house that's still in my late father's name?") and answers it in the first paragraph is the kind of page people bookmark and AI answers quote. Our guide to [writing a practice area page that earns calls](/blog/practice-area-page-that-earns-calls) walks through the structure, and our [estate planning attorney website guide](/blog/estate-planning-attorney-website) covers the related pages for firms that do both.
+
+![A man in a suit holds a small model house in one hand while working a calculator on his desk with the other](https://images.unsplash.com/photo-1626178793926-22b28830aa30?auto=format&fit=crop&w=1400&q=75)
+
+## How should a closing attorney's website handle wire fraud?
+
+Treat it as a core page, not a disclaimer. The FBI's Internet Crime Complaint Center warned in a [June 2023 public service announcement](https://www.ic3.gov/PSA/2023/PSA230609) that the business email compromise scam "targets all participants in real estate transactions," naming buyers, sellers, "real estate attorneys, title companies, and agents." The same notice says that from 2020 to 2022 "there was a 27% increase in victim reports to the IC3 of BECs with a real estate nexus." Its advice to businesses includes: "Use secondary channels or two-factor authentication to verify requests for changes in account information."
+
+The Consumer Financial Protection Bureau gives buyers similar advice in its post on [mortgage closing scams](https://www.consumerfinance.gov/about-us/blog/mortgage-closing-scams-how-protect-yourself-and-your-closing-funds/). It tells them to "Identify two trusted individuals to confirm the closing process and payment instructions," to verify instructions "by using the phone number you previously agreed to," and plainly: "Never follow instructions contained in an email."
+
+Your website is where a client goes to find that trusted phone number, which is why it matters. What to put on it:
+
+1. **A wire safety page** in plain words: how your office sends wiring instructions, that you will never change them by email, and what to do if anyone says otherwise. Only promise what your office actually does.
+2. **One verified phone number**, the same one printed in your engagement letter, shown on every page.
+3. **A short notice near the contact form and in the footer** linking to the wire safety page.
+4. **What to do if money was already sent:** call the bank right away and report it to the FBI at ic3.gov, which is what both federal pages above advise.
+5. **No wiring instructions on the website itself,** not in a PDF and not behind a password page. Send them the way your office has decided is safe.
+
+This is also a trust signal. A buyer comparing two firms will remember the one that explained how it protects their down payment.
+
+## What does the closing timeline look like, and why put it on your site?
+
+Most buyers do not know what happens in the last week before a closing, so they call to ask. A timeline page answers that once. Start with the federal anchor point: the CFPB explains in its [Know Before You Owe post](https://www.consumerfinance.gov/about-us/blog/know-before-you-owe-youll-get-3-days-to-review-your-mortgage-closing-documents/) that borrowers "receive your new, easier-to-use closing document, the Closing Disclosure, three business days before closing," and that if certain terms change, "the lender must give you another three business days to review the updated disclosure."
+
+Then lay out your own process around it, in order: contract signed, title ordered, title commitment reviewed, survey or inspection issues resolved, the Closing Disclosure reviewed, wiring confirmed by phone, final walk-through, closing, recording and the final title policy. Say who does each step, and say what the client needs to bring. If you handle cash deals, give them a separate short version, since they will not get a Closing Disclosure from a lender.
+
+> **Tip:** End the timeline page with "What to send us this week," a short list the client can act on. It turns a reading page into a working page, and it cuts down on repeat calls.
+
+## Should your website mention FinCEN's residential real estate rule?
+
+Only with care, because the rule's status has changed more than once. As of today, FinCEN's own [Residential Real Estate Rule page](https://www.fincen.gov/rre) says: "On March 19, 2026, the U.S. District Court for the Eastern District of Texas issued an order vacating the Residential Real Estate Rule." It adds that FinCEN, with the Department of Justice, "has appealed the decision," and that "While the court's order remains in force, reporting persons are not required to file Real Estate Reports with FinCEN and are not subject to liability if they fail to do so."
+
+If your firm handles transfers to entities and trusts, a short, dated note can help clients who have heard about the rule and are worried. Three rules for writing it:
+
+- Link to FinCEN's page and put the date you checked it next to the text.
+- Do not describe the reporting duty as if it were in force today.
+- Review the note when the appeal moves, and update the date only when you actually change something.
+
+A stale compliance claim on a law firm's website is worse than none, because readers rely on it.
+
+## How should you explain 1031 exchanges on a website?
+
+If you advise on exchanges, the timing rules are what investors search for, and the IRS states them clearly. The [instructions for Form 8824](https://www.irs.gov/pub/irs-pdf/i8824.pdf) say "The replacement property for the exchange must be identified within 45 days" of the transfer, and "The replacement property must be received within 180 days, or by the due date of your tax return (including extensions), whichever is earlier." They also note that "For 2018 and later years, section 1031 like-kind exchange treatment applies only to exchanges of real property."
+
+On your page, put those two deadlines in a small table with a worked example using a made-up date, link the IRS source, and then explain your part of the job: reviewing the contracts, coordinating with the client's tax adviser and the other parties, and making sure the paperwork matches the exchange. Be clear that the page is general information and that the client's own tax adviser should confirm how the rules apply to them.
+
+![An old green typewriter with a sheet of paper reading "Real Estate" rolled into it](https://images.unsplash.com/photo-1652878530627-cc6f063e3947?auto=format&fit=crop&w=1400&q=75)
+
+## What do lawyer advertising rules mean for a real estate firm's website?
+
+Every state has its own version, but most start from the ABA's [Model Rule 7.1](https://www.americanbar.org/groups/professional_responsibility/publications/model_rules_of_professional_conduct/rule_7_1_communication_concerning_a_lawyer_s_services/): "A lawyer shall not make a false or misleading communication about the lawyer or the lawyer's services." The rule goes on to cover statements that leave out a fact needed to keep them from misleading. For a real estate practice, that shows up in a few predictable places:
+
+- **Flat fees.** If you advertise a flat closing fee, list what it does not cover, such as title insurance premiums, recording charges or courier fees, if you pass those through. A low headline number with costs hidden in the fine print is exactly what the rule is aimed at.
+- **Speed.** "Close in 10 days" is a promise you cannot keep alone, since lenders, title and the other side all set the pace. Describe your own turnaround instead, such as how fast you return contract reviews.
+- **Past results and testimonials.** States differ on what is allowed and what disclaimers are needed. Check your state bar's rules before adding either.
+- **Words like "specialist" or "expert."** Many states limit these to lawyers certified by an approved body. Check before using them anywhere, including page titles.
+
+Keep a dated copy of the site when you publish changes, since many states require lawyers to retain advertising.
+
+## What should a real estate attorney's intake form ask?
+
+Ask only what you need to check conflicts, judge urgency and route the inquiry:
+
+- Name, phone number and email
+- Role: buyer, seller, landlord, tenant, investor, lender or agent
+- Property county and state
+- Whether a contract is signed, and the closing date if there is one
+- The other party's name, for a conflict check
+- A short message box
+
+Leave out bank account numbers, wiring details, Social Security numbers and copies of loan documents. Those come later, through whatever secure channel your office uses, after you are engaged. Add one line under the form saying that sending it does not make the person a client.
+
+> **Watch out:** Never let the form's confirmation email include anything that looks like payment instructions. Fraudsters copy real firms' emails, and a confirmation that mentions wiring is a template they can borrow.
+
+## How do clients find a real estate attorney in search and AI answers?
+
+Mostly through local, plain-language searches: "real estate attorney near me," "closing attorney [county]," "who pays for the closing attorney," "can I back out of a house contract." People ask AI assistants the same questions. Four things help a firm's site show up for them:
+
+**Pages that answer real questions well.** Google's guidance on [creating helpful content](https://developers.google.com/search/docs/fundamentals/creating-helpful-content) asks whether a page provides original information and a substantial, complete description of its topic. A closing timeline written from the hundreds you have run meets that test in a way a generic overview does not. Our guide to [writing pages AI answers can quote](/blog/write-pages-ai-answers-can-quote) covers the format.
+
+**A Business Profile that matches the site.** Google's [Business Profile guidelines](https://support.google.com/business/answer/3038177) ask for your real business name without added keywords and include rules for individual practitioners such as lawyers. Keep the name, address, phone number and hours the same everywhere.
+
+**County pages only where they are real.** If you close deals in three counties, a page for each can explain local recording practices, where closings happen and which offices you use. A page for every town in the state with only the name swapped is the kind of doorway page Google's [spam policies](https://developers.google.com/search/docs/essentials/spam-policies) warn against.
+
+**Structured data that matches the page.** Describe the firm with LocalBusiness markup using the most specific type, LegalService, as Google's [local business structured data guide](https://developers.google.com/search/docs/appearance/structured-data/local-business) recommends, and mark up only what visitors can see.
+
+![A man in a light blue blazer points at property listings displayed in a shop window](https://images.unsplash.com/photo-1780733064601-0c9438575fb0?auto=format&fit=crop&w=1400&q=75)
+
+## What pages should a real estate law firm website have?
+
+- **Home:** the deals you handle, where, for whom, the fee line and the wire safety link
+- **Buying a home:** what you do for buyers, step by step
+- **Selling a home:** what you do for sellers, including those selling without an agent
+- **Closing timeline:** the steps, the three-business-day Closing Disclosure and what to send you
+- **Wire safety:** how your office handles funds and what to do if something seems wrong
+- **Fees:** what flat fees cover and what they don't, and how hourly matters are billed
+- **Title problems, commercial, landlord or tenant, 1031 exchanges, inherited property:** one page each, only if you handle them
+- **For agents and lenders:** how to send you a file, turnaround times and who to call
+- **Attorneys and staff:** real names, bar admissions and who handles closings
+- **Contact:** phone, form, address, hours, parking and where closings take place
+
+For the pages every firm site needs regardless of practice area, see our [law firm website checklist](/blog/law-firm-website-checklist), and for budgeting the project, our guide to [what a law firm website costs](/blog/law-firm-website-cost).
+
+## Real estate attorney website checklist
+
+- [ ] First screen names the deals you handle, the counties or state, and the fee model
+- [ ] A separate page for each transaction type you actually handle
+- [ ] Wire safety page linked from every page, the form and the footer
+- [ ] One verified phone number that matches your engagement letter
+- [ ] No wiring instructions anywhere on the site
+- [ ] Closing timeline page with the three-business-day Closing Disclosure rule and the CFPB link
+- [ ] FinCEN rule note, if any, linked to FinCEN and dated
+- [ ] 1031 page, if any, with the 45-day and 180-day rules and the IRS link
+- [ ] Flat fees list what they include and what they do not
+- [ ] No "specialist," testimonials or results until your state's rules are checked
+- [ ] Intake form asks role, county, contract and closing dates and the other party's name
+- [ ] Business Profile name, address and hours match the site
+- [ ] LegalService structured data that describes only what the page shows
+- [ ] A dated copy of the site kept after each change
+
+## How SaySites builds a real estate law firm website
+
+SaySites is a website builder for small businesses, with plans made for law firms, and it gives a real estate practice the structure above without a months-long project. A Law Firm Starter site includes a home page, a page for each practice area, attorney profiles, office pages and a consultation form on every page. Turn on the business law intake questions and the form also asks the other party's name for a conflict check, so you see it before you call back. Search engines read your firm as a LegalService through structured data built from what the page shows, and every page must pass a 95+ speed check before it goes live. New inquiries land in a leads pipeline where you or your staff call back, write notes and set follow-up dates, and a site can be written in Spanish if your clients need it.
+
+Changes are made by saying them in your own words, for example "add a wire safety page and link it in the footer" or "list the three counties where we close." Each one shows up as a draft you approve. Your fees, results, bar admissions and reviews come only from you; SaySites never makes them up, which is how a site stays inside the rules above.
+
+The Law Firm Starter plan is $79 a month. See what a firm site includes on our [websites for law firms](/websites-for/law-firms) page and compare every plan on the [pricing page](/pricing). If you already have a site, [ask for a free redesign](/redesign) and see your own content rebuilt with closing, fee and wire safety pages that are easier to find. Or [start a 7-day free trial](/signup) and put the first version of your real estate practice's site together yourself this week.`,
+    faq: [
+      { q: 'What should a real estate attorney website include?', a: 'Start with which deals you handle, where you are licensed and how your fees work. Then add a page for each transaction type you handle, a closing timeline, a wire safety page, a fees page that lists what flat fees exclude, attorney profiles with bar admissions, and a short intake form that asks for the other party\'s name so you can check conflicts.' },
+      { q: 'Why should a real estate law firm website have a wire fraud warning?', a: 'The FBI says business email compromise schemes target everyone in a real estate deal, including real estate attorneys and title companies. A wire safety page gives clients a verified phone number, explains that your office will not change wiring instructions by email, and tells them to call their bank and report to the FBI if money was sent.' },
+      { q: 'Is FinCEN\'s residential real estate reporting rule in effect?', a: 'FinCEN says a federal court in the Eastern District of Texas vacated the rule on March 19, 2026, that FinCEN and the Justice Department have appealed, and that while the order stays in force, reporting persons do not have to file Real Estate Reports. Check FinCEN\'s page before publishing anything and date your note.' },
+      { q: 'When does a buyer get the Closing Disclosure?', a: 'The CFPB says borrowers receive the Closing Disclosure three business days before closing, and that if certain terms change, the lender must give another three business days to review the updated version. A real estate attorney\'s website can explain this on a closing timeline page, with the CFPB link and the firm\'s own steps around it.' },
+      { q: 'What are the 1031 exchange deadlines a website should explain?', a: 'The IRS instructions for Form 8824 say replacement property must be identified within 45 days and received within 180 days or by the tax return due date, including extensions, whichever is earlier. Since 2018, like-kind treatment applies only to real property. A firm\'s page should link the IRS source and say clients should confirm details with their tax adviser.' },
+      { q: 'Can a real estate attorney advertise a flat closing fee online?', a: 'Many do, but lawyer advertising rules bar misleading statements, including ones that leave out important facts. If you advertise a flat fee, list what it covers and what is passed through separately, such as title premiums or recording charges. Check your state bar\'s current rules, and keep a dated copy of the page.' },
+      { q: 'How much does a SaySites website for a real estate law firm cost?', a: 'The Law Firm Starter plan is $79 a month after a 7-day free trial. It includes practice area pages, attorney profiles, office pages, a consultation form on every page with optional intake questions, LegalService structured data, hosting and a leads pipeline. You can request a free redesign first to see your current site rebuilt with your own content.' },
+    ],
+    about: ['Real estate attorney website', 'Law firm website design', 'Real estate wire fraud', 'Residential real estate closings'],
+    published: '2026-12-09',
+    status: 'published',
+  },
+  {
+    slug: 'philadelphia-plumber-website-design',
+    title: 'Philadelphia Plumber Websites: License and PWD Rules',
+    description: 'How to build a Philadelphia plumber website: city license levels, permit rules, who owns the water and sewer lines, defect notices, HELP loans and Google setup.',
+    kind: 'guide',
+    summary: [
+      'Philadelphia licenses plumbers itself, through the Department of Licenses and Inspections, at three levels: apprentice, journeyman and master. Your website should name the master plumber license your business works under and show each person\'s real level.',
+      'In Philadelphia the property owner is responsible for the water service line and the sewer lateral, including the pipes under the sidewalk. Pages that explain this clearly answer the question most homeowners ask first.',
+      'A plumbing Notice of Defect from the city gives homeowners a short time to fix a problem, and their water can be shut off if they don\'t. A "Got a defect notice?" page meets them at that moment.',
+      'The Water Department offers zero-interest HELP loans and runs lead service line programs. Explain them accurately and say plainly which work you do and which the city\'s own contractors do.',
+      'Set up Google Business Profile as a service-area business if customers don\'t come to you, and use your real business name with no added keywords.',
+    ],
+    hero: { src: 'https://images.unsplash.com/photo-1539651044670-315229da9d2f?auto=format&fit=crop&w=1600&h=1000&q=75', alt: 'A low-angle view down a Philadelphia street with double yellow lines, between tall brick and stone buildings under a cloudy sky' },
+    body: `A Philadelphia plumber's website has to answer questions that a plumber's site in most other cities never gets: which city license do you hold, who pays for the pipe under the sidewalk, what do I do with this defect notice from the Water Department, and can I get a loan for it? The short answer for a plumbing company planning its site: put your Philadelphia master plumber license and your contractor license number in the footer, build a page for each job homeowners actually call about, give water service lines, sewer laterals and Notices of Defect their own pages that link to the city's sources, explain the city's loan and lead programs honestly, and set up Google Business Profile as a service-area business with your real name.
+
+This guide is general information, not legal advice, and city rules change. Check the linked pages before you publish.
+
+## Who licenses plumbers in Philadelphia?
+
+The City does. Philadelphia's Department of Licenses and Inspections issues plumbing licenses at three levels, and each level means something a customer can check.
+
+- **Apprentice.** A [plumber apprentice license](https://www.phila.gov/services/permits-violations-licenses/get-a-license/trade-licenses/get-a-plumber-apprentice-license/) is where the path starts.
+- **Journeyman.** The city's [journeyman plumber license page](https://www.phila.gov/services/permits-violations-licenses/get-a-license/trade-licenses/get-a-journeyman-plumber-license/) explains that the license lets a plumber do plumbing work under a licensed master plumber, and that it does not allow the holder to operate a business.
+- **Master.** The [master plumber license page](https://www.phila.gov/services/permits-violations-licenses/get-a-license/trade-licenses/get-a-master-plumbers-license/) lists time as a registered Philadelphia journeyman, passing the Philadelphia Master Plumber Examination and proof of insurance among the requirements, and says the license is renewed every year.
+
+What this means for your website:
+
+1. **Name the license your business runs under.** "Philadelphia Master Plumber License #____, held by [name]" in the footer tells a homeowner exactly what to look up.
+2. **Use real titles on the team page.** Calling a journeyman a "master plumber" on a website is a claim a customer can check, and one you don't want to get wrong.
+3. **Keep it current.** Since the master license renews each year, put a reminder in the same calendar entry to check that the number on the site is still right.
+
+## Do Philadelphia plumbers have to show a license number in ads?
+
+Check the rule that fits your business. L&I's information sheet on [operating requirements for contractors](https://www.phila.gov/media/20191106104232/Operating-requirements-for-contractors.pdf) says contractors "must display their Contractor License Number on any advertisements," and lists stationery, the place of business, job sites, proposals and vehicles showing the company name. The same sheet notes that work covered by Pennsylvania's Home Improvement Consumer Protection Act on existing one- and two-family homes does not require a Philadelphia contractor license.
+
+Many plumbing companies work on both homes and commercial buildings, so the simplest safe approach is to show every license and registration number you hold in the site footer, which appears on every page. If you are unsure which numbers apply to your work, ask L&I before launch. Our [Philadelphia roofing website guide](/blog/philadelphia-roofing-website-design) covers the state home improvement registration side in more detail.
+
+## Which plumbing jobs need a permit in Philadelphia?
+
+The city's [plumbing permit page](https://www.phila.gov/services/permits-violations-licenses/apply-for-a-permit/building-and-repair-permits/get-a-plumbing-permit/) says installing, altering, replacing or repairing plumbing generally needs a permit, and that a licensed master plumber can apply as the property owner's authorized agent. It also lists work that does not need one, including minor repairs with the same material (such as replacing faucets, valves and parts), removing and reinstalling a toilet when no pipes or fixtures are moved or replaced, and stopping leaks and clearing stoppages.
+
+Customers rarely know any of this, and the question "do I need a permit for that?" is a good one to answer on your service pages. On each page:
+
+- Say in one line whether the job usually needs a permit, based on the city's list, and link the city's page rather than restating it in full.
+- If you pull permits for the work, say so. "We file the plumbing permit for you" is a real reason to hire a licensed company.
+- Don't promise a permit timeline. The city sets that, not you.
+
+![A leaking brass valve with water spraying out of its spout in low light](https://images.unsplash.com/photo-1596394723269-b2cbca4e6313?auto=format&fit=crop&w=1400&q=75)
+
+## Who is responsible for the water and sewer lines in Philadelphia?
+
+The homeowner, for more of the pipe than most homeowners expect. The Philadelphia Water Department's [customer responsibility diagram](https://water.phila.gov/wp-content/uploads/files/customer-responsibility-diagram.pdf) says "customers must repair faulty plumbing that connects our water main to their home," and lists the water service pipe, the curb stop and the supply pipe among the owner's parts. On the sewer side, it says "Customers must also maintain household waste pipes under the sidewalk," including the house drain, the curb trap and the lateral out to the public sewer. The meter, it notes, belongs to PWD.
+
+A July 2026 city post on [getting ready for pipe repairs](https://www.phila.gov/2026-07-29-follow-these-tips-to-get-ready-for-pipe-repairs/) puts it plainly: owners are responsible for the pipes that carry water from the City's mains into the home, including pipes "beneath the sidewalk or roadway," while the City handles the water mains and the public sewer pipes.
+
+This is the most useful page a Philadelphia plumbing site can have. Build a "Water service line and sewer lateral repair" page that:
+
+1. Shows, in words and a simple drawing of your own, where the owner's pipe starts and ends.
+2. Links PWD's diagram so readers can check you.
+3. Explains what a repair usually involves (digging, a street opening, restoring the sidewalk) and which steps you handle.
+4. Says how you price it, even if the answer is "after we inspect." Do not publish a price range you don't actually quote.
+
+## What is a plumbing Notice of Defect, and why give it its own page?
+
+It is the letter that sends many Philadelphians looking for a plumber. A city post on [what to do with a plumbing defect notice](https://www.phila.gov/2024-10-03-got-a-plumbing-defect-notice-heres-what-to-do/) explains that "A defect notice tells you that there's a plumbing issue somewhere between your house and the City's water main," that the owner must pay for the repair, and that "you only have a short time to fix the issue." The July 2026 post adds that the water supply "may be shut off until you make the repairs."
+
+A person holding that notice is ready to hire, and they are anxious. A page titled "Got a Notice of Defect from the Water Department?" should:
+
+- Explain what the notice means in two or three sentences, with the city's link.
+- Tell them to find the deadline printed on their own notice, since the city's post doesn't give one number for every case.
+- Say whether you handle defect repairs and how fast you can inspect.
+- Mention the city's loan program honestly (below).
+- End with a phone number and a short form that asks for the date on the notice.
+
+> **Tip:** Add a small "Got a defect notice?" box to your home page and every service page. It is the single most common reason a Philadelphia homeowner suddenly needs a plumber for pipe they have never seen.
+
+## How should your website explain HELP loans and lead service line programs?
+
+Accurately, and without suggesting the city pays you. The city's [Homeowners Emergency Loan Program page](https://www.phila.gov/programs/homeowners-emergency-loan-program-help/) says HELP "offers zero-interest loans for repairs to water service lines and sewer lines" and that "You'll have 60 months to pay off the loan." It is for owners, and the property can have no more than four units. The defect notice post explains that once a homeowner enrolls, "a PWD contractor repairs your exterior residential plumbing," and that without the loan, "You must hire a licensed plumber without assistance from the City."
+
+That has a direct consequence for your copy. Under HELP, the repair is done by the Water Department's contractor, so unless your company is one of them, don't write "we accept HELP loans." Instead, explain both options side by side: the city's loan with its own contractor, or hiring a licensed plumber privately, and what you offer if they choose you.
+
+Lead service lines are the second big topic. PWD's [lead replacement help page](https://water.phila.gov/lead/replacement-help/) says "In Philadelphia, water service lines (shown in blue) are the responsibility of the homeowner!" and that owners "can apply for a zero-interest loan for the replacement of your Lead Service Line," payable over 60 months. PWD's [service line replacement pilot](https://water.phila.gov/lead/service-line-replacement-pilot-program/) offers free replacements for selected properties in certain North and West Philadelphia ZIP codes that received a letter or email, with replacements starting in fall 2026. The same page says replacing a line privately "can cost between $3,000–$9,000." PWD also ran a free [service line verification program](https://water.phila.gov/service-line/verification/) for invited properties in summer and fall 2026.
+
+A good lead service line page on your site tells the reader how to find out what their line is made of, links each city program with a line on who qualifies, and then says what you do: inspection, replacement, permits and restoring the sidewalk. Update it when the city's programs change, and only then.
+
+![A trench in brown soil with a new blue water pipe and its valves laid along the bottom](https://images.unsplash.com/photo-1693907986952-3cd372e4c9d8?auto=format&fit=crop&w=1400&q=75)
+
+## Who searches for a plumber in Philadelphia, and what do they need?
+
+Three kinds of visitors account for most calls, and each needs something different from the site:
+
+- **Emergencies.** A burst pipe, a sewer backup, no water. They are on a phone, often in a basement, and need a tap-to-call button they can hit with a wet hand and a straight answer on whether you come out now.
+- **Notices and inspections.** A defect notice, a home sale inspection or a landlord who needs work done before a tenant moves in. They want to know you understand the city process.
+- **Planned work.** Water heaters, bathroom and kitchen plumbing, lead line replacement. They compare a few companies, read service pages and look at reviews.
+
+Write the home page for the first group and give the other two their own pages. Name the neighborhoods you really serve on a service area page, with real detail about each, rather than spinning up one thin page per neighborhood, which Google's [spam policies](https://developers.google.com/search/docs/essentials/spam-policies) treat as doorway pages. Philadelphia publishes many city pages in Spanish, and if your crew can work in Spanish, a Spanish version of your key pages helps those customers reach you.
+
+## How should a Philadelphia plumber set up Google Business Profile?
+
+Most plumbing companies go to the customer, so set the profile up as a service-area business. Google's help page on [service-area businesses](https://support.google.com/business/answer/9157481) explains how to list the areas you serve and hide a street address customers don't visit. Its [Business Profile guidelines](https://support.google.com/business/answer/3038177) ask for your real business name, so "Kowalski Plumbing" rather than "Kowalski Plumbing Philadelphia Emergency Sewer Repair 24/7."
+
+Then make the profile and the website agree: the same name, phone number and hours, and the same service area. If you answer emergency calls at night, say exactly when on both. Describe the business to search engines with LocalBusiness markup using the Plumber type, as Google's [local business structured data guide](https://developers.google.com/search/docs/appearance/structured-data/local-business) describes, and mark up only what the page shows. For the wider setup, see our [Google Business Profile setup guide](/blog/google-business-profile-setup-guide).
+
+## What pages should a Philadelphia plumbing website have?
+
+- **Home:** what you do, the area you cover, emergency hours, license numbers and the defect notice box
+- **Emergency plumbing:** what counts as an emergency and how fast you come out
+- **Water service line and sewer lateral repair:** the owner's pipe explained, with PWD's diagram linked
+- **Notice of Defect repairs:** what the notice means and what to do next
+- **Lead service line replacement:** how to check your line and the city programs, explained honestly
+- **Drain and sewer cleaning, water heaters, fixtures and remodel plumbing:** one page each for the work you do
+- **Permits:** a short page on when you pull permits, linking the city's list
+- **Service area:** the neighborhoods you really serve, with real detail
+- **About and team:** real license levels and names
+- **Contact:** phone, form, hours and how to send a photo of the problem
+
+For a fuller list of what every trade site needs, see our [home service website checklist](/blog/home-service-website-checklist).
+
+## Philadelphia plumber website checklist
+
+- [ ] Master plumber license number and holder in the footer
+- [ ] Contractor license and any state registration numbers you hold, also in the footer
+- [ ] Team page with each person's real license level
+- [ ] Service pages that say whether the job usually needs a permit, linking the city's page
+- [ ] Water service line and sewer lateral page with PWD's responsibility diagram linked
+- [ ] "Got a defect notice?" page and a box on every page
+- [ ] HELP loan explained accurately, without suggesting you are paid through it unless you are
+- [ ] Lead service line page linking PWD's programs, updated when they change
+- [ ] Tap-to-call button and emergency hours on every page
+- [ ] Service area page with real neighborhoods and no thin copies
+- [ ] Business Profile set as a service-area business with your real name
+- [ ] Plumber structured data that matches the page
+- [ ] Every page fast on a phone
+
+## How SaySites builds a Philadelphia plumber website
+
+SaySites gives a plumbing company every page in this guide without a long design project. A site comes with a page for each service, service area pages, a tap-to-call button and a job request form on every page. Switch on the home services intake questions and the form asks how soon the customer needs you, the job's ZIP code and whether they own or rent, which matters a lot for defect notices, since only owners qualify for the city's loan. Search engines read your business as a Plumber through structured data that matches the page, nothing goes live until it passes a 95+ speed check, and every request lands in a leads pipeline where you call back, keep notes and follow the job through to booked. You can also have a Spanish version of the site.
+
+You make changes by saying them in plain words, such as "add a box about defect notices to every page" or "put our master plumber license number in the footer." Each change arrives as a draft for you to approve. License numbers, photos, prices and reviews come only from you, and SaySites never makes them up.
+
+The Site plan is $15 a month. See what's included on our [websites for plumbers](/websites-for/plumbers) page and compare plans on the [pricing page](/pricing). Already have a site? [Ask for a free redesign](/redesign) and see your own content rebuilt with service line, defect notice and lead pages that answer what Philadelphia homeowners ask. Or [start a 7-day free trial](/signup) and build it yourself this week. Plumbers in other big cities can compare our [New York City plumber website guide](/blog/new-york-city-plumber-website-design).`,
+    faq: [
+      { q: 'Who licenses plumbers in Philadelphia?', a: 'The City of Philadelphia does, through the Department of Licenses and Inspections. It issues apprentice, journeyman and master plumber licenses. A journeyman works under a licensed master plumber and cannot run a business on that license. A plumbing company\'s website should name the master plumber license it works under and show each team member\'s real license level.' },
+      { q: 'Who pays to fix the water line under the sidewalk in Philadelphia?', a: 'The property owner. The Philadelphia Water Department says customers must repair the plumbing that connects the water main to their home, and must maintain household waste pipes under the sidewalk, including the sewer lateral. The City handles the water mains and public sewer pipes. The water meter belongs to the Water Department.' },
+      { q: 'What is a plumbing Notice of Defect in Philadelphia?', a: 'It is a notice from the City that there is a plumbing problem between a property and the City\'s water main that the owner must pay to fix. The City says owners have only a short time to make the repair and that the water supply may be shut off until they do. The deadline is printed on each notice.' },
+      { q: 'Can a Philadelphia plumber accept HELP loans?', a: 'HELP is the Water Department\'s zero-interest loan for owners, repaid over 60 months, for water service and sewer line repairs and lead service line replacement. The City says that once an owner enrolls, a PWD contractor does the repair. A plumber\'s website should explain the program honestly and not suggest it is paid through HELP unless that is true.' },
+      { q: 'Does plumbing work in Philadelphia need a permit?', a: 'Generally yes for installing, altering, replacing or repairing plumbing, and a licensed master plumber can apply as the owner\'s agent. The City lists exceptions, including minor repairs with the same material, removing and reinstalling a toilet without moving pipes, and stopping leaks or clearing stoppages. Link the City\'s permit page from your service pages.' },
+      { q: 'Should a Philadelphia plumber\'s website show a license number?', a: 'Yes. City guidance says contractors must show their Contractor License Number on advertisements, stationery, vehicles and proposals, with an exception for some home improvement work on one- and two-family homes. Putting every license and registration number you hold in the site footer, along with your master plumber license, covers it on every page.' },
+      { q: 'How much does a SaySites website for a Philadelphia plumber cost?', a: 'The Site plan is $15 a month after a 7-day free trial and includes hosting, your own domain, service and service area pages, a job request form on every page and a leads pipeline. You can ask for a free redesign first to see your current site rebuilt with your own content before you decide.' },
+    ],
+    about: ['Plumber website design', 'Philadelphia, Pennsylvania', 'Philadelphia Department of Licenses and Inspections', 'Philadelphia Water Department'],
+    published: '2026-12-09',
+    status: 'published',
+  },
   // The pillar guides, one a day after these (lib/articles-pillars).
   ...PILLAR_ARTICLES,
 ]
