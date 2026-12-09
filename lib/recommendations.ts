@@ -38,7 +38,14 @@ export function buildRecommendations(args: {
   }
 
   // Content gaps.
-  if (page && contentGap) {
+  //
+  // `page` is non-null even for a page that could not be read — extractPage
+  // returns an empty extraction carrying the crawl error. Every field on it is
+  // zero, so without the crawlError guard a blocked page yields "0 vs median
+  // 587 words" and an instruction to expand it, advice invented about content
+  // nobody has seen. A page we could not read gets the crawl-failed finding
+  // from buildTechnicalIssues and nothing else.
+  if (page && !page.crawlError && contentGap) {
     if (page.wordCount < contentGap.recommendedWordCountMin) {
       recs.push({
         category: 'content',
@@ -85,8 +92,9 @@ export function buildRecommendations(args: {
     }
   }
 
-  // Schema gaps.
-  if (schemaGap && schemaGap.missingTypes.length > 0) {
+  // Schema gaps. An unread page has no schema, so every type a competitor uses
+  // reads as "missing" — guarded for the same reason as the blocks above.
+  if (page && !page.crawlError && schemaGap && schemaGap.missingTypes.length > 0) {
     recs.push({
       category: 'schema',
       issue: `Missing schema types competitors use: ${schemaGap.missingTypes.slice(0, 4).join(', ')}`,
@@ -141,8 +149,10 @@ export function buildRecommendations(args: {
     })
   }
 
-  // AI / GEO.
-  if (page) {
+  // AI / GEO. Same guard as the content block: on an unread page every one of
+  // these reads as absent (no FAQ, no author, no external links) and all three
+  // fire as findings about a page nobody has seen.
+  if (page && !page.crawlError) {
     if (!page.hasFaqSection) {
       recs.push({
         category: 'ai-geo',
