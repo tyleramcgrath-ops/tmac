@@ -36,7 +36,13 @@ env:
 
 jobs:
   deploy:
-    runs-on: ubuntu-latest
+    # Pinned, not ubuntu-latest. The last step drives a real browser against the
+    # deployed site, and `playwright install chromium` refuses an image it has no
+    # build for: when ubuntu-latest moved to 26.04 it failed with
+    # "Playwright does not support chromium on ubuntu26.04-x64" — after the files
+    # were already uploaded and the cache flushed, so the deploy was live but
+    # unverified. Raise this together with the playwright version below.
+    runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@v4
 
