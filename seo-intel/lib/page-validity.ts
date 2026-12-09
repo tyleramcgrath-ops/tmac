@@ -6,16 +6,12 @@
 // (fix recommendations derived from a firewall's denial message). Blocked
 // pages are reported as blocked/unknown, never as findings about the site.
 
+import type { PageBlockReason } from './types'
+
 export interface PageValidity {
   ok: boolean
   // Machine-readable reason a page was rejected. Undefined when ok.
-  reason?:
-    | 'http_error'
-    | 'empty_response'
-    | 'waf_challenge'
-    | 'proxy_denial'
-    | 'not_html'
-    | 'no_content'
+  reason?: PageBlockReason
   // Human-readable detail safe to surface in the UI.
   detail?: string
 }
@@ -42,7 +38,9 @@ const CHALLENGE_PATTERNS: { re: RegExp; detail?: string }[] = [
     detail:
       "SiteGround's bot protection (Anti-Bot AI) served a CAPTCHA redirect instead of the page. " +
       'The site itself is fine — the host is blocking automated requests. ' +
-      'Turn off Anti-Bot AI for this site in SiteGround Site Tools → Security, or set SCRAPE_API_TEMPLATE to crawl through a render proxy.',
+      'Turn off Anti-Bot AI for this site in SiteGround Site Tools → Security, or configure a render ' +
+      'proxy (SCRAPE_API_TEMPLATE or FIRECRAWL_API_KEY in the environment) so blocked pages are ' +
+      'retried through an egress the site accepts.',
   },
   { re: /just a moment\.\.\./i }, // Cloudflare JS challenge title
   { re: /attention required!?\s*\|\s*cloudflare/i },
