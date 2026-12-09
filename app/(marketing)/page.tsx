@@ -16,7 +16,7 @@ const FAQ_ITEMS = [
   { q: 'How is this different from a normal SEO audit tool?', a: 'Three things most tools don\'t do: it deploys the approved fix directly to WordPress instead of handing you a spreadsheet, it verifies every change by reading it back from the live site instead of trusting the write response, and it measures the real Search Console outcome 14 days later instead of stopping at "applied."' },
   { q: 'Is it safe to let a tool write to my live site?', a: 'Every change is scoped (title, meta description, schema, internal links — never arbitrary code), captured before it\'s applied, verified after by reading the live value back, and reversible in one click from a durable record. Nothing is one-way, and nothing is reported "done" unless the live site confirms it.' },
   { q: 'Does it work with Yoast, Rank Math, or All in One SEO?', a: 'Yes — RankForge auto-detects which SEO plugin your site runs and writes to the exact field that plugin renders from. If none is installed, it falls back to the post excerpt, or can install Yoast SEO or All in One SEO for you in one click.' },
-  { q: 'How much does it cost to try?', a: 'The first audit is free, with no credit card required — run a full crawl and see the fix list before deciding whether to connect WordPress or pay for anything.' },
+  { q: 'How much does it cost?', a: 'Nothing. RankForge is free: create an account and every feature is unlocked, including automatic WordPress deploys. No trial and no credit card.' },
 ]
 
 export default function HomePage() {

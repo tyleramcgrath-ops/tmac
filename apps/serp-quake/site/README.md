@@ -1,24 +1,21 @@
 # SERP Quake: the product site
 
-The site people pay for. It has a marketing homepage with the live reading, email sign-in, a
-7-day free trial with no card, Stripe billing for Pro, and the full seismograph dashboard behind
-the login. Richter, the mascot, reacts to the live magnitude. He chills on normal days, gets
+A free tool. It has a marketing homepage with the live reading, email sign-in, and the full
+seismograph dashboard for every signed-in account. There is no trial, no paid plan and no billing. Richter, the mascot, reacts to the live magnitude. He chills on normal days, gets
 alert, sweats, and panics during core updates.
 
 ```
-index.html        homepage: live reading (/api/pulse), the "shake it" slider, pricing, FAQ
+index.html        homepage: live reading (/api/pulse), the "shake it" slider, free access, FAQ
 login.html        email sign-in (one-time link, no password)
-app.html          the dashboard: signed-in trial/Pro accounts, or ?demo=1 with simulated data
+app.html          the dashboard: any signed-in account, or ?demo=1 with simulated data
 quake-ui.js       Richter the mascot + the drum-recorder seismograph, shared by every page
 site.css          the look: seismograph paper, ink, a red pen
 demo-data.json    simulated payload for the demo (npm run demo-data regenerates it)
 api/pulse.js      public: current magnitude, mood, 7-day trace
-api/data.js       accounts only (trial or Pro): the full seismograph
+api/data.js       signed-in accounts: the full seismograph
 api/auth/link.js  ask for / redeem a sign-in link
 api/auth/session.js  who is signed in and what they can see; sign out
-api/stripe.js     Pro checkout and the billing portal
-api/stripe-webhook.js  the only thing that changes a plan (signed by Stripe)
-lib/              auth, db, mail, stripe: ported from apps/citation-gap; access.js = trial/Pro rule; feed.js = readings
+lib/              auth, db, mail: ported from apps/citation-gap; access.js = signed in means full access; feed.js = readings
 db/001_init.sql   users, sessions, login_tokens
 dev-server.js     run the whole site locally
 ```
@@ -30,7 +27,7 @@ dev-server.js     run the whole site locally
 anything itself.
 
 **This repository is public, so `data.json` on the data branch is publicly readable too.** The
-paywall gates the dashboard experience, not the raw numbers. Before charging real customers,
+sign-in gates the dashboard experience, not the raw numbers. If that ever matters,
 either make the repo private and set `QUAKE_DATA_TOKEN` (a fine-grained GitHub token with read
 access to its contents), or point `QUAKE_DATA_URL` at private storage.
 
@@ -57,20 +54,15 @@ yet, and `/app` shows the simulated dashboard.
 | `DATABASE_URL` | Postgres. Turns accounts on. |
 | `RESEND_API_KEY`, `MAIL_FROM` | Sends sign-in links (https://resend.com; `MAIL_FROM` must be on a domain you verified there). |
 | `APP_ORIGIN` | Your site's URL, e.g. `https://serpquake.com`, used in sign-in links. |
-| `STRIPE_SECRET_KEY` | Turns on the Upgrade button. |
-| `STRIPE_PRICE_PRO` | The Stripe Price id for Pro (create a $29/month recurring price). |
-| `STRIPE_WEBHOOK_SECRET` | From a Stripe webhook pointing at `/api/stripe-webhook`, subscribed to `checkout.session.completed` and `customer.subscription.created`, `customer.subscription.updated` and `customer.subscription.deleted`. |
-| `TRIAL_DAYS` | Optional. Defaults to 7. |
 | `QUAKE_DATA_URL`, `QUAKE_DATA_TOKEN` | Optional. Where the readings live (see above). |
 
-Each piece switches on independently. With no Stripe, trials still work and Upgrade says billing
-isn't on yet. With no Resend, sign-in reports that it can't send.
+Each piece switches on independently. isn't on yet. With no Resend, sign-in reports that it can't send.
 
 ## Tests
 
-`npm test` covers the trial and Pro access rule, the gated data endpoint (401 signed out, 402
-after the trial, 200 for trial and Pro), the public pulse not leaking the instrument, feed
-caching, Stripe signature checks, and that pages load only local scripts.
+`npm test` covers the access rule (signed in means full access, forever), the gated data
+endpoint (401 signed out, 200 for any account), the public pulse not leaking the instrument, feed
+caching, that no page still sells a plan, and that pages load only local scripts.
 
 ## GitHub Pages preview
 
@@ -88,8 +80,7 @@ only the `serp-quake/` folder of the `gh-pages` branch.
 ## SiteGround (tylermcgrath.com/serp-quake)
 
 SiteGround runs PHP and MySQL, not Node, so `php/` holds a PHP copy of every function in `api/`:
-sign-in links, sessions, the trial and Pro rule, the gated data, the public pulse, and Stripe
-checkout and webhook. It uses the same URLs (with a `.php` ending) and returns the same JSON, so
+sign-in links, sessions, the free access rule, the gated data and the public pulse. It uses the same URLs (with a `.php` ending) and returns the same JSON, so
 the pages are identical. `build-pages.js --siteground` builds it, and
 `.github/workflows/serp-quake-siteground.yml` deploys it on every site change to `main`:
 
@@ -103,16 +94,14 @@ the pages are identical. `build-pages.js --siteground` builds it, and
 
 Accounts work with nothing extra to set up. Sign-ins are stored in `serp-quake-accounts.sqlite`
 next to `public_html`, and sign-in links go out through SiteGround's PHP `mail()`. The GitHub
-Pages copy sends its Sign in and Start free trial buttons here. These secrets are optional
-upgrades, except Stripe, which is the only way to take payments:
+Pages copy sends its Sign in and Get free access buttons here. These secrets are optional
+upgrades:
 
 | Secret | What for |
 |---|---|
 | `SQ_DB_NAME`, `SQ_DB_USER`, `SQ_DB_PASS` | Use MySQL instead of SQLite. Create them in Site Tools → Site → MySQL and give the user all privileges on that database. |
 | `SQ_RESEND_API_KEY`, `SQ_MAIL_FROM` | Send sign-in emails through Resend instead (better inboxing, https://resend.com). `SQ_MAIL_FROM` must be on a domain you verified there. |
-| `SQ_STRIPE_SECRET_KEY`, `SQ_STRIPE_PRICE_PRO` | The Upgrade button. The price is a $29/month recurring Price id. |
-| `SQ_STRIPE_WEBHOOK_SECRET` | From a Stripe webhook to `https://tylermcgrath.com/serp-quake/api/stripe-webhook.php`, subscribed to `checkout.session.completed` and `customer.subscription.created`, `customer.subscription.updated` and `customer.subscription.deleted`. |
 
 `test/php.test.js` runs the PHP API end to end on PHP's built-in server, with SQLite in place of
-MySQL. It covers sign-up, single-use links, the trial, the paywall, forged and signed Stripe
-events, and sign-out.
+MySQL. It covers sign-up, single-use links, free full access for old accounts, removed billing endpoints
+and sign-out.

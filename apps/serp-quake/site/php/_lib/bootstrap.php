@@ -23,8 +23,6 @@ function sq_config(): array {
         'db_dsn' => '', 'db_user' => '', 'db_pass' => '',
         'resend_api_key' => '', 'mail_from' => 'SERP Quake <noreply@tylermcgrath.com>',
         'app_origin' => '', 'cookie_path' => '/serp-quake',
-        'stripe_secret_key' => '', 'stripe_price_pro' => '', 'stripe_webhook_secret' => '',
-        'trial_days' => 7,
         'data_url' => 'https://raw.githubusercontent.com/tyleramcgrath-ops/tmac/serp-quake-data/data.json',
         'data_token' => '',
         'cache_dir' => sys_get_temp_dir(),
@@ -108,5 +106,4 @@ function sq_http(string $method, string $url, array $headers, ?string $body = nu
 require_once __DIR__ . '/auth.php';
 require_once __DIR__ . '/access.php';
 require_once __DIR__ . '/feed.php';
-require_once __DIR__ . '/stripe.php';
 require_once __DIR__ . '/mail.php';

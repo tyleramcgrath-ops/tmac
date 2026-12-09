@@ -7,13 +7,12 @@ const assert = require('node:assert/strict');
 const fs = require('fs');
 const os = require('os');
 const path = require('path');
-const crypto = require('crypto');
 const { spawn, execFileSync, spawnSync } = require('child_process');
 
 const ROOT = path.join(__dirname, '..');
 const hasPhp = spawnSync('php', ['-r', 'exit(extension_loaded("pdo_sqlite") ? 0 : 1);']).status === 0;
 
-test('PHP API: sign-in, trial, paywall, Stripe webhook, sign-out', { skip: !hasPhp && 'php with pdo_sqlite not installed' }, async () => {
+test('PHP API: sign-in, free full access, sign-out', { skip: !hasPhp && 'php with pdo_sqlite not installed' }, async () => {
   const tmp = fs.mkdtempSync(path.join(os.tmpdir(), 'sq-php-'));
   // Mirror SiteGround: <site>/public_html/serp-quake, config + database beside public_html.
   const site = path.join(tmp, 'site');
@@ -25,7 +24,6 @@ test('PHP API: sign-in, trial, paywall, Stripe webhook, sign-out', { skip: !hasP
   const cfg = path.join(tmp, 'config.php');
   fs.writeFileSync(cfg, `<?php return ${JSON.stringify({
     db_dsn: 'sqlite:auto', app_origin: `http://localhost:${port}/serp-quake`, mail_outbox: outbox,
-    stripe_webhook_secret: 'whsec_test', stripe_price_pro: 'price_pro', trial_days: 7,
   }).replace(/^\{/, '[').replace(/\}$/, ']').replace(/":/g, '" =>')};`);
   const env = { ...process.env, SQ_CONFIG: cfg, SQ_DATA_FILE: path.join(ROOT, 'demo-data.json') };
   execFileSync('php', [path.join(dist, 'api', 'migrate.php')], { env });
@@ -63,31 +61,16 @@ test('PHP API: sign-in, trial, paywall, Stripe webhook, sign-out', { skip: !hasP
 
     s = await (await fetch(base + 'auth/session.php', { headers: { cookie } })).json();
     assert.equal(s.user.email, 'owner@example.com');
-    assert.equal(s.access.level, 'trial');
-    assert.equal(s.access.daysLeft, 7);
+    assert.equal(s.access.level, 'member');
+    assert.equal(s.access.full, true);
     const data = await fetch(base + 'data.php', { headers: { cookie } });
     assert.equal(data.status, 200);
     assert.ok((await data.json()).sweeps.length > 100);
 
-    // Trial over: the paywall.
-    sql(`UPDATE users SET created_at = ${Math.floor(Date.now() / 1000) - 30 * 86400}`);
-    const walled = await fetch(base + 'data.php', { headers: { cookie } });
-    assert.equal(walled.status, 402);
-    assert.equal((await walled.json()).sweeps, undefined);
-
-    // A forged webhook does nothing; a signed one turns Pro on.
-    sql(`UPDATE users SET stripe_customer_id = 'cus_1'`);
-    const event = JSON.stringify({ type: 'customer.subscription.updated', data: { object: { customer: 'cus_1', status: 'active', current_period_end: 2000000000, items: { data: [{ price: { id: 'price_pro' } }] } } } });
-    const t = Math.floor(Date.now() / 1000);
-    const sign = (secret) => `t=${t},v1=` + crypto.createHmac('sha256', secret).update(t + '.' + event).digest('hex');
-    assert.equal((await fetch(base + 'stripe-webhook.php', { method: 'POST', body: event, headers: { 'stripe-signature': sign('wrong') } })).status, 400);
-    assert.equal((await fetch(base + 'data.php', { headers: { cookie } })).status, 402);
-    const hook = await fetch(base + 'stripe-webhook.php', { method: 'POST', body: event, headers: { 'stripe-signature': sign('whsec_test') } });
-    assert.equal(hook.status, 200);
-    assert.equal((await hook.json()).plan, 'pro');
+    // No trial clock: an account a year old still sees everything.
+    sql(`UPDATE users SET created_at = ${Math.floor(Date.now() / 1000) - 365 * 86400}`);
     assert.equal((await fetch(base + 'data.php', { headers: { cookie } })).status, 200);
-    s = await (await fetch(base + 'auth/session.php', { headers: { cookie } })).json();
-    assert.equal(s.access.level, 'pro');
+    assert.equal((await fetch(base + 'stripe.php', { method: 'POST' })).status, 404);
 
     // Sign out ends the session server-side, not just the cookie.
     await fetch(base + 'auth/session.php', { method: 'DELETE', headers: { cookie } });

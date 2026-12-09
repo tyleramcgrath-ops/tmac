@@ -159,7 +159,7 @@ input[type=range]:focus-visible { box-shadow: 0 0 0 3px var(--night), 0 0 0 5px 
 
 /* ---------- pricing ---------- */
 .pricing { max-width: 1240px; margin: 0 auto; }
-.tiers { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; margin-top: 34px; align-items: stretch; }
+.tiers { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; margin-top: 34px; align-items: stretch; max-width: 860px; }
 @media (max-width: 900px) { .tiers { grid-template-columns: minmax(0, 1fr); } }
 .tier { border: 1.5px solid var(--ink); border-radius: var(--r); padding: 28px; display: flex; flex-direction: column; background: #fffaf2; position: relative; }
 .tier h3 { font-size: 34px; }

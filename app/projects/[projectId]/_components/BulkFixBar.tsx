@@ -102,7 +102,6 @@ export function BulkFixBar({ projectId, categories, label, onFixed }: { projectI
           <Lock className="h-4 w-4 text-amber-400" />
           {label}: {deployable.length} issue{deployable.length === 1 ? '' : 's'} found. {billingBlocked}
         </p>
-        <a href="/billing" className="rf-btn-primary shrink-0 rounded-lg px-3 py-1.5 text-xs font-semibold">Upgrade</a>
       </div>
     )
   }
