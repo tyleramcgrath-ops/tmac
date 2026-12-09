@@ -149,10 +149,20 @@ let started = false, client = null, client2 = null;
     await keys.storeKey(db, alice.id, 'serpapi', 'serpapi_1234567890abcdefABCD');
     await keys.storeKey(db, mallory.id, 'serpapi', 'serpapi_0987654321zyxwvutsZYXW');
 
-    console.log('\n1. Queueing a scan needs a plan, a key, and a project of your own');
+    console.log('\n1. Queueing a scan needs a key and a project of your own');
     {
+      // No paywall by default, so the free tier gets past the plan check and is
+      // stopped by the thing that actually blocks the scan: it has no key. A
+      // scheduled scan still runs on the account's own search key.
+      const freeNoKey = await tick.enqueue(db, free, { projectId: freeProject });
+      ok(freeNoKey.status === 400 && /key/i.test(freeNoKey.error),
+         'the free tier is told to add a key, not that it must pay', JSON.stringify(freeNoKey));
+
+      // With the paywall switched on, the plan check comes first again.
+      process.env.PAYWALL = 'on';
       const noPlan = await tick.enqueue(db, free, { projectId: freeProject });
-      ok(noPlan.status === 402, 'the free tier is told this is a paid feature rather than queued and ignored', JSON.stringify(noPlan));
+      ok(noPlan.status === 402, 'with PAYWALL=on the free tier is told it is a paid feature', JSON.stringify(noPlan));
+      delete process.env.PAYWALL;
 
       const noKey = await tick.enqueue(db, { id: free.id, plan: 'practice', plan_status: 'active' }, { projectId: freeProject });
       ok(noKey.status === 400 && /key/i.test(noKey.error),

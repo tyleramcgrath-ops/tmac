@@ -40,7 +40,17 @@ export interface AutomationGate {
 //   - `trialing` → allowed while trialEndsAt is in the future (or absent).
 //   - `past_due` / `canceled`, or an expired trial → blocked, with an honest,
 //     specific reason (never a generic "forbidden").
+// Auto-deploying fixes is free to every signed-in org. Set PAYWALL=on to put
+// the trial/subscription gate below back in force; with it unset or any other
+// value, every org may deploy.
+//
+// Audits, recommendations and rollback were never gated in the first place, so
+// this switch is the whole paywall for RankForge.
+// Read per call, not once at module load, so a test can exercise both modes.
+export const paywallEnforced = (): boolean => process.env.PAYWALL === 'on'
+
 export function isAutomationAllowed(billing: OrgBilling | undefined, stripeConfigured: boolean, nowMs: number): AutomationGate {
+  if (!paywallEnforced()) return { allowed: true }
   if (!stripeConfigured) return { allowed: true }
   if (!billing) return { allowed: true }
 

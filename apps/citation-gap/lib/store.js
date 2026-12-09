@@ -7,6 +7,13 @@
 // caller: distinguishing them would confirm that a project id exists.
 //
 // db is injected so the tests run these exact statements against a real PostgreSQL.
+// Saved projects, saved history and scheduled scans are free to every
+// signed-in account. Set PAYWALL=on to put the Practice/Agency gate back in
+// force; with it unset or any other value, every signed-in account persists
+// and the per-plan project cap does not apply.
+// Read per call, not once at module load, so a test can exercise both modes.
+function paywallEnforced() { return process.env.PAYWALL === 'on'; }
+
 const PLAN_LIMITS = {
   // These two numbers are the pricing page, restated in code. Practice says "up to 10 projects"
   // and Agency says "unlimited sites", so that is exactly what is enforced — a cap the page does
@@ -20,6 +27,7 @@ const PLAN_LIMITS = {
 // keeps its history in the browser; that is the whole shape of the product.
 function canPersist(user) {
   if (!user) return false;
+  if (!paywallEnforced()) return true;
   if (user.plan !== 'practice' && user.plan !== 'agency') return false;
   // past_due keeps working: a card that failed on Tuesday should not delete Wednesday's work.
   // canceled does not — but the read paths below stay open, so history remains readable.
@@ -67,7 +75,9 @@ async function createProject(db, user, input) {
 
   // Archived projects do not count, which is why the refusal offers archiving as the way out:
   // it is a real way out, not a brush-off.
-  const limit = PLAN_LIMITS[user.plan];
+  // With the paywall off there is no per-plan cap to apply — a free account is
+  // not on 'practice' or 'agency', so PLAN_LIMITS would read undefined here.
+  const limit = paywallEnforced() ? PLAN_LIMITS[user.plan] : Infinity;
   if (limit !== Infinity && (await countProjects(db, user.id)) >= limit) {
     return {
       error: 'That plan covers ' + limit + ' projects. Archive one, or move up to Agency, which is unlimited.',
@@ -190,7 +200,7 @@ async function recordScan(db, userId, input) {
 }
 
 module.exports = {
-  PLAN_LIMITS, canPersist,
+  PLAN_LIMITS, canPersist, paywallEnforced,
   listProjects, countProjects, createProject, updateProject, archiveProject,
   listScans, getScan, recordScan
 };
