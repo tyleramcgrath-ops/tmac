@@ -69,6 +69,8 @@ const SHIPPED = [
   'lib/tick.js',       // claiming, banking, resuming, backing off and giving up
   'lib/schedule.js',   // when a scan is due, and turning that into a queued job
   'lib/stripe.js',     // checkout, portal, and the signature check the plan depends on
+  'lib/entitlements.js', // owner override: named accounts resolve to full access, in memory only
+  'lib/alerts.js',     // compare a finished scan with the last one; email when a rule fires
   'package.json',
   'vercel.json'
 ];

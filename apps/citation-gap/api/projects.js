@@ -31,6 +31,18 @@ module.exports = async function handler(req, res) {
     // Reading stays open to any signed-in account, including one whose subscription lapsed:
     // taking away the history someone paid to build up is not something a failed card should do.
     if (req.method === 'GET') {
+      // ?view=dashboard: the multi-project roll-up (scores, trend, history, AIO citation series,
+      // schedule, alert rules). A query flag rather than a new file: the function ceiling again.
+      if (req.query && req.query.view === 'dashboard') {
+        res.setHeader('Cache-Control', 'no-store');
+        const [projects, rules] = await Promise.all([
+          store.dashboard(db, user.id), require('../lib/alerts.js').listAlerts(db, user.id)]);
+        const byProject = {};
+        for (const a of rules) byProject[a.projectId] = a;
+        for (const p of projects) p.alerts = byProject[p.id] || null;
+        res.status(200).json({ projects, canPersist: store.canPersist(user) });
+        return;
+      }
       res.status(200).json({ projects: await store.listProjects(db, user.id) });
       return;
     }

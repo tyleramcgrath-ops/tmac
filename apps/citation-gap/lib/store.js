@@ -199,8 +199,64 @@ async function recordScan(db, userId, input) {
   return { scan: { id: s.id, startedAt: s.started_at, finishedAt: s.finished_at, rank: s.rank_score, answer: s.answer_score } };
 }
 
+// The dashboard: every live project on the account, with its recent finished scans (scores and the
+// AI Overview citation record), its schedule and its alert rules, in one round trip. Read-only and
+// open to any signed-in account, like the other read paths. History comes from the same scans rows
+// the rest of the app writes; nothing new is stored for it.
+//
+// trend compares the latest finished scan with the one before it: up / down / flat per score, or
+// null with fewer than two scans. aio is the cited/not-cited series, oldest first, with null for
+// scans saved before the citation record existed (shown as "unknown", never as "not cited").
+const DASH_SCANS = 12;
+async function dashboard(db, userId) {
+  const r = await db.query(
+    `SELECT p.id, p.name, p.url, p.keyword, p.created_at,
+            sc.cadence, sc.day_of_week, sc.hour_utc, sc.enabled, sc.next_run_at,
+            COALESCE(h.scans, '[]'::json) AS scans,
+            (SELECT count(*) FROM scans x WHERE x.project_id = p.id AND x.finished_at IS NOT NULL AND x.error IS NULL) AS total
+       FROM projects p
+       LEFT JOIN schedules sc ON sc.project_id = p.id
+       LEFT JOIN LATERAL (
+         SELECT json_agg(json_build_object(
+                  'id', s.id, 'at', s.started_at, 'trigger', s.trigger,
+                  'rank', s.rank_score, 'answer', s.answer_score,
+                  'aio', s.findings -> 'aio', 'tasks', COALESCE(s.findings -> 'tasks', CASE WHEN jsonb_typeof(s.findings -> 'fixes') = 'array' THEN to_jsonb(jsonb_array_length(s.findings -> 'fixes')) END)
+                ) ORDER BY s.started_at DESC) AS scans
+           FROM (SELECT * FROM scans
+                  WHERE project_id = p.id AND finished_at IS NOT NULL AND error IS NULL
+                  ORDER BY started_at DESC LIMIT $2) s
+       ) h ON true
+      WHERE p.user_id = $1 AND p.archived_at IS NULL
+      ORDER BY p.created_at DESC`,
+    [userId, DASH_SCANS]
+  );
+  const dir = (a, b) => (a == null || b == null ? null : a > b ? 'up' : a < b ? 'down' : 'flat');
+  return r.rows.map((x) => {
+    const scans = (x.scans || []).slice();   // newest first
+    const last = scans[0] || null, prev = scans[1] || null;
+    const series = scans.slice().reverse().map((s) => ({
+      id: s.id, at: s.at, trigger: s.trigger, rank: s.rank, answer: s.answer,
+      tasks: typeof s.tasks === 'number' ? s.tasks : null,
+      cited: s.aio && typeof s.aio.cited === 'boolean' ? s.aio.cited : null,
+      aioPresent: s.aio && s.aio.head ? !!s.aio.head.present : null
+    }));
+    return {
+      id: x.id, name: x.name, url: x.url, keyword: x.keyword, createdAt: x.created_at,
+      scans: Number(x.total),
+      latest: last ? { rank: last.rank, answer: last.answer, at: last.at } : null,
+      previous: prev ? { rank: prev.rank, answer: prev.answer, at: prev.at } : null,
+      trend: last && prev ? { rank: dir(last.rank, prev.rank), answer: dir(last.answer, prev.answer),
+                              rankDelta: last.rank != null && prev.rank != null ? last.rank - prev.rank : null,
+                              answerDelta: last.answer != null && prev.answer != null ? last.answer - prev.answer : null } : null,
+      history: series,
+      schedule: x.cadence ? { cadence: x.cadence, dayOfWeek: x.day_of_week, hourUtc: x.hour_utc,
+                              enabled: x.enabled, nextRunAt: x.next_run_at } : null
+    };
+  });
+}
+
 module.exports = {
-  PLAN_LIMITS, canPersist, paywallEnforced,
+  PLAN_LIMITS, canPersist, paywallEnforced, dashboard,
   listProjects, countProjects, createProject, updateProject, archiveProject,
   listScans, getScan, recordScan
 };

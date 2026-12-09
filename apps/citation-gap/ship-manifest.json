@@ -1,18 +1,18 @@
 {
   "note": "Written by `node build.js --seal`. build.js refuses to build if a shipped file is missing or does not match the hash here.",
-  "sealedAt": "2026-12-09T17:58:12.187Z",
+  "sealedAt": "2026-12-09T18:24:42.363Z",
   "files": {
     "index.html": {
-      "sha256": "71e3bbc7ea3c379400a5388b6cc1b1f006aa9b591b4b9161061961aef68eb96b",
-      "bytes": 199442
+      "sha256": "9823c5d9ad373b5b4c981698430edec1075a66fcc444e2546cc9738cba5108e8",
+      "bytes": 219978
     },
     "server.js": {
       "sha256": "68bbab71647b6dbb02d19c2cea9659c3abce0f8b30244a21f6b533b190a27acc",
       "bytes": 7237
     },
     "score.js": {
-      "sha256": "cfe5979cc0c355edc49875313d7db972464ad1987aa8a3ac603780cf3d5e9d4d",
-      "bytes": 163559
+      "sha256": "23524dff1a3b768ddfe7d1bdca9f480f6a9596751f0b02495687c4bb520c5bf8",
+      "bytes": 164685
     },
     "og.png": {
       "sha256": "c06993aa191014a25ca0dd87f9e8caac451660d044fce46ccebdc2935b3ee482",
@@ -43,28 +43,28 @@
       "bytes": 3443
     },
     "api/auth/session.js": {
-      "sha256": "3b58fdd2d3bc4676532f38b0c50a4c4184e180493338d794216f5e39e94c9e11",
-      "bytes": 1984
+      "sha256": "5487ca3f9f28b16293de4b0aa63bddd12c6268739e3b973a65ba54ad95151baf",
+      "bytes": 2030
     },
     "api/projects.js": {
-      "sha256": "24c7956edb281d15452f6d6d52f82fa409e31ce786334b4a9db3efce315ecea7",
-      "bytes": 3166
+      "sha256": "e66401e17db8cf6c3dd16f26e9b1ca2b3aa0c37a7faf834e025b557f86b7b734",
+      "bytes": 3883
     },
     "api/scans.js": {
-      "sha256": "ea088377f35150a52aeb11555c1871b0a3a7916623f7ae31c8eada1a086786e9",
-      "bytes": 2387
+      "sha256": "bc805226a31fca8ebf8b87dfd71cf2de6360f1113b96c1b8b95f6eaca458ba9c",
+      "bytes": 2667
     },
     "api/tick.js": {
       "sha256": "129a3ffe6ccc563c2af7626b6db94254f543655ac0fd0dfe5761103e5f3792de",
       "bytes": 4121
     },
     "api/account.js": {
-      "sha256": "ccef907d30697a9ea712d973822fae4fd4f0b86abf5f0882d1f255c1c63f5c3a",
-      "bytes": 3006
+      "sha256": "70977f6430a3dc5976d3bfa7abaacf38583266e3ff8566bb4dbaa77a6b53fe56",
+      "bytes": 3042
     },
     "api/schedules.js": {
-      "sha256": "d0353aa9ee670215ed847d2df7cc28f5100f87ed8a400940040394cafc614a44",
-      "bytes": 2989
+      "sha256": "78f3ce6bce25aa15eb3016659f5d6239c731ceb6ad593ddf8b1f6960f38c8318",
+      "bytes": 4430
     },
     "api/stripe.js": {
       "sha256": "245cc61dbbb7cefdc02ac354d5e684bf5027fcf366694c7e82b5bfa9f870e863",
@@ -87,40 +87,48 @@
       "bytes": 3107
     },
     "lib/auth.js": {
-      "sha256": "472fa560a59f3b9f7428502ac1dbf50455f2ffb5eaf00096ddff643f629c082d",
-      "bytes": 5814
+      "sha256": "37439dcdcdd1b79e7504d7b69b29b9ae7a73f1348f28c3df0fae62188f6f6b8d",
+      "bytes": 6060
     },
     "lib/mail.js": {
-      "sha256": "2c7c2147d96b3a3375b8dfbaed0298c3aeff7781d2727e70cc33b7beac32a11d",
-      "bytes": 1753
+      "sha256": "10c25ec44d8b3f7a8f4502b70bd78a6a95aaa968fb7e072e6e33b4ef77ce50a0",
+      "bytes": 2591
     },
     "lib/store.js": {
-      "sha256": "8012efc60555873ebc0944beff4f7336a623df3d6d3ce37cff9bf3ccac70d514",
-      "bytes": 9666
+      "sha256": "1aa9666880007dc9efdf7e6482479c0de33743b8a9f830b14aabf49442f9a60b",
+      "bytes": 13062
     },
     "lib/keys.js": {
       "sha256": "d7b683fe0efbe54a5883b6d005b4d846a08006a23ff33338df8ed95ec32549a8",
       "bytes": 4863
     },
     "lib/scan-job.js": {
-      "sha256": "eeeef62e1775e5309bcba139332ec406fc499e670779f3c82be70db850dcda7d",
-      "bytes": 12993
+      "sha256": "1dadbdda36d548da472d30ca56c2cdddcace2672c1a4f8e9fe6b19320439e602",
+      "bytes": 13510
     },
     "lib/tick.js": {
-      "sha256": "a14a87c486c101eab5e61cca772a4ce8f99c0343294940fcb1e4f5f2a427fb10",
-      "bytes": 16418
+      "sha256": "78efb5d4573a708411effb2d6d3f125388f909c7f8d93f94ce969a88d5853963",
+      "bytes": 16845
     },
     "lib/schedule.js": {
-      "sha256": "8c6937bfe3b743a7d825379b57ca845052ed11c5cc79fe8e903adc6c9fa3eeb8",
-      "bytes": 8081
+      "sha256": "b29b6dc645007a537cb3b0afae9d3423044c9914dd44921524c11398bfd1ad8f",
+      "bytes": 8247
     },
     "lib/stripe.js": {
       "sha256": "097aa8918496384803e4a23419d32ecb0fb2e1b46dd6a7f3d8a5a861cb4140d2",
       "bytes": 9561
     },
+    "lib/entitlements.js": {
+      "sha256": "0c2b3872f94a930f7fe729d85006fe7b0b999c37226070704b8c05acd309d946",
+      "bytes": 2326
+    },
+    "lib/alerts.js": {
+      "sha256": "e37e489ea7398b7a4268fb42b358490640461c8732a9efa25353caf5d8212eaa",
+      "bytes": 11099
+    },
     "package.json": {
-      "sha256": "e54d2947e2804b457e62e3c575a328acd07405f0c1c88e59bc4c1377f53007ef",
-      "bytes": 673
+      "sha256": "5dc39dc6125b95e4da0d8e520ad5da2f4bcbc5379a2b5e6e17d18780e5cc5a94",
+      "bytes": 696
     },
     "vercel.json": {
       "sha256": "2e3ad046d1057d70145cc338d2561c1c7581ab5312d399eeaac7589ae6183ff6",
