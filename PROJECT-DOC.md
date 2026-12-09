@@ -57,6 +57,18 @@ the useful half — nothing ships unless every file in `ship-manifest.json` is p
 recorded hash, so a missing or stale file fails the build and the previous production deployment
 stays live. See v10.7 for why that mattered and what it had been hiding.
 
+## v11 — alerts, dashboard, white-label, AI Overview history, owner override (9 Dec 2026)
+
+**Scheduled re-scans + alerts.** Scheduled scans already existed (`lib/schedule.js` → `lib/tick.js`). Alert rules now live in the existing, previously unused `alerts` table — no schema change. `lib/alerts.js` evaluates every finished scan (tick-run and browser-mirrored via `POST /api/scans`) against the previous finished scan of the same project and emails the owner via `lib/mail.js` `sendAlert` when Rank/Answer moves by ≥ the configured points, a finding resolves, a finding reappears (absent last scan, present in an earlier one) or the AI Overview citation flips. Configured from the Dashboard (`PUT/DELETE /api/schedules?action=alerts`). Email only: Slack would need a per-user webhook column, i.e. a migration, which this repo has no runner for. Alerts never throw into the scan path; a mail outage is logged and the scan still records.
+
+**Dashboard.** New sidebar view. `GET /api/projects?view=dashboard` (`store.dashboard`) returns each project's latest/previous scan, deltas, last 12 scans and schedule. Signed-out/free users see the same table built from the browser's own scan history.
+
+**AI Overview citation history.** `score.aioSummary` is stored in `findings.aio` on every scan (server job and browser-mirrored). Dashboard shows a dot per scan: cited / not cited / no AI Overview / unknown (older scans).
+
+**White-label report.** Settings → Report branding: company name + logo (≤300 KB, stored in the browser's localStorage, not the server) and an option to hide Citation Gap branding. Print/PDF gets a branded masthead; the app shell is hidden in print.
+
+**Owner override.** `lib/entitlements.js` — `OWNER_EMAILS` (plus optional env `PLAN_OVERRIDE_EMAILS`, comma-separated) resolve to `plan: agency, status: active` at read time in `auth.sessionUser` and `schedule.promoteOne`. Nothing is written to `users`; Stripe and the webhook are untouched. To reverse: empty `OWNER_EMAILS` (and unset the env var) and redeploy.
+
 ## v10.8 — the front door shipped, and the retainer hook got built (22 Sep 2026)
 
 **The homepage was replaced and is live.** The old front door was a dark SaaS template with

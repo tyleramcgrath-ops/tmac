@@ -1803,10 +1803,31 @@ function resolveRefs(list){
   return list;
 }
 
+// AI Overview citation for the tracked page's site, in one small record per scan. The browser and
+// the scan job both call this, so "cited" means the same thing whichever one ran the scan, and the
+// record is what the dashboard plots scan over scan. A source counts when its domain is the site
+// itself or a subdomain of it (blog.example.com cites example.com).
+function aioSiteMatch(domain, own){
+  const d=String(domain||'').toLowerCase().replace(/^www\./,''), o=String(own||'').toLowerCase().replace(/^www\./,'');
+  if(!d||!o) return false;
+  return d===o || d.slice(-(o.length+1))==='.'+o;
+}
+function aioSummary(headAio, questions, ownDomain){
+  const srcs=(headAio&&headAio.sources)||[];
+  const head={present:!!headAio, cited:srcs.some(function(x){ return aioSiteMatch(x&&x.domain, ownDomain); }), sources:srcs.length};
+  const qs=questions||[];
+  const q={asked:qs.length,
+           withAio:qs.filter(function(x){ return x&&x.aio; }).length,
+           cited:qs.filter(function(x){ return x&&x.cited; }).length};
+  return {head:head, questions:q, cited:head.cited||q.cited>0};
+}
+
 // Node sees `module`; the browser does not, so this is inert in a page and is the whole of the
 // server-side surface.
 if (typeof module !== 'undefined' && module.exports) {
   module.exports = {
+    aioSiteMatch,
+    aioSummary,
     qNeed,
     buildFixes,
     resolveRefs,

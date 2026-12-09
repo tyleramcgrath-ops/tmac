@@ -27,7 +27,7 @@ module.exports = async function handler(req, res) {
   }
   if (!user) { res.status(401).json({ error: 'Sign in first.' }); return; }
 
-  const who = { email: user.email, plan: user.plan, planStatus: user.plan_status, renewsAt: user.plan_renews_at };
+  const who = { email: user.email, plan: user.plan, planStatus: user.plan_status, renewsAt: user.plan_renews_at, planOverride: !!user.plan_override };
 
   try {
     if (req.method === 'GET') {

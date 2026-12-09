@@ -77,6 +77,13 @@ const ok = (c, name, extra) => { if (c) { pass++; console.log('  ok   ' + name);
       ok(whole.result.answer === 15, 'answer 15, likewise', String(whole.result.answer));
       ok(whole.result.findings.fixes.length === 11, 'and the same eleven tasks', String(whole.result.findings.fixes.length));
       ok(whole.result.findings.sample.used === 3, 'three competitors survive the content floor', String(whole.result.findings.sample.used));
+      const aio = whole.result.findings.aio;
+      ok(aio && aio.head.present === true && aio.head.sources === 1,
+         'the findings record that the head term showed an AI Overview, with its source count', JSON.stringify(aio));
+      ok(aio && aio.head.cited === false && aio.cited === false,
+         'and that it did not cite this site (it cited geotab.com)', JSON.stringify(aio && aio.head));
+      ok(aio && aio.questions.asked > 0 && aio.questions.withAio === aio.questions.asked && aio.questions.cited === 0,
+         'each buyer question is counted for AIO presence and citation', JSON.stringify(aio && aio.questions));
       ok(!!whole.result.fingerprint, 'it carries a page fingerprint for the reuse path');
     }
 
