@@ -252,6 +252,46 @@ let started = false, client = null;
       ok(gone.body.user === null, 'the row is gone too, so a copied cookie is worthless afterwards');
     }
 
+    console.log('\n9. The owner override is scoped to the named account and writes nothing');
+    {
+      const ent = require(path.join(ROOT, 'lib', 'entitlements.js'));
+      const store = require(path.join(ROOT, 'lib', 'store.js'));
+      const owner = ent.OWNER_EMAILS[0];
+
+      async function sessionFor(email) {
+        const { token } = await auth.issueLoginToken(db, email);
+        const r = await auth.redeemLoginToken(db, token);
+        return auth.sessionUser(db, r.sessionId);
+      }
+
+      const o = await sessionFor(owner.toUpperCase());
+      ok(o && o.plan === 'agency' && o.plan_status === 'active' && o.plan_override === true,
+         'the owner resolves to agency/active with no subscription', JSON.stringify(o && { plan: o.plan, s: o.plan_status }));
+      ok(store.canPersist(o), 'so every canPersist gate opens for it');
+      ok(store.PLAN_LIMITS[o.plan] === Infinity, 'and the project cap is the unlimited one');
+      const stored = (await client.query('SELECT plan, plan_status FROM users WHERE email = $1', [owner])).rows[0];
+      ok(stored.plan === 'free' && stored.plan_status === 'none',
+         'the stored row is untouched — Stripe stays the only writer', JSON.stringify(stored));
+
+      const other = await sessionFor('someone-else@example.com');
+      ok(other.plan === 'free' && other.plan_status === 'none' && !other.plan_override,
+         'any other account is exactly as Stripe left it');
+      ok(!store.canPersist(other), 'and its gates stay shut');
+      const lookalike = await sessionFor('x' + owner);
+      ok(!lookalike.plan_override && lookalike.plan === 'free', 'a lookalike address is not matched');
+
+      // A canceled owner subscription still resolves to full access.
+      await client.query(`UPDATE users SET plan='practice', plan_status='canceled' WHERE email=$1`, [owner]);
+      const again = await sessionFor(owner);
+      ok(again.plan === 'agency' && again.plan_status === 'active', 'whatever Stripe last said');
+
+      process.env.PLAN_OVERRIDE_EMAILS = 'someone-else@example.com';
+      ok(ent.isOverridden('someone-else@example.com'), 'PLAN_OVERRIDE_EMAILS adds an address without a code change');
+      delete process.env.PLAN_OVERRIDE_EMAILS;
+      ok(!ent.isOverridden('someone-else@example.com'), 'and unsetting it takes it away again');
+      ok(!ent.isOverridden('') && ent.applyOverride(null) === null, 'empty input is a no-op');
+    }
+
   } finally {
     try { if (client) await client.end(); } catch (e) {}
     try { if (started) sh(`${bin('pg_ctl')} -D ${DATA} -m immediate stop`); } catch (e) {}

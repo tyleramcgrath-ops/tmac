@@ -9,6 +9,7 @@
 const db = require('../lib/db.js');
 const auth = require('../lib/auth.js');
 const store = require('../lib/store.js');
+const alerts = require('../lib/alerts.js');
 
 module.exports = async function handler(req, res) {
   let user;
@@ -48,6 +49,9 @@ module.exports = async function handler(req, res) {
       if (typeof b === 'string') { try { b = JSON.parse(b); } catch (e) { b = {}; } }
       const out = await store.recordScan(db, user.id, b || {});
       if (out.error) { res.status(out.status).json({ error: out.error }); return; }
+      // A scan run in the browser can trip an alert as much as a scheduled one. Awaited because a
+      // serverless function may be frozen the moment it answers; evaluate() never throws.
+      await alerts.evaluate(db, out.scan.id);
       res.status(201).json({ scan: out.scan });
       return;
     }

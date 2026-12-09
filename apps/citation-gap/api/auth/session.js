@@ -21,7 +21,8 @@ module.exports = async function handler(req, res) {
           plan: user.plan,
           planStatus: user.plan_status,
           planRenewsAt: user.plan_renews_at,
-          since: user.created_at
+          since: user.created_at,
+          planOverride: !!user.plan_override
         }
       });
     } catch (e) {

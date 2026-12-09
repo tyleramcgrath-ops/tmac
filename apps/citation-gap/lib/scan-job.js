@@ -99,7 +99,7 @@ async function stepOnce(job, io, report) {
       head, targets: picked.targets, dispositions: picked.dispositions,
       questions: questionsFor(cfg.keyword, head.paa, Math.max(cfg.nq, 0)),
       // a plain object rather than a Map: the payload has to survive a round trip through jsonb
-      perDomain: {}, comps: [], failed: []
+      perDomain: {}, comps: [], failed: [], aioQ: []
     });
   }
 
@@ -108,7 +108,12 @@ async function stepOnce(job, io, report) {
     const q = p.questions[cursor];
     const s = await io.serp({ q, num: 10 });
     const perDomain = Object.assign({}, p.perDomain);
+    // Per question: was there an AI Overview, and did it cite this site. Banked so the scan's
+    // findings can say so (findings.aio), which is what the citation-over-time view plots.
+    const aioQ = (p.aioQ || []).slice();
     if (!s.error) {
+      const srcs = (s.aiOverview && s.aiOverview.sources) || [];
+      aioQ.push({ aio: !!s.aiOverview, cited: srcs.some((x) => score.aioSiteMatch(x && x.domain, p.ownDomain)) });
       const hits = new Set((s.organic || []).map((o) => o.domain));
       if (s.aiOverview) for (const x of s.aiOverview.sources || []) hits.add(x.domain);
       for (const d of hits) perDomain[d] = (perDomain[d] || 0) + 1;
@@ -116,8 +121,8 @@ async function stepOnce(job, io, report) {
     }
     const nextCursor = cursor + 1;
     return nextCursor >= p.questions.length
-      ? at('competitor_pages', 0, { perDomain, cov: coverage(Object.assign({}, p, { perDomain }), cfg) })
-      : at('serp_questions', nextCursor, { perDomain });
+      ? at('competitor_pages', 0, { perDomain, aioQ, cov: coverage(Object.assign({}, p, { perDomain }), cfg) })
+      : at('serp_questions', nextCursor, { perDomain, aioQ });
   }
 
   if (step === 'competitor_pages') {
@@ -218,7 +223,8 @@ async function stepOnce(job, io, report) {
           band: band, medians: m, cats: cats, missing: an[2],
           sample: { requested: cfg.depth, used: comps.length, dispositions: p.dispositions.concat(
             p.failed.map((f) => ({ code: f.code, domain: f.domain, count: 1, reason: f.reason }))) },
-          failed: p.failed
+          failed: p.failed,
+          aio: score.aioSummary(p.head && p.head.aiOverview, p.aioQ || [], ownDomain)
         }
       }
     };

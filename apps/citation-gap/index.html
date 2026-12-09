@@ -274,8 +274,22 @@ opacity:0;pointer-events:none;transition:opacity .2s,transform .2s;z-index:80}
   .master{flex-direction:column;align-items:flex-start}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}
   .fill,.gauge .arcfill{transition:none!important}}
+.wl-head{display:none}
+.wl-preview{display:flex;align-items:center;gap:12px;margin-top:6px}
+.wl-preview[hidden]{display:none}
+.wl-preview img{max-height:40px;max-width:180px;background:#fff;border-radius:6px;padding:4px}
 @media print{
   .topbar,.hero,.setup,.progress,.exportbar,.noprint,.ptoggle,.pbox,.master{display:none!important}
+  /* The app shell is not part of a report. */
+  .sidebar,.mobtop,.scrim,.toast,.splash,#viewProjects,#viewDashboard{display:none!important}
+  .shell,.main{display:block!important;background:#fff!important}
+  /* White-label masthead: the customer's logo and name head the first page. */
+  .wl-head{display:flex!important;align-items:center;gap:18px;padding:0 0 14px;margin:0 0 18px;border-bottom:2px solid #222;color:#111}
+  .wl-logo{max-height:56px;max-width:220px;object-fit:contain}
+  .wl-titles{display:flex;flex-direction:column;gap:2px}
+  .wl-titles b{font-family:Archivo;font-size:20px;font-weight:800}
+  .wl-titles span{font-size:11px;color:#444}
+  body.wl-hide .cg-mark{display:none!important}
   body{background:#fff}.wrap{padding:0;max-width:none}
   .card,.chart,.tablewrap,.fix,.gauge,.strip{box-shadow:none;break-inside:avoid}
   section{break-inside:avoid}
@@ -367,6 +381,43 @@ html{background:var(--shell)}
 .splash-skip:hover{border-color:var(--slate);color:var(--ink)}
 .splash-enter:active{transform:translateY(1px)}
 .splash-note{font-size:11.5px;color:var(--faint);text-align:center;margin-top:16px}
+/* ---- Dashboard: every tracked keyword/site in one table ---- */
+.dash-summary{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin-bottom:16px}
+.dash-stat{background:var(--surface);border:1px solid var(--hairline);border-radius:12px;padding:14px 16px}
+.dash-stat b{display:block;font-family:Archivo;font-size:24px;font-weight:800;letter-spacing:-.02em}
+.dash-stat span{font-size:12px;color:var(--faint)}
+.dash-note{font-size:13px;color:var(--slate);padding:10px 14px;border-left:3px solid var(--rank);background:var(--surface-2);
+  border-radius:0 8px 8px 0;margin-bottom:14px}
+.dash-note[hidden]{display:none}
+.dash-table{background:var(--surface);border:1px solid var(--hairline);border-radius:13px;overflow:hidden}
+.dash-row{display:grid;grid-template-columns:minmax(180px,2fr) 92px 92px minmax(150px,1.3fr) 110px auto;gap:12px;
+  align-items:center;padding:13px 16px;border-top:1px solid var(--hairline);font-size:13px}
+.dash-row:first-child{border-top:none}
+.dash-row.head{font-size:11px;text-transform:uppercase;letter-spacing:.06em;color:var(--faint);background:var(--surface-2)}
+.dash-row .kw{font-weight:700;color:var(--ink)}
+.dash-row .site{font-family:"IBM Plex Mono";font-size:11.5px;color:var(--faint);word-break:break-all}
+.dash-score b{font-family:Archivo;font-size:19px;font-weight:800}
+.dash-score .rk{color:var(--rank)} .dash-score .an{color:var(--answer)}
+.dash-trend{display:block;font-family:"IBM Plex Mono";font-size:11px}
+.dash-trend.up{color:var(--pass)} .dash-trend.down{color:var(--crit)} .dash-trend.flat{color:var(--faint)}
+.aio-strip{display:flex;gap:3px;flex-wrap:wrap;align-items:center}
+.aio-dot{width:11px;height:11px;border-radius:3px;border:1.5px solid var(--faint);display:inline-block}
+.aio-dot.cited{background:var(--pass);border-color:var(--pass)}
+.aio-dot.not{background:transparent;border-color:var(--crit)}
+.aio-dot.unknown{border-style:dashed;opacity:.55}
+.aio-cap{display:block;font-size:11px;color:var(--faint);margin-top:4px}
+.dash-acts{display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end}
+.dash-acts button{font-size:12px;padding:6px 10px;border-radius:7px;border:1px solid var(--hairline);background:var(--surface-2);color:var(--ink)}
+.dash-acts button:hover{border-color:var(--slate)}
+.dash-cfg{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:14px 20px;align-items:flex-end;padding:12px 14px;
+  background:var(--sunk);border-radius:9px;font-size:12.5px}
+.dash-cfg[hidden]{display:none}
+.dash-cfg label{display:flex;flex-direction:column;gap:4px;color:var(--slate)}
+.dash-cfg select,.dash-cfg input{width:auto;min-width:72px;padding:6px 8px;font-size:12.5px}
+.dash-cfg .save{padding:8px 14px}
+.dash-cfg .hint{flex-basis:100%;margin:0}
+.dash-empty{padding:28px;text-align:center;color:var(--slate)}
+@media(max-width:860px){.dash-row{grid-template-columns:1fr 1fr}.dash-row.head{display:none}.dash-acts{justify-content:flex-start}}
 /* ---- Projects ---- */
 .projects-head{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;margin-bottom:22px}
 .projects-head h1{font-size:26px;font-weight:800;letter-spacing:-.02em}
@@ -1246,6 +1297,10 @@ p.mkt-note b{display:block;color:var(--paper-2);font-weight:500;letter-spacing:.
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg>
         New scan
       </button>
+      <button class="side-link" data-view="dashboard" id="navDashboard">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="m7 15 4-4 3 3 6-6"/></svg>
+        Dashboard
+      </button>
       <button class="side-link" data-view="projects" id="navProjects">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg>
         Projects
@@ -1367,6 +1422,16 @@ p.mkt-note b{display:block;color:var(--paper-2);font-weight:500;letter-spacing:.
           <select id="nq"><option>6</option><option>4</option><option>8</option><option>0</option></select>
         </div>
       </div>
+      <div class="field wl-field">
+        <label for="wlName">Report branding (white-label)</label>
+        <div class="grid2">
+          <input id="wlName" type="text" placeholder="Your company name" autocomplete="organization">
+          <input id="wlLogo" type="file" accept="image/png,image/jpeg,image/gif,image/webp,image/svg+xml">
+        </div>
+        <div class="wl-preview" id="wlPreview" hidden><img id="wlImg" alt="Your logo"><button class="forget" id="wlRemove" type="button">remove logo</button></div>
+        <label class="hint" style="display:block"><input type="checkbox" id="wlHide"> Hide Citation Gap branding on exported reports</label>
+        <span class="hint">Your logo and company name head every PDF you export (Save as PDF on a report). Stored in this browser only; the logo must be under 300 KB.</span>
+      </div>
       <span class="hint">Each scan costs roughly <b id="costNote">7</b> searches against your plan.</span>
       <label class="hint" style="display:block;margin-top:6px"><input type="checkbox" id="force"> Force a full rescan (re-fetch Google even if the page has not changed since the last scan within 7 days)</label>
       <label class="hint" style="display:block;margin-top:6px"><input type="checkbox" id="renderAll"> Render every competitor (one measurement basis — painted + reachable — for every page in the comparison; slower, about 15 s per page)</label>
@@ -1394,6 +1459,19 @@ p.mkt-note b{display:block;color:var(--paper-2);font-weight:500;letter-spacing:.
     </div>
     <div class="proj-grid" id="projGrid"></div>
     <div class="proj-detail" id="projDetail" hidden></div>
+  </div>
+
+  <div class="view" id="viewDashboard">
+    <div class="projects-head">
+      <div>
+        <h1>Dashboard</h1>
+        <p id="dashSub">Every tracked page and keyword at a glance: current scores, which way they moved, and whether the AI Overview cites you.</p>
+      </div>
+      <button class="newproj" id="btnDashRefresh">Refresh</button>
+    </div>
+    <div class="dash-summary" id="dashSummary"></div>
+    <div class="dash-note" id="dashNote" hidden></div>
+    <div class="dash-table" id="dashTable"></div>
   </div>
 
     </div>
@@ -1583,6 +1661,8 @@ async function runScan(){
 
     const perDomain=new Map();
     let cov={queries:0,questions:[],domains:[],mine:0,peerMedian:1};
+    // Per buyer question: AI Overview shown, and this site cited in it. Feeds aioSummary (score.js).
+    let aioQ=sc&&sc.aioQ?sc.aioQ.slice():[];
     if(sc){ cov=sc.cov||cov; for(let i=0;i<Math.max(nq,0);i++) tick(); say('  answer layer: '+cov.queries+' buyer questions reused from the last scan','dim'); }
     else if(nq>0){
       const tpl=['what is '+kw+' and how does it work','how much does '+kw+' cost',
@@ -1601,6 +1681,7 @@ async function runScan(){
         if(s.error){ say('  ✗ '+qs[i]+' — '+s.error,'no'); continue; }
         const hits=new Set(s.organic.map(function(o){return o.domain;}));
         if(s.aiOverview) s.aiOverview.sources.forEach(function(x){ hits.add(x.domain); });
+        aioQ.push({aio:!!s.aiOverview,cited:!!(s.aiOverview&&s.aiOverview.sources.some(function(x){ return aioSiteMatch(x.domain,ownDomain); }))});
         hits.forEach(function(d){ perDomain.set(d,(perDomain.get(d)||0)+1); });
         const isMine=hits.has(ownDomain);
         say('  '+(i+1)+'. '+(s.aiOverview?'[AIO] ':'[   ] ')+qs[i].slice(0,58)+(isMine?'   ← you':''), isMine?'ok':'');
@@ -1769,7 +1850,7 @@ async function runScan(){
     const stamp=new Date().toLocaleString(undefined,{year:'numeric',month:'long',day:'numeric',hour:'numeric',minute:'2-digit',timeZoneName:'short'});
     const prev=prevEntry;
     const slim=function(c){ const o={}; Object.keys(c).forEach(function(k){ if(k==='bodyText'||k==='siteLinkText'||k==='servedBlocks'||k==='outline') return; o[k]=c[k]; }); return o; };
-    const serpCache={head:head,cov:cov,comps:comps.map(slim),failed:failed,rescued:rescued,dispositions:dispositions.filter(function(d){return d.code!=='UNACCOUNTED';}),savedAt:sc?sc.savedAt:Date.now()};
+    const serpCache={head:head,cov:cov,aioQ:aioQ,comps:comps.map(slim),failed:failed,rescued:rescued,dispositions:dispositions.filter(function(d){return d.code!=='UNACCOUNTED';}),savedAt:sc?sc.savedAt:Date.now()};
     const volatile=diff ? volatileHistory(loadHistoryAll(url,kw), diff.volatile) : null;
     const cur={url:url,kw:kw,stamp:stamp,ts:Date.now(),version:SCANNER_VERSION,rank:rs,answer:as,n:m.total,medianWords:m.wordCount,
                medians:{wordCount:m.wordCount,h2Count:m.h2Count,h3Count:m.h3Count,listCount:m.listCount,statCount:m.statCount,questionHeadingCount:m.questionHeadingCount,kwInTitleN:m.kwInTitleN,kwInH1N:m.kwInH1N,faqN:m.faqN,tableN:m.tableN,schemaN:m.schemaN,total:m.total},
@@ -1777,6 +1858,7 @@ async function runScan(){
                volatile:diff?diff.volatile.map(function(v){return v.text;}):[],
                serpCache:serpCache, reusedFrom:reused?reused.stamp:null,
                fingerprint:fpNow,snap:snapshotOf(mine,rendered),
+               aio:aioSummary(head.aiOverview,aioQ,ownDomain),
                fixes:fixes.map(function(f){return {key:f.key,title:f.title,items:f._items||[],body:String(f.body||'').slice(0,900),code:String(f.code||'').slice(0,600),severity:f.severity,effort:f.effort,engine:f.engine,pts:f._pts,hours:f._hours,extra:!!f._extra,section:f._section};}),
                rendered:!!rendered, gate:rendered&&rendered.gate?{state:rendered.gate.state,summary:gateLine(rendered.gate),atLoad:{markers:rendered.gate.atLoad.markers},afterScroll:{hidden:rendered.gate.afterScroll.hidden},releasedCount:rendered.gate.releasedCount}:null};
     const changes=diffScans(prev,cur,mine,{rendered:rendered,diff:diff,medians:m});
@@ -1924,6 +2006,28 @@ function renderedSection(d){
     +unv+notVis+inj+'</div></section>';
 }
 
+// White-label branding for exported reports: company name, logo (a data: URL) and whether to hide
+// this product's own name. Kept in this browser, like the search key; nothing is uploaded.
+function wlBrand(){
+  let b={}; try{ b=JSON.parse(localStorage.getItem('cg.brand')||'{}')||{}; }catch(e){ b={}; }
+  const logo=typeof b.logo==='string'&&/^data:image\/(png|jpeg|gif|webp|svg\+xml);base64,[A-Za-z0-9+\/=]+$/.test(b.logo)?b.logo:'';
+  return {name:String(b.name||'').slice(0,120),logo:logo,hide:!!b.hide};
+}
+function wlSave(patch){
+  const b=Object.assign(wlBrand(),patch||{});
+  try{ localStorage.setItem('cg.brand',JSON.stringify(b)); return true; }catch(e){ return false; }
+}
+// Print-only masthead. Empty when nothing is configured, so an unbranded export is unchanged.
+function wlHeader(d){
+  const b=wlBrand(), name=S.brand||b.name;
+  if(!name&&!b.logo) return '';
+  return '<div class="wl-head">'
+    +(b.logo?'<img class="wl-logo" src="'+esc(b.logo)+'" alt="">':'')
+    +'<div class="wl-titles"><b id="wlHeadName">'+esc(name)+'</b>'
+    +'<span>SEO &amp; AI-answer audit · “'+esc(d.keyword)+'” · '+esc(d.url)+'</span>'
+    +'<span>'+esc(d.stamp||'')+'</span></div></div>';
+}
+
 function render(d){
   S.lastData=d;
   const p=d.page,m=d.medians,cov=d.coverage;
@@ -1994,6 +2098,7 @@ function render(d){
    (d.demo?'<div class="banner"><b>Sample report.</b> Built from a real scan of envuetelematics.com for “AI dash cam for fleets”, '
      +'run 2 September 2026; the browser-render section illustrates the hidden-content pattern that scan family surfaced. Every prompt below '
      +'is live, so copy one and try it. Add your own API key in Settings to scan any page.</div>':'')
+  +wlHeader(d)
   +'<div class="targets">'
     +'<span class="chip">TARGET <b>'+esc(d.url)+'</b></span>'
     +'<span class="chip">KEYWORD <b>'+esc(d.keyword)+'</b></span>'
@@ -2074,10 +2179,10 @@ function render(d){
     +(p.bodyText?'<div class="btns" style="margin-top:12px"><button class="wbtn" id="btnText">Download counted text</button></div>':'')
     +'</div></section>'
   +'<div class="exportbar noprint">'
-    +'<input id="brandName" type="text" placeholder="Your agency name (for the PDF)" value="'+esc(S.brand)+'">'
+    +'<input id="brandName" type="text" placeholder="Your agency name (for the PDF)" value="'+esc(S.brand||wlBrand().name)+'">'
     +'<button class="ghost" id="btnPrint">Save as PDF</button>'
     +'<button class="ghost" id="btnJson">Download raw data</button></div>'
-  +'<footer><span id="footBrand">The Citation Gap · '+esc(d.url)+'</span>'
+  +'<footer><span id="footBrand">'+esc((S.brand||wlBrand().name||(wlBrand().hide?'':'The Citation Gap'))+((S.brand||wlBrand().name||!wlBrand().hide)?' · ':'')+d.url)+'</span>'
     +'<span class="mono">RANK '+d.rankScore+' / ANSWER '+d.answerScore+'</span></footer>';
 
   const R=$('#report'); R.innerHTML=html; R.classList.add('on');
@@ -2125,7 +2230,10 @@ function render(d){
   });
   $('#btnPrint').addEventListener('click',function(){
     const n=$('#brandName').value.trim(); S.brand=n;
-    $('#footBrand').textContent=(n||'The Citation Gap')+' · '+d.url;
+    const wl=wlBrand();
+    $('#footBrand').textContent=(n||(wl.hide?'':'The Citation Gap'))+(n||!wl.hide?' · ':'')+d.url;
+    const wn=$('#wlHeadName'); if(wn) wn.textContent=n||wl.name||'';
+    document.body.classList.toggle('wl-hide',!!wl.hide);
     document.title=(n?n+' — ':'')+d.keyword+' audit';
     window.print();
   });
@@ -2290,6 +2398,32 @@ $('#btnSaveKey').addEventListener('click',saveKey);
 $('#btnForget').addEventListener('click',forgetKey);
 $('#apikey').addEventListener('input',reflectKeyState);
 $('#apikey').addEventListener('keydown',function(e){ if(e.key==='Enter'){ e.preventDefault(); saveKey(); } });
+// Report branding (white-label): Settings inputs <-> localStorage cg.brand.
+(function(){
+  const nameEl=$('#wlName'), fileEl=$('#wlLogo'), hideEl=$('#wlHide'), prev=$('#wlPreview'), img=$('#wlImg'), rm=$('#wlRemove');
+  if(!nameEl) return;
+  function paint(){
+    const b=wlBrand();
+    nameEl.value=b.name; hideEl.checked=b.hide;
+    prev.hidden=!b.logo; if(b.logo) img.src=b.logo; else img.removeAttribute('src');
+    document.body.classList.toggle('wl-hide',b.hide);
+  }
+  nameEl.addEventListener('change',function(){ wlSave({name:nameEl.value.trim().slice(0,120)}); toast('Report branding saved'); });
+  hideEl.addEventListener('change',function(){ wlSave({hide:hideEl.checked}); paint(); });
+  rm.addEventListener('click',function(){ wlSave({logo:''}); paint(); });
+  fileEl.addEventListener('change',function(){
+    const f=fileEl.files&&fileEl.files[0]; if(!f) return;
+    if(f.size>300*1024){ toast('That logo is over 300 KB — use a smaller file.'); fileEl.value=''; return; }
+    const r=new FileReader();
+    r.onload=function(){
+      if(!wlSave({logo:String(r.result)})||wlBrand().logo!==String(r.result)){ toast('That file could not be used as a logo.'); }
+      else toast('Logo saved — it heads every PDF you export');
+      fileEl.value=''; paint();
+    };
+    r.readAsDataURL(f);
+  });
+  paint();
+})();
 $('#nq').addEventListener('change',reflectKeyState);
 document.querySelectorAll('input[name=prov]').forEach(function(r){
   r.addEventListener('change',function(){ syncRadios(); try{ localStorage.setItem('cg.provider',provider()); }catch(e){} });
@@ -2407,7 +2541,12 @@ window.cgAccount = (function(){
         if(!proj) return null;
         return api('/api/scans',{method:'POST',body:JSON.stringify({
           projectId:proj.id, rank:entry.rank, answer:entry.answer,
-          fingerprint:entry.fingerprint||null, findings:entry.findings||null, trigger:'manual'
+          fingerprint:entry.fingerprint||null,
+          // A compact record, not the whole report: the fix keys (what alerts compare scan over
+          // scan for resolved/reappeared findings) and the AI Overview citation record.
+          findings:entry.findings||{fixes:(entry.fixes||[]).map(function(f){ return f&&f.key; }).filter(Boolean),
+                                    aio:entry.aio||null, tasks:(entry.fixes||[]).length},
+          trigger:'manual'
         })});
       });
     }).catch(function(){ return null; });
@@ -2545,7 +2684,8 @@ window.cgAccount = (function(){
   if(scrim) scrim.addEventListener('click',closeMenu);
 
   var VIEWS={scan:{el:$('#viewScan'),title:'New scan',nav:$('#navScan')},
-             projects:{el:$('#viewProjects'),title:'Projects',nav:$('#navProjects')}};
+             projects:{el:$('#viewProjects'),title:'Projects',nav:$('#navProjects')},
+             dashboard:{el:$('#viewDashboard'),title:'Dashboard',nav:$('#navDashboard')}};
   function showView(name){
     Object.keys(VIEWS).forEach(function(k){
       var v=VIEWS[k];
@@ -2554,11 +2694,14 @@ window.cgAccount = (function(){
     });
     var vt=$('#viewTitle'); if(vt) vt.textContent=VIEWS[name].title;
     if(name==='projects') renderProjects();
+    if(name==='dashboard'&&window.cgDashboard) window.cgDashboard.render();
     closeMenu();
     window.scrollTo(0,0);
   }
   $('#navScan').addEventListener('click',function(){ showView('scan'); });
   $('#navProjects').addEventListener('click',function(){ showView('projects'); });
+  $('#navDashboard').addEventListener('click',function(){ showView('dashboard'); });
+  window.cgShowView=showView;
   var navSettingsBtn=$('#navSettings');
   if(navSettingsBtn) navSettingsBtn.addEventListener('click',function(){
     showView('scan');
@@ -2876,6 +3019,186 @@ window.cgAccount = (function(){
     entries.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } });
   },{root:home,rootMargin:'0px 0px -12% 0px',threshold:.08});
   rv.forEach(function(el){ io.observe(el); });
+})();
+</script>
+<script>
+// ---- Dashboard: every tracked keyword/site in one roll-up ----------------------------------
+// Signed in on a plan that saves projects: reads GET /api/projects?view=dashboard (scores, trend,
+// last scan, the AI Overview citation series, schedule and alert rules) and offers the schedule
+// and alert controls. Otherwise: the same roll-up from this browser's own scan history (cg.hist),
+// read-only, because a schedule needs a server to run on.
+"use strict";
+window.cgDashboard=(function(){
+  function $(s){ return document.querySelector(s); }
+  function esc(s){ return String(s==null?'':s).replace(/[&<>"']/g,function(c){ return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]; }); }
+  var DAYS=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'];
+  var mode='local', rows=[];
+
+  function hostOf(u){ try{ return new URL(u).hostname.replace(/^www\./,''); }catch(e){ return u||''; } }
+  function when(t){
+    if(!t) return '—';
+    var ms=typeof t==='number'?t:Date.parse(t); if(!ms) return '—';
+    try{ return new Date(ms).toLocaleDateString(undefined,{month:'short',day:'numeric',year:'numeric'}); }catch(e){ return '—'; }
+  }
+  function dir(a,b){ return a==null||b==null?null:(a>b?'up':a<b?'down':'flat'); }
+
+  // The browser's own history, shaped like the server's dashboard rows.
+  function localRows(){
+    var all={}; try{ all=JSON.parse(localStorage.getItem('cg.hist')||'{}'); }catch(e){ all={}; }
+    return Object.keys(all).map(function(key){
+      var arr=(all[key]||[]).slice(-12); if(!arr.length) return null;
+      var last=arr[arr.length-1], prev=arr.length>1?arr[arr.length-2]:null;
+      return {id:null,key:key,url:last.url||key.split('|')[0],keyword:last.kw||key.split('|')[1],
+        scans:(all[key]||[]).length,
+        latest:{rank:last.rank,answer:last.answer,at:last.ts},
+        previous:prev?{rank:prev.rank,answer:prev.answer,at:prev.ts}:null,
+        trend:prev?{rank:dir(last.rank,prev.rank),answer:dir(last.answer,prev.answer),
+                    rankDelta:last.rank-prev.rank,answerDelta:last.answer-prev.answer}:null,
+        history:arr.map(function(e){ return {at:e.ts,rank:e.rank,answer:e.answer,
+          cited:e.aio&&typeof e.aio.cited==='boolean'?e.aio.cited:null,
+          aioPresent:e.aio&&e.aio.head?!!e.aio.head.present:null}; }),
+        schedule:null,alerts:null};
+    }).filter(Boolean).sort(function(a,b){ return (b.latest.at||0)-(a.latest.at||0); });
+  }
+
+  function trendHtml(t,key){
+    if(!t||t[key]==null) return '<span class="dash-trend flat">first scan</span>';
+    var d=t[key+'Delta'];
+    var arrow=t[key]==='up'?'▲ ':t[key]==='down'?'▼ ':'';
+    return '<span class="dash-trend '+t[key]+'">'+arrow+(t[key]==='flat'?'no change':(d>0?'+':'')+d)+'</span>';
+  }
+  function aioHtml(h){
+    var known=h.filter(function(x){ return x.cited!==null; });
+    var cited=known.filter(function(x){ return x.cited; }).length;
+    var dots=h.map(function(x){
+      var cls=x.cited===true?'cited':x.cited===false?'not':'unknown';
+      var tip=when(x.at)+': '+(x.cited===true?'cited in the AI Overview':x.cited===false?(x.aioPresent?'AI Overview shown, not cited':'not cited (no AI Overview on the head term)'):'not recorded (scan predates citation tracking)');
+      return '<i class="aio-dot '+cls+'" title="'+esc(tip)+'"></i>';
+    }).join('');
+    return '<div class="aio-strip" aria-label="AI Overview citation, oldest to newest">'+(dots||'<span class="aio-cap">no scans</span>')+'</div>'
+      +'<span class="aio-cap">'+(known.length?'cited in '+cited+' of '+known.length+' scans':'not tracked yet')+'</span>';
+  }
+
+  function summary(list){
+    var withScores=list.filter(function(r){ return r.latest&&r.latest.rank!=null; });
+    var avg=function(k){ return withScores.length?Math.round(withScores.reduce(function(a,r){ return a+r.latest[k]; },0)/withScores.length):'–'; };
+    var citedNow=list.filter(function(r){ var h=r.history||[]; var l=h[h.length-1]; return l&&l.cited===true; }).length;
+    var tracked=list.filter(function(r){ var h=r.history||[]; var l=h[h.length-1]; return l&&l.cited!==null; }).length;
+    var sched=list.filter(function(r){ return r.schedule&&r.schedule.enabled; }).length;
+    var stats=[[list.length,'tracked keywords'],[new Set(list.map(function(r){ return hostOf(r.url); })).size,'sites'],
+      [avg('rank'),'average Rank Score'],[avg('answer'),'average Answer Score'],
+      [tracked?citedNow+' / '+tracked:'–','cited in AI Overview (latest scan)']];
+    if(mode==='server') stats.push([sched,'on a re-scan schedule']);
+    $('#dashSummary').innerHTML=stats.map(function(s){ return '<div class="dash-stat"><b>'+esc(s[0])+'</b><span>'+esc(s[1])+'</span></div>'; }).join('');
+  }
+
+  function cfgHtml(r,i){
+    var s=r.schedule||{}, a=r.alerts||{};
+    var cad=s.enabled?s.cadence:'off';
+    var hour=s.hourUtc!=null?s.hourUtc:7, day=s.dayOfWeek!=null?s.dayOfWeek:1;
+    var opt=function(v,l,cur){ return '<option value="'+v+'"'+(String(v)===String(cur)?' selected':'')+'>'+l+'</option>'; };
+    var hours=''; for(var h=0;h<24;h++) hours+=opt(h,(h<10?'0':'')+h+':00 UTC',hour);
+    return '<div class="dash-cfg" id="cfg'+i+'" hidden>'
+      +'<label>Re-scan<select data-f="cadence">'+opt('off','Off',cad)+opt('daily','Daily',cad)+opt('weekly','Weekly',cad)+'</select></label>'
+      +'<label>Day<select data-f="day">'+DAYS.map(function(d,j){ return opt(j,d,day); }).join('')+'</select></label>'
+      +'<label>Time<select data-f="hour">'+hours+'</select></label>'
+      +'<label>Email if Rank moves by<input data-f="rank" type="number" min="1" max="100" placeholder="off" value="'+(a.rankMovesBy||'')+'"></label>'
+      +'<label>Email if Answer moves by<input data-f="answer" type="number" min="1" max="100" placeholder="off" value="'+(a.answerMovesBy||'')+'"></label>'
+      +'<button class="save" data-save="'+i+'">Save</button>'
+      +'<span class="hint">Alerts go to your account email after any re-scan of this page — scheduled or run by hand — when a score moves past your threshold, '
+      +'a finding resolves or comes back, or the AI Overview starts or stops citing you. Leave both boxes empty to turn alerts off. '
+      +'A schedule runs on the search key saved in Settings.'
+      +(s.enabled&&s.nextRunAt?' Next run: '+esc(new Date(s.nextRunAt).toUTCString())+'.':'')+'</span>'
+      +'</div>';
+  }
+
+  function paint(){
+    var T=$('#dashTable'); if(!T) return;
+    summary(rows);
+    if(!rows.length){
+      T.innerHTML='<div class="dash-empty">Nothing tracked yet. Run a scan and it shows up here.</div>';
+      return;
+    }
+    var html='<div class="dash-row head"><span>Keyword · page</span><span>Rank</span><span>Answer</span><span>AI Overview citation</span><span>Last scan</span><span></span></div>';
+    rows.forEach(function(r,i){
+      var l=r.latest||{};
+      html+='<div class="dash-row">'
+        +'<div><div class="kw">'+esc(r.keyword)+'</div><div class="site">'+esc(hostOf(r.url))+'</div></div>'
+        +'<div class="dash-score"><b class="rk">'+(l.rank!=null?l.rank:'–')+'</b>'+trendHtml(r.trend,'rank')+'</div>'
+        +'<div class="dash-score"><b class="an">'+(l.answer!=null?l.answer:'–')+'</b>'+trendHtml(r.trend,'answer')+'</div>'
+        +'<div>'+aioHtml(r.history||[])+'</div>'
+        +'<div>'+esc(when(l.at))+'<span class="aio-cap">'+r.scans+' scan'+(r.scans===1?'':'s')
+          +(r.schedule&&r.schedule.enabled?' · '+esc(r.schedule.cadence):'')+'</span></div>'
+        +'<div class="dash-acts">'
+          +'<button data-rescan="'+i+'">Re-scan</button>'
+          +(mode==='server'?'<button data-run="'+i+'" title="Queue a scan on the server now, on your saved key">Run now</button>'
+                            +'<button data-cfg="'+i+'">Schedule &amp; alerts</button>':'')
+        +'</div>'
+        +(mode==='server'?cfgHtml(r,i):'')
+        +'</div>';
+    });
+    T.innerHTML=html;
+    T.querySelectorAll('[data-rescan]').forEach(function(b){ b.addEventListener('click',function(){
+      var r=rows[+b.getAttribute('data-rescan')];
+      $('#url').value=r.url; $('#kw').value=r.keyword;
+      if(window.cgShowView) window.cgShowView('scan');
+    }); });
+    T.querySelectorAll('[data-cfg]').forEach(function(b){ b.addEventListener('click',function(){
+      var el=$('#cfg'+b.getAttribute('data-cfg')); el.hidden=!el.hidden;
+    }); });
+    T.querySelectorAll('[data-run]').forEach(function(b){ b.addEventListener('click',function(){
+      var r=rows[+b.getAttribute('data-run')]; b.disabled=true;
+      window.cgAccount.api('/api/tick?action=enqueue',{method:'POST',body:JSON.stringify({projectId:r.id})}).then(function(x){
+        b.disabled=false;
+        toast(x.ok?'Queued — results land here when it finishes (usually a few minutes).':((x.body&&x.body.error)||'Could not queue that scan.'));
+      },function(){ b.disabled=false; toast('Could not reach the server.'); });
+    }); });
+    T.querySelectorAll('[data-save]').forEach(function(b){ b.addEventListener('click',function(){ save(+b.getAttribute('data-save'),b); }); });
+  }
+
+  function save(i,btn){
+    var r=rows[i], el=$('#cfg'+i), api=window.cgAccount.api;
+    var f=function(k){ return el.querySelector('[data-f="'+k+'"]').value; };
+    var pid=encodeURIComponent(r.id), cad=f('cadence');
+    var rank=f('rank').trim(), answer=f('answer').trim();
+    btn.disabled=true;
+    var sched=cad==='off'
+      ? api('/api/schedules?project='+pid,{method:'DELETE'})
+      : api('/api/schedules?project='+pid,{method:'PUT',body:JSON.stringify({cadence:cad,hourUtc:+f('hour'),dayOfWeek:+f('day')})});
+    sched.then(function(x){
+      if(!x.ok) throw new Error((x.body&&x.body.error)||'Could not save the schedule.');
+      return (!rank&&!answer)
+        ? api('/api/schedules?project='+pid+'&action=alerts',{method:'DELETE'})
+        : api('/api/schedules?project='+pid+'&action=alerts',{method:'PUT',body:JSON.stringify({
+            rankMovesBy:rank?+rank:null, answerMovesBy:answer?+answer:null})});
+    }).then(function(x){
+      if(!x.ok) throw new Error((x.body&&x.body.error)||'Could not save the alerts.');
+      toast('Saved.'); render();
+    }).catch(function(e){ toast(String(e.message||e)); }).then(function(){ btn.disabled=false; });
+  }
+
+  function render(){
+    rows=localRows(); mode='local';
+    var note=$('#dashNote');
+    note.hidden=false;
+    note.textContent='Showing scans stored in this browser. Sign in on Practice or Agency to roll up every machine\'s scans, schedule re-scans and get email alerts.';
+    paint();
+    try{
+      window.cgAccount.session().then(function(u){
+        if(!window.cgAccount.canPersist(u)) return;
+        return window.cgAccount.api('/api/projects?view=dashboard').then(function(x){
+          if(!x.ok||!x.body||!x.body.projects) return;
+          rows=x.body.projects; mode='server';
+          note.hidden=!u.planOverride;
+          if(u.planOverride) note.textContent='Owner access: every paid feature is unlocked on this account regardless of subscription.';
+          paint();
+        });
+      }).catch(function(){});
+    }catch(e){}
+  }
+
+  var rb=$('#btnDashRefresh'); if(rb) rb.addEventListener('click',render);
+  return {render:render,_localRows:localRows};
 })();
 </script>
 </body>
