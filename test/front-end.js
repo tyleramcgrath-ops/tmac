@@ -97,14 +97,18 @@ const ok = (c, name, extra) => { if (c) { pass++; console.log('  ok   ' + name);
       await page.close();
     }
 
-    console.log('\n3. Pricing and Sign in are reachable at every width');
+    console.log('\n3. The costs section and Sign in are reachable at every width');
     for (const w of WIDTHS) {
       const page = await browser.newPage({ viewport: { width: w, height: 820 } });
       await page.goto(url);
       await page.waitForTimeout(350);
       const seen = async () => page.evaluate(() => {
         const shown = (e) => { if (!e) return false; const r = e.getBoundingClientRect(); return r.width > 0 && r.height > 0; };
-        const link = (root) => [].slice.call(document.querySelectorAll(root + ' a')).some((a) => /pricing/i.test(a.textContent) && shown(a));
+        // Matched on href, not on the label. What this test is about is whether
+        // the link is REACHABLE at this width; the wording above it is free to
+        // change (it went from "Pricing" to "What it costs" when the paid tiers
+        // went away) without that being a layout regression.
+        const link = (root) => [].slice.call(document.querySelectorAll(root + ' a')).some((a) => (a.getAttribute('href') || '') === '#mkt-pricing' && shown(a));
         return {
           pricing: link('.mkt-navlinks') || link('#mktMenu'),
           signin: shown(document.querySelector('.mkt-navcta .mkt-btn.ghost'))
