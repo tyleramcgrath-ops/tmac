@@ -1,5 +1,6 @@
 import type { CrawlResult, RedirectHop } from './types'
 import { isPrivateHostname } from './validate'
+import { assessPageValidity } from './page-validity'
 
 // Lightweight page crawler: follows redirects manually so the full chain is
 // recorded, enforces timeouts and a response-size cap, and degrades to a
@@ -60,6 +61,29 @@ export async function crawlPage(url: string, device: 'desktop' | 'mobile' = 'des
         res.body?.cancel().catch(() => {})
       }
 
+      // A 2xx with an HTML content-type is not proof we got the page. Bot
+      // protection answers with a challenge stub and a *success* status —
+      // SiteGround's Anti-Bot AI uses 202 with a ~170-byte meta-refresh to
+      // /.well-known/sgcaptcha/. Analyzing that stub is what produced reports
+      // reading "0 words" with a score and a list of fixes, all describing a
+      // firewall rather than the site. Drop the body so nothing downstream can
+      // score it, and name the blocker instead.
+      if (html !== null) {
+        const validity = assessPageValidity(html, res.status)
+        if (!validity.ok) {
+          return {
+            url,
+            finalUrl: currentUrl,
+            status: res.status,
+            redirectChain,
+            html: null,
+            contentType,
+            fetchMs: Date.now() - started,
+            error: validity.detail ?? `The page could not be read (${validity.reason}).`,
+          }
+        }
+      }
+
       return {
         url,
         finalUrl: currentUrl,
@@ -80,9 +104,29 @@ export async function crawlPage(url: string, device: 'desktop' | 'mobile' = 'des
     const message =
       err instanceof Error && err.name === 'TimeoutError'
         ? 'The page took too long to respond (timeout).'
-        : `Fetch failed: ${err instanceof Error ? err.message : String(err)}`
+        : describeFetchError(err)
     return failure(url, currentUrl, redirectChain, started, message)
   }
+}
+
+// Node's fetch reports every transport failure as the bare string "fetch
+// failed" and hides the real reason on `cause`. Surfacing only the wrapper
+// produced "Fetch failed: fetch failed", which tells the user nothing. A host
+// that drops the connection mid-handshake is overwhelmingly bot protection
+// refusing a datacenter IP, so say that rather than echo the wrapper.
+function describeFetchError(err: unknown): string {
+  const cause = err instanceof Error ? (err as Error & { cause?: unknown }).cause : undefined
+  const causeMessage =
+    cause instanceof Error ? cause.message : typeof cause === 'string' ? cause : null
+  const code =
+    cause && typeof cause === 'object' && 'code' in cause ? String((cause as { code: unknown }).code) : null
+  const detail = [code, causeMessage].filter(Boolean).join(': ')
+
+  const base =
+    'The server closed the connection without returning a page. A site that loads in your ' +
+    'browser can still refuse automated requests from a datacenter IP — host-level bot ' +
+    'protection (SiteGround Anti-Bot AI, Cloudflare, a WAF) is the usual cause.'
+  return detail ? `${base} (${detail})` : base
 }
 
 function httpError(status: number): string {
