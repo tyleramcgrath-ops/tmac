@@ -27,7 +27,10 @@ test('PHP API: sign-in, trial, paywall, Stripe webhook, sign-out', { skip: !hasP
     db_dsn: 'sqlite:auto', app_origin: `http://localhost:${port}/serp-quake`, mail_outbox: outbox,
     stripe_webhook_secret: 'whsec_test', stripe_price_pro: 'price_pro', trial_days: 7,
   }).replace(/^\{/, '[').replace(/\}$/, ']').replace(/":/g, '" =>')};`);
-  const env = { ...process.env, SQ_CONFIG: cfg, SQ_DATA_FILE: path.join(ROOT, 'demo-data.json') };
+  // PAYWALL=on so the trial/Pro assertions below still exercise the gate. The
+  // shipped default is off (free to every signed-in account) — see
+  // php/_lib/access.php and test/access.test.js.
+  const env = { ...process.env, SQ_CONFIG: cfg, SQ_DATA_FILE: path.join(ROOT, 'demo-data.json'), PAYWALL: 'on' };
   execFileSync('php', [path.join(dist, 'api', 'migrate.php')], { env });
   assert.ok(fs.existsSync(db), 'sqlite:auto puts the database beside public_html');
   const srv = spawn('php', ['-S', `127.0.0.1:${port}`, '-t', path.join(site, 'public_html')], { env, stdio: 'ignore' });
