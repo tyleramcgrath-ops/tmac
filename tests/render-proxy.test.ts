@@ -223,6 +223,38 @@ describe('fetchHtml via the Firecrawl proxy', () => {
   })
 })
 
+describe('fetchHtml when the SSRF guard itself cannot resolve the host', () => {
+  // This is the path a typo'd domain actually takes in production, and the one
+  // the first round of these tests missed: isSafeFetchTarget resolves the host
+  // itself, so a domain with no DNS record is refused by the GUARD and never
+  // reaches fetch. It returns dns_failed rather than throwing, so the thrown-
+  // error classifier never runs. Before this was mapped, a misspelled domain
+  // still came back as "host-level bot protection or a firewall".
+  it('reports a non-resolving domain as DNS, not as bot protection', async () => {
+    // No trusted-host stub: the real guard runs and its lookup fails.
+    __setTrustedHostsForTests(null)
+    const calls: string[] = []
+    vi.stubGlobal('fetch', (input: string | URL) => {
+      calls.push(String(input))
+      return Promise.resolve(html(REAL_PAGE))
+    })
+
+    const out = await fetchHtml('https://this-domain-does-not-exist-9f3a2b1c.test/')
+    expect(out.netError).toBe('dns')
+    expect(out.via).toBe('failed')
+    // Nothing was fetched, and no proxy call was spent on a domain that cannot exist.
+    expect(calls).toHaveLength(0)
+  })
+
+  it('does not claim DNS for a private address, which is a different refusal', async () => {
+    __setTrustedHostsForTests(null)
+    vi.stubGlobal('fetch', () => Promise.resolve(html(REAL_PAGE)))
+    const out = await fetchHtml('http://127.0.0.1/admin')
+    expect(out.netError).toBeUndefined()
+    expect(out.via).toBe('failed')
+  })
+})
+
 describe('fetchHtml on a target the SSRF guard refuses', () => {
   it('never routes a refused target through the proxy', async () => {
     // Laundering a refused request through an external fetcher would defeat
