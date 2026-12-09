@@ -1,0 +1,970 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Daily Vision — Kaufman Rossin</title>
+<meta name="description" content="Daily Vision: the Kaufman Rossin marketing team's daily view of SEO, AI citations, content, social, and MCAE progress.">
+<meta name="robots" content="noindex,nofollow">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%231d4c7e'/%3E%3Crect y='26' width='32' height='6' fill='%23aed136'/%3E%3Ctext x='16' y='21' font-family='Georgia,serif' font-weight='700' font-size='15' fill='%23fff' text-anchor='middle'%3EKR%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@400;600;700;800&family=Source+Sans+3:wght@300;400;600;700&display=swap">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
+<style>
+/* ═══════════════════════════════════════════════
+   KAUFMAN ROSSIN — DAILY VISION DESIGN SYSTEM
+   Brand values taken from kaufmanrossin.com:
+   Apple Green #AED136 · Midnight Blue #1D4C7E · Charcoal #3C3C3C
+   Link #003B6A · square corners · slab-serif headings (Museo Slab)
+   ═══════════════════════════════════════════════ */
+:root {
+  --apple-green:   #aed136;
+  --green-dark:    #8aaa1a;
+  --green-glow:    rgba(174,209,54,.18);
+  --midnight-blue: #1d4c7e;
+  --navy-dark:     #142f52;
+  --navy-mid:      #1a4270;
+  --link:          #003b6a;
+  --charcoal:      #3c3c3c;
+  --slate:         #5a6a7a;
+  --bg:            #f6f6f6;
+  --bg-card:       #ffffff;
+  --border:        rgba(29,76,126,.1);
+  --font-display:  'Museo-Slab', 'Museo Slab', 'Roboto Slab', Georgia, serif;
+  --font-body:     'Museo-Sans', 'Museo Sans', 'Source Sans 3', Calibri, sans-serif;
+  --sidebar-w:     240px;
+  --topbar-h:      62px;
+}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{font-size:15px;scroll-behavior:smooth}
+body{font-family:var(--font-body);background:var(--bg);color:var(--charcoal);min-height:100vh;display:flex;flex-direction:column;overflow-x:hidden}
+a{color:var(--link)}
+
+/* ── TOPBAR ── */
+.topbar{position:fixed;top:0;left:0;right:0;height:var(--topbar-h);background:var(--midnight-blue);display:flex;align-items:center;padding:0 20px 0 calc(var(--sidebar-w) + 20px);z-index:200;border-bottom:3px solid var(--apple-green)}
+.topbar-brand{display:flex;align-items:center;gap:14px;flex:1}
+.topbar-logo{font-family:var(--font-display);font-weight:700;font-size:1.1rem;color:#fff;letter-spacing:.03em;line-height:1.1}
+.topbar-logo span{color:var(--apple-green)}
+.topbar-sep{width:1px;height:28px;background:rgba(255,255,255,.2)}
+.topbar-title{font-family:var(--font-body);font-size:.72rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--apple-green)}
+.topbar-right{display:flex;align-items:center;gap:16px}
+.topbar-date{font-size:.8rem;color:rgba(255,255,255,.7);font-weight:400}
+.topbar-live{display:flex;align-items:center;gap:5px;font-size:.72rem;color:var(--apple-green);font-weight:700;letter-spacing:.06em;text-transform:uppercase}
+.live-dot{width:7px;height:7px;background:var(--apple-green);border-radius:50%;animation:pulse 2s infinite}
+@keyframes pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.5;transform:scale(.8)}}
+
+/* ── SIDEBAR ── */
+.sidebar{position:fixed;top:0;left:0;bottom:0;width:240px;background:var(--navy-dark);z-index:300;display:flex;flex-direction:column;overflow:hidden}
+.sidebar-head{height:var(--topbar-h);display:flex;align-items:center;padding:0 20px;border-bottom:3px solid var(--apple-green);flex-shrink:0}
+.sidebar-kr{font-family:var(--font-display);font-weight:700;font-size:.95rem;color:#fff;letter-spacing:.04em}
+.sidebar-kr em{color:var(--apple-green);font-style:normal}
+.sidebar-nav{flex:1;overflow-y:auto;padding:12px 0}
+.nav-label{font-size:.62rem;font-weight:700;letter-spacing:.15em;text-transform:uppercase;color:rgba(255,255,255,.4);padding:14px 20px 6px}
+.nav-item{display:flex;align-items:center;gap:10px;padding:9px 20px;cursor:pointer;transition:all .2s;border-left:3px solid transparent;font-size:.85rem;color:rgba(255,255,255,.7)}
+.nav-item:hover{background:rgba(174,209,54,.08);color:#fff}
+.nav-item.active{background:rgba(174,209,54,.12);border-left-color:var(--apple-green);color:var(--apple-green);font-weight:600}
+.nav-icon{width:16px;height:16px;opacity:.7;flex-shrink:0}
+.nav-item.active .nav-icon,.nav-item:hover .nav-icon{opacity:1}
+.sidebar-foot{padding:16px;border-top:1px solid rgba(255,255,255,.08)}
+.sidebar-tagline{font-family:var(--font-display);font-size:.8rem;color:var(--apple-green);line-height:1.4}
+.sidebar-sub{font-size:.66rem;color:rgba(255,255,255,.4);margin-top:4px;line-height:1.4}
+.sidebar-sub a{color:rgba(255,255,255,.55)}
+
+/* ── MAIN CONTENT ── */
+.main{margin-left:var(--sidebar-w);padding-top:calc(var(--topbar-h) + 20px);min-height:100vh}
+.section{padding:0 24px 48px;display:none}
+.section.visible{display:block}
+.section-header{margin-bottom:22px}
+.section-header h2{font-family:var(--font-display);font-weight:700;font-size:1.4rem;color:var(--midnight-blue);position:relative;padding-left:14px}
+.section-header h2::before{content:'';position:absolute;left:0;top:0;bottom:0;width:4px;background:var(--apple-green)}
+.section-header p{font-size:.85rem;color:var(--slate);margin-top:5px;padding-left:14px}
+
+/* ── DATA NOTICE ── */
+.data-notice{margin:0 24px 18px;background:#fff;border-left:4px solid #fbbf24;padding:10px 14px;font-size:.8rem;color:var(--charcoal);display:flex;gap:10px;align-items:flex-start}
+.data-notice strong{color:var(--midnight-blue)}
+.data-notice button{margin-left:auto;background:none;border:none;color:var(--slate);cursor:pointer;font-size:1rem;line-height:1}
+
+/* ── KPI ROW ── */
+.kpi-row{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px;margin-bottom:24px}
+.kpi{background:var(--bg-card);border-top:3px solid var(--apple-green);padding:16px;position:relative;overflow:hidden}
+.kpi::after{content:'';position:absolute;bottom:-12px;right:-12px;width:60px;height:60px;background:var(--green-glow);border-radius:50%}
+.kpi-label{font-size:.68rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--slate);margin-bottom:6px}
+.kpi-value{font-family:var(--font-display);font-weight:700;font-size:1.8rem;color:var(--midnight-blue);line-height:1}
+.kpi-delta{font-size:.75rem;margin-top:5px;display:flex;align-items:center;gap:4px}
+.kpi-delta.up{color:#16a34a}
+.kpi-delta.down{color:#dc2626}
+.kpi-delta.neutral{color:var(--slate)}
+
+/* ── CARDS & GRIDS ── */
+.card-grid{display:grid;gap:16px}
+.cols-2{grid-template-columns:repeat(2,1fr)}
+.cols-3{grid-template-columns:repeat(3,1fr)}
+.cols-1-2{grid-template-columns:1fr 2fr}
+.card{background:var(--bg-card);padding:20px;border-top:3px solid var(--midnight-blue)}
+.card.accent{border-top-color:var(--apple-green)}
+.card-title{font-family:var(--font-display);font-size:.88rem;font-weight:700;color:var(--midnight-blue);margin-bottom:14px;display:flex;align-items:center;gap:8px}
+.card-title .dot{width:8px;height:8px;background:var(--apple-green);flex-shrink:0}
+
+/* ── CHARTS ── */
+.chart-wrap{position:relative;height:220px}
+.chart-wrap.tall{height:280px}
+.chart-wrap.sm{height:160px}
+
+/* ── TABLE ── */
+.data-table{width:100%;border-collapse:collapse;font-size:.8rem}
+.data-table th{background:var(--midnight-blue);color:#fff;font-size:.68rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;padding:9px 12px;text-align:left}
+.data-table td{padding:9px 12px;border-bottom:1px solid var(--border);color:var(--charcoal)}
+.data-table tr:hover td{background:rgba(29,76,126,.03)}
+.data-table tr:last-child td{border-bottom:none}
+.rank-pill{display:inline-block;background:var(--midnight-blue);color:#fff;font-weight:700;font-size:.7rem;padding:2px 7px;min-width:28px;text-align:center}
+.rank-pill.top3{background:var(--apple-green);color:var(--midnight-blue)}
+.rank-pill.top10{background:var(--navy-mid);color:#fff}
+.change-up{color:#16a34a;font-weight:700}
+.change-down{color:#dc2626;font-weight:700}
+
+/* ── AI CITATION GRID ── */
+.ai-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(145px,1fr));gap:12px;margin-bottom:20px}
+.ai-card{background:var(--bg-card);padding:16px;border-left:4px solid var(--apple-green);display:flex;flex-direction:column;gap:6px}
+.ai-card-name{font-size:.72rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--slate)}
+.ai-card-score{font-family:var(--font-display);font-weight:700;font-size:1.6rem;color:var(--midnight-blue)}
+.ai-card-label{font-size:.68rem;color:var(--slate)}
+.ai-meter{height:4px;background:var(--border);margin-top:4px}
+.ai-meter-fill{height:100%;background:var(--apple-green);transition:width .6s ease}
+
+/* ── PROGRESS BARS ── */
+.prog-row{display:flex;align-items:center;gap:12px;margin-bottom:12px}
+.prog-label{font-size:.8rem;color:var(--charcoal);flex:1;min-width:120px}
+.prog-bar{flex:2;height:8px;background:var(--border)}
+.prog-fill{height:100%;background:var(--midnight-blue);transition:width .8s ease}
+.prog-fill.green{background:var(--apple-green)}
+.prog-pct{font-size:.75rem;font-weight:700;color:var(--midnight-blue);min-width:36px;text-align:right}
+
+/* ── STATUS BADGES ── */
+.badge{display:inline-block;font-size:.65rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;padding:3px 8px}
+.badge.live{background:var(--apple-green);color:var(--midnight-blue)}
+.badge.pending{background:#fbbf24;color:#78350f}
+.badge.planning{background:#e2e8f0;color:var(--slate)}
+.badge.review{background:#c7d2fe;color:#3730a3}
+
+/* ── PHASE BARS ── */
+.phase-wrap{margin-bottom:16px}
+.phase-header{display:flex;justify-content:space-between;align-items:center;margin-bottom:5px;gap:8px}
+.phase-name{font-size:.82rem;font-weight:600;color:var(--charcoal)}
+.phase-bar{height:12px;background:var(--border);position:relative}
+.phase-progress{height:100%;background:var(--midnight-blue);transition:width 1s ease}
+
+/* ── FEED ── */
+.feed-item{display:flex;align-items:flex-start;gap:12px;padding:11px 0;border-bottom:1px solid var(--border)}
+.feed-item:last-child{border-bottom:none}
+.feed-dot{width:8px;height:8px;background:var(--apple-green);margin-top:5px;flex-shrink:0}
+.feed-body{flex:1}
+.feed-title{font-size:.84rem;font-weight:600;color:var(--charcoal);line-height:1.3}
+.feed-meta{font-size:.72rem;color:var(--slate);margin-top:2px}
+
+/* ── SOCIAL CARDS ── */
+.social-platform{background:var(--bg-card);padding:16px;border-top:3px solid var(--midnight-blue);display:flex;align-items:center;gap:14px}
+.platform-icon{width:36px;height:36px;display:flex;align-items:center;justify-content:center;font-size:1.1rem;font-weight:700;flex-shrink:0}
+.platform-info{flex:1}
+.platform-name{font-size:.72rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--slate)}
+.platform-stat{font-family:var(--font-display);font-weight:700;font-size:1.3rem;color:var(--midnight-blue)}
+.platform-delta{font-size:.7rem;margin-top:1px}
+
+/* ── OVERVIEW HERO ── */
+.overview-hero{background:var(--midnight-blue);padding:26px;margin-bottom:20px;position:relative;overflow:hidden}
+.overview-hero::before{content:'';position:absolute;left:0;top:0;bottom:0;width:5px;background:var(--apple-green)}
+.overview-hero h1{font-family:var(--font-display);font-weight:700;font-size:1.8rem;color:#fff;line-height:1.15}
+.overview-hero h1 span{color:var(--apple-green)}
+.overview-hero p{font-size:.9rem;color:rgba(255,255,255,.7);margin-top:6px}
+.overview-meta{display:flex;flex-wrap:wrap;gap:24px;margin-top:16px}
+.overview-meta-item{font-size:.72rem;color:rgba(255,255,255,.55)}
+.overview-meta-item strong{color:#fff;display:block;font-size:.9rem}
+
+/* ── SCORE RING ── */
+.score-ring-wrap{display:flex;align-items:center;justify-content:center;padding:10px 0}
+.score-ring{position:relative;width:100px;height:100px}
+.score-ring svg{transform:rotate(-90deg)}
+.score-ring-label{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center}
+.score-ring-num{font-family:var(--font-display);font-weight:700;font-size:1.3rem;color:var(--midnight-blue)}
+.score-ring-sub{font-size:.6rem;color:var(--slate);text-transform:uppercase;letter-spacing:.08em}
+
+/* ── RESPONSIVE ── */
+.topbar-menu-btn{display:none;flex-direction:column;gap:4px;cursor:pointer;padding:4px;margin-right:12px}
+.topbar-menu-btn span{display:block;width:20px;height:2px;background:#fff}
+@media(max-width:900px){
+  :root{--sidebar-w:0px}
+  .sidebar{transform:translateX(-240px);transition:transform .3s}
+  .sidebar.open{transform:translateX(0)}
+  .topbar{padding-left:16px}
+  .topbar-menu-btn{display:flex}
+  .topbar-date{display:none}
+  .cols-2,.cols-3,.cols-1-2{grid-template-columns:1fr}
+  .card[style*="span 2"]{grid-column:auto!important}
+}
+
+.scroll-top{position:fixed;bottom:24px;right:24px;width:38px;height:38px;background:var(--midnight-blue);color:#fff;border:none;cursor:pointer;display:flex;align-items:center;justify-content:center;font-size:1.1rem;z-index:400;opacity:0;transition:opacity .3s}
+.scroll-top.show{opacity:1}
+.site-foot{margin:0 24px 32px;padding-top:16px;border-top:1px solid var(--border);font-size:.72rem;color:var(--slate);display:flex;flex-wrap:wrap;gap:8px 20px}
+</style>
+</head>
+<body>
+
+<!-- SIDEBAR -->
+<aside class="sidebar" id="sidebar">
+  <div class="sidebar-head">
+    <div class="sidebar-kr">KR <em>Daily Vision</em></div>
+  </div>
+  <nav class="sidebar-nav">
+    <div class="nav-label">Overview</div>
+    <div class="nav-item active" data-section="overview">
+      <svg class="nav-icon" viewBox="0 0 16 16" fill="currentColor"><rect x="1" y="1" width="6" height="6"/><rect x="9" y="1" width="6" height="6"/><rect x="1" y="9" width="6" height="6"/><rect x="9" y="9" width="6" height="6"/></svg>
+      Dashboard
+    </div>
+
+    <div class="nav-label">Search &amp; AI</div>
+    <div class="nav-item" data-section="seo">
+      <svg class="nav-icon" viewBox="0 0 16 16" fill="currentColor"><path d="M11.742 10.344a6.5 6.5 0 1 0-1.397 1.398l3.85 3.85a1 1 0 0 0 1.415-1.414l-3.868-3.834zm-5.242 1.656a5 5 0 1 1 0-10 5 5 0 0 1 0 10z"/></svg>
+      SEO Performance
+    </div>
+    <div class="nav-item" data-section="ai">
+      <svg class="nav-icon" viewBox="0 0 16 16" fill="currentColor"><path d="M8 2a6 6 0 1 0 0 12A6 6 0 0 0 8 2zm0 1a5 5 0 1 1 0 10A5 5 0 0 1 8 3zm0 2a1 1 0 1 0 0 2 1 1 0 0 0 0-2zm-3 4h6v1H5z"/></svg>
+      AI Citations
+    </div>
+
+    <div class="nav-label">Marketing</div>
+    <div class="nav-item" data-section="content">
+      <svg class="nav-icon" viewBox="0 0 16 16" fill="currentColor"><path d="M14 1H2a1 1 0 0 0-1 1v12a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V2a1 1 0 0 0-1-1zM3 13V3h10v10H3zm1-7h8v1H4zm0 2h8v1H4zm0 2h5v1H4z"/></svg>
+      Content Engine
+    </div>
+    <div class="nav-item" data-section="social">
+      <svg class="nav-icon" viewBox="0 0 16 16" fill="currentColor"><path d="M11 2a3 3 0 0 1 .7 5.9L10 11H6l-1.7-3.1A3 3 0 1 1 7 2.1V1h2v1.1A3 3 0 0 1 11 2zM8 4a1 1 0 1 0 0-2 1 1 0 0 0 0 2zM4 6a1 1 0 1 0 0-2 1 1 0 0 0 0 2zm7 0a1 1 0 1 0 0-2 1 1 0 0 0 0 2zm-3 7H7v2h2v-2z"/></svg>
+      Social Media
+    </div>
+    <div class="nav-item" data-section="mcae">
+      <svg class="nav-icon" viewBox="0 0 16 16" fill="currentColor"><path d="M14 10v4H2v-4h2v2h8v-2h2zM8 1l4 4-1.4 1.4L9 4.8V11H7V4.8L5.4 6.4 4 5l4-4z"/></svg>
+      MCAE Automation
+    </div>
+
+    <div class="nav-label">Strategy</div>
+    <div class="nav-item" data-section="brand">
+      <svg class="nav-icon" viewBox="0 0 16 16" fill="currentColor"><path d="M8 1L2 5v8h4v-4h4v4h4V5L8 1zm0 2.4L12 7v5h-2V8H6v4H4V7l4-3.6z"/></svg>
+      Brand Rollout
+    </div>
+    <div class="nav-item" data-section="slm">
+      <svg class="nav-icon" viewBox="0 0 16 16" fill="currentColor"><path d="M8 1a3 3 0 1 1 0 6A3 3 0 0 1 8 1zm0 1a2 2 0 1 0 0 4 2 2 0 0 0 0-4zm0 7c-3 0-7 1.5-7 4.5V15h14v-1.5C15 10.5 11 9 8 9zm0 1c2.5 0 6 1.3 6 3.5V14H2v-0.5C2 11.3 5.5 10 8 10z"/></svg>
+      SLM Performance
+    </div>
+  </nav>
+  <div class="sidebar-foot">
+    <div class="sidebar-tagline">Independent by choice.</div>
+    <div class="sidebar-sub">CPAs &amp; Advisors · <a href="https://kaufmanrossin.com/" target="_blank" rel="noopener">kaufmanrossin.com</a></div>
+  </div>
+</aside>
+
+<!-- TOPBAR -->
+<header class="topbar">
+  <div class="topbar-menu-btn" onclick="document.getElementById('sidebar').classList.toggle('open')" aria-label="Menu">
+    <span></span><span></span><span></span>
+  </div>
+  <div class="topbar-brand">
+    <div class="topbar-logo">Kaufman<span> Rossin</span></div>
+    <div class="topbar-sep"></div>
+    <div class="topbar-title">Daily Vision</div>
+  </div>
+  <div class="topbar-right">
+    <div class="topbar-date" id="dateDisplay"></div>
+    <div class="topbar-live"><div class="live-dot"></div>Live</div>
+  </div>
+</header>
+
+<!-- MAIN CONTENT -->
+<main class="main">
+
+  <div class="data-notice" id="dataNotice">
+    <div><strong>Preview build.</strong> The figures on this page are illustrative sample data that show the layout and the metrics the team will see every day. They go live once Google Analytics 4, Search Console, Semrush, AI-visibility tracking, Oktopost, and Salesforce MCAE are connected.</div>
+    <button onclick="document.getElementById('dataNotice').remove()" aria-label="Dismiss">×</button>
+  </div>
+
+  <!-- ═══════════════ OVERVIEW ═══════════════ -->
+  <section class="section visible" id="section-overview">
+    <div class="overview-hero">
+      <h1>Marketing <span>Intelligence</span> Hub</h1>
+      <p>SEO, AI visibility, content, social, and campaign metrics for kaufmanrossin.com — one place, every day.</p>
+      <div class="overview-meta">
+        <div class="overview-meta-item"><strong id="weekDisplay">Week of Dec 6</strong>Reporting Period</div>
+        <div class="overview-meta-item"><strong>5 Channels</strong>Tracked Daily</div>
+        <div class="overview-meta-item"><strong>7 AI Platforms</strong>Citation Monitored</div>
+        <div class="overview-meta-item"><strong>3 Initiatives</strong>Website · Brand · MCAE</div>
+      </div>
+    </div>
+
+    <div class="kpi-row">
+      <div class="kpi"><div class="kpi-label">Organic Sessions</div><div class="kpi-value">12,847</div><div class="kpi-delta up">▲ 5.8% vs last week</div></div>
+      <div class="kpi"><div class="kpi-label">Ranking Keywords</div><div class="kpi-value">342</div><div class="kpi-delta up">▲ 27 new this week</div></div>
+      <div class="kpi"><div class="kpi-label">AI Citation Score</div><div class="kpi-value">78</div><div class="kpi-delta up">▲ 6 pts month-over-month</div></div>
+      <div class="kpi"><div class="kpi-label">Content Published</div><div class="kpi-value">14</div><div class="kpi-delta neutral">▶ This week · 42 this month</div></div>
+      <div class="kpi"><div class="kpi-label">Email Open Rate</div><div class="kpi-value">31.2%</div><div class="kpi-delta up">▲ 3.1 pts over industry avg</div></div>
+      <div class="kpi"><div class="kpi-label">LinkedIn Reach</div><div class="kpi-value">24.1K</div><div class="kpi-delta up">▲ 12% this week</div></div>
+    </div>
+
+    <div class="card-grid cols-2">
+      <div class="card accent">
+        <div class="card-title"><span class="dot"></span>Organic Traffic — 12 Weeks</div>
+        <div class="chart-wrap"><canvas id="overviewTrafficChart"></canvas></div>
+      </div>
+      <div class="card">
+        <div class="card-title"><span class="dot"></span>AI Platform Visibility Score</div>
+        <div class="chart-wrap"><canvas id="overviewAIChart"></canvas></div>
+      </div>
+    </div>
+
+    <div class="card-grid cols-3" style="margin-top:16px">
+      <div class="card accent">
+        <div class="card-title"><span class="dot"></span>Top Moving Keywords</div>
+        <table class="data-table">
+          <thead><tr><th>Keyword</th><th>Pos</th><th>Chg</th></tr></thead>
+          <tbody>
+            <tr><td>kaufman rossin cpa</td><td><span class="rank-pill top3">1</span></td><td class="change-up">+2</td></tr>
+            <tr><td>miami cpa firm</td><td><span class="rank-pill top10">4</span></td><td class="change-up">+3</td></tr>
+            <tr><td>tax advisory florida</td><td><span class="rank-pill top10">7</span></td><td class="change-up">+5</td></tr>
+            <tr><td>audit services miami</td><td><span class="rank-pill">12</span></td><td class="change-up">+2</td></tr>
+            <tr><td>forensic accounting miami</td><td><span class="rank-pill">18</span></td><td class="change-up">+6</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="card">
+        <div class="card-title"><span class="dot"></span>Latest Published</div>
+        <div class="feed-item"><div class="feed-dot"></div><div class="feed-body"><div class="feed-title">2026 Florida Tax Law Changes — What Businesses Need to Know</div><div class="feed-meta">Insight · Today · Content Watch</div></div></div>
+        <div class="feed-item"><div class="feed-dot"></div><div class="feed-body"><div class="feed-title">Year-End Tax Planning Checklist for Business Owners</div><div class="feed-meta">Checklist · Yesterday · Winsome</div></div></div>
+        <div class="feed-item"><div class="feed-dot"></div><div class="feed-body"><div class="feed-title">Year-End Payroll Compliance Guide for Florida Employers</div><div class="feed-meta">Guide · Dec 7 · Winsome</div></div></div>
+        <div class="feed-item"><div class="feed-dot"></div><div class="feed-body"><div class="feed-title">SOC 2 Reports: What Your Customers Expect in 2027</div><div class="feed-meta">Article · Dec 6 · Content Watch</div></div></div>
+      </div>
+      <div class="card">
+        <div class="card-title"><span class="dot"></span>Initiative Status</div>
+        <div style="margin-top:4px">
+          <div class="prog-row"><div class="prog-label">New Website Launch</div><div class="prog-bar"><div class="prog-fill green" style="width:72%"></div></div><div class="prog-pct">72%</div></div>
+          <div class="prog-row"><div class="prog-label">MCAE Rollout</div><div class="prog-bar"><div class="prog-fill green" style="width:58%"></div></div><div class="prog-pct">58%</div></div>
+          <div class="prog-row"><div class="prog-label">Brand Refresh</div><div class="prog-bar"><div class="prog-fill green" style="width:85%"></div></div><div class="prog-pct">85%</div></div>
+          <div class="prog-row"><div class="prog-label">SLM Model</div><div class="prog-bar"><div class="prog-fill" style="width:55%"></div></div><div class="prog-pct">55%</div></div>
+          <div class="prog-row"><div class="prog-label">AI Content Strategy</div><div class="prog-bar"><div class="prog-fill" style="width:30%"></div></div><div class="prog-pct">30%</div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ═══════════════ SEO PERFORMANCE ═══════════════ -->
+  <section class="section" id="section-seo">
+    <div class="section-header">
+      <h2>SEO Performance</h2>
+      <p>kaufmanrossin.com organic search visibility — keyword rankings, traffic, and authority</p>
+    </div>
+
+    <div class="kpi-row">
+      <div class="kpi"><div class="kpi-label">Authority Score</div><div class="kpi-value">54</div><div class="kpi-delta up">▲ 2 pts vs last month</div></div>
+      <div class="kpi"><div class="kpi-label">Organic Sessions</div><div class="kpi-value">12.8K</div><div class="kpi-delta up">▲ 5.8% WoW</div></div>
+      <div class="kpi"><div class="kpi-label">Ranking Keywords</div><div class="kpi-value">342</div><div class="kpi-delta up">▲ 27 new</div></div>
+      <div class="kpi"><div class="kpi-label">Top 3 Rankings</div><div class="kpi-value">38</div><div class="kpi-delta up">▲ 5 new</div></div>
+      <div class="kpi"><div class="kpi-label">Backlinks</div><div class="kpi-value">4,219</div><div class="kpi-delta up">▲ 84 this month</div></div>
+    </div>
+
+    <div class="card-grid cols-1-2">
+      <div class="card accent">
+        <div class="card-title"><span class="dot"></span>SEO Health Score</div>
+        <div class="score-ring-wrap">
+          <div class="score-ring">
+            <svg width="100" height="100" viewBox="0 0 100 100">
+              <circle cx="50" cy="50" r="42" fill="none" stroke="#e2e8f0" stroke-width="8"/>
+              <circle cx="50" cy="50" r="42" fill="none" stroke="#aed136" stroke-width="8" stroke-dasharray="264" stroke-dashoffset="66"/>
+            </svg>
+            <div class="score-ring-label"><span class="score-ring-num">75</span><span class="score-ring-sub">/100</span></div>
+          </div>
+        </div>
+        <div style="margin-top:8px">
+          <div class="prog-row"><div class="prog-label">On-Page SEO</div><div class="prog-bar"><div class="prog-fill green" style="width:88%"></div></div><div class="prog-pct">88%</div></div>
+          <div class="prog-row"><div class="prog-label">Technical Health</div><div class="prog-bar"><div class="prog-fill green" style="width:76%"></div></div><div class="prog-pct">76%</div></div>
+          <div class="prog-row"><div class="prog-label">Link Profile</div><div class="prog-bar"><div class="prog-fill" style="width:65%"></div></div><div class="prog-pct">65%</div></div>
+          <div class="prog-row"><div class="prog-label">Core Web Vitals</div><div class="prog-bar"><div class="prog-fill green" style="width:82%"></div></div><div class="prog-pct">82%</div></div>
+        </div>
+      </div>
+      <div class="card">
+        <div class="card-title"><span class="dot"></span>Organic vs. Direct Sessions — 12 Weeks</div>
+        <div class="chart-wrap tall"><canvas id="seoTrafficChart"></canvas></div>
+      </div>
+    </div>
+
+    <div class="card-grid cols-2" style="margin-top:16px">
+      <div class="card accent">
+        <div class="card-title"><span class="dot"></span>Keyword Distribution by Position</div>
+        <div class="chart-wrap"><canvas id="keywordDistChart"></canvas></div>
+      </div>
+      <div class="card">
+        <div class="card-title"><span class="dot"></span>Top Keywords by Organic Traffic</div>
+        <div style="max-height:240px;overflow-y:auto">
+          <table class="data-table">
+            <thead><tr><th>Keyword</th><th>Pos</th><th>Visits/wk</th><th>Chg</th></tr></thead>
+            <tbody>
+              <tr><td>kaufman rossin</td><td><span class="rank-pill top3">1</span></td><td>3,241</td><td>0</td></tr>
+              <tr><td>kaufman rossin cpa</td><td><span class="rank-pill top3">1</span></td><td>1,842</td><td class="change-up">+2</td></tr>
+              <tr><td>cpa firm miami</td><td><span class="rank-pill top3">3</span></td><td>864</td><td class="change-up">+1</td></tr>
+              <tr><td>miami tax advisory</td><td><span class="rank-pill top10">5</span></td><td>720</td><td class="change-up">+4</td></tr>
+              <tr><td>florida audit services</td><td><span class="rank-pill top10">6</span></td><td>618</td><td class="change-up">+2</td></tr>
+              <tr><td>business valuation miami</td><td><span class="rank-pill top10">8</span></td><td>540</td><td class="change-up">+3</td></tr>
+              <tr><td>hedge fund accounting firm</td><td><span class="rank-pill top10">9</span></td><td>480</td><td class="change-up">+5</td></tr>
+              <tr><td>estate and trust tax miami</td><td><span class="rank-pill">11</span></td><td>420</td><td class="change-up">+2</td></tr>
+              <tr><td>anti-money laundering consulting</td><td><span class="rank-pill">13</span></td><td>380</td><td class="change-up">+6</td></tr>
+              <tr><td>soc report audit florida</td><td><span class="rank-pill">16</span></td><td>310</td><td class="change-up">+8</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+
+    <div class="card-grid cols-3" style="margin-top:16px">
+      <div class="card">
+        <div class="card-title"><span class="dot"></span>Top Pages by Organic Traffic</div>
+        <div class="feed-item"><div class="feed-dot"></div><div class="feed-body"><div class="feed-title">/services/tax/</div><div class="feed-meta">3,420 sessions · +14%</div></div></div>
+        <div class="feed-item"><div class="feed-dot"></div><div class="feed-body"><div class="feed-title">/services/assurance-services/</div><div class="feed-meta">2,186 sessions · +9%</div></div></div>
+        <div class="feed-item"><div class="feed-dot"></div><div class="feed-body"><div class="feed-title">/industries/hedge-funds-private-equity/</div><div class="feed-meta">1,840 sessions · +22%</div></div></div>
+        <div class="feed-item"><div class="feed-dot"></div><div class="feed-body"><div class="feed-title">/services/forensic-advisory-valuation/</div><div class="feed-meta">1,210 sessions · +41% ★</div></div></div>
+        <div class="feed-item"><div class="feed-dot"></div><div class="feed-body"><div class="feed-title">/services/anti-money-laundering-compliance/</div><div class="feed-meta">980 sessions · +6%</div></div></div>
+      </div>
+      <div class="card">
+        <div class="card-title"><span class="dot"></span>Backlink Growth</div>
+        <div class="chart-wrap sm"><canvas id="backlinkChart"></canvas></div>
+        <div style="margin-top:12px;font-size:.78rem;color:var(--slate)">
+          <div style="display:flex;justify-content:space-between;padding:4px 0;border-bottom:1px solid var(--border)"><span>Total Referring Domains</span><strong style="color:var(--midnight-blue)">892</strong></div>
+          <div style="display:flex;justify-content:space-between;padding:4px 0;border-bottom:1px solid var(--border)"><span>New This Month</span><strong style="color:#16a34a">+34</strong></div>
+          <div style="display:flex;justify-content:space-between;padding:4px 0"><span>Lost This Month</span><strong style="color:#dc2626">−5</strong></div>
+        </div>
+      </div>
+      <div class="card accent">
+        <div class="card-title"><span class="dot"></span>Competitor Gap Analysis</div>
+        <div class="chart-wrap sm"><canvas id="competitorChart"></canvas></div>
+        <div style="margin-top:8px;font-size:.72rem;color:var(--slate)">Topic share of top-20 rankings: KR vs. the average of tracked Florida CPA competitors. Gaps (Real Estate) are content opportunities.</div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ═══════════════ AI CITATIONS ═══════════════ -->
+  <section class="section" id="section-ai">
+    <div class="section-header">
+      <h2>AI Citation Visibility</h2>
+      <p>How often kaufmanrossin.com is cited or recommended by AI assistants when people ask tax, audit, and advisory questions</p>
+    </div>
+
+    <div class="kpi-row">
+      <div class="kpi"><div class="kpi-label">Overall AI Score</div><div class="kpi-value">78/100</div><div class="kpi-delta up">▲ 6 pts MoM</div></div>
+      <div class="kpi"><div class="kpi-label">Platforms Tracked</div><div class="kpi-value">7</div><div class="kpi-delta neutral">▶ Major AI assistants</div></div>
+      <div class="kpi"><div class="kpi-label">Citations This Month</div><div class="kpi-value">143</div><div class="kpi-delta up">▲ 38 vs last month</div></div>
+      <div class="kpi"><div class="kpi-label">Positive / Neutral</div><div class="kpi-value">92%</div><div class="kpi-delta up">▲ Sentiment of mentions</div></div>
+    </div>
+
+    <div class="ai-grid">
+      <div class="ai-card"><div class="ai-card-name">ChatGPT</div><div class="ai-card-score">84</div><div class="ai-card-label">Visibility Score</div><div class="ai-meter"><div class="ai-meter-fill" style="width:84%"></div></div><div style="font-size:.7rem;color:var(--slate);margin-top:4px">37 citations this month</div></div>
+      <div class="ai-card"><div class="ai-card-name">Claude</div><div class="ai-card-score">82</div><div class="ai-card-label">Visibility Score</div><div class="ai-meter"><div class="ai-meter-fill" style="width:82%"></div></div><div style="font-size:.7rem;color:var(--slate);margin-top:4px">24 citations this month</div></div>
+      <div class="ai-card"><div class="ai-card-name">Perplexity</div><div class="ai-card-score">79</div><div class="ai-card-label">Visibility Score</div><div class="ai-meter"><div class="ai-meter-fill" style="width:79%"></div></div><div style="font-size:.7rem;color:var(--slate);margin-top:4px">28 citations this month</div></div>
+      <div class="ai-card"><div class="ai-card-name">Microsoft Copilot</div><div class="ai-card-score">76</div><div class="ai-card-label">Visibility Score</div><div class="ai-meter"><div class="ai-meter-fill" style="width:76%"></div></div><div style="font-size:.7rem;color:var(--slate);margin-top:4px">19 citations this month</div></div>
+      <div class="ai-card"><div class="ai-card-name">Google Gemini / AI Overviews</div><div class="ai-card-score">71</div><div class="ai-card-label">Visibility Score</div><div class="ai-meter"><div class="ai-meter-fill" style="width:71%"></div></div><div style="font-size:.7rem;color:var(--slate);margin-top:4px">22 citations this month</div></div>
+      <div class="ai-card"><div class="ai-card-name">You.com</div><div class="ai-card-score">68</div><div class="ai-card-label">Visibility Score</div><div class="ai-meter"><div class="ai-meter-fill" style="width:68%"></div></div><div style="font-size:.7rem;color:var(--slate);margin-top:4px">9 citations this month</div></div>
+      <div class="ai-card"><div class="ai-card-name">Grok</div><div class="ai-card-score">61</div><div class="ai-card-label">Visibility Score</div><div class="ai-meter"><div class="ai-meter-fill" style="width:61%"></div></div><div style="font-size:.7rem;color:var(--slate);margin-top:4px">4 citations this month</div></div>
+    </div>
+
+    <div class="card-grid cols-2">
+      <div class="card accent">
+        <div class="card-title"><span class="dot"></span>AI Visibility Trend — 6 Months</div>
+        <div class="chart-wrap"><canvas id="aiTrendChart"></canvas></div>
+      </div>
+      <div class="card">
+        <div class="card-title"><span class="dot"></span>Top Citation Triggers (Topics)</div>
+        <table class="data-table">
+          <thead><tr><th>Query Topic</th><th>Mentions</th><th>Score</th></tr></thead>
+          <tbody>
+            <tr><td>Florida CPA firm recommendations</td><td>42</td><td><span class="rank-pill top3">94</span></td></tr>
+            <tr><td>Miami tax advisory services</td><td>38</td><td><span class="rank-pill top10">88</span></td></tr>
+            <tr><td>Hedge fund &amp; private equity tax</td><td>29</td><td><span class="rank-pill top10">82</span></td></tr>
+            <tr><td>Business valuation services Florida</td><td>24</td><td><span class="rank-pill">76</span></td></tr>
+            <tr><td>AML &amp; sanctions compliance consulting</td><td>21</td><td><span class="rank-pill">71</span></td></tr>
+            <tr><td>Forensic accounting / expert witness</td><td>18</td><td><span class="rank-pill">68</span></td></tr>
+            <tr><td>Family office services</td><td>12</td><td><span class="rank-pill">62</span></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <div class="card-grid cols-3" style="margin-top:16px">
+      <div class="card" style="grid-column:span 2">
+        <div class="card-title"><span class="dot"></span>AI Platform Score vs. Competitors</div>
+        <div class="chart-wrap"><canvas id="aiCompetitorChart"></canvas></div>
+      </div>
+      <div class="card accent">
+        <div class="card-title"><span class="dot"></span>What to Improve</div>
+        <div class="feed-item"><div class="feed-dot"></div><div class="feed-body"><div class="feed-title">Add FAQ + Organization schema to top service pages</div><div class="feed-meta">Helps AI engines quote KR directly</div></div></div>
+        <div class="feed-item"><div class="feed-dot"></div><div class="feed-body"><div class="feed-title">Publish a "choosing a CPA firm in Miami" guide</div><div class="feed-meta">Top query where KR is not yet cited</div></div></div>
+        <div class="feed-item"><div class="feed-dot"></div><div class="feed-body"><div class="feed-title">Answer-first summaries on every Insight</div><div class="feed-meta">Short, quotable answers at the top</div></div></div>
+        <div class="feed-item"><div class="feed-dot"></div><div class="feed-body"><div class="feed-title">Earn citations from FICPA, AICPA, and trade press</div><div class="feed-meta">Builds AI authority signals</div></div></div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ═══════════════ CONTENT ENGINE ═══════════════ -->
+  <section class="section" id="section-content">
+    <div class="section-header">
+      <h2>Content Engine</h2>
+      <p>Content Watch + Winsome performance — publishing velocity, engagement, and SEO impact by piece</p>
+    </div>
+
+    <div class="kpi-row">
+      <div class="kpi"><div class="kpi-label">Published This Month</div><div class="kpi-value">42</div><div class="kpi-delta up">▲ 8 vs last month</div></div>
+      <div class="kpi"><div class="kpi-label">Avg. Time on Page</div><div class="kpi-value">3:42</div><div class="kpi-delta up">▲ 0:28 vs prior period</div></div>
+      <div class="kpi"><div class="kpi-label">Content-Driven Leads</div><div class="kpi-value">87</div><div class="kpi-delta up">▲ 22% MoM</div></div>
+      <div class="kpi"><div class="kpi-label">Avg. Word Count</div><div class="kpi-value">1,420</div><div class="kpi-delta neutral">▶ Target: 1,500+</div></div>
+      <div class="kpi"><div class="kpi-label">Content w/ Schema</div><div class="kpi-value">68%</div><div class="kpi-delta up">▲ 12 pts this quarter</div></div>
+    </div>
+
+    <div class="card-grid cols-2">
+      <div class="card accent">
+        <div class="card-title"><span class="dot"></span>Publishing Velocity — 8 Months</div>
+        <div class="chart-wrap"><canvas id="contentVelocityChart"></canvas></div>
+      </div>
+      <div class="card">
+        <div class="card-title"><span class="dot"></span>Content Mix by Type (%)</div>
+        <div class="chart-wrap"><canvas id="contentMixChart"></canvas></div>
+      </div>
+    </div>
+
+    <div class="card-grid cols-3" style="margin-top:16px">
+      <div class="card" style="grid-column:span 2">
+        <div class="card-title"><span class="dot"></span>Top Performing Content — This Quarter</div>
+        <table class="data-table">
+          <thead><tr><th>Title</th><th>Source</th><th>Views</th><th>Leads</th><th>Rank</th></tr></thead>
+          <tbody>
+            <tr><td>2026 Florida Tax Law Changes — What Businesses Need to Know</td><td>Content Watch</td><td>4,820</td><td>24</td><td><span class="rank-pill top3">3</span></td></tr>
+            <tr><td>Private Equity Due Diligence: A CFO's Checklist</td><td>Winsome</td><td>3,610</td><td>18</td><td><span class="rank-pill top3">2</span></td></tr>
+            <tr><td>When to Switch Accounting Firms: 7 Signs</td><td>Winsome</td><td>3,180</td><td>31</td><td><span class="rank-pill top3">1</span></td></tr>
+            <tr><td>SOC 2 Reports: What Your Customers Expect in 2027</td><td>Content Watch</td><td>2,840</td><td>15</td><td><span class="rank-pill top10">5</span></td></tr>
+            <tr><td>Family Office Services: When It Makes Sense</td><td>Content Watch</td><td>2,490</td><td>12</td><td><span class="rank-pill top10">7</span></td></tr>
+            <tr><td>Year-End Payroll Compliance for Florida Employers</td><td>Winsome</td><td>2,180</td><td>9</td><td><span class="rank-pill top10">9</span></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="card accent">
+        <div class="card-title"><span class="dot"></span>Content Pipeline</div>
+        <div class="feed-item"><div class="feed-dot"></div><div class="feed-body"><div class="feed-title">Partner Spotlight: Estate &amp; Trust Team</div><div class="feed-meta"><span class="badge review">Draft Ready</span> · Due Dec 12</div></div></div>
+        <div class="feed-item"><div class="feed-dot"></div><div class="feed-body"><div class="feed-title">2027 Tax Planning Guide</div><div class="feed-meta"><span class="badge live">In Review</span> · Due Dec 15</div></div></div>
+        <div class="feed-item"><div class="feed-dot"></div><div class="feed-body"><div class="feed-title">Technology Sector Audit Checklist</div><div class="feed-meta"><span class="badge pending">Writing</span> · Due Dec 18</div></div></div>
+        <div class="feed-item"><div class="feed-dot"></div><div class="feed-body"><div class="feed-title">Miami Real Estate: Tax Implications for Investors</div><div class="feed-meta"><span class="badge planning">Briefed</span> · Due Dec 22</div></div></div>
+        <div class="feed-item"><div class="feed-dot"></div><div class="feed-body"><div class="feed-title">International Tax Guide: Setting Up a Florida HQ</div><div class="feed-meta"><span class="badge planning">Briefed</span> · Due Jan 5</div></div></div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ═══════════════ SOCIAL MEDIA ═══════════════ -->
+  <section class="section" id="section-social">
+    <div class="section-header">
+      <h2>Social Media</h2>
+      <p>Oktopost-managed channels — weekly reach and engagement across LinkedIn, Instagram, Facebook, and YouTube</p>
+    </div>
+
+    <div class="card-grid cols-2" style="margin-bottom:16px">
+      <div class="card-grid cols-2">
+        <div class="social-platform" style="background:var(--midnight-blue)">
+          <div class="platform-icon" style="color:#fff">in</div>
+          <div class="platform-info"><div class="platform-name" style="color:rgba(255,255,255,.65)">LinkedIn reach</div><div class="platform-stat" style="color:var(--apple-green)">24.1K</div><div class="platform-delta" style="color:rgba(255,255,255,.7)">+12% this week</div></div>
+        </div>
+        <div class="social-platform">
+          <div class="platform-icon" style="color:#e1306c">▣</div>
+          <div class="platform-info"><div class="platform-name">Instagram reach</div><div class="platform-stat">8,420</div><div class="platform-delta change-up">+8.4% this week</div></div>
+        </div>
+        <div class="social-platform">
+          <div class="platform-icon" style="color:#1877f2">f</div>
+          <div class="platform-info"><div class="platform-name">Facebook reach</div><div class="platform-stat">6,210</div><div class="platform-delta change-up">+5.2% this week</div></div>
+        </div>
+        <div class="social-platform">
+          <div class="platform-icon" style="color:#ff0000">▶</div>
+          <div class="platform-info"><div class="platform-name">YouTube views</div><div class="platform-stat">3,840</div><div class="platform-delta change-up">+18% this week</div></div>
+        </div>
+      </div>
+      <div class="card accent">
+        <div class="card-title"><span class="dot"></span>Engagement Rate — 8 Weeks</div>
+        <div class="chart-wrap"><canvas id="socialEngagementChart"></canvas></div>
+      </div>
+    </div>
+
+    <div class="card-grid cols-3">
+      <div class="card" style="grid-column:span 2">
+        <div class="card-title"><span class="dot"></span>Top LinkedIn Posts This Month</div>
+        <table class="data-table">
+          <thead><tr><th>Post</th><th>Impressions</th><th>Engagements</th><th>Clicks</th></tr></thead>
+          <tbody>
+            <tr><td>2026 tax changes: 3 things Florida businesses must do now</td><td>14,210</td><td>620</td><td>480</td></tr>
+            <tr><td>Year-end planning checklist (carousel)</td><td>12,840</td><td>782</td><td>218</td></tr>
+            <tr><td>Independent by choice — why it matters to our clients</td><td>9,610</td><td>540</td><td>124</td></tr>
+            <tr><td>Webinar: Hedge fund &amp; PE tax outlook for 2027</td><td>8,420</td><td>380</td><td>620</td></tr>
+            <tr><td>Behind the numbers: a day with our forensic team</td><td>7,950</td><td>412</td><td>96</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="card accent">
+        <div class="card-title"><span class="dot"></span>Strategy Levers</div>
+        <div class="feed-item"><div class="feed-dot"></div><div class="feed-body"><div class="feed-title">Partner profile series launching Jan 2027</div><div class="feed-meta">Goal: +40% reach</div></div></div>
+        <div class="feed-item"><div class="feed-dot"></div><div class="feed-body"><div class="feed-title">Video-first Q1 push — Gort Productions + YouTube</div><div class="feed-meta">3 videos / month</div></div></div>
+        <div class="feed-item"><div class="feed-dot"></div><div class="feed-body"><div class="feed-title">LinkedIn thought leadership — 5 partner posts / week</div><div class="feed-meta">Driven by the SLM model</div></div></div>
+        <div class="feed-item"><div class="feed-dot"></div><div class="feed-body"><div class="feed-title">Oktopost employee advocacy — 20 advocates</div><div class="feed-meta">Target launch: Jan 15</div></div></div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ═══════════════ MCAE ═══════════════ -->
+  <section class="section" id="section-mcae">
+    <div class="section-header">
+      <h2>MCAE Automation</h2>
+      <p>Salesforce Marketing Cloud Account Engagement (formerly Pardot) rollout — email, lead scoring, and pipeline in Salesforce</p>
+    </div>
+
+    <div class="kpi-row">
+      <div class="kpi"><div class="kpi-label">Active Email Campaigns</div><div class="kpi-value">12</div><div class="kpi-delta up">▲ 4 launched this month</div></div>
+      <div class="kpi"><div class="kpi-label">Avg. Open Rate</div><div class="kpi-value">31.2%</div><div class="kpi-delta up">▲ Industry avg: 28.1%</div></div>
+      <div class="kpi"><div class="kpi-label">Avg. Click Rate</div><div class="kpi-value">4.8%</div><div class="kpi-delta up">▲ Industry avg: 3.4%</div></div>
+      <div class="kpi"><div class="kpi-label">MQLs This Month</div><div class="kpi-value">64</div><div class="kpi-delta up">▲ 18 vs last month</div></div>
+      <div class="kpi"><div class="kpi-label">Nurture Contacts</div><div class="kpi-value">3,670</div><div class="kpi-delta up">▲ 320 this month</div></div>
+    </div>
+
+    <div class="card-grid cols-2">
+      <div class="card accent">
+        <div class="card-title"><span class="dot"></span>Email Performance — 8 Campaigns</div>
+        <div class="chart-wrap"><canvas id="emailPerfChart"></canvas></div>
+      </div>
+      <div class="card">
+        <div class="card-title"><span class="dot"></span>MCAE Rollout Progress</div>
+        <div class="phase-wrap">
+          <div class="phase-header"><span class="phase-name">Phase 1 — Foundation &amp; Setup</span><span class="badge live">Complete</span></div>
+          <div class="phase-bar"><div class="phase-progress" style="width:100%;background:var(--apple-green)"></div></div>
+        </div>
+        <div class="phase-wrap" style="margin-top:14px">
+          <div class="phase-header"><span class="phase-name">Phase 2 — List Migration &amp; Segmentation</span><span class="badge pending">In Progress</span></div>
+          <div class="phase-bar"><div class="phase-progress" style="width:72%"></div></div>
+        </div>
+        <div class="phase-wrap" style="margin-top:14px">
+          <div class="phase-header"><span class="phase-name">Phase 3 — Lead Scoring &amp; Nurture Tracks</span><span class="badge pending">Starting</span></div>
+          <div class="phase-bar"><div class="phase-progress" style="width:18%"></div></div>
+        </div>
+        <div class="phase-wrap" style="margin-top:14px">
+          <div class="phase-header"><span class="phase-name">Phase 4 — Salesforce Campaign Attribution</span><span class="badge planning">Planned</span></div>
+          <div class="phase-bar"><div class="phase-progress" style="width:0%"></div></div>
+        </div>
+        <div class="phase-wrap" style="margin-top:14px">
+          <div class="phase-header"><span class="phase-name">Phase 5 — Advanced Automation &amp; AI</span><span class="badge planning">Q2 2027</span></div>
+          <div class="phase-bar"><div class="phase-progress" style="width:0%"></div></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="card-grid cols-3" style="margin-top:16px">
+      <div class="card">
+        <div class="card-title"><span class="dot"></span>Active Nurture Tracks</div>
+        <table class="data-table">
+          <thead><tr><th>Track</th><th>Contacts</th><th>Open %</th></tr></thead>
+          <tbody>
+            <tr><td>New Lead Onboarding</td><td>420</td><td>38%</td></tr>
+            <tr><td>Tax Season Nurture</td><td>1,840</td><td>34%</td></tr>
+            <tr><td>Hedge Fund &amp; PE CFO Track</td><td>280</td><td>42%</td></tr>
+            <tr><td>Re-Engagement (60-day inactive)</td><td>640</td><td>18%</td></tr>
+            <tr><td>Webinar Follow-Up</td><td>310</td><td>52%</td></tr>
+            <tr><td>Referral Partner Track</td><td>180</td><td>44%</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="card accent">
+        <div class="card-title"><span class="dot"></span>MQL to SQL Conversion</div>
+        <div class="chart-wrap sm"><canvas id="mqSqlChart"></canvas></div>
+        <div style="margin-top:12px;font-size:.78rem;color:var(--slate)">
+          <div style="display:flex;justify-content:space-between;padding:4px 0;border-bottom:1px solid var(--border)"><span>MQLs this month</span><strong style="color:var(--midnight-blue)">64</strong></div>
+          <div style="display:flex;justify-content:space-between;padding:4px 0;border-bottom:1px solid var(--border)"><span>SQLs this month</span><strong style="color:var(--midnight-blue)">28</strong></div>
+          <div style="display:flex;justify-content:space-between;padding:4px 0"><span>MQL→SQL rate</span><strong style="color:#16a34a">43.8%</strong></div>
+        </div>
+      </div>
+      <div class="card">
+        <div class="card-title"><span class="dot"></span>Top Performing Emails</div>
+        <div class="feed-item"><div class="feed-dot"></div><div class="feed-body"><div class="feed-title">Year-End Tax Planning Checklist</div><div class="feed-meta">Open: 44.2% · Click: 7.8%</div></div></div>
+        <div class="feed-item"><div class="feed-dot"></div><div class="feed-body"><div class="feed-title">Year-End Business Tax Moves</div><div class="feed-meta">Open: 42.1% · Click: 8.4%</div></div></div>
+        <div class="feed-item"><div class="feed-dot"></div><div class="feed-body"><div class="feed-title">Webinar Invite: Hedge Fund &amp; PE Tax Outlook</div><div class="feed-meta">Open: 38.6% · Click: 12.1%</div></div></div>
+        <div class="feed-item"><div class="feed-dot"></div><div class="feed-body"><div class="feed-title">2027 Tax Planning: 5 Things to Do Now</div><div class="feed-meta">Open: 34.1% · Click: 6.4%</div></div></div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ═══════════════ BRAND ROLLOUT ═══════════════ -->
+  <section class="section" id="section-brand">
+    <div class="section-header">
+      <h2>Brand Rollout</h2>
+      <p>Three-initiative roadmap — New Website, Brand Refresh, and MCAE — across every touchpoint</p>
+    </div>
+
+    <div class="kpi-row">
+      <div class="kpi"><div class="kpi-label">Brand Consistency</div><div class="kpi-value">82/100</div><div class="kpi-delta up">▲ 9 pts this quarter</div></div>
+      <div class="kpi"><div class="kpi-label">Touchpoints Updated</div><div class="kpi-value">148/210</div><div class="kpi-delta up">▲ 24 this month</div></div>
+      <div class="kpi"><div class="kpi-label">Website Launch</div><div class="kpi-value">Feb 3</div><div class="kpi-delta neutral">▶ 2027 · On track</div></div>
+      <div class="kpi"><div class="kpi-label">SLMs Activated</div><div class="kpi-value">12/22</div><div class="kpi-delta up">▲ 3 this month</div></div>
+    </div>
+
+    <div class="card">
+      <div class="card-title"><span class="dot"></span>Initiative Roadmap — 2026–2027</div>
+      <div style="margin-top:16px">
+        <div style="margin-bottom:20px">
+          <div style="font-size:.75rem;font-weight:700;color:var(--midnight-blue);letter-spacing:.1em;text-transform:uppercase;margin-bottom:8px">Brand Refresh</div>
+          <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:8px">
+            <div style="background:var(--apple-green);padding:10px;font-size:.74rem;font-weight:700;color:var(--midnight-blue)">✓ Brand Guidelines</div>
+            <div style="background:var(--apple-green);padding:10px;font-size:.74rem;font-weight:700;color:var(--midnight-blue)">✓ Logo System</div>
+            <div style="background:var(--apple-green);padding:10px;font-size:.74rem;font-weight:700;color:var(--midnight-blue)">✓ Collateral Templates</div>
+            <div style="background:var(--midnight-blue);padding:10px;font-size:.74rem;font-weight:600;color:#fff">◎ Digital Asset Rollout</div>
+          </div>
+        </div>
+        <div style="margin-bottom:20px">
+          <div style="font-size:.75rem;font-weight:700;color:var(--midnight-blue);letter-spacing:.1em;text-transform:uppercase;margin-bottom:8px">New Website</div>
+          <div style="display:grid;grid-template-columns:repeat(5,1fr);gap:8px">
+            <div style="background:var(--apple-green);padding:10px;font-size:.74rem;font-weight:700;color:var(--midnight-blue)">✓ Discovery &amp; IA</div>
+            <div style="background:var(--apple-green);padding:10px;font-size:.74rem;font-weight:700;color:var(--midnight-blue)">✓ Design System</div>
+            <div style="background:var(--apple-green);padding:10px;font-size:.74rem;font-weight:700;color:var(--midnight-blue)">✓ Design Approval</div>
+            <div style="background:var(--midnight-blue);padding:10px;font-size:.74rem;font-weight:600;color:#fff">◎ Development (72%)</div>
+            <div style="background:#e2e8f0;padding:10px;font-size:.74rem;font-weight:600;color:var(--slate)">○ Launch Feb 2027</div>
+          </div>
+        </div>
+        <div>
+          <div style="font-size:.75rem;font-weight:700;color:var(--midnight-blue);letter-spacing:.1em;text-transform:uppercase;margin-bottom:8px">MCAE / Automation</div>
+          <div style="display:grid;grid-template-columns:repeat(5,1fr);gap:8px">
+            <div style="background:var(--apple-green);padding:10px;font-size:.74rem;font-weight:700;color:var(--midnight-blue)">✓ Platform Setup</div>
+            <div style="background:var(--midnight-blue);padding:10px;font-size:.74rem;font-weight:600;color:#fff">◎ List Migration</div>
+            <div style="background:#e2e8f0;padding:10px;font-size:.74rem;font-weight:600;color:var(--slate)">○ Lead Scoring</div>
+            <div style="background:#e2e8f0;padding:10px;font-size:.74rem;font-weight:600;color:var(--slate)">○ Attribution</div>
+            <div style="background:#e2e8f0;padding:10px;font-size:.74rem;font-weight:600;color:var(--slate)">○ AI Automation</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="card-grid cols-3" style="margin-top:16px">
+      <div class="card accent">
+        <div class="card-title"><span class="dot"></span>Brand Touchpoint Progress</div>
+        <div class="prog-row"><div class="prog-label">Digital (Web + Social)</div><div class="prog-bar"><div class="prog-fill green" style="width:88%"></div></div><div class="prog-pct">88%</div></div>
+        <div class="prog-row"><div class="prog-label">Email Templates</div><div class="prog-bar"><div class="prog-fill green" style="width:92%"></div></div><div class="prog-pct">92%</div></div>
+        <div class="prog-row"><div class="prog-label">Presentation Decks</div><div class="prog-bar"><div class="prog-fill green" style="width:76%"></div></div><div class="prog-pct">76%</div></div>
+        <div class="prog-row"><div class="prog-label">Print / Collateral</div><div class="prog-bar"><div class="prog-fill" style="width:62%"></div></div><div class="prog-pct">62%</div></div>
+        <div class="prog-row"><div class="prog-label">Video / Multimedia</div><div class="prog-bar"><div class="prog-fill" style="width:48%"></div></div><div class="prog-pct">48%</div></div>
+        <div class="prog-row"><div class="prog-label">Office / Environmental</div><div class="prog-bar"><div class="prog-fill" style="width:35%"></div></div><div class="prog-pct">35%</div></div>
+      </div>
+      <div class="card">
+        <div class="card-title"><span class="dot"></span>Vendor Status</div>
+        <table class="data-table">
+          <thead><tr><th>Vendor</th><th>Role</th><th>Status</th></tr></thead>
+          <tbody>
+            <tr><td>Yes &amp; Agency</td><td>Web Dev</td><td><span class="badge live">Active</span></td></tr>
+            <tr><td>Splash Brands</td><td>Brand Design</td><td><span class="badge live">Active</span></td></tr>
+            <tr><td>Salesforce</td><td>MCAE</td><td><span class="badge live">Active</span></td></tr>
+            <tr><td>Oktopost</td><td>Social</td><td><span class="badge live">Active</span></td></tr>
+            <tr><td>Gort Productions</td><td>Video</td><td><span class="badge pending">Q1</span></td></tr>
+            <tr><td>rbb Communications</td><td>PR</td><td><span class="badge live">Active</span></td></tr>
+            <tr><td>Content Watch</td><td>Content</td><td><span class="badge live">Active</span></td></tr>
+            <tr><td>Winsome</td><td>Content</td><td><span class="badge live">Active</span></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="card accent">
+        <div class="card-title"><span class="dot"></span>Upcoming Milestones</div>
+        <div class="feed-item"><div class="feed-dot"></div><div class="feed-body"><div class="feed-title">Website UAT begins</div><div class="feed-meta">Dec 16, 2026 · Yes &amp; Agency</div></div></div>
+        <div class="feed-item"><div class="feed-dot"></div><div class="feed-body"><div class="feed-title">MCAE list migration complete</div><div class="feed-meta">Dec 20, 2026 · Marketing Ops</div></div></div>
+        <div class="feed-item"><div class="feed-dot"></div><div class="feed-body"><div class="feed-title">Lead scoring model sign-off</div><div class="feed-meta">Jan 8, 2027 · Marketing Team</div></div></div>
+        <div class="feed-item"><div class="feed-dot"></div><div class="feed-body"><div class="feed-title">New website launch</div><div class="feed-meta">Feb 3, 2027 · Full Team</div></div></div>
+        <div class="feed-item"><div class="feed-dot"></div><div class="feed-body"><div class="feed-title">Partner profile video series debut</div><div class="feed-meta">Feb 10, 2027 · Gort Productions</div></div></div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ═══════════════ SLM PERFORMANCE ═══════════════ -->
+  <section class="section" id="section-slm">
+    <div class="section-header">
+      <h2>SLM Performance</h2>
+      <p>Service Line Marketer model — 22 SLMs driving content, social, and events across KR's service lines</p>
+    </div>
+
+    <div class="kpi-row">
+      <div class="kpi"><div class="kpi-label">SLMs Active</div><div class="kpi-value">12/22</div><div class="kpi-delta up">▲ 3 onboarded this month</div></div>
+      <div class="kpi"><div class="kpi-label">SLM Content Pieces</div><div class="kpi-value">28</div><div class="kpi-delta neutral">▶ This quarter</div></div>
+      <div class="kpi"><div class="kpi-label">LinkedIn Posts (SLM)</div><div class="kpi-value">84</div><div class="kpi-delta up">▲ 22 vs last quarter</div></div>
+      <div class="kpi"><div class="kpi-label">Client Events</div><div class="kpi-value">6</div><div class="kpi-delta neutral">▶ Supported this quarter</div></div>
+    </div>
+
+    <div class="card-grid cols-2">
+      <div class="card accent">
+        <div class="card-title"><span class="dot"></span>SLMs by Service Line</div>
+        <div class="chart-wrap"><canvas id="slmActivationChart"></canvas></div>
+      </div>
+      <div class="card">
+        <div class="card-title"><span class="dot"></span>SLM Output — 6 Months</div>
+        <div class="chart-wrap"><canvas id="slmContentChart"></canvas></div>
+      </div>
+    </div>
+
+    <div class="card-grid cols-3" style="margin-top:16px">
+      <div class="card" style="grid-column:span 2">
+        <div class="card-title"><span class="dot"></span>Service Line Leaderboard — This Quarter</div>
+        <table class="data-table">
+          <thead><tr><th>Service Line</th><th>SLMs Active</th><th>Content</th><th>LinkedIn Posts</th><th>Events</th><th>Score</th></tr></thead>
+          <tbody>
+            <tr><td>Tax</td><td>3 / 4</td><td>8</td><td>24</td><td>2</td><td><span class="rank-pill top3">94</span></td></tr>
+            <tr><td>Assurance</td><td>2 / 3</td><td>6</td><td>18</td><td>1</td><td><span class="rank-pill top3">88</span></td></tr>
+            <tr><td>Forensic, Advisory &amp; Valuation</td><td>2 / 3</td><td>5</td><td>14</td><td>1</td><td><span class="rank-pill top10">82</span></td></tr>
+            <tr><td>Risk Advisory</td><td>2 / 3</td><td>4</td><td>12</td><td>1</td><td><span class="rank-pill top10">78</span></td></tr>
+            <tr><td>Accounting &amp; Family Office</td><td>2 / 4</td><td>3</td><td>9</td><td>0</td><td><span class="rank-pill">64</span></td></tr>
+            <tr><td>Business Consulting</td><td>1 / 5</td><td>2</td><td>7</td><td>1</td><td><span class="rank-pill">58</span></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="card accent">
+        <div class="card-title"><span class="dot"></span>Model Commitments</div>
+        <div class="feed-item"><div class="feed-dot"></div><div class="feed-body"><div class="feed-title">1 thought leadership piece / month per SLM</div><div class="feed-meta"><span class="badge live">On Track</span></div></div></div>
+        <div class="feed-item"><div class="feed-dot"></div><div class="feed-body"><div class="feed-title">1 client event per quarter, per service line</div><div class="feed-meta"><span class="badge live">On Track</span></div></div></div>
+        <div class="feed-item"><div class="feed-dot"></div><div class="feed-body"><div class="feed-title">LinkedIn cadence (3–5 posts / week per SLM)</div><div class="feed-meta"><span class="badge pending">Building</span></div></div></div>
+        <div class="feed-item"><div class="feed-dot"></div><div class="feed-body"><div class="feed-title">All 22 SLMs activated by end of Q1 2027</div><div class="feed-meta"><span class="badge pending">12/22 today</span></div></div></div>
+        <div class="feed-item"><div class="feed-dot"></div><div class="feed-body"><div class="feed-title">SLM + Content Watch integration</div><div class="feed-meta"><span class="badge planning">Planned Q1</span></div></div></div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-foot">
+    <span>Daily Vision · Kaufman Rossin Marketing</span>
+    <span>Brand: Apple Green #AED136 · Midnight Blue #1D4C7E</span>
+    <span id="buildStamp"></span>
+  </footer>
+</main>
+
+<button class="scroll-top" id="scrollTop" onclick="window.scrollTo({top:0,behavior:'smooth'})" aria-label="Back to top">↑</button>
+
+<script>
+// ── NAV ──
+function showSection(id) {
+  document.querySelectorAll('.section').forEach(s => s.classList.toggle('visible', s.id === 'section-' + id));
+  document.querySelectorAll('.nav-item').forEach(n => n.classList.toggle('active', n.dataset.section === id));
+  document.getElementById('sidebar').classList.remove('open');
+  if (location.hash !== '#' + id) history.replaceState(null, '', '#' + id);
+  window.scrollTo({top: 0, behavior: 'smooth'});
+}
+document.querySelectorAll('.nav-item').forEach(n => n.addEventListener('click', () => showSection(n.dataset.section)));
+const startHash = location.hash.slice(1);
+if (startHash && document.getElementById('section-' + startHash)) showSection(startHash);
+
+// ── DATE ──
+(function(){
+  const now = new Date();
+  const days = ['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
+  const months = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+  document.getElementById('dateDisplay').textContent = days[now.getDay()] + ', ' + months[now.getMonth()] + ' ' + now.getDate() + ', ' + now.getFullYear();
+  const sow = new Date(now); sow.setDate(now.getDate() - now.getDay());
+  document.getElementById('weekDisplay').textContent = 'Week of ' + months[sow.getMonth()] + ' ' + sow.getDate();
+  document.getElementById('buildStamp').textContent = 'Refreshed ' + now.toLocaleString();
+})();
+
+window.addEventListener('scroll', () => document.getElementById('scrollTop').classList.toggle('show', window.scrollY > 300));
+
+// ── CHART DEFAULTS ──
+Chart.defaults.font.family = "'Source Sans 3', Calibri, sans-serif";
+Chart.defaults.font.size = 11;
+Chart.defaults.color = '#5a6a7a';
+Chart.defaults.plugins.legend.position = 'bottom';
+Chart.defaults.plugins.legend.labels.boxWidth = 10;
+Chart.defaults.plugins.legend.labels.padding = 14;
+Chart.defaults.maintainAspectRatio = false;
+
+const KR_GREEN = '#aed136', KR_NAVY = '#1d4c7e', KR_NAVY2 = '#2a6fba', KR_SLATE = '#5a6a7a';
+const GRID = { color: 'rgba(0,0,0,.05)' };
+const weeks = ['Sep 13','Sep 20','Sep 27','Oct 4','Oct 11','Oct 18','Oct 25','Nov 1','Nov 8','Nov 15','Nov 22','Nov 29'];
+const organic = [7820,8140,8600,8980,9420,9840,10200,10640,11040,11480,12140,12847];
+const aiLabels = ['ChatGPT','Claude','Perplexity','Copilot','Gemini','You.com','Grok'];
+const aiScores = [84,82,79,76,71,68,61];
+
+function grad(ctx, a, b) { const g = ctx.createLinearGradient(0,0,0,220); g.addColorStop(0,a); g.addColorStop(1,b); return g; }
+function chart(id, cfg) { const el = document.getElementById(id); return new Chart(el.getContext('2d'), cfg); }
+
+// OVERVIEW
+(function(){
+  const ctx = document.getElementById('overviewTrafficChart').getContext('2d');
+  new Chart(ctx, { type:'line', data:{ labels:weeks, datasets:[{ label:'Organic Sessions', data:organic, borderColor:KR_GREEN, backgroundColor:grad(ctx,'rgba(174,209,54,.3)','rgba(174,209,54,.02)'), fill:true, tension:.4, pointRadius:3, pointBackgroundColor:KR_GREEN, borderWidth:2 }] },
+    options:{ plugins:{ legend:{ display:false } }, scales:{ x:{ grid:{ display:false } }, y:{ grid:GRID } } } });
+})();
+chart('overviewAIChart', { type:'bar', data:{ labels:aiLabels, datasets:[{ label:'AI Visibility Score', data:aiScores, backgroundColor:[KR_GREEN,KR_GREEN,KR_NAVY2,KR_NAVY2,KR_NAVY,KR_NAVY,KR_SLATE] }] },
+  options:{ plugins:{ legend:{ display:false } }, scales:{ y:{ min:0, max:100, grid:GRID }, x:{ grid:{ display:false } } } } });
+
+// SEO
+chart('seoTrafficChart', { type:'line', data:{ labels:weeks, datasets:[
+  { label:'Organic', data:organic, borderColor:KR_GREEN, backgroundColor:'rgba(174,209,54,.12)', fill:true, tension:.4, borderWidth:2 },
+  { label:'Direct', data:[4200,4350,4480,4620,4800,4940,5100,5240,5380,5520,5680,5820], borderColor:KR_NAVY2, tension:.4, borderWidth:1.5 } ] },
+  options:{ scales:{ x:{ grid:{ display:false } }, y:{ grid:GRID } } } });
+chart('keywordDistChart', { type:'doughnut', data:{ labels:['Top 3','Pos 4–10','Pos 11–20','Pos 21–50','Pos 51+'], datasets:[{ data:[38,86,124,62,32], backgroundColor:[KR_GREEN,KR_NAVY2,KR_NAVY,'#8aaa1a','#c2d9f0'], borderWidth:0 }] },
+  options:{ cutout:'62%', plugins:{ legend:{ position:'right' } } } });
+chart('backlinkChart', { type:'bar', data:{ labels:['Aug','Sep','Oct','Nov','Dec'], datasets:[
+  { label:'New referring domains', data:[24,28,31,38,34], backgroundColor:KR_GREEN },
+  { label:'Lost', data:[-8,-6,-7,-4,-5], backgroundColor:'#dc2626' } ] },
+  options:{ scales:{ x:{ stacked:true, grid:{ display:false } }, y:{ stacked:true, grid:GRID } } } });
+chart('competitorChart', { type:'radar', data:{ labels:['Brand','Tax','Assurance','Hedge Fund/PE','Real Estate','Risk Advisory'], datasets:[
+  { label:'Kaufman Rossin', data:[98,76,82,88,54,72], borderColor:KR_GREEN, backgroundColor:'rgba(174,209,54,.12)', borderWidth:2 },
+  { label:'Competitor Avg', data:[42,68,74,62,80,58], borderColor:KR_NAVY, backgroundColor:'rgba(29,76,126,.08)', borderWidth:1.5 } ] },
+  options:{ scales:{ r:{ min:0, max:100, ticks:{ stepSize:20, display:false }, grid:{ color:'rgba(0,0,0,.08)' } } } } });
+
+// AI
+chart('aiTrendChart', { type:'line', data:{ labels:['Jul','Aug','Sep','Oct','Nov','Dec'], datasets:[
+  { label:'ChatGPT', data:[60,64,69,74,80,84], borderColor:KR_GREEN, tension:.4, borderWidth:2, pointRadius:3 },
+  { label:'Claude', data:[58,62,67,72,78,82], borderColor:KR_NAVY2, tension:.4, borderWidth:2, pointRadius:3 },
+  { label:'Perplexity', data:[52,56,61,66,72,79], borderColor:KR_NAVY, tension:.4, borderWidth:1.5, pointRadius:2 },
+  { label:'Gemini', data:[48,52,57,61,66,71], borderColor:'#8aaa1a', tension:.4, borderWidth:1.5, pointRadius:2 } ] },
+  options:{ scales:{ y:{ min:40, max:100, grid:GRID }, x:{ grid:{ display:false } } } } });
+chart('aiCompetitorChart', { type:'bar', data:{ labels:aiLabels, datasets:[
+  { label:'Kaufman Rossin', data:aiScores, backgroundColor:KR_GREEN },
+  { label:'Competitor A', data:[72,65,68,70,74,54,48], backgroundColor:KR_NAVY2 },
+  { label:'Competitor B', data:[60,58,62,64,66,50,42], backgroundColor:'#c2d9f0' } ] },
+  options:{ scales:{ x:{ grid:{ display:false } }, y:{ min:0, max:100, grid:GRID } } } });
+
+// CONTENT (Dec = month to date; CW 28 + Winsome 14 = 42 published)
+chart('contentVelocityChart', { type:'bar', data:{ labels:['May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'], datasets:[
+  { label:'Content Watch', data:[14,16,18,20,22,24,22,28], backgroundColor:KR_NAVY },
+  { label:'Winsome', data:[8,10,10,12,14,14,12,14], backgroundColor:KR_GREEN } ] },
+  options:{ scales:{ x:{ stacked:true, grid:{ display:false } }, y:{ stacked:true, grid:GRID } } } });
+chart('contentMixChart', { type:'doughnut', data:{ labels:['Blog / Article','Guides / Whitepapers','Press Release','Video Script','Social Copy','Email Copy'], datasets:[{ data:[42,18,12,8,12,8], backgroundColor:[KR_GREEN,KR_NAVY,KR_NAVY2,'#8aaa1a','#c2d9f0','#9db8d4'], borderWidth:0 }] },
+  options:{ cutout:'60%' } });
+
+// SOCIAL
+chart('socialEngagementChart', { type:'line', data:{ labels:['Oct 11','Oct 18','Oct 25','Nov 1','Nov 8','Nov 15','Nov 22','Nov 29'], datasets:[
+  { label:'LinkedIn', data:[3.2,3.4,3.8,4.0,4.2,4.4,4.6,5.1], borderColor:KR_NAVY, tension:.4, borderWidth:2 },
+  { label:'Instagram', data:[2.8,2.9,3.1,3.0,3.4,3.6,3.8,4.0], borderColor:'#e1306c', tension:.4, borderWidth:1.5 },
+  { label:'Facebook', data:[1.8,1.9,2.0,2.1,2.0,2.2,2.3,2.4], borderColor:'#1877f2', tension:.4, borderWidth:1.5 } ] },
+  options:{ scales:{ y:{ min:0, title:{ display:true, text:'Engagement rate %' }, grid:GRID }, x:{ grid:{ display:false } } } } });
+
+// MCAE
+chart('emailPerfChart', { type:'bar', data:{ labels:['Tax Checklist','Year-End','Webinar','Q1 Tax','FinCEN','New Lead','Partner News','Re-Engage'], datasets:[
+  { label:'Open Rate %', data:[44.2,42.1,38.6,34.1,30.4,28.6,26.9,18.2], backgroundColor:KR_GREEN },
+  { label:'Click Rate %', data:[7.8,8.4,12.1,6.4,5.2,4.6,3.1,2.8], backgroundColor:KR_NAVY } ] },
+  options:{ scales:{ x:{ grid:{ display:false } }, y:{ grid:GRID } } } });
+chart('mqSqlChart', { type:'line', data:{ labels:['Aug','Sep','Oct','Nov','Dec'], datasets:[
+  { label:'MQLs', data:[32,38,44,46,64], borderColor:KR_GREEN, tension:.4, borderWidth:2 },
+  { label:'SQLs', data:[12,16,19,21,28], borderColor:KR_NAVY, tension:.4, borderWidth:1.5 } ] },
+  options:{ scales:{ x:{ grid:{ display:false } }, y:{ grid:GRID } } } });
+
+// SLM (totals: 12 active, 6 in training, 4 pending = 22)
+chart('slmActivationChart', { type:'bar', data:{ labels:['Tax','Assurance','Forensic/Val.','Risk Adv.','Acct & FO','Bus. Consult.'], datasets:[
+  { label:'Active', data:[3,2,2,2,2,1], backgroundColor:KR_GREEN },
+  { label:'In Training', data:[1,1,1,0,1,2], backgroundColor:KR_NAVY2 },
+  { label:'Pending', data:[0,0,0,1,1,2], backgroundColor:'#cbd5e1' } ] },
+  options:{ scales:{ x:{ stacked:true, grid:{ display:false } }, y:{ stacked:true, ticks:{ stepSize:1 }, grid:GRID } } } });
+chart('slmContentChart', { type:'line', data:{ labels:['Jul','Aug','Sep','Oct','Nov','Dec'], datasets:[
+  { label:'Articles', data:[4,5,6,8,9,11], borderColor:KR_GREEN, tension:.4, borderWidth:2 },
+  { label:'LinkedIn Posts', data:[8,10,14,18,22,24], borderColor:KR_NAVY, tension:.4, borderWidth:1.5 },
+  { label:'Events', data:[1,1,2,1,2,2], borderColor:'#8aaa1a', tension:.4, borderWidth:1.5 } ] },
+  options:{ scales:{ x:{ grid:{ display:false } }, y:{ grid:GRID } } } });
+</script>
+</body>
+</html>
