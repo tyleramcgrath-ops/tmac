@@ -159,7 +159,9 @@ async function promoteOne(db) {
     [s.project_id]
   );
   if (!owner.rows.length) return { scheduleId: s.id, skipped: 'the project is gone' };
-  const user = owner.rows[0];
+  // Same override the session applies, so a scheduled scan and a click agree on what this account
+  // is allowed to do.
+  const user = require('./entitlements.js').applyOverride(owner.rows[0]);
 
   const out = await tickModule().enqueue(db, user, { projectId: s.project_id, trigger: 'schedule' });
   if (out.error) return { scheduleId: s.id, skipped: out.error, nextRunAt: next };

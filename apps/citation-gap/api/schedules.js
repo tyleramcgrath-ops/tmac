@@ -4,6 +4,12 @@
 //   PUT    /api/schedules?project=<id>     { cadence, hourUtc, dayOfWeek }  set or replace one
 //   DELETE /api/schedules?project=<id>     stop it
 //
+//   PUT    /api/schedules?project=<id>&action=alerts  { rankMovesBy, answerMovesBy,
+//                                                       rankDropsBelow, answerDropsBelow }
+//   DELETE /api/schedules?project=<id>&action=alerts  stop alerting on it
+//   (GET also returns { alerts }.) Alerts live here rather than in their own file because the
+//   Hobby plan's twelve-function ceiling is already reached; see lib/alerts.js for the rules.
+//
 // Ownership is enforced inside every query in lib/schedule.js rather than checked here, so there
 // is no path through this file that schedules or unschedules somebody else's site.
 const db = require('../lib/db.js');
@@ -11,6 +17,7 @@ const auth = require('../lib/auth.js');
 const store = require('../lib/store.js');
 const schedule = require('../lib/schedule.js');
 const keys = require('../lib/keys.js');
+const alerts = require('../lib/alerts.js');
 
 module.exports = async function handler(req, res) {
   res.setHeader('Cache-Control', 'no-store');
@@ -29,7 +36,29 @@ module.exports = async function handler(req, res) {
 
   try {
     if (req.method === 'GET') {
-      res.status(200).json({ schedules: await schedule.listSchedules(db, user.id) });
+      res.status(200).json({
+        schedules: await schedule.listSchedules(db, user.id),
+        alerts: await alerts.listAlerts(db, user.id)
+      });
+      return;
+    }
+
+    if (q.action === 'alerts') {
+      if (!q.project) { res.status(400).json({ error: 'Which project?' }); return; }
+      if (req.method === 'DELETE') {
+        res.status(200).json(await alerts.removeAlerts(db, user.id, q.project));
+        return;
+      }
+      if (req.method !== 'PUT' && req.method !== 'POST') { res.status(405).json({ error: 'PUT or DELETE.' }); return; }
+      if (!store.canPersist(user)) {
+        res.status(402).json({ error: 'Alerts are part of Practice and Agency.', plan: user.plan });
+        return;
+      }
+      let b = req.body;
+      if (typeof b === 'string') { try { b = JSON.parse(b); } catch (e) { b = {}; } }
+      const out = await alerts.setAlerts(db, user.id, q.project, b || {});
+      if (out.error) { res.status(out.status).json({ error: out.error }); return; }
+      res.status(200).json({ alerts: out.alerts });
       return;
     }
 

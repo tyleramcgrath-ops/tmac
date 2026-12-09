@@ -17,6 +17,7 @@
 // db is injected rather than required, so the tests can run this against a throwaway PostgreSQL
 // and assert on the real queries rather than on a mock that agrees with itself.
 const crypto = require('crypto');
+const entitlements = require('./entitlements.js');
 
 const TOKEN_TTL_MIN = 15;
 const SESSION_TTL_DAYS = 30;
@@ -103,7 +104,9 @@ async function sessionUser(db, sessionId) {
     `SELECT id, email, plan, plan_status, plan_renews_at, created_at FROM users WHERE id = $1`,
     [r.rows[0].user_id]
   );
-  return u.rows[0] || null;
+  // The owner override (lib/entitlements.js) is applied here, in memory, so every permission
+  // check downstream sees it and nothing about the stored plan changes.
+  return entitlements.applyOverride(u.rows[0] || null);
 }
 
 async function endSession(db, sessionId) {
