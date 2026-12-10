@@ -54,6 +54,14 @@ const CONFIG = Object.freeze({
   // as a single 12h jolt and declared a phantom M6.1. At a 12h cadence this is
   // five missed sweeps, far more than the one or two a failed run costs.
   maxGapHours: 72,
+  // ...and the mirror of it. A reading taken only minutes after the last one
+  // measures minutes of churn against a noise floor built from 12h intervals,
+  // so it is not a quiet sweep -- it is a sweep of the wrong length, and
+  // recording it as if it were one puts a meaningless point on the seismogram.
+  // A manual `workflow_dispatch` right after a scheduled run does exactly this.
+  // Half a cadence: a run that starts late, or a retry after a failure, still
+  // measures.
+  minGapHours: 6,
   warmupSweeps: 8,          // ~2 days at 6h before an event can be declared
   maxEventDays: 21,         // longer than any confirmed core-update rollout; stops a stuck trigger
   minOrganic: 5,             // some SERPs (e.g. heavy-feature how-tos) legitimately show only 6 organic results
@@ -133,15 +141,28 @@ function stationBaseline(history) {
   return { value: Math.max(CONFIG.baselineFloor, median(xs)), n: xs.length, prior: false };
 }
 
-// Is a station's reference reading too old to measure the next one against?
-// Readings saved before this carried no timestamp, so fall back to the station's
-// last measured reading and, failing that, measure as before.
-function staleReference(slot, t) {
+// How long since the reading this station would be measured against? Readings
+// saved before this carried no timestamp, so fall back to the station's last
+// measured reading; NaN means unknown, and an unknown gap measures as before.
+function referenceAge(slot, t) {
   const now = Date.parse(t);
   let then = slot.last && slot.last.t != null ? Date.parse(slot.last.t) : NaN;
   if (!Number.isFinite(then) && slot.history.length) then = Date.parse(slot.history[slot.history.length - 1].t);
-  if (!Number.isFinite(now) || !Number.isFinite(then)) return false;
-  return now - then > CONFIG.maxGapHours * 3600e3;
+  if (!Number.isFinite(now) || !Number.isFinite(then)) return NaN;
+  return now - then;
+}
+
+// Too old to measure against: the displacement would be an outage's worth of
+// drift read as one sweep.
+function staleReference(slot, t) {
+  const age = referenceAge(slot, t);
+  return Number.isFinite(age) && age > CONFIG.maxGapHours * 3600e3;
+}
+
+// Too new: the displacement would be a few minutes' churn read as one sweep.
+function freshReference(slot, t) {
+  const age = referenceAge(slot, t);
+  return Number.isFinite(age) && age < CONFIG.minGapHours * 3600e3;
 }
 
 // state: { stations: { [id]: { last: reading, history: [{t, amplitude, inEvent}] } },
@@ -152,6 +173,7 @@ async function processSweep(state, stations, readings, t, opts = {}) {
   const refetch = opts.refetch || null;
   const results = {};
   const r0Stale = [];
+  const r0Fresh = [];
 
   // Pass 1: displacement per station, structural rejection, suspect flagging.
   for (const st of stations) {
@@ -171,6 +193,15 @@ async function processSweep(state, stations, readings, t, opts = {}) {
     slot.sig = sig;
     const r = { vertical: st.vertical, keyword: st.keyword };
     results[st.id] = r;
+    // Too soon after the last reading to measure anything. Unlike a stale
+    // reference, this one is still good, so keep it and skip the station: the
+    // next sweep at the proper interval measures against it as usual.
+    if (slot.last && freshReference(slot, t)) {
+      r.status = 'tooSoon';
+      r.reason = `only ${(referenceAge(slot, t) / 3600e3).toFixed(1)}h since the last reading (needs ${CONFIG.minGapHours}h)`;
+      r0Fresh.push(st.id);
+      continue;
+    }
     if (!cur || cur.error) { r.status = 'error'; r.reason = (cur && cur.error) || 'no reading'; continue; }
     const bad = malformed(cur);
     if (bad) { r.status = 'rejected'; r.reason = bad; continue; }
@@ -245,7 +276,7 @@ async function processSweep(state, stations, readings, t, opts = {}) {
   const comp = {};
   for (const k of ['rank', 'traffic', 'domain', 'feature']) comp[k] = median(ok.map(([, r]) => r.components[k]));
 
-  const counted = Object.values(results).filter((r) => r.status !== 'seed');
+  const counted = Object.values(results).filter((r) => r.status !== 'seed' && r.status !== 'tooSoon');
   const rejected = counted.filter((r) => r.status === 'rejected').length;
   const errors = counted.filter((r) => r.status === 'error').length;
   const instrument = {
@@ -255,6 +286,7 @@ async function processSweep(state, stations, readings, t, opts = {}) {
     errors,
     seeded: Object.values(results).filter((r) => r.status === 'seed').length,
     staleReseeded: r0Stale.length,
+    tooSoon: r0Fresh.length,
     poisonCaught: Object.values(results).filter((r) => r.poisonCaught).length,
     rejectedShare: counted.length ? rejected / counted.length : 0,
     suspectShare,

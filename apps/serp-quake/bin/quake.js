@@ -41,9 +41,15 @@ function args(argv) {
   return out;
 }
 
-function loadStations(file) {
+// Every reading is a paid search, so a station can be parked with
+// `"active": false` rather than deleted: its history survives in the data
+// branch, so re-activating it resumes measuring instead of re-seeding. A
+// station with no `active` key is active, so an older stations.json behaves
+// exactly as before. See "budget" in stations.json for the cost per station.
+function loadStations(file, opts = {}) {
   const j = JSON.parse(fs.readFileSync(file, 'utf8'));
-  return j.stations.map((s) => ({ gl: j.gl, hl: j.hl, ...s }));
+  const all = j.stations.map((s) => ({ gl: j.gl, hl: j.hl, ...s }));
+  return opts.all ? all : all.filter((s) => s.active !== false);
 }
 
 function hours(spec) {
@@ -95,7 +101,14 @@ async function scan(opts) {
 function printSweep(s, providers) {
   const i = s.instrument;
   if (s.magnitude == null) {
-    console.log(`${s.t}  seeded ${i.seeded} stations (first reading — magnitude starts on the next sweep)`);
+    // Nothing was measured. Say which of the three reasons it was, rather than
+    // reporting "seeded 0 stations" at a sweep that seeded nothing.
+    const why = [];
+    if (i.seeded) why.push(`seeded ${i.seeded} (first reading)`);
+    if (i.staleReseeded) why.push(`re-seeded ${i.staleReseeded} after a gap too long to measure across`);
+    if (i.tooSoon) why.push(`skipped ${i.tooSoon} taken too soon after the last sweep`);
+    if (i.errors) why.push(`${i.errors} could not be read`);
+    console.log(`${s.t}  no magnitude: ${why.join(', ') || 'nothing measurable'} — measuring resumes on the next sweep`);
     return;
   }
   const c = seismo.classify(s.m24 != null ? s.m24 : s.magnitude);
@@ -206,7 +219,9 @@ async function main() {
     const dir = o.data;
     if (fs.existsSync(path.join(dir, 'sweeps.jsonl')) && modeOf(dir) !== 'simulated') throw new Error(`${dir} already holds live data; pick an empty --data dir.`);
     fs.rmSync(dir, { recursive: true, force: true });
-    const stations = loadStations(o.stations);
+    // The simulator reads a fake Google, so nothing is metered: exercise the
+    // whole network, parked stations included.
+    const stations = loadStations(o.stations, { all: true });
     const { DEFAULT_SCENARIO } = require('../lib/simulate');
     const scenario = o.days ? { ...DEFAULT_SCENARIO, days: Number(o.days) } : DEFAULT_SCENARIO;
     const { state, confirmed } = await simulate(stations, scenario, Number(o.seed || 42));

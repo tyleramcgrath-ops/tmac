@@ -2,6 +2,7 @@
  "gl": "us",
  "hl": "en",
  "note": "The seismometer network: 8 verticals (\"fault lines\") x 6 keywords. Each vertical mixes YMYL, commercial and informational intent so a quake in one corner of Google shows up as one fault line lighting up. Edit freely; a new keyword seeds on its first sweep and starts measuring on its second. Local-intent keywords carry a fixed \"location\": without one Google picks a different city per request and those results swing wildly.",
+ "budget": "Only stations without \"active\": false are swept, because every reading is a paid search. Each active station costs 2 searches/day (one per sweep, cron in .github/workflows/serp-quake.yml), so n stations cost n x 61 searches/month. The 4 active now cost ~244/month, which fits SerpApi's free 250; all 48 cost ~2,900/month and need Serper's paid tier. The margin at 4 is thin -- a few searches -- so re-fetches of suspect readings eat into it; drop to 3 for real headroom. To widen the network, delete \"active\": false from the stations you want and check the new total against the key in use. The 4 kept span the three intent classes: two YMYL (health, finance), one commercial (ecommerce), one informational (howto). Parked stations keep their history, so re-activating one resumes it rather than starting over.",
  "stations": [
   {
    "id": "health-1",
@@ -11,27 +12,32 @@
   {
    "id": "health-2",
    "vertical": "health",
-   "keyword": "how to lower blood pressure naturally"
+   "keyword": "how to lower blood pressure naturally",
+   "active": false
   },
   {
    "id": "health-3",
    "vertical": "health",
-   "keyword": "best treatment for lower back pain"
+   "keyword": "best treatment for lower back pain",
+   "active": false
   },
   {
    "id": "health-4",
    "vertical": "health",
-   "keyword": "is intermittent fasting safe"
+   "keyword": "is intermittent fasting safe",
+   "active": false
   },
   {
    "id": "health-5",
    "vertical": "health",
-   "keyword": "signs of a concussion in adults"
+   "keyword": "signs of a concussion in adults",
+   "active": false
   },
   {
    "id": "health-6",
    "vertical": "health",
-   "keyword": "how much sleep do adults need"
+   "keyword": "how much sleep do adults need",
+   "active": false
   },
   {
    "id": "finance-1",
@@ -41,27 +47,32 @@
   {
    "id": "finance-2",
    "vertical": "finance",
-   "keyword": "how to improve credit score fast"
+   "keyword": "how to improve credit score fast",
+   "active": false
   },
   {
    "id": "finance-3",
    "vertical": "finance",
-   "keyword": "roth ira vs traditional ira"
+   "keyword": "roth ira vs traditional ira",
+   "active": false
   },
   {
    "id": "finance-4",
    "vertical": "finance",
-   "keyword": "how much house can i afford"
+   "keyword": "how much house can i afford",
+   "active": false
   },
   {
    "id": "finance-5",
    "vertical": "finance",
-   "keyword": "best credit cards for travel"
+   "keyword": "best credit cards for travel",
+   "active": false
   },
   {
    "id": "finance-6",
    "vertical": "finance",
-   "keyword": "what is a good debt to income ratio"
+   "keyword": "what is a good debt to income ratio",
+   "active": false
   },
   {
    "id": "ecommerce-1",
@@ -71,153 +82,182 @@
   {
    "id": "ecommerce-2",
    "vertical": "ecommerce",
-   "keyword": "best robot vacuum"
+   "keyword": "best robot vacuum",
+   "active": false
   },
   {
    "id": "ecommerce-3",
    "vertical": "ecommerce",
-   "keyword": "best noise cancelling headphones"
+   "keyword": "best noise cancelling headphones",
+   "active": false
   },
   {
    "id": "ecommerce-4",
    "vertical": "ecommerce",
-   "keyword": "best air fryer"
+   "keyword": "best air fryer",
+   "active": false
   },
   {
    "id": "ecommerce-5",
    "vertical": "ecommerce",
-   "keyword": "best mattress for side sleepers"
+   "keyword": "best mattress for side sleepers",
+   "active": false
   },
   {
    "id": "ecommerce-6",
    "vertical": "ecommerce",
-   "keyword": "best budget laptop for students"
+   "keyword": "best budget laptop for students",
+   "active": false
   },
   {
    "id": "local-1",
    "vertical": "local",
    "keyword": "emergency plumber near me",
-   "location": "Chicago, Illinois, United States"
+   "location": "Chicago, Illinois, United States",
+   "active": false
   },
   {
    "id": "local-2",
    "vertical": "local",
    "keyword": "roof repair cost",
-   "location": "Chicago, Illinois, United States"
+   "location": "Chicago, Illinois, United States",
+   "active": false
   },
   {
    "id": "local-3",
    "vertical": "local",
    "keyword": "personal injury lawyer",
-   "location": "Chicago, Illinois, United States"
+   "location": "Chicago, Illinois, United States",
+   "active": false
   },
   {
    "id": "local-4",
    "vertical": "local",
    "keyword": "hvac repair near me",
-   "location": "Chicago, Illinois, United States"
+   "location": "Chicago, Illinois, United States",
+   "active": false
   },
   {
    "id": "local-5",
    "vertical": "local",
    "keyword": "dentist open on saturday",
-   "location": "Chicago, Illinois, United States"
+   "location": "Chicago, Illinois, United States",
+   "active": false
   },
   {
    "id": "local-6",
    "vertical": "local",
    "keyword": "how much does a kitchen remodel cost",
-   "location": "Chicago, Illinois, United States"
+   "location": "Chicago, Illinois, United States",
+   "active": false
   },
   {
    "id": "travel-1",
    "vertical": "travel",
-   "keyword": "best time to visit japan"
+   "keyword": "best time to visit japan",
+   "active": false
   },
   {
    "id": "travel-2",
    "vertical": "travel",
-   "keyword": "things to do in lisbon"
+   "keyword": "things to do in lisbon",
+   "active": false
   },
   {
    "id": "travel-3",
    "vertical": "travel",
-   "keyword": "cheap flights to hawaii"
+   "keyword": "cheap flights to hawaii",
+   "active": false
   },
   {
    "id": "travel-4",
    "vertical": "travel",
-   "keyword": "how to get tsa precheck"
+   "keyword": "how to get tsa precheck",
+   "active": false
   },
   {
    "id": "travel-5",
    "vertical": "travel",
-   "keyword": "best beaches in mexico"
+   "keyword": "best beaches in mexico",
+   "active": false
   },
   {
    "id": "travel-6",
    "vertical": "travel",
-   "keyword": "packing list for europe"
+   "keyword": "packing list for europe",
+   "active": false
   },
   {
    "id": "tech-1",
    "vertical": "tech",
-   "keyword": "how to screenshot on windows"
+   "keyword": "how to screenshot on windows",
+   "active": false
   },
   {
    "id": "tech-2",
    "vertical": "tech",
-   "keyword": "best password manager"
+   "keyword": "best password manager",
+   "active": false
   },
   {
    "id": "tech-3",
    "vertical": "tech",
-   "keyword": "how to speed up my computer"
+   "keyword": "how to speed up my computer",
+   "active": false
   },
   {
    "id": "tech-4",
    "vertical": "tech",
-   "keyword": "what is a vpn"
+   "keyword": "what is a vpn",
+   "active": false
   },
   {
    "id": "tech-5",
    "vertical": "tech",
-   "keyword": "how to factory reset iphone"
+   "keyword": "how to factory reset iphone",
+   "active": false
   },
   {
    "id": "tech-6",
    "vertical": "tech",
-   "keyword": "best project management software"
+   "keyword": "best project management software",
+   "active": false
   },
   {
    "id": "food-1",
    "vertical": "food",
-   "keyword": "easy chicken breast recipes"
+   "keyword": "easy chicken breast recipes",
+   "active": false
   },
   {
    "id": "food-2",
    "vertical": "food",
-   "keyword": "how to make sourdough starter"
+   "keyword": "how to make sourdough starter",
+   "active": false
   },
   {
    "id": "food-3",
    "vertical": "food",
-   "keyword": "banana bread recipe"
+   "keyword": "banana bread recipe",
+   "active": false
   },
   {
    "id": "food-4",
    "vertical": "food",
-   "keyword": "how long to boil eggs"
+   "keyword": "how long to boil eggs",
+   "active": false
   },
   {
    "id": "food-5",
    "vertical": "food",
-   "keyword": "best way to cook salmon"
+   "keyword": "best way to cook salmon",
+   "active": false
   },
   {
    "id": "food-6",
    "vertical": "food",
-   "keyword": "vegetarian meal prep ideas"
+   "keyword": "vegetarian meal prep ideas",
+   "active": false
   },
   {
    "id": "howto-1",
@@ -227,27 +267,32 @@
   {
    "id": "howto-2",
    "vertical": "howto",
-   "keyword": "how to write a resume"
+   "keyword": "how to write a resume",
+   "active": false
   },
   {
    "id": "howto-3",
    "vertical": "howto",
-   "keyword": "how to get rid of fruit flies"
+   "keyword": "how to get rid of fruit flies",
+   "active": false
   },
   {
    "id": "howto-4",
    "vertical": "howto",
-   "keyword": "how to tie a tie"
+   "keyword": "how to tie a tie",
+   "active": false
   },
   {
    "id": "howto-5",
    "vertical": "howto",
-   "keyword": "how to unclog a drain without a plunger"
+   "keyword": "how to unclog a drain without a plunger",
+   "active": false
   },
   {
    "id": "howto-6",
    "vertical": "howto",
-   "keyword": "how to start a small business"
+   "keyword": "how to start a small business",
+   "active": false
   }
  ]
 }

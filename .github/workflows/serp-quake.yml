@@ -19,7 +19,11 @@ name: SERP Quake seismograph
 #   - QUAKE_SLACK_WEBHOOK_URL  Slack incoming webhook for quake start/end alerts
 #   - QUAKE_WEBHOOK_URL        any URL that accepts a JSON POST
 #
-# Cost: 48 keywords x 2 sweeps/day ~ 2,900 searches/month, plus a few re-fetches.
+# Cost: one paid search per active station per sweep. Only stations without
+# "active": false in stations.json are swept -- 4 of 48 right now, ~244
+# searches/month at 2 sweeps/day, which fits SerpApi's free 250. All 48 would be
+# ~2,900/month and need a paid key. See "budget" in stations.json before widening
+# the network, and re-check the total against the key in use.
 # Was 4 sweeps/day (~5,800/month), which burned a 2,500-credit free tier in under
 # three days. Two a day halves that and an algorithm rollout takes days, so little
 # signal is lost. It is also the floor: seismo.js averages the last 24h because one
