@@ -9,8 +9,15 @@ import { getStore } from '@/lib/foundation/store'
 
 export const runtime = 'nodejs'
 
-// Signup abuse cap (Phase D.6 P6): 5 new accounts / hour per client IP.
-const SIGNUP_LIMIT = 5
+// Signup abuse cap (Phase D.6 P6): new accounts / hour per client IP. A whole
+// office shares one IP, so a demo to a room of people used to hit the old cap
+// of 5 at the sixth person. 20 still stops scripted abuse. RF_SIGNUP_LIMIT
+// overrides it per deployment; a non-numeric or non-positive value is ignored
+// rather than silently turning the cap off.
+const SIGNUP_LIMIT = (() => {
+  const n = Number(process.env.RF_SIGNUP_LIMIT)
+  return Number.isFinite(n) && n > 0 ? Math.floor(n) : 20
+})()
 const SIGNUP_WINDOW_MS = 60 * 60 * 1000
 
 export const POST = handled(async (request) => {

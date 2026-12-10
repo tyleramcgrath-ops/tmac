@@ -3,7 +3,7 @@
 import { revalidatePath } from 'next/cache'
 import { redirect } from 'next/navigation'
 import { isAdmin } from '@/lib/admin'
-import { loadAccess } from '@/lib/billing'
+import { loadAccess, meteredLookupsOpen, paywallEnforced } from '@/lib/billing'
 import { tradeLabel } from '@/lib/league'
 import { requireUser } from '@/lib/session'
 import { PageSchema } from '@/lib/schema'
@@ -31,6 +31,12 @@ const back = (siteId: string, note = '') => {
 export async function paidLookupsAllowed(siteId: string): Promise<boolean> {
   const { user, store } = await owned(siteId)
   if (isAdmin(user.email)) return true
+  // With the paywall off these are open to everyone, which is the point of
+  // the switch. They are also the only features that spend real money per
+  // call (SerpApi, Perplexity, Majestic), so METERED_LOOKUPS=off closes them
+  // again without charging anyone — the setting to reach for if a demo
+  // account could otherwise burn through a provider's credits.
+  if (!paywallEnforced()) return meteredLookupsOpen()
   const a = await loadAccess(store, user)
   return a.status === 'comp' || ((a.status === 'active' || a.status === 'past_due') && (a.billing?.plan === 'law' || a.billing?.plan === 'lawpro'))
 }
