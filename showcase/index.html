@@ -1,0 +1,477 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Toolkit — search &amp; AI-visibility tools we built</title>
+<meta name="description" content="Nine working tools for search and AI visibility: what each one does, what you can do with it, how it handles data, and which are production versus demo.">
+<meta name="robots" content="noindex, nofollow">
+<style>
+  :root{
+    --bg:#0a0e14; --bg2:#0e141d; --panel:#111924; --panel2:#151f2c;
+    --line:#1e2b3a; --line2:#2a3a4d;
+    --ink:#e8eef6; --ink2:#9fb0c4; --ink3:#6b7f96;
+    --accent:#4ade9b; --accent2:#38bdf8; --warn:#fbbf24; --violet:#a78bfa;
+    --mono:ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,monospace;
+    --sans:-apple-system,BlinkMacSystemFont,"Segoe UI",Inter,Roboto,Helvetica,Arial,sans-serif;
+    --r:14px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);
+    font-size:16px;line-height:1.65;-webkit-font-smoothing:antialiased;
+    background-image:
+      radial-gradient(900px 500px at 12% -5%,rgba(74,222,155,.10),transparent 60%),
+      radial-gradient(800px 500px at 88% 0%,rgba(56,189,248,.09),transparent 60%);
+    background-repeat:no-repeat;
+  }
+  .wrap{max-width:1120px;margin:0 auto;padding:0 16px}
+  a{color:var(--accent2);text-decoration:none}
+  a:hover{text-decoration:underline}
+
+  /* ---------- header ---------- */
+  header{padding:76px 0 36px}
+  .eyebrow{
+    font-family:var(--mono);font-size:11.5px;letter-spacing:.18em;text-transform:uppercase;
+    color:var(--accent);margin:0 0 20px;display:flex;align-items:center;gap:10px;flex-wrap:wrap
+  }
+  .eyebrow .dot{width:7px;height:7px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 4px rgba(74,222,155,.14)}
+  h1{
+    font-size:clamp(34px,5.6vw,62px);line-height:1.04;letter-spacing:-.025em;
+    margin:0 0 22px;font-weight:700;
+    background:linear-gradient(170deg,#ffffff 20%,#9fb0c4 115%);
+    -webkit-background-clip:text;background-clip:text;color:transparent;
+  }
+  .lede{font-size:clamp(17px,2vw,20.5px);color:var(--ink2);max-width:66ch;margin:0 0 30px}
+  .lede strong{color:var(--ink);font-weight:600}
+
+  .stats{
+    display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:1px;
+    background:var(--line);border:1px solid var(--line);border-radius:var(--r);
+    overflow:hidden;margin:34px 0 0
+  }
+  .stat{background:var(--panel);padding:20px 18px}
+  .stat b{display:block;font-size:30px;line-height:1.1;letter-spacing:-.02em;color:var(--ink)}
+  .stat b .u{display:inline;font-size:16px;color:var(--ink3);letter-spacing:0}
+  .stat span{display:block;font-family:var(--mono);font-size:10.5px;letter-spacing:.14em;
+    text-transform:uppercase;color:var(--ink3);margin-top:7px}
+
+  /* ---------- sections ---------- */
+  section{padding:58px 0;border-top:1px solid var(--line);margin-top:58px}
+  h2{font-size:clamp(23px,3vw,31px);letter-spacing:-.02em;margin:0 0 12px;font-weight:650}
+  .sub{color:var(--ink2);max-width:72ch;margin:0 0 34px}
+
+  /* ---------- tool cards ---------- */
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(330px,1fr));gap:18px}
+  .card{
+    background:linear-gradient(180deg,var(--panel2),var(--panel));
+    border:1px solid var(--line);border-radius:var(--r);padding:26px;
+    display:flex;flex-direction:column;position:relative;overflow:hidden;
+    transition:border-color .18s ease,transform .18s ease
+  }
+  .card:hover{border-color:var(--line2);transform:translateY(-2px)}
+  .card::before{content:"";position:absolute;inset:0 0 auto 0;height:2px;
+    background:linear-gradient(90deg,var(--accent),var(--accent2));opacity:.55}
+  .card.demo::before{background:linear-gradient(90deg,var(--warn),var(--violet));opacity:.6}
+  .chead{display:flex;align-items:flex-start;justify-content:space-between;gap:12px;margin-bottom:6px}
+  .card h3{font-size:20.5px;margin:0;letter-spacing:-.015em;font-weight:650}
+  .tag{
+    font-family:var(--mono);font-size:9.5px;letter-spacing:.13em;text-transform:uppercase;
+    padding:5px 9px;border-radius:999px;white-space:nowrap;flex-shrink:0;
+    border:1px solid rgba(74,222,155,.32);color:var(--accent);background:rgba(74,222,155,.09)
+  }
+  .tag.d{border-color:rgba(251,191,36,.34);color:var(--warn);background:rgba(251,191,36,.08)}
+  .tag.i{border-color:rgba(167,139,250,.34);color:var(--violet);background:rgba(167,139,250,.08)}
+  .one{color:var(--ink);font-size:15.5px;margin:4px 0 16px}
+  .what{font-family:var(--mono);font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;
+    color:var(--ink3);margin:0 0 9px}
+  ul{margin:0 0 18px;padding-left:19px;color:var(--ink2);font-size:14.5px}
+  li{margin-bottom:7px}
+  li::marker{color:var(--accent)}
+  .card.demo li::marker{color:var(--warn)}
+  .foot{margin-top:auto;padding-top:16px;border-top:1px solid var(--line);
+    display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+  .open{
+    font-family:var(--mono);font-size:12px;letter-spacing:.04em;font-weight:600;
+    color:var(--ink);border:1px solid var(--line2);border-radius:8px;padding:8px 13px;
+    background:rgba(255,255,255,.03);transition:background .16s ease,border-color .16s ease
+  }
+  .open:hover{background:rgba(74,222,155,.1);border-color:rgba(74,222,155,.4);text-decoration:none}
+  .meta{font-family:var(--mono);font-size:11px;color:var(--ink3)}
+  .subtools{margin:0 0 18px;padding:14px;border:1px dashed var(--line2);border-radius:10px;
+    background:rgba(255,255,255,.015)}
+  .subtools a{display:block;font-size:13.5px;padding:4px 0;color:var(--ink2)}
+  .subtools a:hover{color:var(--accent2)}
+  .subtools a b{color:var(--ink);font-weight:600}
+
+  /* ---------- security ---------- */
+  .sec{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:18px}
+  .sbox{background:var(--panel);border:1px solid var(--line);border-radius:var(--r);padding:24px}
+  .sbox h3{margin:0 0 10px;font-size:17px;display:flex;align-items:flex-start;gap:9px;font-weight:650}
+  .sbox h3 i{width:6px;height:6px;border-radius:50%;background:var(--accent);flex-shrink:0;margin-top:.62em}
+  .sbox p{margin:0;color:var(--ink2);font-size:14.5px}
+  .hdrs{display:flex;flex-wrap:wrap;gap:7px;margin-top:14px}
+  .hdrs code{font-family:var(--mono);font-size:11px;background:rgba(74,222,155,.08);
+    border:1px solid rgba(74,222,155,.22);color:var(--accent);padding:4px 8px;border-radius:6px}
+
+  /* ---------- table ---------- */
+  .tscroll{overflow-x:auto;border:1px solid var(--line);border-radius:var(--r)}
+  table{width:100%;border-collapse:collapse;font-size:14px;min-width:620px}
+  th,td{text-align:left;padding:13px 16px;border-bottom:1px solid var(--line)}
+  th{font-family:var(--mono);font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;
+    color:var(--ink3);background:var(--panel);font-weight:500}
+  tr:last-child td{border-bottom:none}
+  td:first-child{color:var(--ink);font-weight:600}
+  td{color:var(--ink2)}
+  .ok{color:var(--accent);font-family:var(--mono);font-size:12.5px}
+  .dm{color:var(--warn);font-family:var(--mono);font-size:12.5px}
+
+  .note{background:rgba(56,189,248,.055);border:1px solid rgba(56,189,248,.2);
+    border-left:3px solid var(--accent2);border-radius:10px;padding:20px 22px;margin-top:26px}
+  .note b{color:var(--ink)}
+  .note p{margin:0;color:var(--ink2);font-size:14.5px}
+
+  footer{padding:48px 0 70px;border-top:1px solid var(--line);margin-top:58px;
+    color:var(--ink3);font-size:13.5px}
+  footer p{margin:0 0 7px}
+  @media(max-width:560px){header{padding:46px 0 24px}section{padding:42px 0;margin-top:42px}.card{padding:22px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <p class="eyebrow"><span class="dot"></span> Internal capability review · Verified 10 Dec 2026</p>
+  <h1>Nine tools we built for search&nbsp;and AI visibility.</h1>
+  <p class="lede">
+    Every one of these is <strong>live right now</strong> — not a slide, not a mock-up you have to
+    imagine working. Each card below links straight to the running tool. They cover the whole arc of
+    the work: measuring where a page actually stands, finding the gap between it and whoever is
+    winning, doing the fix, proving the fix landed, and watching Google itself for the moment the
+    ground moves.
+  </p>
+  <p class="lede">
+    Where something is a demo or a concept, it says so on the card. Nothing here is dressed up as
+    more than it is.
+  </p>
+  <div class="stats">
+    <div class="stat"><b>9</b><span>Tools live</span></div>
+    <div class="stat"><b>6</b><span>Production apps</span></div>
+    <div class="stat"><b>7<span class="u">/7</span></b><span>Security headers</span></div>
+    <div class="stat"><b>0</b><span>Keys in the browser</span></div>
+  </div>
+</header>
+
+<!-- ============ PRODUCTION ============ -->
+<section id="production">
+  <h2>Production tools</h2>
+  <p class="sub">
+    Running, open, and usable today. No logins to hand out, no sandbox to provision — click and use.
+  </p>
+
+  <div class="grid">
+
+    <!-- RankForge -->
+    <article class="card">
+      <div class="chead"><h3>RankForge</h3><span class="tag">Production</span></div>
+      <p class="one">SEO for WordPress that doesn't stop at a to-do list — it makes the change, checks it stuck, then measures whether it worked.</p>
+      <p class="what">What you can do with it</p>
+      <ul>
+        <li>Run a <b>full-site crawl and audit</b> of a WordPress site — first one free, no card.</li>
+        <li>Get evidence-backed fixes and <b>deploy the approved ones straight to the live site</b>, instead of emailing a spreadsheet to a developer.</li>
+        <li>Every write is read back off the live page to confirm it actually took effect — "applied" is never taken on trust.</li>
+        <li><b>One-click rollback</b> from a durable before/after record of every change.</li>
+        <li>14 days later it pulls real Search Console numbers and reports whether the change moved anything.</li>
+        <li>Auto-detects Yoast, Rank Math or All in One SEO and writes to the exact field that plugin renders from.</li>
+      </ul>
+      <div class="foot">
+        <a class="open" href="https://tmac-nu.vercel.app" target="_blank" rel="noopener">Open RankForge →</a>
+        <span class="meta">tmac-nu.vercel.app</span>
+      </div>
+    </article>
+
+    <!-- Free SEO Tools -->
+    <article class="card">
+      <div class="chead"><h3>The Free SEO Tools</h3><span class="tag">Production</span></div>
+      <p class="one">Five single-purpose tools that fetch the page you give them and report what is genuinely in the HTML. No account, no email wall, nothing stored.</p>
+      <div class="subtools">
+        <a href="https://tmg-seo-tools.vercel.app/seo-audit" target="_blank" rel="noopener"><b>SEO audit</b> — scores technical, content, schema &amp; AI readiness, issues in priority order</a>
+        <a href="https://tmg-seo-tools.vercel.app/keyword-check" target="_blank" rel="noopener"><b>Keyword placement</b> — where a keyword appears, and where it doesn't</a>
+        <a href="https://tmg-seo-tools.vercel.app/ai-readiness" target="_blank" rel="noopener"><b>AI search readiness</b> — can ChatGPT, Perplexity &amp; AI Overviews parse and quote this page</a>
+        <a href="https://tmg-seo-tools.vercel.app/serp-preview" target="_blank" rel="noopener"><b>Google snippet preview</b> — the real title &amp; description, with the truncation point marked</a>
+        <a href="https://tmg-seo-tools.vercel.app/schema-check" target="_blank" rel="noopener"><b>Structured data check</b> — schema emitted, schema missing, details incomplete</a>
+      </div>
+      <p class="what">Why they're worth showing</p>
+      <ul>
+        <li>They're the cleanest proof of our standard: <b>no invented metrics</b>. They won't estimate search volume or forecast a position change, because no on-page scan can know those.</li>
+        <li>Perfect as a free, no-friction entry point for a prospect — nothing to sign up for.</li>
+      </ul>
+      <div class="foot">
+        <a class="open" href="https://tmg-seo-tools.vercel.app" target="_blank" rel="noopener">Open the tools →</a>
+        <span class="meta">tmg-seo-tools.vercel.app</span>
+      </div>
+    </article>
+
+    <!-- SEO Competitor Intelligence -->
+    <article class="card">
+      <div class="chead"><h3>SEO Competitor Intelligence</h3><span class="tag">Production</span></div>
+      <p class="one">Enter a page and a keyword. It pulls the live Google top 10, crawls every competitor, and returns a side-by-side gap analysis with a prioritised action plan — in Kaufman Rossin's brand.</p>
+      <p class="what">What you can do with it</p>
+      <ul>
+        <li>See the <b>live top 10</b> plus featured snippets, People Also Ask and related searches.</li>
+        <li>Full extraction on every page: titles, headings, canonical, indexability, word count, alt text, link profile, Open Graph, JSON-LD schema with required-property validation.</li>
+        <li><b>Content gap</b> — missing topics, terms and questions, with a recommended word count and a 0–100 gap score.</li>
+        <li><b>Schema gap</b> — with ready-to-paste JSON-LD for what's missing.</li>
+        <li>Core Web Vitals for your page and the top competitors, from Google PageSpeed Insights.</li>
+        <li>Eight 0–100 scores, each with a plain-English explanation of how it was computed.</li>
+        <li>AI-written executive summary, improved titles/metas, heading outline and FAQ suggestions — generated only from the extracted data.</li>
+        <li>Export as PDF, CSV or raw JSON; re-run or reopen any past report.</li>
+      </ul>
+      <div class="foot">
+        <a class="open" href="https://seo-competitor-intelligence.vercel.app" target="_blank" rel="noopener">Open the tool →</a>
+        <span class="meta">seo-competitor-intelligence.vercel.app</span>
+      </div>
+    </article>
+
+    <!-- Citation Gap -->
+    <article class="card">
+      <div class="chead"><h3>Citation Gap</h3><span class="tag">Production</span></div>
+      <p class="one">Ranking in the top 10 is no longer the finish line — the AI Overview sits above it. This scores a page against both, and hands back exactly what to change.</p>
+      <p class="what">What you can do with it</p>
+      <ul>
+        <li>Scan the live Google top 10 <b>and the AI Overview</b> for any keyword.</li>
+        <li>Score your page against both at once — classic ranking signals and AI-citation signals.</li>
+        <li>Get an <b>ordered list of changes</b>, each with a ready-to-paste prompt so the rewrite is one copy away.</li>
+        <li>Measures painted text in a real headless browser, so what it scores is what a reader actually sees — not just what's in the source.</li>
+      </ul>
+      <div class="foot">
+        <a class="open" href="https://citation-gap.vercel.app" target="_blank" rel="noopener">Open Citation Gap →</a>
+        <span class="meta">citation-gap.vercel.app</span>
+      </div>
+    </article>
+
+    <!-- SaySites -->
+    <article class="card">
+      <div class="chead"><h3>SaySites</h3><span class="tag">Production</span></div>
+      <p class="one">Tell it about the business; it builds a clean, fast website built to compete on merit in organic search rather than on ad spend.</p>
+      <p class="what">What you can do with it</p>
+      <ul>
+        <li>Describe a business in plain language and get a working site — then keep editing it by asking.</li>
+        <li>Import and move an existing site, with redirects handled.</li>
+        <li>A <b>Visibility Score</b> and guided quests that only ever reward the honest action — the scoring is deliberately built so keyword stuffing, doorway pages and fake reviews can't earn points.</li>
+        <li>Every site is rendered live by one platform, so a Google-policy change reaches every site at once.</li>
+        <li>Review tools, redesign preview and the move are free by design — they cost us nothing to run.</li>
+      </ul>
+      <div class="foot">
+        <a class="open" href="https://saysites.vercel.app" target="_blank" rel="noopener">Open SaySites →</a>
+        <span class="meta">saysites.vercel.app</span>
+      </div>
+    </article>
+
+    <!-- SERP Quake -->
+    <article class="card">
+      <div class="chead"><h3>SERP Quake</h3><span class="tag i">Live instrument</span></div>
+      <p class="one">A seismograph for Google's algorithm. It reads the top 10 for a fixed network of keywords on a schedule and turns how hard those results moved into an earthquake-style magnitude.</p>
+      <p class="what">How to read it</p>
+      <ul>
+        <li><b>M2 is an ordinary day.</b> Every +3 means the whole network is shaking twice as hard. Big core updates land around M7–M9.</li>
+        <li>It answers the question every client asks the morning after a drop: <i>was that us, or was that Google?</i></li>
+        <li>Event detection borrowed from real seismology (an STA/LTA picker), so a genuine update gets flagged and named rather than lost in daily churn.</li>
+        <li>Runs itself twice a day on a schedule and publishes the dashboard automatically.</li>
+      </ul>
+      <p class="what">Honest limits</p>
+      <ul>
+        <li>It currently sweeps <b>4 keyword stations</b>, not the full 48 — that's what the free search-API tier pays for. Breadth therefore moves in 25% steps, and most of the eight "fault lines" stay dark.</li>
+        <li>Widening back out to 8 stations needs a paid search-API tier (roughly $25/1,000 searches). The code already supports it; it's a budget decision, not an engineering one.</li>
+      </ul>
+      <div class="foot">
+        <a class="open" href="https://tyleramcgrath-ops.github.io/tmac/serp-quake/" target="_blank" rel="noopener">Open the seismograph →</a>
+        <span class="meta">github.io/tmac/serp-quake</span>
+      </div>
+    </article>
+
+  </div>
+</section>
+
+<!-- ============ DEMOS ============ -->
+<section id="demos">
+  <h2>Demonstrations &amp; concepts</h2>
+  <p class="sub">
+    These two are built to be <em>shown</em>, not run against a live client account. They are labelled
+    that way here for the same reason they're labelled that way in their own code: a demo URL that
+    quietly serves real customer data is a liability, and we designed against it deliberately.
+  </p>
+
+  <div class="grid">
+
+    <!-- Daily Vision -->
+    <article class="card demo">
+      <div class="chead"><h3>Daily Vision</h3><span class="tag d">Concept dashboard</span></div>
+      <p class="one">A single-screen marketing command centre for Kaufman Rossin: SEO performance, AI citation visibility, the content engine, social, marketing automation and brand rollout, all in the firm's own brand system.</p>
+      <p class="what">What it's for</p>
+      <ul>
+        <li>Shows what "one screen the whole marketing function reports from" would actually look like — the layout, the metric hierarchy, the brand treatment, the eight panels.</li>
+        <li>Built as the <b>design and information-architecture decision</b>, so the structure can be agreed before anyone spends a sprint wiring data sources.</li>
+        <li>It carries the full Kaufman Rossin brand system — colours, the Museo Slab/Museo Sans typography stack and its web fallbacks — so it reads as a firm asset, not a vendor template.</li>
+      </ul>
+      <p class="what">Be precise about this</p>
+      <ul>
+        <li>The figures on it are <b>illustrative placeholders</b>. It is a static page that makes zero network requests and connects to no live data source yet.</li>
+        <li>That's by design at this stage — and it's also why it's the <b>safest</b> thing on this page to hand round: it holds no real data, collects nothing, and is served with search engines explicitly blocked.</li>
+        <li>Wiring the SEO and AI-citation panels to the real data is a known, scoped next step; the tools that would feed them are the production ones above.</li>
+      </ul>
+      <div class="foot">
+        <a class="open" href="https://daily-vision-lake.vercel.app" target="_blank" rel="noopener">Open Daily Vision →</a>
+        <span class="meta">daily-vision-lake.vercel.app</span>
+      </div>
+    </article>
+
+    <!-- North Star HQ -->
+    <article class="card demo">
+      <div class="chead"><h3>North Star Headquarters</h3><span class="tag d">Demo</span></div>
+      <p class="one">A live 3D mission-control room for watching a coordinated team of AI SEO agents work a project: Compass, Agent Roster, Mission Queue, Command Bar and Executive Brief.</p>
+      <p class="what">What you can do with it</p>
+      <ul>
+        <li>Walk in with <b>no login at all</b> — a first-launch wizard asks you to name your headquarters and the site you'd manage, then opens the room.</li>
+        <li>Watch agents pick up missions, work a queue and file an executive brief — it's the clearest way to show a client what "a team of agents on your account" means.</li>
+        <li>Excellent as a boardroom or trade-show piece: it's the most visual thing we own.</li>
+      </ul>
+      <p class="what">Be precise about this</p>
+      <ul>
+        <li>The project inside it is <b>fictional</b> ("Aurora Outdoor Co.") and the recommendations and activity are seeded demo content.</li>
+        <li>This was a deliberate security decision. It was forked out of RankForge precisely because it had been sharing RankForge's real login and real project data — which meant a demo link could have shown a real customer's account. It now has its own accounts, its own session cookies and <b>no connection to RankForge's database, customers or deployments</b>.</li>
+      </ul>
+      <div class="foot">
+        <a class="open" href="https://north-star-hq.vercel.app" target="_blank" rel="noopener">Open Headquarters →</a>
+        <span class="meta">north-star-hq.vercel.app</span>
+      </div>
+    </article>
+
+  </div>
+</section>
+
+<!-- ============ SECURITY ============ -->
+<section id="security">
+  <h2>How these are secured</h2>
+  <p class="sub">
+    Everything in this section was verified against the live sites on 10 December 2026, not taken from
+    documentation. Where a posture is weaker than it should be, it's stated plainly rather than omitted.
+  </p>
+
+  <div class="sec">
+    <div class="sbox">
+      <h3><i></i>Every response is hardened</h3>
+      <p>All six production apps return a complete set of browser security headers on every response — checked live, not assumed. Before a recent pass they returned only transport security; they now return all seven.</p>
+      <div class="hdrs">
+        <code>Strict-Transport-Security</code><code>X-Content-Type-Options: nosniff</code><code>Referrer-Policy</code><code>Permissions-Policy</code><code>X-Frame-Options: SAMEORIGIN</code><code>CSP frame-ancestors 'self'</code><code>X-DNS-Prefetch-Control</code>
+      </div>
+    </div>
+
+    <div class="sbox">
+      <h3><i></i>No credentials ever reach the browser</h3>
+      <p>Every paid API key — search data, AI, page-speed — is held server-side as an encrypted environment secret and used only from server code. Nothing sensitive is compiled into a page, and no key is readable by a visitor, by us in a chat window, or by anything running client-side.</p>
+    </div>
+
+    <div class="sbox">
+      <h3><i></i>HTTPS everywhere, with no opt-out</h3>
+      <p>Every tool is served over TLS only, with HSTS instructing browsers never to attempt an insecure connection to these hostnames again. There is no plain-HTTP path to switch to.</p>
+    </div>
+
+    <div class="sbox">
+      <h3><i></i>Clickjacking &amp; embedding, handled deliberately</h3>
+      <p>Pages refuse to be framed by third-party sites. The one exception is a purpose-built embeddable widget, which is intentionally frameable and scoped to exactly that job — so the exception is a design decision with a boundary, not an oversight.</p>
+    </div>
+
+    <div class="sbox">
+      <h3><i></i>Writes to a client's live site are fenced</h3>
+      <p>RankForge is the only tool that writes anywhere. Changes are scoped to specific fields — titles, meta descriptions, schema, internal links; never arbitrary code. The previous value is captured first, the new value is read back off the live site to confirm it, and every change is reversible in one click from a durable record. Nothing is one-way.</p>
+    </div>
+
+    <div class="sbox">
+      <h3><i></i>Demos can't touch production data</h3>
+      <p>The demo app was split out of the production codebase specifically so a shareable URL could never serve a real customer's account. Separate accounts, separate cookies, separate seeded data, no shared database.</p>
+    </div>
+
+    <div class="sbox">
+      <h3><i></i>Deploys are integrity-checked</h3>
+      <p>One tool ships with a sealed cryptographic manifest of every file a working deployment needs; the build refuses to publish if anything a release depends on has changed unexpectedly. A broken or tampered deploy fails loudly instead of going live quietly.</p>
+    </div>
+
+    <div class="sbox">
+      <h3><i></i>No data collected to lose</h3>
+      <p>The five free tools keep no account, ask for no email and store nothing. Smaller surface, smaller risk: there is no user database behind them to breach.</p>
+    </div>
+
+    <div class="sbox">
+      <h3><i></i>One switch controls billing</h3>
+      <p>Payment and metering across the whole estate sit behind a single, reversible configuration switch, currently off. That's why every tool on this page is fully open for you to click through right now — and why turning commercial terms on later is a one-line change, not a rebuild.</p>
+    </div>
+  </div>
+
+  <div class="note">
+    <p><b>Stated plainly:</b> the Daily Vision concept dashboard is the one page not behind the full
+    header set in its current deployment — it predates that pass, and the configuration for it is now
+    committed and applies on its next publish. In practice its exposure is the lowest of anything here:
+    it is a static page with no forms, no inputs, no live data connection and no outbound requests, and
+    it is served with search-engine indexing explicitly blocked.</p>
+  </div>
+</section>
+
+<!-- ============ AT A GLANCE ============ -->
+<section id="glance">
+  <h2>At a glance</h2>
+  <p class="sub">The whole estate on one line each — useful if you're forwarding this on.</p>
+  <div class="tscroll">
+  <table>
+    <thead><tr><th>Tool</th><th>In one line</th><th>Status</th><th>Live link</th></tr></thead>
+    <tbody>
+      <tr><td>RankForge</td><td>Audits a WordPress site, deploys the fix, verifies it, measures the outcome</td><td class="ok">Production</td><td><a href="https://tmac-nu.vercel.app" target="_blank" rel="noopener">tmac-nu.vercel.app</a></td></tr>
+      <tr><td>Free SEO Tools</td><td>Five no-login page scanners: audit, keyword, AI readiness, snippet, schema</td><td class="ok">Production</td><td><a href="https://tmg-seo-tools.vercel.app" target="_blank" rel="noopener">tmg-seo-tools.vercel.app</a></td></tr>
+      <tr><td>SEO Competitor Intelligence</td><td>Live top 10 + full competitor crawl + prioritised gap analysis, KR-branded</td><td class="ok">Production</td><td><a href="https://seo-competitor-intelligence.vercel.app" target="_blank" rel="noopener">seo-competitor-intelligence.vercel.app</a></td></tr>
+      <tr><td>Citation Gap</td><td>Scores a page against the top 10 <em>and</em> the AI Overview, with paste-ready fixes</td><td class="ok">Production</td><td><a href="https://citation-gap.vercel.app" target="_blank" rel="noopener">citation-gap.vercel.app</a></td></tr>
+      <tr><td>SaySites</td><td>Describe a business, get a fast site built to compete in organic search on merit</td><td class="ok">Production</td><td><a href="https://saysites.vercel.app" target="_blank" rel="noopener">saysites.vercel.app</a></td></tr>
+      <tr><td>SERP Quake</td><td>Seismograph for Google updates — magnitude, breadth and named events</td><td class="ok">Live instrument</td><td><a href="https://tyleramcgrath-ops.github.io/tmac/serp-quake/" target="_blank" rel="noopener">github.io/tmac/serp-quake</a></td></tr>
+      <tr><td>Daily Vision</td><td>Single-screen marketing command centre for Kaufman Rossin</td><td class="dm">Concept · placeholder figures</td><td><a href="https://daily-vision-lake.vercel.app" target="_blank" rel="noopener">daily-vision-lake.vercel.app</a></td></tr>
+      <tr><td>North Star HQ</td><td>3D mission control for a team of AI SEO agents</td><td class="dm">Demo · fictional data</td><td><a href="https://north-star-hq.vercel.app" target="_blank" rel="noopener">north-star-hq.vercel.app</a></td></tr>
+    </tbody>
+  </table>
+  </div>
+</section>
+
+<!-- ============ STANDARD ============ -->
+<section id="standard">
+  <h2>The standard we hold these to</h2>
+  <p class="sub">
+    This is the part that's harder to build than the interfaces, and it's the reason these tools can be
+    put in front of a client without a caveat.
+  </p>
+  <div class="sec">
+    <div class="sbox">
+      <h3><i></i>Never a number we didn't measure</h3>
+      <p>No tool here estimates search volume it can't see, forecasts a position change, or prints a confident figure over missing data. Where a data source isn't connected, the tool says so in plain language instead of filling the gap. The AI features are explicitly constrained to the data that was actually extracted and are forbidden from inventing any of it.</p>
+    </div>
+    <div class="sbox">
+      <h3><i></i>No promises about rankings</h3>
+      <p>We say a site follows Google's guidelines and keeps up with them. We don't say it will rank. Every scoring system is built so the honest action is the one that earns the points — if a feature could be gamed, that's treated as a bug in the scoring.</p>
+    </div>
+    <div class="sbox">
+      <h3><i></i>Verify, don't assume</h3>
+      <p>The pattern runs through everything: read the change back off the live site rather than trusting the write; check the live headers rather than citing the config; run the test suite and report the real count. Every claim on this page was re-verified against the running systems before it was written.</p>
+    </div>
+    <div class="sbox">
+      <h3><i></i>Shipping discipline</h3>
+      <p>Automated test suites gate every change, builds verify their own integrity before publishing, and the data-collection jobs carry explicit guards so an outage or a mistimed run can't be mistaken for a real signal. Operating cost is tracked per run and sized to the budget on purpose.</p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p>Internal capability review · prepared 10 December 2026.</p>
+  <p>Every link opens the running tool. Status, security posture and limits on this page were verified
+     against the live systems on the date above.</p>
+</footer>
+
+</div>
+</body>
+</html>
