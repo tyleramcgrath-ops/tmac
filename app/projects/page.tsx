@@ -1,16 +1,24 @@
 'use client'
 
-import { useEffect, useState } from 'react'
+import { useEffect, useRef, useState } from 'react'
 import Link from 'next/link'
 import { useRouter } from 'next/navigation'
 import { api, ApiError, type ProjectDTO } from '../lib/client'
 import { AppHeader, EmptyState, Field, inputClass, Spinner } from '../lib/ui'
 import { PilotBar } from '../lib/PilotBar'
+import { useEntryDomain } from '../lib/entry-domain'
 
 export default function ProjectsPage() {
+  const router = useRouter()
   const [projects, setProjects] = useState<ProjectDTO[] | null>(null)
   const [error, setError] = useState('')
   const [creating, setCreating] = useState(false)
+  // A website typed on the marketing site arrives here as ?domain=. Rather than
+  // showing a list and asking for it again, open that project's Command Center
+  // directly — creating the project first if this is a new site.
+  const entryDomain = useEntryDomain()
+  const [prefill, setPrefill] = useState('')
+  const landed = useRef(false)
 
   async function load() {
     try {
@@ -25,18 +33,48 @@ export default function ProjectsPage() {
     void load()
   }, [])
 
+  useEffect(() => {
+    if (!entryDomain || projects === null || landed.current) return
+    landed.current = true
+    const existing = projects.find((p) => p.domain.toLowerCase() === entryDomain)
+    if (existing) {
+      router.replace(`/projects/${existing.id}`)
+      return
+    }
+    void (async () => {
+      try {
+        const { project } = await api.createProject({ name: entryDomain, domain: entryDomain })
+        router.replace(`/projects/${project.id}`)
+      } catch {
+        // Creating it automatically failed (a duplicate, a quota, a bad name).
+        // Fall back to the normal flow with the website already filled in, so
+        // nothing the visitor typed is lost.
+        setPrefill(entryDomain)
+        setCreating(true)
+      }
+    })()
+  }, [entryDomain, projects, router])
+
+  // Hold the list back while we are about to replace this page with a project,
+  // so an empty-state flash never appears under a redirect in flight.
+  const landing = Boolean(entryDomain) && !prefill
+
   return (
     <>
       <AppHeader />
       <PilotBar />
       <main className="mx-auto max-w-5xl px-5 pb-8 pt-2">
-        {projects === null ? <Spinner label="Loading projects…" /> : <ProjectsInner projects={projects} setProjects={setProjects} error={error} creating={creating} setCreating={setCreating} />}
+        {projects === null || landing ? (
+          <Spinner label={landing ? `Opening ${entryDomain}…` : 'Loading projects…'} />
+        ) : (
+          <ProjectsInner projects={projects} setProjects={setProjects} error={error} creating={creating} setCreating={setCreating} prefill={prefill} />
+        )}
       </main>
     </>
   )
 }
 
-function ProjectsInner({ projects, setProjects, error, creating, setCreating }: { projects: ProjectDTO[]; setProjects: React.Dispatch<React.SetStateAction<ProjectDTO[] | null>>; error: string; creating: boolean; setCreating: (v: boolean) => void }) {
+function ProjectsInner({ projects, setProjects, error, creating, setCreating, prefill }: { projects: ProjectDTO[]; setProjects: React.Dispatch<React.SetStateAction<ProjectDTO[] | null>>; error: string; creating: boolean; setCreating: (v: boolean) => void; prefill?: string }) {
   const router = useRouter()
   return (
     <div className="space-y-6">
@@ -77,13 +115,14 @@ function ProjectsInner({ projects, setProjects, error, creating, setCreating }: 
 
       {creating && (
         <CreateProjectModal
+          initialDomain={prefill}
           onClose={() => setCreating(false)}
           onCreated={(p) => {
             setCreating(false)
             setProjects((prev) => [...(prev ?? []), p])
             // Go straight to the project. It has no scan rows yet, so the
-            // dashboard starts the first audit on arrival — entering the URL
-            // is the whole flow.
+            // Command Center opens on "Let's get started", where the size of
+            // the first crawl is chosen.
             router.push(`/projects/${p.id}`)
           }}
         />
@@ -92,8 +131,8 @@ function ProjectsInner({ projects, setProjects, error, creating, setCreating }: 
   )
 }
 
-function CreateProjectModal({ onClose, onCreated }: { onClose: () => void; onCreated: (p: ProjectDTO) => void }) {
-  const [form, setForm] = useState({ name: '', domain: '', industry: '', businessProfile: '', notes: '' })
+function CreateProjectModal({ onClose, onCreated, initialDomain = '' }: { onClose: () => void; onCreated: (p: ProjectDTO) => void; initialDomain?: string }) {
+  const [form, setForm] = useState({ name: '', domain: initialDomain, industry: '', businessProfile: '', notes: '' })
   const [goal, setGoal] = useState('')
   const [locations, setLocations] = useState('')
   const [error, setError] = useState('')

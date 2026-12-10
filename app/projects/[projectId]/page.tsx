@@ -11,7 +11,7 @@
 // All data is server-side and persisted — the dashboard derives its views from
 // the latest scan, never from localStorage.
 
-import { use, useCallback, useEffect, useRef, useState } from 'react'
+import { use, useCallback, useEffect, useState } from 'react'
 import Link from 'next/link'
 import { api, ApiError, type ProjectDTO, type ScanSummary } from '../../lib/client'
 import { EmptyState, Spinner } from '../../lib/ui'
@@ -29,8 +29,6 @@ export default function ProjectDetailPage({ params }: { params: Promise<{ projec
   // writes a row before the crawl begins and a failure marks that row failed,
   // so a site that cannot be crawled (a hosting firewall, say) is attempted
   // exactly once and never re-attempted on every later visit.
-  const [autoStart, setAutoStart] = useState(false)
-  const decided = useRef(false)
   const [error, setError] = useState('')
 
   const load = useCallback(async () => {
@@ -38,10 +36,6 @@ export default function ProjectDetailPage({ params }: { params: Promise<{ projec
       const { project, scans } = await api.getProject(projectId)
       setProject(project)
       setScans(scans)
-      if (!decided.current) {
-        decided.current = true
-        setAutoStart(scans.length === 0)
-      }
       setLoaded(true)
     } catch (err) {
       if (err instanceof ApiError && err.status === 404) setError('Project not found, or you do not have access.')
@@ -60,5 +54,5 @@ export default function ProjectDetailPage({ params }: { params: Promise<{ projec
   }
   if (!project || !loaded) return <Spinner label="Loading project…" />
 
-  return <ProjectDashboard project={project} scans={scans} onReload={load} autoStartAudit={autoStart} />
+  return <ProjectDashboard project={project} scans={scans} onReload={load} />
 }

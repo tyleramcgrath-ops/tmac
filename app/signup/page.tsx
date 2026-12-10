@@ -6,10 +6,14 @@ import { ArrowLeft } from 'lucide-react'
 import { useRouter } from 'next/navigation'
 import { api, ApiError } from '@/app/lib/client'
 import { Field, inputClass } from '@/app/lib/ui'
+import { useEntryDomain, withEntryDomain } from '@/app/lib/entry-domain'
 import '@/app/rankforge/rankforge.css'
 
 export default function SignupPage() {
   const router = useRouter()
+  // A website typed on the marketing site rides through signup/login so the
+  // visitor lands on that project rather than an empty projects list.
+  const entryDomain = useEntryDomain()
   const [name, setName] = useState('')
   const [email, setEmail] = useState('')
   const [password, setPassword] = useState('')
@@ -28,7 +32,7 @@ export default function SignupPage() {
     setLoading(true)
     try {
       await api.signup(email, password, name)
-      router.replace('/projects')
+      router.replace(withEntryDomain('/projects', entryDomain))
     } catch (err) {
       setError(err instanceof ApiError ? err.message : 'Something went wrong. Try again.')
       setLoading(false)
