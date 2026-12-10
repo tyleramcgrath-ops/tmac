@@ -1,6 +1,6 @@
 name: SERP Quake seismograph
 
-# Runs the Google-algorithm seismograph (apps/serp-quake) every 6 hours with no
+# Runs the Google-algorithm seismograph (apps/serp-quake) every 12 hours with no
 # server: each run reads every tracked keyword once, appends the sweep to the
 # `serp-quake-data` branch, and rebuilds the dashboard there (index.html).
 #
@@ -19,13 +19,20 @@ name: SERP Quake seismograph
 #   - QUAKE_SLACK_WEBHOOK_URL  Slack incoming webhook for quake start/end alerts
 #   - QUAKE_WEBHOOK_URL        any URL that accepts a JSON POST
 #
-# Cost: 48 keywords x 4 sweeps/day ~ 5,800 searches/month, plus a few re-fetches.
+# Cost: 48 keywords x 2 sweeps/day ~ 2,900 searches/month, plus a few re-fetches.
+# Was 4 sweeps/day (~5,800/month), which burned a 2,500-credit free tier in under
+# three days. Two a day halves that and an algorithm rollout takes days, so little
+# signal is lost. It is also the floor: seismo.js averages the last 24h because one
+# sweep is too noisy to report on its own, so a 12h cadence still puts two sweeps in
+# that window. Going to one a day would leave a single sweep there and needs the
+# detector's 24h window widened first -- don't change the cron alone.
+# baselineWindow in lib/seismo.js counts readings, not days, so it tracks this cron.
 # Edit apps/serp-quake/stations.json or the cron below to trade steadiness for spend.
 # Without a key the scheduled job passes with a warning and does nothing.
 
 on:
   schedule:
-    - cron: '23 */6 * * *'
+    - cron: '23 7,19 * * *'
   workflow_dispatch: {}
   pull_request:
     paths: ['apps/serp-quake/**', '.github/workflows/serp-quake.yml']

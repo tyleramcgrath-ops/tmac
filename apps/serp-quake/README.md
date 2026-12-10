@@ -25,7 +25,7 @@ command. There are no dependencies. It needs Node 20 or newer.
 synthetic Google through the real instrument: a quiet month, a spam update, a scraper-poisoning
 storm, and a core update. The dashboard labels this data as simulated.
 
-**Constantly, with no server:** `.github/workflows/serp-quake.yml` runs a sweep every 6 hours.
+**Constantly, with no server:** `.github/workflows/serp-quake.yml` runs a sweep every 12 hours.
 It commits each sweep to the `serp-quake-data` branch and rebuilds `index.html` there, so the
 branch holds both the full history and the current dashboard. It also writes `quake status` to
 the run's summary. To switch it on, add a `SERPER_API_KEY` (https://serper.dev) and/or
@@ -41,7 +41,10 @@ quiet week. Set the `QUAKE_PRIMARY` repo variable to `serpapi` to read through S
 **Constantly, on any box:** `SERPER_API_KEY=… node bin/quake.js watch --data ./data` sweeps on
 the cadence and serves the live dashboard, which refreshes itself every minute.
 
-**Cost:** 48 keywords × 4 sweeps a day ≈ 5,800 searches a month, plus a handful of re-fetches.
+**Cost:** 48 keywords × 2 sweeps a day ≈ 2,900 searches a month, plus a handful of re-fetches.
+Twice a day is the floor: the headline magnitude averages the last 24h because one sweep is too
+noisy to report alone, and a 12h cadence still puts two sweeps in that window. Going to one a day
+means widening that window first — don't just edit the cron.
 You can trade cost for steadiness by changing the keyword count or the cadence.
 
 ## How the magnitude is built, and why
