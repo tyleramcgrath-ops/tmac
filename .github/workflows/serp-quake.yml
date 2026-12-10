@@ -81,6 +81,7 @@ jobs:
     runs-on: ubuntu-latest
     permissions:
       contents: write
+      issues: write
     env:
       SERPER_API_KEY: ${{ secrets.SERPER_API_KEY }}
       SERPAPI_KEY: ${{ secrets.SERPAPI_KEY }}
@@ -139,3 +140,50 @@ jobs:
           git add -A
           git commit -q -m "sweep $(date -u +%Y-%m-%dT%H:%MZ)"
           for i in 1 2 3; do git push origin serp-quake-data && break; sleep $((i * 5)); done
+
+      # A failed sweep used to be invisible: the dashboard simply kept showing
+      # the last good reading, so the seismograph went quiet for weeks without
+      # anyone being told. A failure now opens one issue and keeps commenting on
+      # it, so a dead sweep is impossible to miss. The usual cause is the SERP
+      # provider running out of credits, which only a human can put right.
+      - name: Report a failed sweep
+        if: failure()
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          title='SERP Quake sweeps are failing'
+          existing=$(gh api "repos/${{ github.repository }}/issues?state=open&labels=serp-quake-down" \
+            --jq '.[0].number // empty' 2>/dev/null || true)
+          # Built with printf rather than a heredoc: every line inside a YAML
+          # block scalar has to stay indented, and leading spaces would turn
+          # the issue body into one long code block.
+          body=$(printf '%s\n' \
+            'The scheduled sweep failed, so the dashboard is frozen at its last good reading.' \
+            '' \
+            "Run: $RUN_URL" \
+            '' \
+            'Most often this is the SERP provider out of credits. Check the `Sweep every station`' \
+            'step: if it says `Not enough credits`, top up the serper.dev account behind' \
+            '`SERPER_API_KEY`, or set `SERPAPI_KEY` as a second provider. The sweep retries on' \
+            'its own schedule once a provider answers again.')
+          if [ -n "$existing" ]; then
+            gh api "repos/${{ github.repository }}/issues/$existing/comments" \
+              -f body="$body" >/dev/null
+          else
+            gh api "repos/${{ github.repository }}/labels" -f name=serp-quake-down \
+              -f color=b60205 -f description='The SERP Quake seismograph is not recording' >/dev/null 2>&1 || true
+            gh api "repos/${{ github.repository }}/issues" \
+              -f title="$title" -f body="$body" -f 'labels[]=serp-quake-down' >/dev/null
+          fi
+
+      # Close the alert as soon as a sweep lands again.
+      - name: Clear the alert
+        if: success() && steps.keys.outputs.ok == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          for n in $(gh api "repos/${{ github.repository }}/issues?state=open&labels=serp-quake-down" \
+            --jq '.[].number' 2>/dev/null || true); do
+            gh api -X PATCH "repos/${{ github.repository }}/issues/$n" -f state=closed >/dev/null || true
+          done
