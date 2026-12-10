@@ -18698,6 +18698,351 @@ The Site plan is $15 a month. See what's included on our [websites for plumbers]
     published: '2026-12-09',
     status: 'published',
   },
+  {
+    slug: 'patent-attorney-website',
+    title: 'Patent Attorney Website: USPTO Rules and What to Include',
+    description: 'What a patent and trademark attorney website needs: USPTO title rules, a registration number visitors can check, safe intake and pages inventors trust.',
+    kind: 'guide',
+    summary: [
+      'A patent or trademark firm answers to two sets of advertising rules: your state bar’s and the USPTO’s own Rules of Professional Conduct, which say exactly who may call themselves a “Patent Attorney” or a “Patent Agent.”',
+      'Inventors are warned by the USPTO and the FTC about invention promotion scams, so a credible site shows what a scam site hides: who is registered, what each step costs, and what you cannot promise.',
+      'Put each practitioner’s USPTO registration number on their profile and link the USPTO’s own practitioner search, so a cautious inventor can check you in a minute.',
+      'Keep the first contact form free of invention details. Ask for the field, the stage and the deadline, and say plainly not to send confidential information until you have agreed to represent them.',
+      'Since August 3, 2019, trademark owners domiciled outside the United States must be represented at the USPTO by a U.S.-licensed attorney, which makes clear pages for foreign clients worth building.',
+    ],
+    hero: { src: 'https://images.unsplash.com/photo-1769147339214-076740872485?auto=format&fit=crop&w=1600&h=1000&q=75', alt: 'Two machined metal parts resting on printed engineering drawings with dimension lines and section views' },
+    body: `A patent attorney website has to earn trust from people who have been told, often by the government itself, to be careful. The short answer for a firm planning one: say exactly who at the firm is registered to practice before the U.S. Patent and Trademark Office and in what capacity, use only the titles the USPTO’s rules allow, show each practitioner’s registration number with a link to the USPTO’s public register, explain your process and fees in plain words, and build an intake form that never asks an inventor to describe the invention before you have agreed to take the matter. Then give trademark clients, including those abroad, their own clear path through the site.
+
+This is general information for firms planning a website, not legal advice or an ethics opinion. The USPTO’s rules and your state bar’s rules both apply, and both change, so check the current text before you publish.
+
+## Who visits a patent and trademark firm’s website?
+
+Intellectual property clients arrive with different problems, and one “IP Law” page can’t serve them all:
+
+- **Independent inventors** with an idea, a sketch or a prototype, who want to know whether it can be protected and what that will cost.
+- **Startup founders** who need a filing strategy before a launch, a fundraising round or a trade show.
+- **Engineers and product managers at established companies** who are looking for outside counsel for a new product line.
+- **Small business owners** who want to register a brand name or logo, or who just received a letter about one.
+- **Businesses outside the United States** that need a U.S. trademark filing and are required to use a U.S.-licensed attorney to make it.
+- **Other law firms** looking for patent counsel to refer a client to.
+
+Each one searches differently. An inventor types “how much does a patent cost” or “patent attorney near me.” A founder types “provisional patent application attorney.” A shop owner types “trademark my business name.” Give each a page written for that question, and a menu that sends them there in one tap.
+
+## What do the USPTO’s rules say about how you describe yourself?
+
+Patent practitioners answer to the USPTO’s own Rules of Professional Conduct, in Subpart D of 37 CFR Part 11. The sections on information about legal services run from [§ 11.701 to § 11.705](https://www.law.cornell.edu/cfr/text/37/part-11/subpart-D): communications about a practitioner’s services, specific rules, solicitation of clients, fields of practice and specialization, and firm names and letterheads. Your state bar’s advertising rules still apply on top of these.
+
+The section that matters most for a website is [37 CFR 11.704](https://www.law.cornell.edu/cfr/text/37/11.704), on fields of practice. Its key points:
+
+- **Fields of practice.** A practitioner “may communicate the fact that the practitioner does or does not practice in particular fields of law.”
+- **Titles for attorneys.** A registered practitioner who is an attorney “may use the designation ‘Patents,’ ‘Patent Attorney,’ ‘Patent Lawyer,’ ‘Registered Patent Attorney,’ or a substantially similar designation.”
+- **Titles for agents.** A registered practitioner who is not an attorney “may use the designation ‘Patents,’ ‘Patent Agent,’ ‘Registered Patent Agent,’ or a substantially similar designation.”
+- **Agents and trademarks.** The same paragraph says a registered patent agent “shall not hold themself out as being qualified or authorized to practice before the Office in trademark matters.”
+- **Specialists.** A practitioner “shall not state or imply that a practitioner is certified as a specialist in a particular field of law” unless the certifying organization is approved by a state authority or accredited by the American Bar Association, and “the name of the certifying organization is clearly identified in the communication.”
+- **Limited recognition.** People granted limited recognition may use the designation “Limited Recognition,” but may not hold themselves out as registered.
+
+What that means on the page:
+
+1. **Label each person correctly.** A firm with attorneys and agents should show the right title on every profile, every team card and every bio snippet, not one heading like “Our Patent Attorneys” over everyone.
+2. **Watch the trademark pages.** If a patent agent appears on a trademark page, say what their role is. Don’t let a layout imply that a non-attorney handles trademark filings.
+3. **Be careful with “specialist” and “expert.”** A heading such as “Software Patent Specialists” is the kind of claim § 11.704(d) is about. Describe what you do (“We prepare and prosecute software and electronics patents”) instead.
+4. **Check the firm name and any trade name.** Under [§ 11.705](https://www.law.cornell.edu/cfr/text/37/11.705), a practitioner “shall not use a firm name, letterhead or other professional designation that violates § 11.701,” and a trade name may be used only if, among other things, “it does not imply a connection with a government agency.” A name or logo that looks like it belongs to the USPTO is a bad idea for that reason alone.
+
+Many state versions of the bar’s specialization rule also mention patent attorneys. Our [Chicago law firm website guide](/blog/chicago-law-firm-website-design), for example, quotes the Illinois rule, which recognizes no specialty certifications at all but lets lawyers admitted before the USPTO use “Patent Attorney.” Check your own state’s text before you publish.
+
+![A man in a white T-shirt works at a computer in a workshop, with a 3D printer, small prototypes and tools on the shelves around him](https://images.unsplash.com/photo-1760446410679-2d93cd1c2607?auto=format&fit=crop&w=1400&q=75)
+
+## Why should every profile show a USPTO registration number?
+
+Because the USPTO tells inventors to check. Its page on [finding a patent practitioner](https://www.uspto.gov/learning-and-resources/patent-and-trademark-practitioners/finding-patent-practitioner) says that only registered patent attorneys and agents, and people granted limited recognition, “may represent patent applicants before the USPTO in all patent matters,” and that “Individuals not listed on the register are generally unable to represent others before the USPTO in patent matters.” The same page points to the Office of Enrollment and Discipline’s [public register of practitioners](https://oedci.uspto.gov/OEDCI/practitionerSearchEntry). It also says “the USPTO cannot aid in the selection or recommendation of an attorney or agent,” so the choice is the visitor’s, and your site is where they make it.
+
+On each practitioner’s profile, show:
+
+- Their title under § 11.704: patent attorney, patent agent, or trademark attorney.
+- Their USPTO registration number, for patent practitioners, with a sentence such as “You can confirm registration on the USPTO’s practitioner search” and a link to it.
+- The states where each attorney is admitted to practice law.
+- Their technical background: degrees and the industries they have worked in. This is what an engineer reading the page actually wants to know.
+- The kinds of matters they handle, in plain words.
+
+This is a small change with a big effect. A visitor who has read a warning about invention scams can confirm in a minute that the person on your page is real and registered.
+
+## How do you keep your site from looking like an invention promotion firm?
+
+Inventors are warned about invention promoters, and your site should read like the opposite. The USPTO’s [scam prevention page](https://www.uspto.gov/patents/basics/using-legal-services/scam-prevention) tells them that “not all invention promoters and promotion firms are legitimate,” that “It’s best to be wary of any firm that promises too much and/or costs too much,” and that if a website offers services “for a price that is too good to be true, it is highly likely that it is!” The FTC’s consumer page on [invention marketing scams](https://www.consumer.ftc.gov/articles/invention-marketing-scams) says dishonest marketers “lie about the profit potential of your invention” and can “end up charging you thousands of dollars in fees for little in return.”
+
+Federal law also requires invention promoters to disclose their track record in writing before signing a customer. Under [35 U.S.C. § 297](https://www.law.cornell.edu/uscode/text/35/297), the disclosures start with “the total number of inventions evaluated by the invention promoter for commercial potential in the past 5 years” and continue through how many customers made money or received license agreements. A law firm preparing and prosecuting patents is in a different business, but your visitors may not know that yet.
+
+What a credible patent firm site does that a scam site doesn’t:
+
+- **Names the people.** Real names, real photos, registration numbers and bar admissions.
+- **Separates legal work from selling.** Say clearly that you prepare and file applications and advise on protection, and that you do not market inventions or find licensees, if that is true.
+- **Explains costs honestly.** Show how fees are structured, what is usually included, and that USPTO filing fees are separate and set by the USPTO. Link the [USPTO fee schedule](https://www.uspto.gov/learning-and-resources/fees-and-payment/uspto-fee-schedule) instead of copying numbers that will go stale.
+- **Promises nothing about outcomes.** Never say a patent will be granted, that a product will sell, or that a search proves an idea is new. Explain what a search can and cannot tell an inventor.
+- **Says what a patent is not.** Many inventors don’t know protection is country by country. The FTC page makes the point directly: “there’s no such a thing as a global patent.” A short page on foreign filing options answers that early.
+
+> **Tip:** A “What we don’t do” paragraph on your home page or fees page builds trust fast. Saying you don’t sell inventions, don’t guarantee results and don’t charge for a “marketing evaluation” tells a nervous inventor a lot in three lines.
+
+## Which pages should a patent and trademark law firm website have?
+
+Only the ones you actually handle, each written to stand on its own:
+
+- **Patent prosecution:** what happens from a first meeting to an issued patent, in steps, with the parts the client is responsible for.
+- **Provisional applications:** what a provisional does and doesn’t do, and when founders usually file one. Keep claims about timing tied to the statute or the USPTO’s own guidance.
+- **Design patents:** for product shapes and ornamental features, written for product designers.
+- **Patentability searches and opinions:** what a search covers, what it cannot promise, and how long it takes.
+- **Office action responses:** for applicants who filed on their own and just got a rejection. This is a common search, and a page that explains the next step is useful.
+- **Trademark clearance and registration:** searching, filing, responding to refusals and keeping a registration alive.
+- **Trademarks for businesses outside the U.S.:** see the section below.
+- **Litigation, licensing and agreements:** only if you do them, with the courts or forums you appear in.
+- **Industries:** a page for each technical field your practitioners know well, written by the people who do the work.
+
+A page that names the question in its heading (“Do I need a patent before I show my product at a trade show?”) and answers it in the first paragraph is the kind of page readers bookmark and AI answers quote. Our guide to [writing a practice area page that earns calls](/blog/practice-area-page-that-earns-calls) walks through the structure, and [how to write pages AI answers can quote](/blog/write-pages-ai-answers-can-quote) covers the question-and-answer layout in more detail.
+
+![An older craftsman with his back to the camera works at a crowded wooden workbench lined with hand tools, jars and parts under a fluorescent light](https://images.unsplash.com/photo-1573998648748-fa6ef521cdf9?auto=format&fit=crop&w=1400&q=75)
+
+## What should a patent firm’s intake form ask, and not ask?
+
+The first contact form is where IP firms most often get it wrong. A long text box that says “Describe your invention” invites a stranger to send confidential technical details to a firm that hasn’t agreed to represent them, hasn’t checked for conflicts, and may already work for a competitor in the same field. That is bad for the inventor and awkward for you.
+
+A safer first form asks only what you need to decide whether to call back:
+
+1. **Name, email and phone.**
+2. **What they need:** patent, trademark, a response to a USPTO letter, a dispute, or not sure.
+3. **The technical field,** chosen from a short list (software, medical devices, mechanical, consumer products, chemistry, other).
+4. **The stage:** idea, prototype, already selling, already filed.
+5. **Any deadline they know of:** a launch, a trade show, a USPTO response date.
+6. **Company name, if any,** so you can run a conflict check before the call.
+
+Above the form, say in one plain sentence: “Please don’t send technical details or drawings yet. We’ll ask for them after we have confirmed we can represent you.” Put the same note on the confirmation page and in the automatic email reply. Ask for the details later through a channel you control, after the conflict check and engagement.
+
+Deadlines matter in this practice, so give them a place on the form and tell the visitor what to do if one is close: call the office rather than wait for an email.
+
+## How should a firm handle trademark clients outside the United States?
+
+Build them their own path. Under [37 CFR 2.11](https://www.law.cornell.edu/cfr/text/37/2.11), an applicant, registrant or party “whose domicile is not located within the United States or its territories must be represented by an attorney” who is qualified to practice. The USPTO’s [explanation of the rule](https://www.uspto.gov/trademarks/laws/trademark-rule-requires-foreign-applicants-and-registrants-have-us) says it “is effective as of August 3, 2019,” and that if you are foreign-domiciled, “you are required to use a U.S.-licensed attorney to file your trademark-related submissions with the USPTO.” It defines an individual’s domicile as “the place the person resides and intends to be the person’s principal home,” and an entity’s as its principal place of business.
+
+For a firm that wants this work, that means:
+
+- **A dedicated page** for businesses outside the U.S., explaining the rule in plain words with the USPTO link, what you need from them, and how you work across time zones.
+- **Translated pages, if you can serve clients in that language.** Translate whole pages, including fees and contact details, and only offer a language when someone at the firm can continue the conversation in it. Google’s guidance on [localized versions of pages](https://developers.google.com/search/docs/specialty/international/localized-versions) explains how to tell search engines which version is for which reader.
+- **Clear fees in one currency,** with a note that USPTO fees are separate.
+- **Honest expectations** about what an attorney can and can’t do for a mark that may conflict with an existing registration.
+
+> **Watch out:** A trademark page for foreign clients should not suggest the firm can file faster or cheaper than the USPTO process allows. State what you will do, what the USPTO decides, and link the rule.
+
+## How do structured data and Google fit in?
+
+Google’s advice for any site is to write for people first. Its guide to [helpful, reliable, people-first content](https://developers.google.com/search/docs/fundamentals/creating-helpful-content) asks whether content shows first-hand expertise and whether a visitor would leave feeling they learned enough to reach their goal. For an IP firm, that means pages written or reviewed by the practitioners who do the work, with their names on them.
+
+Structured data helps search engines read the facts you show. Mark the firm as a LegalService with its name, address, phone and hours, following Google’s [local business structured data guide](https://developers.google.com/search/docs/appearance/structured-data/local-business), and describe only what visitors can see on the page. Our guide to [structured data for local businesses](/blog/structured-data-for-local-businesses) explains how.
+
+Many IP firms serve clients nationwide and rarely meet them in person. A Google Business Profile still matters for clients who search near the office, and its name, address and phone number should match the site exactly. Google’s [Business Profile guidelines](https://support.google.com/business/answer/3038177) require your real business name, with no added keywords.
+
+## Patent attorney website checklist
+
+- [ ] First screen says what you protect (patents, trademarks, or both), for whom, and how to reach you
+- [ ] Every person carries the correct § 11.704 title: patent attorney, patent agent or trademark attorney
+- [ ] No “specialist” or “expert” claims unless the certifier is approved and named
+- [ ] Each patent practitioner’s profile shows the USPTO registration number and links the USPTO practitioner search
+- [ ] Bar admissions and technical background on every profile
+- [ ] Patent agents never presented as handling trademark matters
+- [ ] Firm name and logo imply no connection with a government agency
+- [ ] Fees page explains your fees and links the USPTO fee schedule for official fees
+- [ ] A short “what we don’t do” note: no invention marketing, no guaranteed outcomes
+- [ ] A page for each service you actually provide, with the question in the heading
+- [ ] Intake form asks need, field, stage, deadline and company, and says not to send technical details yet
+- [ ] Trademark page for clients outside the U.S. with the 37 CFR 2.11 rule linked
+- [ ] Translated pages only where someone can continue the conversation in that language
+- [ ] LegalService structured data that matches what the page shows
+- [ ] Business Profile name, address and phone match the site
+
+For the pages every firm site needs, see our [law firm website checklist](/blog/law-firm-website-checklist), and for budgeting the project, our guide to [what a law firm website costs](/blog/law-firm-website-cost).
+
+![A dark wooden hand stamp stands on a desk beside an envelope, photographed in black and white](https://images.unsplash.com/photo-1774891937400-b5e32f719fae?auto=format&fit=crop&w=1400&q=75)
+
+## How SaySites builds a patent and trademark firm website
+
+SaySites is a website builder for small businesses with a plan made for law firms. For an IP practice, the Law Firm Starter plan gives you the pieces this guide describes: a profile for each attorney and agent where the title, registration number and technical background sit together, a page for every service you list, office pages, and a consultation form on every page. That form can carry the note asking visitors not to send technical details yet, and the business law intake questions add the other party’s name so you can check conflicts before you call back. Under the hood, structured data describes the firm as a LegalService using only what the page shows, and no page goes live until it scores 95 or better on a speed check.
+
+You don’t need a developer to keep it current. Type what you want in plain words, such as “add each patent agent’s USPTO registration number to their profile with a link to the practitioner search” or “write a page for trademark clients outside the U.S. that links 37 CFR 2.11,” and the change waits as a draft until you approve it. Titles, registration numbers, fees and results come only from you; SaySites never makes them up. New inquiries go to a leads pipeline where you and your staff call back, add notes and set follow-ups.
+
+The plan costs $79 a month. Our [websites for law firms](/websites-for/law-firms) page shows what a firm site includes, and the [pricing page](/pricing) compares every plan. Already have a site? [Ask for a free redesign](/redesign) to see your own content rebuilt with correct titles, registration numbers and a safer intake form. Starting fresh? [Start a 7-day free trial](/signup) and have a first version of your patent and trademark site up this week.`,
+    faq: [
+      { q: 'Can a patent agent call themselves a patent attorney on a website?', a: 'No. Under 37 CFR 11.704, a registered practitioner who is an attorney may use “Patent Attorney” or “Patent Lawyer,” while one who is not an attorney may use “Patent Agent” or “Registered Patent Agent.” The same rule says a patent agent must not hold themself out as qualified to practice before the USPTO in trademark matters. Label every profile accordingly.' },
+      { q: 'Should a patent attorney website show USPTO registration numbers?', a: 'It is a good idea. The USPTO says only registered practitioners and people with limited recognition may represent applicants in patent matters, and it publishes a searchable register. Showing each registration number with a link to that search lets a cautious inventor confirm in a minute that the person on your page is registered.' },
+      { q: 'Can an IP law firm website say its lawyers are patent specialists?', a: 'Only within the rules. 37 CFR 11.704(d) bars stating or implying certification as a specialist unless the certifying body is approved by a state authority or accredited by the ABA and is named in the communication. Your state bar has its own rule as well. Describing the work you do is usually the safer wording.' },
+      { q: 'What should a patent firm intake form ask?', a: 'Ask for contact details, whether they need a patent, a trademark or a response to a USPTO letter, the technical field, the stage of the invention, any known deadline and the company name for a conflict check. Say plainly above the form that visitors should not send technical details or drawings until the firm confirms it can represent them.' },
+      { q: 'Do foreign companies need a U.S. attorney to file a trademark?', a: 'Yes, if they are domiciled outside the United States. Under 37 CFR 2.11, effective August 3, 2019, foreign-domiciled applicants, registrants and parties must be represented at the USPTO by a U.S.-licensed attorney. The USPTO defines domicile as a person’s principal home or a business’s principal place of business, such as its headquarters.' },
+      { q: 'How can a patent law firm website stand apart from invention promotion scams?', a: 'Show what scam sites hide. Name every practitioner with their registration number, explain your fees and link the USPTO fee schedule for official fees, say you do not market inventions or guarantee outcomes, and avoid promises about profits or approval. The USPTO and FTC both warn inventors about firms that promise too much.' },
+      { q: 'How much does a SaySites website for a patent law firm cost?', a: 'The Law Firm Starter plan is $79 a month after a 7-day free trial. It includes practice area pages, attorney profiles, office pages, a consultation form on every page with optional intake questions, LegalService structured data, hosting and a leads pipeline. You can also request a free redesign to see your current site rebuilt with your own content first.' },
+    ],
+    about: ['Patent attorney website', 'Intellectual property law firm website', 'USPTO Rules of Professional Conduct', 'Trademark attorney website'],
+    published: '2026-12-10',
+    status: 'published',
+  },
+  {
+    slug: 'detroit-roofing-website-design',
+    title: 'Detroit Roofing Websites: Michigan License and Permit Rules',
+    description: 'How a Detroit roofer’s website should show a Michigan M&A license, explain city roof permits and cancellation rights, and turn winter leak calls into jobs.',
+    kind: 'guide',
+    summary: [
+      'Michigan licenses roofers as maintenance and alteration contractors through LARA, and LARA tells homeowners that a contractor who can’t give a license number is a red flag. Put yours, with the trade, on every page.',
+      'Detroit requires a permit for a roof replacement or the removal of a substantial amount of shingles, and a permit for all exterior work in a local historic district. A plain permits page answers the question homeowners are already asking.',
+      'Detroit’s roof replacement guide calls for a tear-off when a roof already has two or more layers, ice and water shield at the eaves, and two inspections. Explaining that on your site sets honest expectations for price and schedule.',
+      'Michigan’s Home Solicitation Sales Act gives homeowners three business days to cancel many contracts signed at home. If you knock doors after storms, say so on your site and show the right in plain words.',
+      'The Attorney General advises getting two or three written estimates and paying as the job progresses, so a site that explains your estimate and payment schedule matches what careful homeowners already look for.',
+    ],
+    hero: { src: 'https://images.unsplash.com/photo-1766669031794-fbffa6b4f066?auto=format&fit=crop&w=1600&h=1000&q=75', alt: 'The Renaissance Center towers and downtown Detroit reflected in still water at dusk, framed by dark leaves' },
+    body: `A Detroit roofing website has to answer three questions before a homeowner will call: are you licensed in Michigan, will you handle the city permit, and can they trust what you quote? The short answer for a roofer planning a site: show your Michigan maintenance and alteration contractor license number and trade on every page with a link to the state’s lookup, publish a page that explains Detroit’s roof permit and inspections in plain words, put your written estimate, contract and payment steps on the site, and state homeowners’ cancellation rights wherever you sell at the door or offer financing. Then build one honest service area page and a gallery of real jobs.
+
+This is general information for contractors planning a website, not legal advice. Michigan law and city rules change, so check the current text and talk with your own attorney before you publish anything about contracts or permits.
+
+## Who looks for a roofer in Detroit online?
+
+Most people searching for a roofer have a problem today or a decision coming soon:
+
+- **Homeowners with an active leak,** often in winter, who want someone to look at it this week.
+- **Homeowners planning a replacement** on an older house, who are collecting estimates and reading about materials.
+- **Owners of homes in historic districts,** who need a roofer who knows that exterior work there needs a permit and a review.
+- **Landlords and property managers** with several houses and a need for clear, written quotes.
+- **Buyers who just had a home inspection** that flagged the roof, and who need an estimate before closing.
+- **Neighbors who saw your truck or sign** and want to check that you are legitimate before they call.
+
+Each one searches differently. A leak at night becomes “emergency roof repair Detroit.” A planned job becomes “roof replacement cost Detroit” or “roofers near me.” A careful homeowner types your company name with “license” or “reviews.” Your site should have a page that fits each of those searches, and a phone number that works with one tap on every page.
+
+## Does a roofer need a license in Michigan?
+
+Yes, for most residential work. Michigan licenses residential builders and maintenance and alteration (M&A) contractors through the Department of Licensing and Regulatory Affairs (LARA). LARA’s [M&A contractor license information page](https://www.michigan.gov/lara/bureau-list/bcc/sections/licensing-section/residential-builders/lic-info/maintenance-alteration-contractor-license-information) lists roofing among the trades an M&A license can cover, along with siding, gutters, insulation and others, and the trades a contractor is qualified for appear on the license.
+
+LARA tells homeowners to check. Its [helpful information for homeowners](https://www.michigan.gov/lara/bureau-list/bcc/sections/licensing-section/residential-builders/lic-info/helpful-information-for-homeowners) says a holder’s state license must be displayed at the place of business and that “all contractors and their salespersons must carry a pocket card which you should ask to see,” and it points homeowners to the state’s license database when a contractor can’t show one. In a [July 2025 release on hiring contractors](https://www.michigan.gov/lara/news-releases/2025/07/17/mi-dept-of-licensing-and-regulatory-affairs-offers-tips-for-hiring-contractors-this-summer), LARA put it more bluntly: “If a contractor can’t provide their license number or a copy of their license, that’s a red flag.”
+
+What that means for your website:
+
+1. **Show your license number and trade in the footer of every page,** written out the way it appears on the license, for example “Michigan Maintenance & Alteration Contractor, Roofing, License No. …”
+2. **Link to the state’s lookup** with a sentence such as “You can confirm our license on LARA’s license search.” LARA’s site lists a “Find / Verify a Licensed Professional or Business” tool for residential builders.
+3. **Put the license on your Google Business Profile description,** your estimates and your truck lettering, so every place a homeowner meets you tells the same story.
+4. **Add your insurance.** The Attorney General’s office tells homeowners to always ask if the contractor is licensed and insured “and demanding to see proof” ([AG release, June 2026](https://www.michigan.gov/ag/news/press-releases/2026/06/10/ag-nessel-reminds-michiganders-to-research-home-improvement-offers)). Say what coverage you carry, and offer certificates on request.
+
+Don’t describe the license as more than it is. If your license covers roofing and gutters, say that; don’t imply it covers work it doesn’t.
+
+![Two workers stand on the pitched roof of a blue two-story wooden house on an overcast day, with a pile of old roofing material in the foreground](https://images.unsplash.com/photo-1778098683484-697beaf16ac0?auto=format&fit=crop&w=1400&q=75)
+
+## What does Michigan’s licensing law expect from a roofer’s contracts and work?
+
+The section of the Occupational Code that lists what can get a residential builder or M&A contractor disciplined, [MCL 339.2411](https://www.legislature.mi.gov/documents/mcl/pdf/MCL-339-2411.pdf), is worth reading before you write your website’s process pages. Among the grounds it lists:
+
+- **“A willful violation of the building laws of this state or of a political subdivision of this state.”** Skipping a required permit is the obvious way to run into this.
+- **“Failure to deliver to the purchaser the entire agreement of the parties.”** Homeowners should get the whole contract, in writing.
+- **“Workmanship not meeting the standards of the Michigan residential code.”**
+
+None of this needs legal language on your site. It needs a short “How we work” page that says, in your own words and only if it is true: we give a written estimate, we give you the full contract before work starts, we pull the permit, and we build to the Michigan Residential Code. Those four lines answer what a cautious homeowner is trying to find out, and they line up with what the state expects of you anyway.
+
+## Do you need a permit to replace a roof in Detroit?
+
+Yes. The City of Detroit’s Buildings, Safety Engineering and Environmental Department (BSEED) publishes a one-page guide, [Do I Need a Building Permit?](https://detroitmi.gov/sites/detroitmi.localhost/files/2025-12/Do%20I%20NEED%20A%20PERMIT.pdf), that lists “Roof replacement/ removal of a substantial amount of shingles” among the work that needs a permit. It lists “Replacing a few shingles (any roof-work that could be done in a matter of minutes)” as work that doesn’t. The same guide adds: “If your property is located within a local historic district, a permit is required for all exterior work.”
+
+The city’s older [roof replacement requirements sheet](https://devtraining.detroitmi.gov/sites/training.detroitmi/files/2018-04/Roof%20Replacement%20Requirements.pdf) gives more detail, and while the current Michigan Residential Code is the rule you build to, the sheet’s points make a good outline for a homeowner-facing page:
+
+- **Permit first.** “A permit must be obtained prior to starting work to recover or replace a roof.”
+- **When the old roof has to come off.** The sheet requires removing the existing covering when, among other cases, “The existing roof has two or more applications of any type of roof covering,” or when it is wood shake, slate, clay, cement or asbestos-cement tile.
+- **Ice protection.** “Install ice and water shield at the eaves,” extending at least 24 inches, as the sheet describes.
+- **Ventilation.** Maintain the required attic ventilation.
+- **Inspections.** “Obtain two inspections: the first at the tear off and the second for final.”
+
+Turn that into a page called something like “Detroit roof permits and inspections: what we handle.” Explain that you pull the permit, that a second layer may not be allowed and why that affects the price, that the city inspects at tear-off and at the end, and what the homeowner needs to do (usually nothing but keep access clear). Link the city’s guide. If you work in historic districts, give that its own paragraph, since the permit applies to all exterior work there.
+
+Many Detroit roofers also work in the suburbs, and each city has its own building department. Don’t copy Detroit’s rules onto pages for other cities. Say you pull permits wherever they are required, and only describe a city’s process if you have checked it.
+
+> **Tip:** A permits page is one of the most useful pages a roofer can publish, because it answers a real question and quietly shows you do things properly. Link it from every service page and from your estimate emails.
+
+## What do homeowners’ cancellation rights mean for your website?
+
+If you sell at the door, by phone or by mail, Michigan’s Home Solicitation Sales Act matters. The Attorney General’s consumer page on [contract cancellation](https://www.michigan.gov/consumerprotection/protect-yourself/consumer-alerts/shopping/contract-cancellation-information-for-consumers) says the act “gives people who are solicited in their homes three business days to decide if they want to cancel a contract.” It applies, for example, when the goods or services “are worth more than $25” and the homeowner agrees to buy while the salesperson is at their home. The page also says: “You have ONE business day to cancel a contract if it falls within Michigan’s Home Improvement Finance Act.”
+
+Your contracts are where the notices legally live, so talk to your attorney about the exact forms. On the website:
+
+- **If you canvass after storms,** say so plainly on an “Our team” or “Why we knocked on your door” page, with photos of your crew, their shirts and your trucks. Homeowners who meet a stranger at the door look the company up, and a page that matches what they saw builds trust.
+- **Mention the three-day right** on that page and on your financing page in one plain sentence, linked to the Attorney General’s explanation.
+- **If you offer financing,** say who the lender is, and mention the one-business-day cancellation window the Attorney General describes for contracts under the Home Improvement Finance Act.
+
+## How should a Detroit roofer present estimates, payments and urgency?
+
+The Attorney General’s office gives homeowners a short list of advice in its [June 2026 release](https://www.michigan.gov/ag/news/press-releases/2026/06/10/ag-nessel-reminds-michiganders-to-research-home-improvement-offers): resist high-pressure sales tactics and reject “now or never” offers, get two or three written estimates and compare them, get a written contract and read the fine print, and arrange for payments to be made as parts of the job are completed. LARA’s release says the same about money: it “discourages paying for the entirety of the job in advance.”
+
+Read that list as a description of what your site should look like to a careful homeowner:
+
+1. **No countdown timers or “today only” prices.** They read as exactly the pressure the Attorney General warns about.
+2. **An estimate page** that shows what your written estimate includes: tear-off, decking repairs if needed (and how you price them), underlayment, ice and water shield, flashing, ventilation, permit, cleanup and warranty.
+3. **A payment schedule in plain words,** for example a deposit at signing and the balance at completion, only if that is how you work.
+4. **References.** LARA suggests homeowners ask for references from past customers. A page of real jobs with the neighborhood, the roof type and photos does some of that work, and real Google reviews do the rest. Our guide to [asking for Google reviews the right way](/blog/ask-for-google-reviews-the-right-way) covers how to ask without breaking Google’s rules.
+
+Urgency is real in roofing, but put it where it belongs: in a fast “Leaking now?” page with a tap-to-call number and what you can do the same day, such as a tarp or a temporary repair, not in pressure on a full replacement.
+
+![A roofer in a blue shirt stands on a ladder against a gray-sided house, working on the trim and window flashing above a porch roof on a sunny day](https://images.unsplash.com/photo-1786295866839-d17f879c65cd?auto=format&fit=crop&w=1400&q=75)
+
+## Which pages should a Detroit roofing website have?
+
+Build only pages for work you actually do, each with real photos:
+
+- **Home page:** what you do, where you work, your license line, a tap-to-call number and an estimate form.
+- **Roof replacement:** materials you install, what a tear-off involves, and the permit and inspections.
+- **Roof repair and leaks:** including winter leaks and what you check, with a clear note that you’ll tell the homeowner if a repair isn’t worth it.
+- **Ice dams and winter damage:** what homeowners can safely do, when to call, and how ice and water shield at the eaves fits into a new roof.
+- **Flat and low-slope roofs:** if you do them, since many older city buildings and garages have them.
+- **Gutters, siding or skylights:** only if your license and crew cover them.
+- **Permits and inspections:** the page described above.
+- **Estimates, contracts and payments:** what the homeowner gets in writing, and when they pay.
+- **Service area:** one honest page, described below.
+- **Gallery:** real jobs, with the neighborhood or suburb and the roof type.
+
+For the pages every trade site needs, see our [home service website checklist](/blog/home-service-website-checklist). Two other cold-weather guides cover what changes from state to state: our [Minneapolis roofing website guide](/blog/minneapolis-roofing-website-design) and our [Chicago roofing website guide](/blog/chicago-roofing-website-design).
+
+## How should a Detroit roofer set up Google Business Profile and its service area?
+
+Most roofers work at the customer’s home, so Google treats them as service-area businesses. Google’s [service area guidance](https://support.google.com/business/answer/9157481) lets you set the areas you serve and hide your street address if customers don’t visit you. Its [Business Profile guidelines](https://support.google.com/business/answer/3038177) require your real business name, so “Smith Roofing” stays “Smith Roofing,” not “Smith Roofing Detroit Best Roof Repair.” Our guide to [showing Google where you work without a storefront](/blog/service-area-business-google) walks through the settings.
+
+On the website, write one service area page that lists the cities and neighborhoods you really serve and says something useful about each group, such as which ones you can usually reach the same day. Don’t publish dozens of near-identical pages that swap in a suburb’s name. Google’s [spam policies](https://developers.google.com/search/docs/essentials/spam-policies) describe doorway pages as a problem, and homeowners can tell when a page wasn’t written for them.
+
+Mark the site up as a RoofingContractor with your name, phone, hours and service area, following Google’s [local business structured data guide](https://developers.google.com/search/docs/appearance/structured-data/local-business), and describe only what the page shows.
+
+## Detroit roofing website checklist
+
+- [ ] Michigan M&A license number and trade in the footer of every page
+- [ ] A link to LARA’s license lookup, and the license on your Business Profile and estimates
+- [ ] Insurance stated, with certificates offered on request
+- [ ] A permits page: Detroit permit, tear-off rules, two inspections and historic districts, with the city’s guide linked
+- [ ] No claim that a permit isn’t needed for a full replacement
+- [ ] A “How we work” page: written estimate, full contract, permit, Michigan Residential Code
+- [ ] An estimate page listing what is included and how extras are priced
+- [ ] A plain payment schedule, with no full payment up front
+- [ ] Three-day cancellation right mentioned on door-to-door and financing pages
+- [ ] No countdowns or “today only” pricing
+- [ ] A fast “Leaking now?” page with tap-to-call
+- [ ] One honest service area page; no copied city pages
+- [ ] Business Profile with your real name and service areas
+- [ ] Gallery of real jobs with neighborhood and roof type
+- [ ] RoofingContractor structured data that matches the page
+
+## How can SaySites help a Detroit roofer build this site?
+
+SaySites is a website builder for small businesses, and a roofing site on it starts with the pages above already laid out: home, a page for each service you offer, a gallery, reviews, a service area page and an estimate request form. Your license line goes in the footer once and shows on every page. Photos from your phone go straight into the gallery and are resized for you, so a job finished in the morning can be on the site by lunch. Search engines read the business as a RoofingContractor, with your phone, hours and service area, and every page has to score 95 or better on a speed check before it is published, which matters when a homeowner is standing in a wet attic looking at a phone.
+
+Estimate requests go into a leads pipeline. Optional questions on the form ask how soon the homeowner needs you, the ZIP code of the job and whether they own or rent, and call taps on the site are counted too. To change anything, tell Sofie, the built-in assistant, in plain words: “add our M&A license number to the footer,” “write a page on Detroit roof permits and inspections,” or “add these photos from the job in Grandmont.” Each change waits as a draft until you approve it. Sofie never invents reviews, results or credentials, and SaySites never promises rankings or a number of calls.
+
+The Site plan is $15 a month with no setup fee and no contract. The [pricing page](/pricing) lists everything included, and our [websites for roofers](/websites-for/roofers) page shows what a roofing site looks like. [Request a free redesign](/redesign) to see your current site rebuilt with your own photos, license line and a permits page, or [start a 7-day free trial](/signup) and build it yourself before the next thaw.`,
+    faq: [
+      { q: 'Do roofers need a license in Michigan?', a: 'Yes, for most residential roofing. Michigan licenses maintenance and alteration contractors through LARA, and roofing is one of the trades that license can cover. LARA tells homeowners to ask to see a contractor’s pocket card, to check the state’s license database, and says a contractor who cannot give a license number or a copy of the license is a red flag.' },
+      { q: 'Do I need a permit to replace my roof in Detroit?', a: 'Yes. The City of Detroit’s permit guide lists roof replacement and the removal of a substantial amount of shingles as work that needs a permit, while replacing a few shingles does not. In a local historic district, a permit is required for all exterior work. The city’s roof replacement sheet also calls for two inspections, one at tear-off and one at the end.' },
+      { q: 'Can a new roof go over the old one in Detroit?', a: 'Sometimes, but not always. Detroit’s roof replacement requirements sheet says the existing covering must come off when the roof already has two or more layers, or when it is wood shake, slate, clay, cement or asbestos-cement tile. The current Michigan Residential Code governs, so a roofer should check the house and explain the answer in the written estimate.' },
+      { q: 'Can I cancel a roofing contract I signed at my door in Michigan?', a: 'Often, yes. The Attorney General says Michigan’s Home Solicitation Sales Act gives people solicited in their homes three business days to cancel many contracts worth more than $25, by delivering or mailing a written notice to the seller. Contracts under the Home Improvement Finance Act have one business day. Check the contract and the AG’s page for details.' },
+      { q: 'What should a Detroit roofing company put on its website?', a: 'Your Michigan license number and trade with a link to LARA’s lookup, a page for each service you offer, a permits page that explains Detroit’s roof permit and inspections, what your written estimate includes, your payment schedule, one honest service area page, a gallery of real jobs, real reviews and a tap-to-call phone number on every page.' },
+      { q: 'How much should a homeowner pay a roofer up front in Michigan?', a: 'State agencies advise against paying everything in advance. LARA discourages paying for the entire job up front and suggests scheduling payments as the job progresses, and the Attorney General recommends arranging payments as parts of the job are completed. A roofer’s website can show its own schedule, such as a deposit at signing and the balance at completion.' },
+      { q: 'How much does a SaySites website for a roofer cost?', a: 'The Site plan is $15 a month with no setup fee and no contract, after a 7-day free trial. It includes service pages, a photo gallery, a testimonials section, a service area page, an estimate request form with optional questions, call tracking, RoofingContractor structured data and hosting. You can also request a free redesign to see your current site rebuilt first.' },
+    ],
+    about: ['Roofing contractor website', 'Detroit roofing', 'Michigan maintenance and alteration contractor license', 'Detroit building permits'],
+    published: '2026-12-10',
+    status: 'published',
+  },
   // The pillar guides, one a day after these (lib/articles-pillars).
   ...PILLAR_ARTICLES,
 ]
