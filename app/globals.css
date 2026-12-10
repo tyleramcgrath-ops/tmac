@@ -1,53 +1,147 @@
 @import 'tailwindcss';
 
+/* ═══════════════════════════════════════════════════════════════
+   KAUFMAN ROSSIN BRAND
+   Same values as the Daily Vision dashboard (daily-vision/index.html),
+   taken from kaufmanrossin.com:
+     Apple Green #AED136 · Midnight Blue #1D4C7E · Charcoal #3C3C3C
+     Link #003B6A · square corners · slab-serif headings
+   Museo Slab / Museo Sans are licensed, so the web fallbacks are
+   Roboto Slab and Source Sans 3 — the same pair Daily Vision uses, so
+   the two screens read as one brand. Fonts load from the <link> in
+   layout.tsx; if they fail the stack falls back to Georgia / Calibri.
+   ═══════════════════════════════════════════════════════════════ */
 @theme {
-  --color-accent: #1d4ed8;
-  --color-accent-soft: #eff6ff;
-  --color-positive: #059669;
-  --color-positive-soft: #ecfdf5;
+  /* Brand palette, named so markup can reach for it directly. */
+  --color-kr-green: #aed136;
+  --color-kr-green-dark: #8aaa1a;
+  --color-kr-green-soft: rgba(174, 209, 54, 0.14);
+  --color-kr-navy: #1d4c7e;
+  --color-kr-navy-dark: #142f52;
+  --color-kr-navy-mid: #1a4270;
+  --color-kr-link: #003b6a;
+  --color-kr-charcoal: #3c3c3c;
+  --color-kr-slate: #5a6a7a;
+
+  /* The app was built on Tailwind's blue scale. Remapping the scale is
+     what rebrands the 40-odd `blue-*` utilities already in the markup,
+     rather than rewriting all 27 components. Tints are derived from
+     Midnight Blue so hover and focus states stay in the family. */
+  --color-blue-50: #f2f6fa;
+  --color-blue-100: #dce7f1;
+  --color-blue-200: #b9cde2;
+  --color-blue-300: #8fadcd;
+  --color-blue-400: #5c87b2;
+  --color-blue-500: #336295;
+  --color-blue-600: #24547f;
+  --color-blue-700: #1d4c7e;
+  --color-blue-800: #1a4270;
+  --color-blue-900: #142f52;
+  --color-blue-950: #0e2139;
+
+  /* Square corners are part of the brand. Zeroing the radius tokens
+     squares every `rounded-*` utility at once. `rounded-full` is not a
+     token (it is calc(infinity * 1px)), so dots and pills stay round
+     on purpose. */
+  --radius-xs: 0;
+  --radius-sm: 0;
+  --radius-md: 0;
+  --radius-lg: 0;
+  --radius-xl: 0;
+  --radius-2xl: 0;
+  --radius-3xl: 0;
+  --radius-4xl: 0;
+
+  --font-display: 'Museo-Slab', 'Museo Slab', 'Roboto Slab', Georgia, serif;
+  --font-sans: 'Museo-Sans', 'Museo Sans', 'Source Sans 3', Calibri, sans-serif;
+
+  --color-accent: #1d4c7e;
+  --color-accent-soft: #f2f6fa;
+  --color-positive: #16a34a;
+  --color-positive-soft: #f0fdf4;
 }
 
 body {
-  @apply bg-slate-50 text-slate-900 antialiased;
+  @apply bg-[#f6f6f6] font-sans text-kr-charcoal antialiased;
 }
 
+/* Headings are the slab serif, in Midnight Blue. */
+h1,
+h2,
+h3 {
+  @apply font-display text-kr-navy;
+}
+
+a {
+  @apply text-kr-link;
+}
+
+/* Cards are square and carry a brand rule along the top instead of a
+   shadow — the Daily Vision treatment. `.card.accent` promotes that
+   rule to Apple Green for the one card a section leads with. */
 .card {
-  @apply rounded-xl border border-slate-200 bg-white p-6 shadow-sm transition-shadow;
+  @apply border border-kr-navy/10 border-t-[3px] border-t-kr-navy bg-white p-6 transition-shadow;
 }
 .card:hover {
   @apply shadow-md;
 }
+.card.accent {
+  @apply border-t-kr-green;
+}
 
+/* Section headings get the Apple Green bar on the left. */
 .section-title {
-  @apply mb-1 text-lg font-semibold text-slate-900;
+  @apply relative mb-1 pl-3.5 font-display text-lg font-bold text-kr-navy
+    before:absolute before:top-0 before:bottom-0 before:left-0 before:w-1
+    before:bg-kr-green before:content-[''];
 }
 
 .section-subtitle {
-  @apply mb-4 text-sm text-slate-500;
+  @apply mb-4 pl-3.5 text-sm text-kr-slate;
 }
 
 .btn-primary {
-  @apply inline-flex items-center justify-center gap-2 rounded-lg bg-blue-700 px-4 py-2.5 text-sm font-semibold text-white transition hover:bg-blue-800 disabled:cursor-not-allowed disabled:opacity-50;
+  @apply inline-flex items-center justify-center gap-2 bg-kr-navy px-4 py-2.5 text-sm
+    font-semibold tracking-wide text-white uppercase transition
+    hover:bg-kr-navy-dark disabled:cursor-not-allowed disabled:opacity-50;
+}
+/* The green button is the one call to action a screen leads with. */
+.btn-accent {
+  @apply inline-flex items-center justify-center gap-2 bg-kr-green px-4 py-2.5 text-sm
+    font-bold tracking-wide text-kr-navy-dark uppercase transition
+    hover:bg-kr-green-dark hover:text-white disabled:cursor-not-allowed disabled:opacity-50;
 }
 
 .btn-secondary {
-  @apply inline-flex items-center justify-center gap-2 rounded-lg border border-slate-300 bg-white px-3 py-2 text-sm font-medium text-slate-700 transition hover:bg-slate-50 disabled:opacity-50;
+  @apply inline-flex items-center justify-center gap-2 border border-kr-navy/25 bg-white
+    px-3 py-2 text-sm font-semibold text-kr-navy transition hover:bg-blue-50
+    disabled:opacity-50;
 }
 
 .input {
-  @apply w-full rounded-lg border border-slate-300 bg-white px-3 py-2.5 text-sm text-slate-900 placeholder-slate-400 outline-none transition focus:border-blue-600 focus:ring-2 focus:ring-blue-100;
+  @apply w-full border border-kr-navy/20 bg-white px-3 py-2.5 text-sm text-kr-charcoal
+    outline-none transition placeholder:text-kr-slate/60
+    focus:border-kr-navy focus:ring-2 focus:ring-kr-green/40;
 }
 
 .label {
-  @apply mb-1.5 block text-sm font-medium text-slate-700;
+  @apply mb-1.5 block text-xs font-bold tracking-widest text-kr-slate uppercase;
 }
 
+/* Tables lead with a Midnight Blue header row, as in Daily Vision. */
 .table-base {
   @apply w-full border-collapse text-sm;
 }
 .table-base th {
-  @apply border-b border-slate-200 bg-slate-50 px-3 py-2 text-left text-xs font-semibold uppercase tracking-wide text-slate-500;
+  @apply bg-kr-navy px-3 py-2 text-left text-[0.68rem] font-bold tracking-widest
+    text-white uppercase;
 }
 .table-base td {
-  @apply border-b border-slate-100 px-3 py-2 align-top text-slate-700;
+  @apply border-b border-kr-navy/10 px-3 py-2 align-top text-kr-charcoal;
+}
+.table-base tr:last-child td {
+  @apply border-b-0;
+}
+.table-base tbody tr:hover td {
+  @apply bg-kr-navy/[0.03];
 }
