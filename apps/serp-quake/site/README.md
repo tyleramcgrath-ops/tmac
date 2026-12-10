@@ -25,7 +25,7 @@ dev-server.js     run the whole site locally
 
 ## Where the readings come from
 
-`.github/workflows/serp-quake.yml` scans Google every 6 hours and writes `data.json` to the
+`.github/workflows/serp-quake.yml` scans Google every 12 hours and writes `data.json` to the
 `serp-quake-data` branch. `lib/feed.js` reads it, with a 3-minute cache. The site never scans
 anything itself.
 

@@ -9,10 +9,14 @@ const { displacement } = require('./metrics');
 
 const CONFIG = Object.freeze({
   // Station noise floor: median amplitude of a station's last N quiet readings
-  // (30 days at the default 6h cadence). Readings taken while an event is
+  // (30 days at the default 12h cadence). Readings taken while an event is
   // declared are left out, so a two-week core update can't recalibrate the
   // instrument to treat itself as normal.
-  baselineWindow: 120,
+  // This counts readings, not days, so it has to follow the sweep cadence in
+  // .github/workflows/serp-quake.yml: at 4 sweeps/day it was 120. Leaving it
+  // there when the cadence halved would have quietly stretched "normal" from
+  // one month to two.
+  baselineWindow: 60,
   baselineMinReadings: 6,
   baselinePrior: 0.08,       // assumed noise floor until a station has history
   baselineFloor: 0.03,       // a dead-still keyword can't make a 1-result wobble look like a 20x quake
