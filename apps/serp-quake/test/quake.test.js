@@ -204,3 +204,111 @@ test('with only one provider a failed read is still an error', async () => {
   assert.equal(sweep.instrument.errors, 1);
   assert.match(sweep.stations.s0.reason, /Not enough credits/);
 });
+
+test('a reading taken after an outage re-seeds instead of reporting weeks of drift as a quake', async () => {
+  const { sts, state, base, t } = await quietNetwork(40, 30);
+  // Three weeks later every SERP has drifted completely, as it would after a
+  // month of ordinary churn. Measured against a three-week-old reference this
+  // read as M6.1; it must now measure nothing at all.
+  const readings = {};
+  sts.forEach((s, i) => { readings[s.id] = serp(L(10, 'drifted' + i)); });
+  const after = new Date(t + 21 * 24 * 3600e3).toISOString();
+  const sw = await seismo.processSweep(state, sts, readings, after);
+  assert.equal(sw.instrument.staleReseeded, 40);
+  assert.equal(sw.instrument.measured, 0);
+  assert.equal(sw.instrument.rejected, 0);
+  assert.equal(sw.magnitude, null);
+  assert.ok(sw.calibrating);
+  assert.equal(sw.eventStarted, undefined);
+  // The drifted reading still becomes the new reference, so the next sweep measures.
+  assert.ok(state.stations.s0.last.organic[0].url.includes('drifted0'));
+});
+
+test('a couple of missed sweeps still measure: the gap guard only fires on an outage', async () => {
+  const { sts, state, base, t } = await quietNetwork(40, 30);
+  const readings = {};
+  sts.forEach((s, i) => { readings[s.id] = i < 16 ? serp(L(10, 'new' + i)) : serp(base[i].slice(0, 10)); });
+  // 24h on from the last sweep: two missed runs at the 12h cadence.
+  const sw = await seismo.processSweep(state, sts, readings, new Date(t + 24 * 3600e3).toISOString());
+  assert.equal(sw.instrument.staleReseeded, 0);
+  assert.equal(sw.instrument.measured, 40);
+  assert.ok(sw.magnitude >= 6, `a real update 24h on read only M${sw.magnitude}`);
+});
+
+test('the gap guard keeps a station noise floor, so the sweep after an outage measures normally', async () => {
+  const { sts, state, base, t } = await quietNetwork(40, 30);
+  const flat = {};
+  sts.forEach((s, i) => { flat[s.id] = serp(base[i].slice(0, 10)); });
+  const outage = t + 21 * 24 * 3600e3;
+  await seismo.processSweep(state, sts, flat, new Date(outage).toISOString());
+  // History survived the re-seed, so the station still knows what quiet means.
+  assert.ok(state.stations.s0.history.length >= 6);
+  const sw = await seismo.processSweep(state, sts, flat, new Date(outage + 12 * 3600e3).toISOString());
+  assert.equal(sw.instrument.measured, 40);
+  assert.ok(!sw.stations.s0.baselinePrior, 'station fell back to the assumed prior');
+  assert.ok(sw.magnitude < 4, `a quiet sweep after an outage read M${sw.magnitude}`);
+});
+
+test('a sweep fired minutes after the last one is skipped, not recorded as ground motion', async () => {
+  const { sts, state, base, t } = await quietNetwork(40, 30);
+  const before = state.stations.s0.last.organic[0].url;
+  const readings = {};
+  sts.forEach((s, i) => { readings[s.id] = serp(L(10, 'churn' + i)); });
+  // Six minutes after the last sweep, as a manual dispatch right after a
+  // scheduled run. quietNetwork hands back the NEXT slot, so measure from the
+  // sweep that was actually recorded.
+  const last = Date.parse(state.sweeps[state.sweeps.length - 1].t);
+  const sw = await seismo.processSweep(state, sts, readings, new Date(last + 6 * 60e3).toISOString());
+  assert.equal(sw.instrument.tooSoon, 40);
+  assert.equal(sw.instrument.measured, 0);
+  assert.equal(sw.magnitude, null);
+  assert.equal(sw.eventStarted, undefined);
+  // A skipped station keeps its good reference, so the next real sweep measures
+  // a full interval rather than starting over.
+  assert.equal(state.stations.s0.last.organic[0].url, before);
+  assert.ok(!state.sweeps[state.sweeps.length - 1].instrument.rejectedShare);
+});
+
+test('a skipped sweep does not count as rejected, so it cannot raise interference', async () => {
+  const { sts, state, t } = await quietNetwork(40, 30);
+  const readings = {};
+  sts.forEach((s, i) => { readings[s.id] = serp(L(10, 'churn' + i)); });
+  const last = Date.parse(state.sweeps[state.sweeps.length - 1].t);
+  const sw = await seismo.processSweep(state, sts, readings, new Date(last + 6 * 60e3).toISOString());
+  assert.equal(sw.instrument.rejected, 0);
+  assert.equal(sw.instrument.rejectedShare, 0);
+  assert.equal(sw.instrument.interference, false);
+});
+
+test('a sweep seven hours on still measures: the too-soon guard is half a cadence, not exact timing', async () => {
+  const { sts, state, base, t } = await quietNetwork(40, 30);
+  const readings = {};
+  sts.forEach((s, i) => { readings[s.id] = i < 16 ? serp(L(10, 'new' + i)) : serp(base[i].slice(0, 10)); });
+  const last = Date.parse(state.sweeps[state.sweeps.length - 1].t);
+  const sw = await seismo.processSweep(state, sts, readings, new Date(last + 7 * 3600e3).toISOString());
+  assert.equal(sw.instrument.tooSoon, 0);
+  assert.equal(sw.instrument.measured, 40);
+  assert.ok(sw.magnitude >= 6, `a real update 7h on read only M${sw.magnitude}`);
+});
+
+test('the active station set fits the metered budget and still spans the intent classes', () => {
+  const file = require('path').join(__dirname, '..', 'stations.json');
+  const { loadStations } = require('../bin/quake');
+  const active = loadStations(file);
+  const all = loadStations(file, { all: true });
+  assert.ok(active.length < all.length, 'nothing is parked, so the budget note is wrong');
+  // A station with no `active` key is active, so an older stations.json keeps working.
+  assert.ok(all.every((s) => s.active === false || s.active === undefined));
+  // Two sweeps a day (cron '23 7,19 * * *'), one search per station per sweep.
+  const perMonth = active.length * 2 * 30.44;
+  assert.ok(perMonth <= 250, `${active.length} active stations cost ${Math.round(perMonth)} searches/month, over the free 250`);
+  // Breadth and the fault-line medians are only meaningful across verticals.
+  const verticals = new Set(active.map((s) => s.vertical));
+  assert.equal(verticals.size, active.length, 'two active stations share a vertical');
+  for (const v of ['health', 'finance', 'ecommerce', 'howto']) assert.ok(verticals.has(v), `lost the ${v} fault line`);
+  // Every parked station is still a complete station, so re-activating one works.
+  for (const s of all) {
+    assert.ok(s.id && s.vertical && s.keyword, `station ${s.id} is incomplete`);
+    assert.equal(s.gl, 'us');
+  }
+});

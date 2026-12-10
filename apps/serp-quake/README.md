@@ -60,6 +60,31 @@ commercial, and informational intent. A niche update (product reviews, local) li
 fault lines, while a core update lights nearly all of them. `stations.json` is meant to be
 edited. A new keyword seeds on its first sweep and starts measuring on its second.
 
+Only stations without `"active": false` are swept, because every reading is a paid search.
+Four are active, costing ~244 searches/month, which fits SerpApi's free 250; all 48 cost
+~2,900/month and need a paid key. The four span the three intent classes — health and
+finance (YMYL), ecommerce (commercial), howto (informational). Parked stations keep their
+history in the data branch, so re-activating one resumes it instead of seeding again; the
+simulator ignores the flag and exercises all 48, since a fake Google costs nothing. The
+margin at four stations is only a few searches, so re-fetches of suspect readings eat into
+it — drop to three for real headroom, or widen the network once the key allows it and check
+the new total against `budget` in `stations.json`.
+
+The same is true after an outage. Two readings only measure a quake when they are about a
+cadence apart, so a reference reading older than `maxGapHours` (72h, five missed sweeps at
+the 12h cadence) is dropped and the station seeds again. Without this the first sweep back
+measures however many weeks of ordinary drift as one 12h jolt: in December 2026 a sweep that
+resumed after three weeks without credits reported a phantom M6.1. The station's history
+survives the re-seed, because how much a keyword normally moves in one sweep is still true,
+so the next sweep measures against a real noise floor rather than starting from scratch.
+
+The mirror case is a reading taken too *soon*. A manual `workflow_dispatch` minutes after a
+scheduled run would measure minutes of churn against a noise floor built from 12h intervals
+and file the result as an ordinary sweep. A reference newer than `minGapHours` (6h, half a
+cadence, so a late run or a retry after a failure still measures) skips the station instead,
+keeping its reference intact for the next sweep at the proper interval. A skipped station
+counts as neither measured, rejected nor errored, so it cannot trip the interference flag.
+
 ### 2. Ground motion: four measures of how a SERP moved
 
 Each station's top 10 is compared with its previous accepted reading. Each measure runs from
