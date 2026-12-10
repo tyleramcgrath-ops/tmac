@@ -204,3 +204,47 @@ test('with only one provider a failed read is still an error', async () => {
   assert.equal(sweep.instrument.errors, 1);
   assert.match(sweep.stations.s0.reason, /Not enough credits/);
 });
+
+test('a reading taken after an outage re-seeds instead of reporting weeks of drift as a quake', async () => {
+  const { sts, state, base, t } = await quietNetwork(40, 30);
+  // Three weeks later every SERP has drifted completely, as it would after a
+  // month of ordinary churn. Measured against a three-week-old reference this
+  // read as M6.1; it must now measure nothing at all.
+  const readings = {};
+  sts.forEach((s, i) => { readings[s.id] = serp(L(10, 'drifted' + i)); });
+  const after = new Date(t + 21 * 24 * 3600e3).toISOString();
+  const sw = await seismo.processSweep(state, sts, readings, after);
+  assert.equal(sw.instrument.staleReseeded, 40);
+  assert.equal(sw.instrument.measured, 0);
+  assert.equal(sw.instrument.rejected, 0);
+  assert.equal(sw.magnitude, null);
+  assert.ok(sw.calibrating);
+  assert.equal(sw.eventStarted, undefined);
+  // The drifted reading still becomes the new reference, so the next sweep measures.
+  assert.ok(state.stations.s0.last.organic[0].url.includes('drifted0'));
+});
+
+test('a couple of missed sweeps still measure: the gap guard only fires on an outage', async () => {
+  const { sts, state, base, t } = await quietNetwork(40, 30);
+  const readings = {};
+  sts.forEach((s, i) => { readings[s.id] = i < 16 ? serp(L(10, 'new' + i)) : serp(base[i].slice(0, 10)); });
+  // 24h on from the last sweep: two missed runs at the 12h cadence.
+  const sw = await seismo.processSweep(state, sts, readings, new Date(t + 24 * 3600e3).toISOString());
+  assert.equal(sw.instrument.staleReseeded, 0);
+  assert.equal(sw.instrument.measured, 40);
+  assert.ok(sw.magnitude >= 6, `a real update 24h on read only M${sw.magnitude}`);
+});
+
+test('the gap guard keeps a station noise floor, so the sweep after an outage measures normally', async () => {
+  const { sts, state, base, t } = await quietNetwork(40, 30);
+  const flat = {};
+  sts.forEach((s, i) => { flat[s.id] = serp(base[i].slice(0, 10)); });
+  const outage = t + 21 * 24 * 3600e3;
+  await seismo.processSweep(state, sts, flat, new Date(outage).toISOString());
+  // History survived the re-seed, so the station still knows what quiet means.
+  assert.ok(state.stations.s0.history.length >= 6);
+  const sw = await seismo.processSweep(state, sts, flat, new Date(outage + 12 * 3600e3).toISOString());
+  assert.equal(sw.instrument.measured, 40);
+  assert.ok(!sw.stations.s0.baselinePrior, 'station fell back to the assumed prior');
+  assert.ok(sw.magnitude < 4, `a quiet sweep after an outage read M${sw.magnitude}`);
+});

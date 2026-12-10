@@ -60,6 +60,14 @@ commercial, and informational intent. A niche update (product reviews, local) li
 fault lines, while a core update lights nearly all of them. `stations.json` is meant to be
 edited. A new keyword seeds on its first sweep and starts measuring on its second.
 
+The same is true after an outage. Two readings only measure a quake when they are about a
+cadence apart, so a reference reading older than `maxGapHours` (72h, five missed sweeps at
+the 12h cadence) is dropped and the station seeds again. Without this the first sweep back
+measures however many weeks of ordinary drift as one 12h jolt: in December 2026 a sweep that
+resumed after three weeks without credits reported a phantom M6.1. The station's history
+survives the re-seed, because how much a keyword normally moves in one sweep is still true,
+so the next sweep measures against a real noise floor rather than starting from scratch.
+
 ### 2. Ground motion: four measures of how a SERP moved
 
 Each station's top 10 is compared with its previous accepted reading. Each measure runs from
