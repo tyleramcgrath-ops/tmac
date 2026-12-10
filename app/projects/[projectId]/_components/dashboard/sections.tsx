@@ -7,7 +7,7 @@
 
 import { useCallback, useEffect, useState } from 'react'
 import {
-  Radar, FileText, Plug, Download, Printer, Check, AlertTriangle, Info,
+  FileText, Plug, Download, Printer, Check, AlertTriangle, Info,
   ExternalLink, Loader2, Gauge, Network, ShieldCheck, TrendingUp, Trash2, Plus, X, type LucideIcon,
 } from 'lucide-react'
 import {
@@ -770,13 +770,3 @@ export function Reports({ a, pages, domain, pageSpeed }: { a: Analytics; pages: 
   )
 }
 
-export function EmptyAudit({ onRun, status, domain }: { onRun: () => void; status: string; domain: string }) {
-  return (
-    <div className="rf-card rf-topline grid place-items-center px-6 py-20 text-center">
-      <span className="rf-pulse grid h-14 w-14 place-items-center rounded-2xl bg-[var(--rf-blue)]/15 text-[var(--rf-blue-bright)]"><Radar className="h-7 w-7" /></span>
-      <p className="mt-4 text-lg font-semibold text-white">Run a full-site audit</p>
-      <p className="mt-1 max-w-sm text-sm text-[var(--rf-muted)]">RankForge will crawl {domain || 'your site'} (sitemap-aware), score every page, and populate every section here.</p>
-      <button onClick={onRun} disabled={status === 'loading'} className="rf-btn-primary mt-5 rounded-xl px-5 py-2.5 text-sm font-semibold disabled:opacity-60">{status === 'loading' ? 'Auditing…' : 'Start audit'}</button>
-    </div>
-  )
-}

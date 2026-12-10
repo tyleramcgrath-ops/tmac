@@ -22,7 +22,8 @@ import { useAuth } from '../../../lib/auth-context'
 import { runCrawl } from '../../../lib/crawl-runner'
 import { analyze, type PageResult, type PageSpeed } from './dashboard/analytics'
 import { CommandCenter, type RfEvent } from './dashboard/command'
-import { Overview, Audit, Content, Links, Indexability, Schema, Rankings, Backlinks, AiCitations, Reports, EmptyAudit } from './dashboard/sections'
+import { Overview, Audit, Content, Links, Indexability, Schema, Rankings, Backlinks, AiCitations, Reports } from './dashboard/sections'
+import { GetStarted } from './dashboard/get-started'
 import { RecommendationsTab } from './RecommendationsTab'
 import { OperatorTab } from './OperatorTab'
 import { WordPressTab } from './WordPressTab'
@@ -92,8 +93,12 @@ const SECTION_IDS = ALL_SECTIONS.map((s) => s.id) as [SectionId, ...SectionId[]]
 // arbitrary partial sample.
 const ENTIRE_SITE_MAX_PAGES = 20_000
 
-export function ProjectDashboard({ project, scans, onReload, initialSection = 'command', autoStartAudit = false }: {
-  project: ProjectDTO; scans: ScanSummary[]; onReload: () => void; initialSection?: SectionId; autoStartAudit?: boolean
+// A quick scan's budget. Sitemap-aware, so on a site that publishes one these
+// are the pages the site itself ranks most important, not an arbitrary slice.
+const QUICK_SCAN_MAX_PAGES = 200
+
+export function ProjectDashboard({ project, scans, onReload, initialSection = 'command' }: {
+  project: ProjectDTO; scans: ScanSummary[]; onReload: () => void; initialSection?: SectionId
 }) {
   const router = useRouter()
   const { user, logout } = useAuth()
@@ -163,15 +168,22 @@ export function ProjectDashboard({ project, scans, onReload, initialSection = 'c
 
   const a = useMemo(() => analyze(pages), [pages])
 
-  const runAudit = useCallback(async () => {
+  // `budget` is the page ceiling for THIS run. The "Let's get started" cards
+  // pass their own, so the choice is the click rather than a dropdown the user
+  // has to notice first; called with nothing (the top-bar button) it uses
+  // whatever the dropdown shows.
+  const runAudit = useCallback(async (budget?: number) => {
     if (running) { stopRef.current = true; return }
+    const limit = budget ?? maxPages
+    // Keep the dropdown honest: it should read back what is actually running.
+    if (budget !== undefined && budget !== maxPages) setMaxPages(budget)
     setRunning(true); setError(''); setProgress('Starting scan…')
     stopRef.current = false
     let scanId = ''
     try {
       const started = await api.startScan(project.id)
       scanId = started.scan.id
-      const result = await runCrawl(project.domain, (msg) => setProgress(msg), maxPages)
+      const result = await runCrawl(project.domain, (msg) => setProgress(msg), limit)
       setProgress('Saving results…')
       await api.completeScan(project.id, scanId, result.pages, result.blocked, result.discovered)
       onReload()
@@ -185,17 +197,11 @@ export function ProjectDashboard({ project, scans, onReload, initialSection = 'c
     }
   }, [project.id, project.domain, maxPages, running, onReload])
 
-  // A project created from nothing but a URL has never been audited, so run its
-  // first audit without making the user find the button. Guarded by a ref so it
-  // fires once per mount even under StrictMode's double-invoked effects, and
-  // never again afterward: by then a scan row exists, so the parent stops
-  // passing autoStartAudit.
-  const autoFired = useRef(false)
-  useEffect(() => {
-    if (!autoStartAudit || autoFired.current) return
-    autoFired.current = true
-    void runAudit()
-  }, [autoStartAudit, runAudit])
+  // Nothing auto-starts. A project with no completed scan has no analytics, so
+  // every section falls through to "Let's get started" and the user picks the
+  // scan size. The old behaviour fired a whole-site crawl on mount, which meant
+  // a new user's first sight of the product was an open-ended progress bar for
+  // a job size nobody had chosen.
 
   const status = running ? 'loading' : 'done'
   const go = (s: string) => setSection(s as SectionId)
@@ -215,11 +221,10 @@ export function ProjectDashboard({ project, scans, onReload, initialSection = 'c
           <div className="flex flex-wrap items-center gap-2">
             <div className="rf-card flex flex-1 items-center gap-2 px-3 py-2 sm:w-72"><Search className="h-4 w-4 shrink-0 text-[var(--rf-faint)]" /><span className="truncate text-sm text-white">{project.domain}</span></div>
             <select value={maxPages} onChange={(e) => setMaxPages(Number(e.target.value))} className="rf-card cursor-pointer bg-transparent px-2.5 py-2 text-sm text-white focus:outline-none" title="Pages to crawl" disabled={running}>
-              <option className="bg-[#0b1120]" value={ENTIRE_SITE_MAX_PAGES}>Entire site</option>
-              <option className="bg-[#0b1120]" value={150}>Quick scan (150 pages)</option>
-              <option className="bg-[#0b1120]" value={50}>Quick scan (50 pages)</option>
+            <option className="bg-[#0b1120]" value={ENTIRE_SITE_MAX_PAGES}>Full scan (entire site)</option>
+            <option className="bg-[#0b1120]" value={QUICK_SCAN_MAX_PAGES}>Quick scan ({QUICK_SCAN_MAX_PAGES} pages)</option>
             </select>
-            <button onClick={runAudit} className={running ? 'rf-btn-ghost inline-flex items-center gap-2 rounded-xl px-4 py-2 text-sm font-semibold' : 'rf-btn-primary inline-flex items-center gap-2 rounded-xl px-4 py-2 text-sm font-semibold'}>
+            <button onClick={() => runAudit()} className={running ? 'rf-btn-ghost inline-flex items-center gap-2 rounded-xl px-4 py-2 text-sm font-semibold' : 'rf-btn-primary inline-flex items-center gap-2 rounded-xl px-4 py-2 text-sm font-semibold'}>
               {running ? <><StopCircle className="h-4 w-4" /> Stop</> : <><RefreshCw className="h-4 w-4" /> Run Audit</>}
             </button>
             <button onClick={() => setSection('command')} className="rf-btn-ghost hidden items-center gap-1.5 rounded-xl px-3 py-2 text-sm font-medium sm:inline-flex"><Sparkles className="h-4 w-4 text-[var(--rf-blue-bright)]" /> Today</button>
@@ -259,12 +264,36 @@ export function ProjectDashboard({ project, scans, onReload, initialSection = 'c
           <main className="p-4 sm:p-6">
             {error && <div className="mb-4 flex items-center gap-2 rounded-xl border border-[var(--rf-red)]/30 bg-[var(--rf-red)]/10 px-4 py-3 text-sm text-[var(--rf-red)]"><StopCircle className="h-4 w-4" /> {error}</div>}
 
-            {section === 'command' && <CommandCenter a={a} pages={pages} pageSpeed={pageSpeed} domain={project.domain} projectId={project.id} status={status} events={events} onRun={runAudit} onGo={go} />}
+            {section === 'command' && (
+              // Before the first audit there is nothing to brief anyone on, so
+              // the choice of scan IS the Command Center.
+              !a ? (
+                <GetStarted
+                  domain={project.domain}
+                  quickMax={QUICK_SCAN_MAX_PAGES}
+                  fullMax={ENTIRE_SITE_MAX_PAGES}
+                  running={running}
+                  progress={progress}
+                  onRun={runAudit}
+                />
+              ) : (
+                <CommandCenter a={a} pages={pages} pageSpeed={pageSpeed} domain={project.domain} projectId={project.id} status={status} events={events} onRun={() => runAudit()} onGo={go} />
+              )
+            )}
 
             {/* analytics sections need a completed scan */}
             {['overview', 'audit', 'content', 'links', 'indexability', 'schema', 'reports'].includes(section) && (
               loadingPages ? <div className="rf-card grid place-items-center py-20"><Loader2 className="h-8 w-8 animate-spin text-[var(--rf-blue-bright)]" /></div>
-              : !a ? <EmptyAudit onRun={runAudit} status={status} domain={project.domain} />
+              : !a ? (
+                <GetStarted
+                  domain={project.domain}
+                  quickMax={QUICK_SCAN_MAX_PAGES}
+                  fullMax={ENTIRE_SITE_MAX_PAGES}
+                  running={running}
+                  progress={progress}
+                  onRun={runAudit}
+                />
+              )
               : section === 'overview' ? <Overview a={a} pages={pages} pageSpeed={pageSpeed} domain={project.domain} onGo={go} />
               : section === 'audit' ? <Audit a={a} pages={pages} projectId={project.id} />
               : section === 'content' ? <Content a={a} pages={pages} projectId={project.id} />

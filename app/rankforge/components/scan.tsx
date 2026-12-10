@@ -8,6 +8,9 @@ import {
   useState,
   type ReactNode,
 } from 'react'
+import { useRouter } from 'next/navigation'
+import { api } from '@/app/lib/client'
+import { withEntryDomain } from '@/app/lib/entry-domain'
 import {
   X,
   Loader2,
@@ -168,14 +171,39 @@ export function ScanProvider({ children }: { children: ReactNode }) {
 
 export function ScanForm({ cta = 'Start Free SEO Scan' }: { cta?: string }) {
   const { runScan, status } = useScan()
+  const router = useRouter()
   const [domain, setDomain] = useState('')
   const [keyword, setKeyword] = useState('')
   const loading = status === 'loading'
+  // Someone already signed in has an account and a Command Center, so entering
+  // a website here should take them to it rather than running the anonymous
+  // single-page teaser again. Everyone else keeps the free scan, which is what
+  // earns the signup in the first place.
+  const [signedIn, setSignedIn] = useState(false)
+  useEffect(() => {
+    let live = true
+    void api
+      .me()
+      .then(({ user }) => {
+        if (live) setSignedIn(Boolean(user))
+      })
+      .catch(() => {
+        // Not signed in, or the session endpoint is unreachable. Either way the
+        // free scan is the correct path, so there is nothing to handle.
+      })
+    return () => {
+      live = false
+    }
+  }, [])
 
   return (
     <form
       onSubmit={(e) => {
         e.preventDefault()
+        if (signedIn) {
+          router.push(withEntryDomain('/projects', domain))
+          return
+        }
         runScan(domain, keyword)
       }}
       className="mx-auto max-w-xl"
@@ -418,12 +446,22 @@ export function ScanReport({ result }: { result: ScanResult }) {
         <p className="text-sm text-[var(--rf-muted)]">
           Want full-site crawls, prioritized fix lists, and one-click WordPress deploys?
         </p>
-        <a
-          href="#pricing"
-          className="rf-btn-primary mt-1 inline-flex items-center gap-2 rounded-xl px-5 py-2.5 text-sm font-semibold"
-        >
-          See plans <ArrowRight className="h-4 w-4" />
-        </a>
+        {/* The scan above covers one page. The site audit is the backend, so the
+            domain already typed rides through signup into its Command Center. */}
+        <div className="mt-1 flex flex-col items-center gap-2 sm:flex-row">
+          <a
+            href={withEntryDomain('/signup', result.finalUrl)}
+            className="rf-btn-primary inline-flex items-center gap-2 rounded-xl px-5 py-2.5 text-sm font-semibold"
+          >
+            Audit the whole site <ArrowRight className="h-4 w-4" />
+          </a>
+          <a
+            href="#pricing"
+            className="rf-btn-ghost inline-flex items-center gap-2 rounded-xl px-5 py-2.5 text-sm font-semibold"
+          >
+            See plans
+          </a>
+        </div>
       </div>
     </div>
   )
