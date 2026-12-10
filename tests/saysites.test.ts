@@ -1611,22 +1611,60 @@ describe('trial, caps and feedback', () => {
   const user = { id: 'u1', email: 'a@b.com', name: 'A', passwordHash: 'x', createdAt: '2026-09-01T00:00:00.000Z' }
 
   it('never locks anyone out until Stripe is connected', () => {
-    const prev = { k: process.env.STRIPE_SECRET_KEY, p: process.env.STRIPE_PRICE_ID }
+    const prev = { k: process.env.STRIPE_SECRET_KEY, p: process.env.STRIPE_PRICE_ID, w: process.env.PAYWALL }
     delete process.env.STRIPE_SECRET_KEY
     delete process.env.STRIPE_PRICE_ID
     const old = accessFor(user, null, Date.parse('2026-10-01'))
     expect(old.locked).toBe(false)
     process.env.STRIPE_SECRET_KEY = 'sk'
     process.env.STRIPE_PRICE_ID = 'price'
+    // The gate only bites with PAYWALL=on. Everything below is what comes
+    // back when it is switched on again, so turning it back on stays covered.
+    process.env.PAYWALL = 'on'
     expect(accessFor(user, null, Date.parse('2026-10-01')).locked).toBe(true)
     expect(accessFor(user, newBilling(Date.parse('2026-09-30')), Date.parse('2026-10-01')).daysLeft).toBe(6)
     expect(accessFor(user, { ...newBilling(0), status: 'active' }, Date.parse('2026-10-01')).ok).toBe(true)
     process.env.STRIPE_SECRET_KEY = prev.k
     process.env.STRIPE_PRICE_ID = prev.p
+    process.env.PAYWALL = prev.w
     if (!prev.k) delete process.env.STRIPE_SECRET_KEY
     if (!prev.p) delete process.env.STRIPE_PRICE_ID
+    if (!prev.w) delete process.env.PAYWALL
     expect(cleanPromo(' family ')).toBe('FAMILY')
     expect(cleanPromo('no spaces!')).toBeUndefined()
+  })
+
+  // The demo switch: with PAYWALL unset (or anything but 'on'), a fully
+  // expired trial on a Stripe-connected deployment still has access. This is
+  // the case the test above asserts the opposite of, so the two together are
+  // the whole switch — if either direction regresses, one of them fails.
+  it('with the paywall off, an expired trial is never locked out', () => {
+    const prev = { k: process.env.STRIPE_SECRET_KEY, p: process.env.STRIPE_PRICE_ID, w: process.env.PAYWALL }
+    process.env.STRIPE_SECRET_KEY = 'sk'
+    process.env.STRIPE_PRICE_ID = 'price'
+    const expired = Date.parse('2026-10-01')
+
+    delete process.env.PAYWALL
+    expect(accessFor(user, null, expired).locked).toBe(false)
+    expect(accessFor(user, null, expired).ok).toBe(true)
+    expect(canSell({ ...accessFor(user, null, expired), billing: null })).toBe(true)
+
+    // Any value other than the exact string 'on' leaves it off, so a stray
+    // "true"/"1" never silently locks a demo out.
+    for (const v of ['off', 'true', '1', 'ON', '']) {
+      process.env.PAYWALL = v
+      expect(accessFor(user, null, expired).locked).toBe(false)
+    }
+
+    process.env.PAYWALL = 'on'
+    expect(accessFor(user, null, expired).locked).toBe(true)
+
+    process.env.STRIPE_SECRET_KEY = prev.k
+    process.env.STRIPE_PRICE_ID = prev.p
+    process.env.PAYWALL = prev.w
+    if (!prev.k) delete process.env.STRIPE_SECRET_KEY
+    if (!prev.p) delete process.env.STRIPE_PRICE_ID
+    if (!prev.w) delete process.env.PAYWALL
   })
 
   it('prices tokens and stops at the caps', () => {
@@ -1663,9 +1701,11 @@ describe('trial, caps and feedback', () => {
   })
 
   it('maps plans to Stripe prices and only lets the Store plan sell', () => {
-    const keys = ['STRIPE_SECRET_KEY', 'STRIPE_PRICE_ID', 'STRIPE_PRICE_STORE', 'STRIPE_PRICE_SITE_YEARLY', 'STRIPE_PRICE_STORE_YEARLY'] as const
+    const keys = ['STRIPE_SECRET_KEY', 'STRIPE_PRICE_ID', 'STRIPE_PRICE_STORE', 'STRIPE_PRICE_SITE_YEARLY', 'STRIPE_PRICE_STORE_YEARLY', 'PAYWALL'] as const
     const prev = Object.fromEntries(keys.map((k) => [k, process.env[k]]))
-    Object.assign(process.env, { STRIPE_SECRET_KEY: 'sk_test', STRIPE_PRICE_ID: 'price_site', STRIPE_PRICE_STORE: 'price_store', STRIPE_PRICE_SITE_YEARLY: 'price_site_y', STRIPE_PRICE_STORE_YEARLY: 'price_store_y' })
+    // PAYWALL=on because the plan split below is exactly what the switch lifts:
+    // with it off, selling is open to everyone (asserted at the end of this test).
+    Object.assign(process.env, { STRIPE_SECRET_KEY: 'sk_test', STRIPE_PRICE_ID: 'price_site', STRIPE_PRICE_STORE: 'price_store', STRIPE_PRICE_SITE_YEARLY: 'price_site_y', STRIPE_PRICE_STORE_YEARLY: 'price_store_y', PAYWALL: 'on' })
     try {
       expect(priceId('store', 'year')).toBe('price_store_y')
       expect(planForPrice('price_store')).toEqual({ plan: 'store', interval: 'month' })
@@ -1675,6 +1715,10 @@ describe('trial, caps and feedback', () => {
       expect(canSell(a('active', 'site'))).toBe(false)
       expect(canSell(a('active', 'store'))).toBe(true)
       expect(canSell(a('comp'))).toBe(true)
+      // The switch off: the Store-only gate lifts, prices stay exactly as they are.
+      delete process.env.PAYWALL
+      expect(canSell(a('active', 'site'))).toBe(true)
+      expect(priceId('store', 'year')).toBe('price_store_y')
     } finally {
       for (const k of keys) { if (prev[k] === undefined) delete process.env[k]; else process.env[k] = prev[k] }
     }
