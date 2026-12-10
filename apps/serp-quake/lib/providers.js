@@ -61,8 +61,10 @@ async function viaSerper(st, key) {
   return { organic: organicFrom(j.organic), features, provider: 'serper' };
 }
 
-// Every configured provider, primary first. With two, a suspect reading is
-// re-read through the other one: a second seismometer at the same station.
+// Every configured provider, primary first. With two, the second is both a
+// stand-in and a check: a station the primary cannot read at all is read
+// through it, and a suspect reading is re-read through it — a second
+// seismometer at the same station.
 function configuredProviders(env = process.env) {
   const out = [];
   if (env.SERPER_API_KEY) out.push({ name: 'serper', read: (st) => viaSerper(st, env.SERPER_API_KEY) });

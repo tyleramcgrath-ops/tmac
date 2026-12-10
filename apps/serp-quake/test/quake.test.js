@@ -4,7 +4,7 @@ const test = require('node:test');
 const assert = require('node:assert/strict');
 const metrics = require('../lib/metrics');
 const seismo = require('../lib/seismo');
-const { simulate } = require('../lib/run');
+const { simulate, liveSweep } = require('../lib/run');
 const { overlapping } = require('../lib/google-status');
 const { messagesFor } = require('../lib/alert');
 const { dashboardHtml } = require('../bin/quake');
@@ -161,4 +161,46 @@ test('changing a station\'s query (e.g. adding a location) reseeds it instead of
   const sw = await seismo.processSweep(state, moved, readings, new Date(t).toISOString());
   assert.equal(sw.stations.s0.status, 'seed');
   assert.equal(state.stations.s0.history.length, 0);
+});
+
+// A dead primary used to take the whole sweep with it: every station errored
+// on it and the scan recorded nothing, which is how the seismograph went
+// silent for three weeks when Serper ran out of credits.
+test('a station the primary cannot read is read through the secondary', async () => {
+  const stations = [{ id: 's0', keyword: 'a' }, { id: 's1', keyword: 'b' }];
+  const reading = (host) => ({
+    organic: [{ position: 1, url: `https://${host}/`, domain: host, title: 't' }],
+    features: [],
+  });
+  const calls = { primary: 0, secondary: 0 };
+  const primary = { name: 'p', read: async () => { calls.primary++; throw new Error('Serper: Not enough credits'); } };
+  const secondary = { name: 's', read: async (st) => { calls.secondary++; return reading(`${st.id}.example`); } };
+
+  const sweep = await liveSweep(seismo.emptyState(), stations, [primary, secondary], new Date().toISOString(), { noRefetch: true });
+
+  assert.equal(calls.primary, 2, 'the primary is still tried for every station');
+  assert.equal(calls.secondary, 2, 'and the secondary picks up each one it dropped');
+  assert.equal(sweep.instrument.errors, 0, 'so the sweep is not a total failure');
+});
+
+test('with both providers down the primary error is what is reported', async () => {
+  const stations = [{ id: 's0', keyword: 'a' }];
+  const primary = { name: 'p', read: async () => { throw new Error('Serper: Not enough credits'); } };
+  const secondary = { name: 's', read: async () => { throw new Error('SerpApi: Invalid API key'); } };
+
+  const sweep = await liveSweep(seismo.emptyState(), stations, [primary, secondary], new Date().toISOString(), { noRefetch: true });
+
+  assert.equal(sweep.instrument.errors, 1);
+  // The primary's error, because the primary is the one to put right.
+  assert.match(sweep.stations.s0.reason, /Not enough credits/);
+});
+
+test('with only one provider a failed read is still an error', async () => {
+  const stations = [{ id: 's0', keyword: 'a' }];
+  const only = { name: 'p', read: async () => { throw new Error('Serper: Not enough credits'); } };
+
+  const sweep = await liveSweep(seismo.emptyState(), stations, [only], new Date().toISOString(), { noRefetch: true });
+
+  assert.equal(sweep.instrument.errors, 1);
+  assert.match(sweep.stations.s0.reason, /Not enough credits/);
 });

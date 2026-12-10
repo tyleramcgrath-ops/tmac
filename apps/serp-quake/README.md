@@ -32,6 +32,12 @@ the run's summary. To switch it on, add a `SERPER_API_KEY` (https://serper.dev) 
 `SERPAPI_KEY` (https://serpapi.com) repo secret. Optional alerts go to
 `QUAKE_SLACK_WEBHOOK_URL` or `QUAKE_WEBHOOK_URL` when a quake starts, intensifies, or ends.
 
+Set **both** keys and either one covers for the other: a station the primary cannot read is
+read through the second, so one account running out of credits no longer stops the sweep. A
+failed sweep opens an issue labelled `serp-quake-down` and keeps commenting on it, because the
+dashboard otherwise just keeps showing its last good reading and a dead sweep looks like a
+quiet week. Set the `QUAKE_PRIMARY` repo variable to `serpapi` to read through SerpApi first.
+
 **Constantly, on any box:** `SERPER_API_KEY=… node bin/quake.js watch --data ./data` sweeps on
 the cadence and serves the live dashboard, which refreshes itself every minute.
 
