@@ -6,6 +6,25 @@
 const seismo = require('./seismo');
 const sim = require('./simulate');
 
+// One station, through the primary, falling back to the secondary when the
+// primary cannot answer. Without this a dead primary took the whole sweep
+// down even with a healthy second provider configured: in November 2026
+// Serper ran out of credits and every station errored on it, so the scan
+// recorded nothing for weeks rather than reading through SerpApi. The error
+// kept is the primary's, because that is the one that needs putting right.
+async function readStation(st, primary, secondary) {
+  try {
+    return await primary.read(st);
+  } catch (e) {
+    if (!secondary) return { error: e.message };
+    try {
+      return await secondary.read(st);
+    } catch {
+      return { error: e.message };
+    }
+  }
+}
+
 async function liveSweep(state, stations, providers, t, opts = {}) {
   const [primary, secondary] = providers;
   const byId = Object.fromEntries(stations.map((s) => [s.id, s]));
@@ -15,7 +34,7 @@ async function liveSweep(state, stations, providers, t, opts = {}) {
   await Promise.all(Array.from({ length: concurrency }, async () => {
     while (queue.length) {
       const st = queue.shift();
-      try { readings[st.id] = await primary.read(st); } catch (e) { readings[st.id] = { error: e.message }; }
+      readings[st.id] = await readStation(st, primary, secondary);
     }
   }));
   const refetch = opts.noRefetch ? null : (id) => (secondary || primary).read(byId[id]);

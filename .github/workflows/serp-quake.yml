@@ -6,8 +6,15 @@ name: SERP Quake seismograph
 #
 # Requires at least one repo secret (Settings -> Secrets and variables -> Actions):
 #   - SERPER_API_KEY   https://serper.dev   (primary if set)
-#   - SERPAPI_KEY      https://serpapi.com  (set both and suspect readings are
-#                                            re-read through the other provider)
+#   - SERPAPI_KEY      https://serpapi.com  (set both and either one covers for
+#                                            the other: a station the primary
+#                                            cannot read is read through the
+#                                            second, so one provider running out
+#                                            of credits no longer stops the
+#                                            sweep. Suspect readings are
+#                                            re-read through the other too.)
+# Optional repo variable:
+#   - QUAKE_PRIMARY    `serpapi` to read through SerpApi first instead of Serper
 # Optional alert secrets:
 #   - QUAKE_SLACK_WEBHOOK_URL  Slack incoming webhook for quake start/end alerts
 #   - QUAKE_WEBHOOK_URL        any URL that accepts a JSON POST
@@ -85,6 +92,11 @@ jobs:
     env:
       SERPER_API_KEY: ${{ secrets.SERPER_API_KEY }}
       SERPAPI_KEY: ${{ secrets.SERPAPI_KEY }}
+      # Which provider every station is read through first. Unset means Serper.
+      # Set the QUAKE_PRIMARY repo variable to `serpapi` to lead with SerpApi
+      # instead — useful when the Serper account is out of credits, so the
+      # sweep stops spending a failed call per station before falling back.
+      QUAKE_PRIMARY: ${{ vars.QUAKE_PRIMARY }}
       QUAKE_SLACK_WEBHOOK_URL: ${{ secrets.QUAKE_SLACK_WEBHOOK_URL }}
       QUAKE_WEBHOOK_URL: ${{ secrets.QUAKE_WEBHOOK_URL }}
     steps:
@@ -165,8 +177,9 @@ jobs:
             '' \
             'Most often this is the SERP provider out of credits. Check the `Sweep every station`' \
             'step: if it says `Not enough credits`, top up the serper.dev account behind' \
-            '`SERPER_API_KEY`, or set `SERPAPI_KEY` as a second provider. The sweep retries on' \
-            'its own schedule once a provider answers again.')
+            '`SERPER_API_KEY`, or set `SERPAPI_KEY` as a second provider — either one covers for' \
+            'the other, so this only stops the sweep when every configured provider is down.' \
+            'The sweep retries on its own schedule once a provider answers again.')
           if [ -n "$existing" ]; then
             gh api "repos/${{ github.repository }}/issues/$existing/comments" \
               -f body="$body" >/dev/null
