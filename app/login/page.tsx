@@ -6,12 +6,18 @@ import { ArrowLeft } from 'lucide-react'
 import { useRouter, useSearchParams } from 'next/navigation'
 import { api, ApiError } from '@/app/lib/client'
 import { Field, inputClass } from '@/app/lib/ui'
+import { useEntryDomain, withEntryDomain } from '@/app/lib/entry-domain'
 import '@/app/rankforge/rankforge.css'
 
 function LoginForm() {
   const router = useRouter()
+  // A website typed on the marketing site rides through signup/login so the
+  // visitor lands on that project rather than an empty projects list.
+  const entryDomain = useEntryDomain()
   const params = useSearchParams()
-  const next = params.get('next') || '/projects'
+  // An explicit ?next= wins; otherwise fall back to the backend, carrying any
+  // website the visitor typed on the marketing site.
+  const next = params.get('next') || withEntryDomain('/projects', entryDomain)
   const [email, setEmail] = useState('')
   const [password, setPassword] = useState('')
   const [error, setError] = useState('')
