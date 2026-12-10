@@ -85,6 +85,27 @@ export function billingReady(): boolean {
   return Boolean(process.env.STRIPE_SECRET_KEY && process.env.STRIPE_PRICE_ID)
 }
 
+// Editing, publishing and Sofie are free to every signed-in owner. Set
+// PAYWALL=on to put the trial-then-plan gate below back in force; with it
+// unset or any other value, no account is ever locked out.
+//
+// This is the same switch, spelled the same way, as RankForge
+// (lib/foundation/billing.ts), Citation Gap (lib/store.js) and SERP Quake
+// (site/php/_lib/access.php), so one variable name turns the whole suite's
+// billing on or off rather than four different ones.
+//
+// Prices, plans and the pricing pages are untouched: this gates enforcement
+// only, so turning it back on restores exactly the behaviour that was here.
+// Read per call, not once at module load, so a test can exercise both modes.
+export const paywallEnforced = (): boolean => process.env.PAYWALL === 'on'
+
+// Metered lookups (Google positions, AI citations, backlinks) are the one
+// thing that spends real money per call on someone else's API. They get their
+// own switch so the billing gate and the spending gate can move apart: with
+// the paywall off they are open by default, and METERED_LOOKUPS=off closes
+// just those without putting the paywall back.
+export const meteredLookupsOpen = (): boolean => process.env.METERED_LOOKUPS !== 'off'
+
 export function newBilling(now = Date.now(), promo?: string): Billing {
   return { status: 'trial', trialEndsAt: new Date(now + TRIAL_DAYS * DAY).toISOString(), ...(promo ? { promo } : {}) }
 }
@@ -116,7 +137,7 @@ export function accessFor(user: User, b: Billing | null, now = Date.now()): Acce
   // A failed renewal keeps working while Stripe retries the card.
   const paid = status === 'active' || status === 'comp' || status === 'past_due'
   const inTrial = status === 'trial' && left > 0
-  const ok = paid || inTrial || !billingReady()
+  const ok = !paywallEnforced() || paid || inTrial || !billingReady()
   return { ok, status, trial: status === 'trial', daysLeft, locked: !ok }
 }
 
@@ -141,6 +162,7 @@ export function cleanPromo(code: string | null | undefined): string | undefined 
 // Selling online is the Store plan. Everyone can try it during the trial,
 // comped accounts always can, and nobody is blocked before billing is live.
 export function canSell(a: Access & { billing: Billing | null }): boolean {
+  if (!paywallEnforced()) return true
   return !billingReady() || a.status === 'trial' || a.status === 'comp' || (a.billing?.plan !== undefined && a.billing.plan !== 'site')
 }
 
