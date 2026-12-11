@@ -19043,6 +19043,346 @@ The Site plan is $15 a month with no setup fee and no contract. The [pricing pag
     published: '2026-12-10',
     status: 'published',
   },
+  {
+    slug: 'tax-attorney-website',
+    title: 'Tax Attorney Website: What to Include Under Circular 230',
+    description: 'What a tax attorney website needs: Circular 230 advertising and fee rules, credentials, honest IRS-debt pages, safe intake forms and the pages clients look for.',
+    kind: 'guide',
+    summary: [
+      'Treasury’s Circular 230 governs anyone who practices before the IRS, including attorneys, and section 10.30 bans false, misleading or coercive statements in any public communication, which includes your website.',
+      'If you publish fees, Circular 230 lets you list fixed fees for routine services, hourly rates, fee ranges and the consultation fee, and you can’t charge more than a published rate for at least 30 calendar days after it was last published.',
+      'The FTC warns taxpayers about companies that promise to settle tax debt for a fraction of what is owed and charge large fees up front. A tax firm’s site should read as the opposite: no guarantees, no “you qualify” claims, a clear fee policy.',
+      'The IRS tells taxpayers that attorneys, CPAs and enrolled agents have unlimited representation rights and suggests checking the state bar for attorneys. Show bar admissions, and link the place a reader can verify them.',
+      'Keep the first contact form short. Ask what kind of problem it is and when the next deadline is, and ask people not to send returns, notices or Social Security numbers until you have agreed to help.',
+    ],
+    hero: { src: 'https://images.unsplash.com/photo-1758519288495-5f79a4bbab83?auto=format&fit=crop&w=1600&h=1000&q=75', alt: 'Two men in business clothes talking across a table in a bright office, one gesturing as he explains a point' },
+    body: `A tax attorney website should do three things for a worried visitor: show that a licensed attorney will handle the matter, explain the problem in plain words before asking for anything, and make the first step safe and clear. In practice that means bar admissions and IRS representation explained on every attorney profile, a page for each problem you actually handle (IRS audits, collection, liens and levies, payment plans, offers in compromise, state tax disputes, Tax Court), a fee policy written to fit Circular 230, no promises about results, and a short consultation form that asks for the deadline but not the documents.
+
+This guide is general information for attorneys planning a website, not legal or ethics advice. Circular 230 and your state’s professional conduct rules both apply to you, and they change. Read the current text and ask your state bar’s ethics service if you are unsure about a page.
+
+## Who visits a tax attorney’s website?
+
+Most visitors arrive with a letter in their hand. Some are scared, some are angry, and many have waited too long. They tend to fall into a few groups:
+
+- **Individuals with an IRS notice** they don’t understand, often about a balance due, a proposed change to a return or an intent to levy.
+- **People already in collection,** with a lien filed, wages garnished or a bank account levied, who need to know what can still be done this week.
+- **Small business owners** behind on payroll taxes or sales tax, who worry about personal liability and about keeping the business open.
+- **People with unfiled returns,** sometimes for several years, who want to come back into the system without making things worse.
+- **Taxpayers under audit or examination,** who want a professional to deal with the agency for them.
+- **People planning a transaction,** such as selling a business or settling an estate, who want advice before the tax bill arrives.
+- **Other professionals,** such as CPAs and enrolled agents, looking for an attorney to refer a matter to when it needs one.
+
+Each group searches with different words. “IRS levy on bank account what to do” is an urgent search. “Tax attorney near me” is a comparison. “Payroll tax trust fund penalty attorney” is a business owner who has already read about the problem. Your site should have a page that answers each of those searches, and each page should say plainly who it is for.
+
+## What does Circular 230 say about your website?
+
+Circular 230 is the set of Treasury regulations, at 31 CFR Part 10, that governs practice before the IRS. Attorneys who represent clients before the agency are covered by it, alongside CPAs and enrolled agents. Its advertising section, [31 CFR 10.30](https://www.law.cornell.edu/cfr/text/31/10.30), is short and worth reading before you write a single page. The points that matter most for a website:
+
+- **No false, misleading or coercive claims.** Section 10.30(a)(1) says a practitioner may not use “any form of public communication or private solicitation containing a false, fraudulent, or coercive statement or claim; or a misleading or deceptive statement or claim.” A website is a public communication, and so are the ads and emails that point to it.
+- **Unsolicited contact.** Section 10.30(a)(2) limits uninvited solicitation. If a lawful one is sent, it must clearly identify itself as a solicitation and say where you got the recipient’s information. If you buy lists or send cold email to people with tax liens, talk to an ethics adviser first.
+- **Persistence.** The rule says a practitioner may not keep trying to contact a prospective client who has asked not to be solicited. Your email software should honor unsubscribe requests the same day.
+- **Records.** For direct mail and e-commerce communications, section 10.30(c) requires keeping a copy of the communication and a list of who received it “for a period of at least 36 months from the date of the last transmission or use.” Keep dated copies of your landing pages and ad versions as well; it costs little and settles questions later.
+
+The same section says enrolled agents and others the IRS designates may not use the word “certified” or suggest they are employed by the IRS. It suggests phrasing such as “enrolled to practice before the Internal Revenue Service.” That rule is aimed at non-attorneys, but the principle is a good one for everyone: never design a site, logo or ad that could be mistaken for a government page. No eagle seals, no “IRS Resolution Center” headings, no letter-style landing pages that look like an official notice.
+
+> **Watch out:** Your state’s attorney advertising rules apply on top of Circular 230. A claim that passes one set of rules can still break the other, so check pages against both.
+
+## How should a tax law firm publish its fees?
+
+Tax clients want to know what help will cost, and many are already short of money. Circular 230 doesn’t require you to publish fees, but it sets rules if you do. Under section 10.30(b), you may publish a written schedule of fees and disseminate:
+
+- “Fixed fees for specific routine services,”
+- “Hourly rates,”
+- a “Range of fees for particular services,” and
+- the “Fee charged for an initial consultation.”
+
+Two conditions come with it. Any statement of fixed fees or fee ranges must say whether the client will also be responsible for costs. And under section 10.30(b)(2), you may not charge more than a rate you published “for at least 30 calendar days after the last date on which the schedule of fees was published.” A website is published every day it is live, so if you change a price, change the page, date the change, and honor the old figure for at least 30 days after it comes down.
+
+A good fee page for a tax practice usually includes:
+
+1. **What the consultation costs,** whether it is free or paid, and how long it lasts.
+2. **How you bill:** flat fees for defined work (for example, preparing a payment plan request), hourly for audits and disputes, or a mix.
+3. **Ranges with honest drivers.** Say what moves a matter to the top of the range: years involved, whether returns are unfiled, whether a business is involved, whether the case goes to Appeals or court.
+4. **Costs.** Say whether filing fees, transcripts, expert time or travel are billed separately.
+5. **When payment is due.** If you require a retainer, say so and explain what it covers and whether unused amounts are refunded.
+
+Don’t publish a price you aren’t prepared to stand behind for a month. If your fees vary too much to publish, a page that explains how you set them, and what the first call costs, is still useful and still honest.
+
+![A person's hands holding a tax form above a desk with a calculator, a pen and a laptop](https://images.unsplash.com/photo-1772588627354-ca3617853217?auto=format&fit=crop&w=1400&q=75)
+
+## How do you avoid sounding like a tax relief mill?
+
+This is the part of a tax attorney’s website that matters most, because your visitors have probably already seen the ads you don’t want to resemble. The Federal Trade Commission’s consumer page on [tax relief companies](https://www.consumer.ftc.gov/articles/tax-relief-companies) says such companies “say they can lower or get rid of your tax debts” in exchange for an upfront fee “which can be thousands of dollars,” and that “most taxpayers are unlikely to qualify for the programs these scammers advertise.” Its advice to consumers is blunt: ignore promises that you “qualify” for a program, and don’t do business with anyone who wants the whole fee up front.
+
+The FTC repeated the warning in an [August 2026 post on tax debt](https://www.ftc.gov/2026/08/struggling-tax-debt-heres-what-know), describing companies that promise to settle debts for “pennies on the dollar” before looking at a taxpayer’s situation, and noting that “no company can guarantee a particular result.” In June 2026 the agency [announced a settlement](https://ftc.gov/news-events/news/press-releases/2026/06/ftc-nevada-will-require-tax-relief-scammers-pay-cash-turn-over-assets-worth-nearly-10-million-settle) with the operators of a tax relief business it said impersonated tax authorities and claimed it could settle back taxes for a fraction of what people owed.
+
+Read those warnings as a checklist of what your site should never do, and what it should do instead:
+
+| What worried taxpayers have learned to distrust | What a tax attorney’s site can say instead |
+|---|---|
+| “You may qualify to settle for pennies on the dollar” | “Whether an offer in compromise makes sense depends on your income, assets and expenses. We look at those first.” |
+| Promises of a set outcome, or “stop the IRS today” | What you can usually do quickly (contact the agency, request a hold where available) and what takes longer |
+| Full fee before anyone reviews the case | A clear consultation fee and a written engagement before paid work starts |
+| Pages styled like government notices | Your firm’s own name, attorneys’ names and photos, and an office address |
+| Testimonials about dollar amounts saved | Plain explanations of the options, and real reviews only within your bar’s rules |
+
+Be especially careful with offer in compromise pages. Explain what the program is, who is generally a poor fit, and that you will tell a client honestly if a payment plan is the better route. A page that turns people away when they don’t fit builds more trust than one that promises everybody a deal, and it keeps you within the “no misleading claims” line in both Circular 230 and your state’s rules.
+
+## What credentials should a tax attorney’s website show?
+
+Visitors comparing tax professionals often don’t know the difference between an attorney, a CPA, an enrolled agent and a preparer with a tax ID number. The IRS explains it on its page on [preparer credentials and qualifications](https://www.irs.gov/tax-professionals/understanding-tax-return-preparer-credentials-and-qualifications): “Enrolled agents, certified public accountants, and attorneys have unlimited representation rights before the IRS,” while attorneys are “licensed by state courts, the District of Columbia or their designees, such as the state bar.” The same page says preparers who hold only a preparer tax identification number (PTIN) generally have no authority to represent clients.
+
+The IRS also tells taxpayers how to check. Its guidance on [choosing a tax professional](https://www.irs.gov/newsroom/irs-take-care-when-choosing-a-tax-return-professional) points to a Directory of Federal Tax Return Preparers and suggests checking the state bar for attorneys, the state board of accountancy for CPAs, and IRS.gov for enrolled agents. That is exactly what careful visitors will do, so make it easy:
+
+- **On every attorney profile,** list each state where the attorney is admitted, with the year, and a link to the state bar’s public lookup.
+- **Say plainly what the attorney can do before the IRS,** for example: “As an attorney, Maria can represent you before the IRS in audits, collection and appeals.” Don’t claim more than that.
+- **List other credentials only if they are current,** such as a CPA license or an LL.M. in taxation, and name the issuing body or school.
+- **Check your state’s rule on specialty claims** before using words like “specialist” or “board certified.” Many states limit those words to certifications from approved bodies and require naming the certifier.
+- **Mark structured data honestly.** Describe each attorney as a Person with only the facts shown on the page.
+
+If your firm also employs enrolled agents or CPAs, give them profiles too, with their own credentials described accurately. Clients like to know who will actually work on their file.
+
+## Which pages should a tax attorney website have?
+
+Build pages for work you actually do. Each one should open with a direct answer, explain the options in plain words, say what you need from the client, and end with a clear way to reach you.
+
+- **Home page:** who you help, the problems you handle, where you are, your attorneys, and a tap-to-call number and consultation form.
+- **IRS audits and examinations:** what happens, what to gather, and how representation works.
+- **IRS collection:** notices, liens, levies and wage garnishment, with what can often be done and what can’t.
+- **Payment plans and offers in compromise:** honest fit criteria, as described above.
+- **Unfiled returns:** how you help people catch up, and why it is usually better to act before the agency does.
+- **Payroll and business taxes:** trust fund issues and personal liability for owners, if you handle them.
+- **State and local tax:** the state agency’s name and the issues you see most, if you practice there.
+- **Tax Court and appeals:** if you litigate, say so and describe the process at a high level.
+- **Tax planning or transactions:** only if this is a real part of your practice.
+- **Attorney profiles, fees, and contact:** as covered in this guide.
+
+Our guide to [practice area pages that earn calls](/blog/practice-area-page-that-earns-calls) shows how to structure each page, and our [law firm website checklist](/blog/law-firm-website-checklist) covers the pages every firm needs. If you also handle consumer debt, our [bankruptcy attorney website guide](/blog/bankruptcy-attorney-website) covers the separate federal rules for debt relief agencies.
+
+> **Tip:** Put the most common next deadline on each page. For example, explain that notices give a response date and that clients should call before it passes, not after. A page that helps someone act in time is the kind Google’s [helpful content guidance](https://developers.google.com/search/docs/fundamentals/creating-helpful-content) describes: written for people first, with real expertise behind it.
+
+## What should a tax law intake form ask, and not ask?
+
+Tax matters involve exactly the information you don’t want arriving by web form: Social Security numbers, full returns, bank records and IRS notices with account details. A good first form is short and says why.
+
+Ask:
+
+1. Name, phone and email, and the best time to call.
+2. Who has the issue: an individual, a married couple, or a business.
+3. What kind of problem it is: a notice, an audit, collection, unfiled returns, business taxes, a state tax issue, or planning.
+4. Which agency: the IRS, the state, or both.
+5. **The next deadline,** if there is one: a response date on a notice, a hearing, or a scheduled levy.
+6. How they heard about you, if you want to know.
+
+Say clearly, near the button: “Please don’t send tax returns, notices, Social Security numbers or account numbers through this form. We’ll tell you how to send documents securely once we’ve agreed to help.” Add a sentence that submitting the form doesn’t create an attorney-client relationship, worded the way your state bar expects.
+
+Ask for the name of any business involved, so you can check for conflicts before you call back. Then, on the thank-you page, tell the visitor what happens next and when, and remind them to keep watching their mail for agency deadlines in the meantime.
+
+![A smartphone and a ballpoint pen resting on a tax withholding certificate placed on a white folder](https://images.unsplash.com/photo-1554224154-26032ffc0d07?auto=format&fit=crop&w=1400&q=75)
+
+## How should a tax firm handle Google, AI answers and structured data?
+
+Most tax firms serve clients across a state, and many serve clients anywhere for federal matters. Be honest about that. If clients meet you at an office, list it on your Google Business Profile with your real firm name, following Google’s [Business Profile guidelines](https://support.google.com/business/answer/3038177). If you work remotely with clients in other states, say where your attorneys are admitted and which matters you can take from out of state, rather than building a page for every city you might serve. Google’s [spam policies](https://developers.google.com/search/docs/essentials/spam-policies) describe thin, near-identical location pages as doorway abuse, and a worried taxpayer can tell when a page wasn’t written for their situation.
+
+AI answers tend to quote pages that state facts directly and in order. A page that opens with “An IRS levy lets the agency take money from your bank account or wages to pay a tax debt; here’s what you can do once one arrives” is easier to quote correctly than one that opens with a slogan. Our guide to [writing pages AI answers can quote](/blog/write-pages-ai-answers-can-quote) explains the pattern. Use [LegalService structured data](https://developers.google.com/search/docs/appearance/structured-data/local-business) for the firm, describe only what is on the page, and follow Google’s [structured data guidelines](https://developers.google.com/search/docs/appearance/structured-data/sd-policies), which require markup to match the visible content.
+
+## Tax attorney website checklist
+
+- [ ] Each attorney’s bar admissions, with links to the state bar lookups
+- [ ] A plain sentence about representation rights before the IRS, without overstating them
+- [ ] No “certified” or “specialist” wording unless your state’s rule allows it
+- [ ] No designs, seals or headings that look like a government notice
+- [ ] No promised outcomes, “you qualify” claims or “pennies on the dollar” language
+- [ ] A fee page that fits Circular 230 section 10.30(b), with costs addressed
+- [ ] Published rates honored for at least 30 days after they change
+- [ ] Copies of email campaigns and recipient lists kept for at least 36 months
+- [ ] Unsubscribe and do-not-contact requests honored promptly
+- [ ] A page for each problem you handle, with the next deadline explained
+- [ ] An offer in compromise page that says who is a poor fit
+- [ ] A short intake form that asks for the deadline and warns against sending documents
+- [ ] Conflict check details collected before the first call
+- [ ] Honest Business Profile and no copied city pages
+- [ ] LegalService and Person structured data that matches the page
+
+## How SaySites builds a tax law firm website
+
+SaySites is a website builder for small businesses with a plan made for law firms. For a tax practice, the Law Firm Starter plan gives you the structure this guide describes: a page for each practice area you list, a profile for each attorney where admissions and credentials sit together, office pages, and a consultation form on every page. The form can carry your note asking visitors not to send returns or Social Security numbers yet, and the business law intake questions add the name of any other company involved so you can check conflicts before you call back. Search engines read the firm as a LegalService using only what the page shows, and no page goes live until it scores 95 or better on a speed check, which matters when someone is reading a levy notice on their phone.
+
+You keep the site current by saying what you want in plain words, such as “add a fees page with our consultation fee and hourly rate, and a line saying clients pay filing costs separately” or “write a page on IRS bank levies that explains what to do in the first week.” Each change waits as a draft until you approve it. Fees, admissions and results come only from you; SaySites never makes them up and never promises rankings or a number of new clients. New inquiries arrive in a leads pipeline where you and your staff call back, add notes and set follow-ups.
+
+The Law Firm Starter plan is $79 a month. See everything that’s included on the [pricing page](/pricing), and see how firm sites are built on our [websites for law firms](/websites-for/law-firms) page. If you want to compare costs first, our guide to [what a law firm website should cost](/blog/law-firm-website-cost) breaks it down. When you’re ready, [request a free redesign](/redesign) to see your current site rebuilt with your own attorneys and practice areas, or [start a 7-day free trial](/signup) and build it yourself.`,
+    faq: [
+      { q: 'Does Circular 230 apply to a tax attorney’s website?', a: 'Yes, if the attorney practices before the IRS. Circular 230 section 10.30 bars any public communication containing false, fraudulent, coercive, misleading or deceptive statements or claims, and a firm website is a public communication. Your state’s attorney advertising rules apply as well, so a page has to pass both sets of rules.' },
+      { q: 'Can a tax attorney publish fees on the firm website?', a: 'Yes. Circular 230 lets practitioners publish fixed fees for routine services, hourly rates, fee ranges and the initial consultation fee, and requires saying whether clients pay costs. A published rate cannot be exceeded for at least 30 calendar days after it was last published, so date price changes and honor old figures for a month.' },
+      { q: 'Should a tax attorney website mention offers in compromise?', a: 'It can, if the page is honest. The FTC warns about companies that tell people they qualify to settle tax debt for a fraction of what they owe. A good page explains what an offer in compromise is, who is usually a poor fit, and that a payment plan may be the better route, without promising any result.' },
+      { q: 'What is the difference between a tax attorney, a CPA and an enrolled agent?', a: 'The IRS says all three have unlimited representation rights before the agency. Attorneys are licensed by state courts or bars, CPAs by state boards of accountancy, and enrolled agents by the IRS itself. Attorneys can also give legal advice and represent clients in court. A firm site should explain which credentials its people hold.' },
+      { q: 'What should a tax law firm’s contact form ask?', a: 'Keep it short: contact details, whether the issue is personal or business, the type of problem, which agency is involved, the next deadline and the name of any business involved for conflict checks. Ask visitors not to send returns, notices, Social Security numbers or account numbers until the firm has agreed to help and explained how to send them securely.' },
+      { q: 'Can a tax attorney use client testimonials about money saved?', a: 'Be careful. Results-based testimonials can mislead when outcomes depend on each person’s finances, and Circular 230 and state bar rules both prohibit misleading claims. Many states also have specific testimonial and disclaimer rules. Check your state bar’s current rule before publishing any testimonial, and never present one result as typical.' },
+      { q: 'How much does a SaySites website for a tax law firm cost?', a: 'The Law Firm Starter plan is $79 a month after a 7-day free trial. It includes practice area pages, attorney profiles, office pages, a consultation form on every page with optional intake questions, LegalService structured data, hosting and a leads pipeline. You can also request a free redesign to see your current site rebuilt with your own content first.' },
+    ],
+    about: ['Tax attorney website', 'Circular 230', 'Attorney advertising', 'IRS representation'],
+    published: '2026-12-11',
+    status: 'published',
+  },
+  {
+    slug: 'chicago-electrician-website-design',
+    title: 'Chicago Electrician Websites: City License and Permit Rules',
+    description: 'How a Chicago electrician’s website should show its city license and supervising electrician, explain permits and inspections, and earn the call.',
+    kind: 'guide',
+    summary: [
+      'Chicago requires a city electrical contractor license for any work regulated by the Chicago Electrical Code, permit or not, and the business must employ a licensed supervising electrician who performs or supervises all of it.',
+      'The Department of Buildings publishes a public list of active electrical contractors with license numbers and expiration dates. Put your license number on every page so an owner can match it in seconds.',
+      'The city says owners can’t do their own electrical installations in Chicago, and only licensed contractors are issued electrical permits. A page that explains the permit and inspection steps you handle answers a question owners already have.',
+      'Many stand-alone jobs, such as adding circuits or upgrading a service under 1,200 amps, can go through the Express Permit Program; signs, solar and fire alarms can’t. Say which kind of permit each of your services usually needs.',
+      'Chicago’s rules are city rules. Suburbs license and permit differently, so write one honest service area page instead of copying Chicago’s process onto pages for other towns.',
+    ],
+    hero: { src: 'https://images.unsplash.com/photo-1708938886488-70cd00056a11?auto=format&fit=crop&w=1600&h=1000&q=75', alt: 'A Chicago L train crossing an elevated bridge beside downtown high-rises under a pale sky' },
+    body: `A Chicago electrician’s website has to prove two things before anyone calls: that the company holds a City of Chicago electrical contractor license, and that it will pull the permit and pass the city inspection. The short answer for a contractor planning a site: show your Chicago license number and your supervising electrician on every page, point visitors to the city’s public list of licensed contractors, publish a plain page on permits and inspections, give each service its own page with what it usually involves, and build one honest service area page that doesn’t pretend the suburbs work like the city. Then add real photos of your work and real reviews.
+
+This is general information for contractors planning a website, not legal advice. City requirements change, so read the Department of Buildings’ current pages before you publish anything about licenses or permits, and ask the department if you aren’t sure how a rule applies to you.
+
+## Who looks for an electrician in Chicago online?
+
+People searching for an electrician in Chicago usually have one of a few situations:
+
+- **Owners of older homes and two-flats** with outdated panels, too few outlets or a breaker that keeps tripping.
+- **Buyers who just had an inspection** that flagged wiring, and who need a written quote before closing.
+- **Owners adding something new:** an EV charger, a kitchen or basement remodel, central air or a generator.
+- **Landlords and property managers** who need someone dependable for repairs across several buildings.
+- **Small business owners** fitting out a store, restaurant or office, who know the work will need a permit.
+- **People with an urgent problem,** such as a burning smell, a dead circuit or a storm-damaged service line.
+- **Neighbors and referrals** who already have your name and want to check you before they call.
+
+Their searches differ. A dead circuit becomes “electrician near me open now.” A planned upgrade becomes “200 amp service upgrade Chicago” or “EV charger installation Chicago.” A careful owner types your company name with “license” or “reviews.” Give each of those searches a page that answers it, and keep a tap-to-call number at the top of every page.
+
+## What license does an electrician need to work in Chicago?
+
+Chicago licenses electrical contractors itself. The Department of Buildings’ page on the [electrical contractor license](https://chicago.gov/city/en/depts/bldgs/supp_info/TLdetails/ELcontractor.html) says a city license “is required to install, alter, or maintain any wiring or equipment regulated by the Chicago Electrical Code,” and that this applies “whether or not a permit is required.” The license comes in two types, general and low voltage, and is valid for one year. The listed fee is $150 for an initial license and $150 for each renewal.
+
+The license is tied to a person. The city issues it to businesses, including sole proprietorships, that employ at least one licensed supervising electrician, and the business and its employees work under that person’s supervision. The department’s page on the [supervising electrician license](https://chicago.gov/city/en/depts/bldgs/supp_info/TLdetails/SupvEL.html) says the supervising electrician “must either perform or supervise and direct all electrical work,” and that one person may not be the primary supervising electrician for more than one licensed contractor. To earn the license, a candidate must pass a written exam, be at least 21, and have at least two years of experience under a supervising electrician. If a contractor no longer has a valid supervising electrician license associated with it, the city says the contractor license is automatically inactivated.
+
+State law leaves this to local government. The Illinois Municipal Code section on [electrical contractor registration](https://ilga.gov/legislation/ilcs/documents/006500050K11-33-1.htm) says each municipality “may require the registration of electrical contractors.” That is why rules in Evanston, Oak Park or Naperville aren’t the same as Chicago’s, and why your website should be careful about which city a statement applies to.
+
+What this means for your site:
+
+1. **Put your Chicago license number and type in the footer of every page,** for example “City of Chicago Electrical Contractor, General, License No. …”
+2. **Name your supervising electrician** on your About page, with a photo if they agree. Owners like knowing who is responsible for the work, and the city’s rules make that person responsible.
+3. **Say whether you are licensed for general or low voltage work.** A low voltage contractor’s site shouldn’t advertise panel upgrades.
+4. **Keep it current.** The license runs a year at a time. When you renew, check that the number on the site, your trucks and your Google Business Profile still match.
+
+> **Note:** If you also work in suburbs, list each municipality’s registration only where you actually hold it. Don’t imply a Chicago license covers work elsewhere, or that a suburban registration covers Chicago.
+
+![An open electrical panel with rows of circuit breakers and neatly routed wires](https://images.unsplash.com/photo-1783419752280-46a2073ef7dc?auto=format&fit=crop&w=1400&q=75)
+
+## How can a Chicago owner check an electrician’s license?
+
+The city makes it easy, which is good news for licensed contractors. The Department of Buildings publishes a searchable list of [active electrical contractors](https://webapps1.chicago.gov/licensedcontractors/electrical) showing the license type, license number, name, address, phone and license expiration date. The list is updated regularly; when we checked it on December 11, 2026, it said its information was current as of the previous evening.
+
+The city also tells owners why the license matters. Its electrical inspections page answers the question of whether owners can do their own work with “No,” explaining that “only Electrical Contractors licensed by the City of Chicago can perform electrical installations” because of the risk of shock or fire ([Electrical Inspections](https://chicago.gov/city/en/depts/bldgs/supp_info/electrical_inspections.html)). And the city’s consumer flyer, [Know Before You Hire an Electrical Contractor](https://chicago.gov/content/dam/city/depts/bldgs/general/Inspections/FLYERKnowBeforeHireElectricalContractor.pdf), says that “only registered electrical contractors are issued permits to perform electrical work” and tells residents to call 311 to report a violation.
+
+So write for the owner who is about to check you:
+
+- **Make the license number easy to copy,** in text, not inside an image.
+- **Link the city’s list** with a sentence such as “You can confirm our license on the City of Chicago’s list of active electrical contractors.”
+- **Use the same business name** on the site, the license, your Business Profile and your trucks. If the license is under a legal name and you trade under another, say both.
+- **Answer the homeowner question directly** on your FAQ page: in Chicago, the city says owners can’t do their own electrical installations, so a licensed contractor has to do the work.
+
+## Which Chicago electrical jobs need a permit, and how do you explain it?
+
+The city’s permit guide answers the basic question in one line: “A licensed electrical contractor is required to perform all electrical work that requires a building permit in Chicago” ([Does my project require a licensed electrical contractor?](https://www.chicago.gov/city/en/sites/guide-to-building-permits/home/help/faq/DOB/electrical-license.html)). Electrical work is permitted either as part of a building permit or as an electrical-work-only permit, and the inspections page says the licensed contractor completes the application “along with the supervising electricians signature and license number.”
+
+For many stand-alone jobs, the city offers a faster route. Its [Express Permit Program page for electrical work](https://chicago.gov/city/en/sites/guide-to-building-permits/home/instructions/EPP/ELECT.html) describes “a streamlined way to obtain a permit for many common types of stand-alone electrical work” and lists six kinds of work that can use it:
+
+- Repairing or altering devices on existing circuits, such as swapping fixtures or outlets, or adding an outlet to an existing circuit
+- Adding circuits to an existing panel
+- A new or upgraded service under 1,200 amps
+- A new or replacement generator
+- Low voltage or communication work only
+- New outdoor site lighting
+
+The same page lists work that can’t go through that program, including business or advertising signs (which need a sign permit), fire alarm systems, solar panels, and jobs where several electrical contractors would share one permit. It also says the applicant needs the property’s PIN, the owner’s information and the contractor’s “exact name or Chicago license number.”
+
+Turn this into one page on your site, something like “Chicago electrical permits and inspections: what we handle.” Explain in plain words:
+
+1. **That you pull the permit** for work that needs one, and that the city only issues electrical permits to licensed contractors.
+2. **What you need from the owner:** usually the address, the owner’s name and contact, and access for the inspector.
+3. **Which of your common jobs usually go through the express program** and which need a fuller review, such as solar or a larger remodel, so owners understand why one job can start sooner than another.
+4. **How the inspection works:** the city’s Electrical Inspection Bureau inspects electrical installations. Say how you arrange the inspection and whether someone from your company is there for it.
+5. **What happens if something fails:** you fix it and have it re-inspected. The city’s flyer says that if it finds defective work, it is “the contractor’s responsibility to provide a code-compliant installation free of charge.” Saying you stand behind that is a promise you already have to keep.
+
+Link the city’s pages so owners can read the source. Don’t list fees or turnaround times unless you have checked the city’s current figures, because they change.
+
+> **Tip:** Put a one-line permit note on each service page, such as “Panel upgrades in Chicago need a permit; we file it and schedule the inspection.” It answers the question at the moment the owner is deciding.
+
+## Which pages should a Chicago electrician’s website have?
+
+Build pages only for work you do, each with your own photos and a short note on what the job usually involves:
+
+- **Home page:** what you do, where you work, your license line, a tap-to-call number and a request form.
+- **Panel and service upgrades:** why older homes run out of capacity, what an upgrade involves, and the permit.
+- **Wiring and rewiring:** for older houses and flats, including what you look for and how you limit damage to plaster.
+- **EV charger installation:** what you check about the panel first, and the permit.
+- **Lighting, outlets and repairs:** the everyday jobs, with honest notes on when a small fix is enough.
+- **Generators:** if you install them.
+- **Commercial work:** store and office fit-outs, if you do them, with the kinds of buildings you work in.
+- **Low voltage:** only if your license and crew cover it.
+- **Permits and inspections:** the page described above.
+- **Service area:** one honest page, described below.
+- **Gallery and reviews:** real jobs, with the neighborhood and type of building.
+
+For the pages every trade site needs, see our [home service website checklist](/blog/home-service-website-checklist). If you work alongside other trades, our [Chicago plumber website guide](/blog/chicago-plumber-website-design) covers how plumbing licensing differs in the same city.
+
+![A Chicago L train passing between tall downtown buildings, seen from street level in a narrow urban canyon](https://images.unsplash.com/photo-1746286896673-f6dc25fad5ff?auto=format&fit=crop&w=1400&q=75)
+
+## How should a Chicago electrician set up Google Business Profile and its service area?
+
+Most electricians work at customers’ homes and businesses, so Google treats them as service-area businesses. Google’s [service area guidance](https://support.google.com/business/answer/9157481) lets you list the areas you serve and hide your street address if customers don’t visit you. Its [Business Profile guidelines](https://support.google.com/business/answer/3038177) require your real business name, so keep keywords and neighborhood names out of it. Our guide to [showing Google where you work without a storefront](/blog/service-area-business-google) walks through the settings.
+
+On the website, write one service area page. List the Chicago neighborhoods and suburbs you really serve, say something useful about each group (for example, which you can usually reach the same day, or which buildings you work in most), and note that suburban work follows each town’s own registration and permit rules. Don’t publish dozens of near-identical pages that swap in a neighborhood name. Google’s [spam policies](https://developers.google.com/search/docs/essentials/spam-policies) treat those as doorway pages, and owners can tell when a page wasn’t written for them.
+
+Reviews matter in a city this size. Ask every happy customer, and do it within Google’s rules; our guide to [asking for Google reviews the right way](/blog/ask-for-google-reviews-the-right-way) explains how. Mark the site up as an Electrician with your name, phone, hours and service area, following Google’s [local business structured data guide](https://developers.google.com/search/docs/appearance/structured-data/local-business), and describe only what the page shows.
+
+## Should a Chicago electrician’s site be in more than one language?
+
+Only if someone at your company can actually serve customers in that language. A page in Spanish or Polish that leads to a phone line nobody can answer in Spanish or Polish creates the wrong expectation. If your office can handle calls in another language, a real translated version of your main pages, written well rather than machine-translated and left unchecked, helps those customers choose you. Google’s guidance on [localized versions of a page](https://developers.google.com/search/docs/specialty/international/localized-versions) explains how to link the versions so the right one shows. Put the license line on every version.
+
+## Chicago electrician website checklist
+
+- [ ] City of Chicago electrical contractor license number and type in the footer of every page
+- [ ] Supervising electrician named on the About page
+- [ ] A link to the city’s list of active electrical contractors
+- [ ] The same business name on the site, license, Business Profile and trucks
+- [ ] A permits and inspections page, with the city’s pages linked
+- [ ] A one-line permit note on each service page
+- [ ] No fees or turnaround times you haven’t checked with the city
+- [ ] An FAQ that says owners can’t do their own electrical installations in Chicago
+- [ ] Separate, accurate notes for suburbs you work in
+- [ ] Pages only for services your license and crew cover
+- [ ] One honest service area page; no copied neighborhood pages
+- [ ] Real photos and real reviews
+- [ ] Electrician structured data that matches the page
+- [ ] License renewal date on your calendar, with a reminder to update the site
+
+## How can SaySites help a Chicago electrician build this site?
+
+SaySites is a website builder for small businesses, and an electrician’s site on it starts with the pages above laid out: home, a page for each service you offer, a gallery, reviews, a service area page and a request form. Your license line goes in the footer once and appears on every page. Photos from your phone go straight into the gallery and are resized for you. Search engines read the business as an Electrician with your phone, hours and service area, and every page has to score 95 or better on a speed check before it goes live, which helps when someone is standing in a dark basement looking at a phone. A site can also be built in Spanish if that is the language your customers use.
+
+Requests go into a leads pipeline. Optional questions on the form ask how soon the customer needs you, the ZIP code of the job and whether they own or rent, and call taps on the site are counted too. To change anything, tell Sofie, the built-in assistant, in plain words: “add our Chicago license number and supervising electrician to the footer,” “write a page on Chicago electrical permits and inspections,” or “add these photos from the panel upgrade in Portage Park.” Each change waits as a draft until you approve it. Sofie never invents reviews, results or credentials, and SaySites never promises rankings or a number of calls.
+
+The Site plan is $15 a month with no setup fee and no contract. The [pricing page](/pricing) lists everything included, and our [websites for electricians](/websites-for/electricians) page shows what an electrician’s site looks like. [Request a free redesign](/redesign) to see your current site rebuilt with your own photos, license line and a permits page, or [start a 7-day free trial](/signup) and build it yourself this week.`,
+    faq: [
+      { q: 'Does an electrician need a license to work in Chicago?', a: 'Yes. The City of Chicago requires an electrical contractor license to install, alter or maintain wiring or equipment regulated by the Chicago Electrical Code, whether or not a permit is required. The license goes to a business that employs at least one licensed supervising electrician, who must perform or supervise all of the electrical work.' },
+      { q: 'How can I check if a Chicago electrician is licensed?', a: 'The Department of Buildings publishes a searchable list of active electrical contractors showing each one’s license type, number, name, address, phone and expiration date. Compare the license number on the contractor’s website, estimate or truck with that list. If something doesn’t match, ask the contractor to explain before you hire them.' },
+      { q: 'Can a homeowner do their own electrical work in Chicago?', a: 'The city says no. Its electrical inspections page explains that, because of the risk of electric shock or fire, only electrical contractors licensed by the City of Chicago can perform electrical installations. The city also issues electrical permits only to licensed contractors, so owners should hire a licensed contractor for any work that needs a permit.' },
+      { q: 'Does a panel upgrade need a permit in Chicago?', a: 'Yes, electrical work that needs a permit must be done by a licensed contractor, and the city’s Express Permit Program covers new or upgraded services under 1,200 amps and adding circuits to an existing panel. The contractor files the application with the supervising electrician’s signature and license number, and the city’s Electrical Inspection Bureau inspects electrical installations.' },
+      { q: 'What electrical work can use Chicago’s Express Permit Program?', a: 'The city lists six kinds of stand-alone electrical work: repairs or changes to devices on existing circuits, adding circuits to an existing panel, new or upgraded services under 1,200 amps, generators, low voltage or communication work, and outdoor site lighting. Signs, fire alarms, solar panels and jobs shared by several contractors are not eligible.' },
+      { q: 'What should a Chicago electrician put on their website?', a: 'Your City of Chicago license number and type on every page, your supervising electrician, a link to the city’s list of licensed contractors, a page for each service you offer with a short permit note, a permits and inspections page, one honest service area page, real photos and reviews, and a tap-to-call phone number at the top.' },
+      { q: 'How much does a SaySites website for an electrician cost?', a: 'The Site plan is $15 a month with no setup fee and no contract, after a 7-day free trial. It includes service pages, a photo gallery, reviews, a service area page, a request form with optional questions, call tracking, Electrician structured data and hosting. You can also request a free redesign to see your current site rebuilt first.' },
+    ],
+    about: ['Electrician website', 'Chicago electrical contractor license', 'Chicago electrical permits', 'Local search for electricians'],
+    published: '2026-12-11',
+    status: 'published',
+  },
   // The pillar guides, one a day after these (lib/articles-pillars).
   ...PILLAR_ARTICLES,
 ]
