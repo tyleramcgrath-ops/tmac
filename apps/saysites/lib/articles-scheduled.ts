@@ -19383,6 +19383,384 @@ The Site plan is $15 a month with no setup fee and no contract. The [pricing pag
     published: '2026-12-11',
     status: 'published',
   },
+  {
+    slug: 'elder-law-attorney-website',
+    title: 'Elder Law Attorney Website: VA, Medicaid and Family Rules',
+    description: 'What an elder law attorney website needs: VA accreditation shown correctly, honest Medicaid planning pages, intake for family callers and readable design.',
+    kind: 'guide',
+    summary: [
+      'Federal rules say no one may help a claimant prepare, present or prosecute a VA benefits claim without VA accreditation. If your site offers help with VA pension or other benefits, say who at the firm is accredited and link VA’s public accreditation search.',
+      'VA lets accredited attorneys charge for claim work only after VA has decided the initial claim. A VA benefits page should say that plainly, and mention that accredited Veterans Service Organization representatives help for free.',
+      'Federal Medicaid law looks back 60 months at transfers of assets for most applicants. Medicaid planning pages should explain the look-back honestly, say state rules differ, and avoid any promise to “protect everything.”',
+      'Many first contacts come from an adult child, not the older person. Your site and intake form should explain, kindly and early, who the client will be and why the lawyer will want to speak with the parent directly.',
+      'Older readers and worried families both need a calm, legible site: large type, strong contrast, a phone number that works with one tap, and plain answers before any form.',
+    ],
+    hero: { src: 'https://images.unsplash.com/photo-1758691031730-640885ad19e5?auto=format&fit=crop&w=1600&h=1000&q=75', alt: 'An older couple sitting on a sofa reading through bills and financial papers together, looking serious' },
+    body: `An elder law attorney website has a harder job than most law firm sites. It has to speak to two readers at once: an older adult who may be wary of lawyers and of the internet, and an adult son or daughter who is searching late at night because a parent just fell, received a nursing home bill, or started forgetting to pay the rent. The short answer for a firm planning its site: give each service its own plain page, show who at the firm is accredited by VA before you offer veterans benefits help, explain Medicaid planning without promises, build an intake form that works for family callers, and design for reading comfort first.
+
+This guide is general information for attorneys planning a website, not legal or ethics advice. Federal benefit rules and your state’s professional conduct rules both apply, and they change. Read the current rule text and ask your state bar’s ethics line if you are unsure about a page.
+
+## Who actually visits an elder law firm’s website?
+
+The people who find an elder law firm are rarely browsing. Something has happened, or is about to. The visitors usually fall into a handful of groups:
+
+- **Adult children** who have just learned a parent needs more care than the family can give, and want to know what it will cost and who pays.
+- **Spouses** of someone entering a nursing home, worried about keeping the house and enough income to live on.
+- **Older adults planning ahead,** who want powers of attorney, health care directives and a plan for long-term care while they can still decide for themselves.
+- **Veterans and surviving spouses** who have heard that VA may help pay for care at home or in assisted living.
+- **Families facing a capacity crisis,** where a parent can no longer manage money and no one holds a power of attorney, so guardianship is on the table.
+- **People who suspect financial exploitation,** by a caregiver, a new friend or a relative.
+- **Professionals** such as hospital discharge planners, social workers, financial advisers and care managers, who want a firm they can refer families to with confidence.
+
+Each group types different words. “Nursing home costs Medicaid spouse keep house” is a spouse. “How to get guardianship of a parent with dementia” is an adult child. “Elder law attorney near me” is someone comparing firms. A good site has a page that answers each of those searches directly and says who it is for in the first sentence.
+
+## Which pages should an elder law attorney website have?
+
+Build pages only for the work the firm really does. Every page should open with a direct answer, explain the options in plain words, say what the family should bring or gather, and end with an easy way to reach a person.
+
+1. **Home page:** who you help, the problems you handle, your city and counties, your attorneys with photos, and a phone number large enough to read without glasses.
+2. **Long-term care and Medicaid planning:** how Medicaid pays for nursing home care, what the look-back means, and what planning can and cannot do.
+3. **VA benefits for long-term care:** only if someone at the firm is accredited, as explained below.
+4. **Powers of attorney and health care directives:** what each document does, why it matters to sign them before a crisis, and what happens without them.
+5. **Guardianship and conservatorship:** when a court process is needed, what it involves in your state, and less restrictive options to consider first.
+6. **Special needs planning:** if you do it, explain how planning for a disabled child or grandchild differs from ordinary estate planning.
+7. **Elder financial abuse:** what the firm can do, and where families can report suspected exploitation.
+8. **Wills, trusts and probate:** if you offer them, linked from the pages above rather than leading the site.
+9. **Attorney profiles, fees, a resources page and contact,** each covered later in this guide.
+
+If your firm also does traditional estate planning, our [estate planning attorney website guide](/blog/estate-planning-attorney-website) covers those pages in detail. For the structure of each practice page, see [practice area pages that earn calls](/blog/practice-area-page-that-earns-calls).
+
+> **Tip:** Write the long-term care page for the spouse who will stay at home, not only for the person entering care. That is the reader most likely to be frightened about money, and the one most likely to call.
+
+## What do VA accreditation rules mean for your website?
+
+Many elder law firms help veterans and surviving spouses with VA benefits that can pay toward care. This is the area where a website can get a firm into trouble fastest, because federal rules decide who may help at all.
+
+VA’s regulation on accreditation of agents and attorneys, [38 CFR 14.629](https://www.law.cornell.edu/cfr/text/38/14.629), says that “No individual may assist claimants in the preparation, presentation, and prosecution of claims” for VA benefits without being accredited. Being a licensed attorney is not enough by itself. Under the same regulation, an attorney applies by filing VA Form 21a with VA’s Office of the General Counsel, certifies good standing in every jurisdiction of admission, and must complete qualifying continuing legal education on VA practice: three hours during the first 12 months after accreditation, then more on a set schedule. Accredited attorneys must also report any change in their bar status to VA within 30 days.
+
+VA has also [proposed changes to those education requirements](https://www.govinfo.gov/content/pkg/FR-2024-10-11/pdf/2024-23610.pdf). The October 2024 proposal would require three hours of training in the six months before applying and three hours every year after. Check the current rule before you describe the requirement on your site.
+
+What this means for the page:
+
+- **Only offer claim help if someone is accredited.** If no one at the firm is, your page can still explain the benefit and refer families to an accredited representative, but it should not offer to prepare or file the claim.
+- **Name the accredited people.** Put the accreditation on each relevant attorney profile, and link VA’s public [accreditation search](https://www.va.gov/ogc/apps/accreditation/) so a family can confirm it. Careful readers will check.
+- **Be clear about fees.** VA’s own [FAQ on accredited representatives](https://www.va.gov/resources/va-accredited-representative-faqs/) says accredited attorneys and claims agents may charge fees once VA has made a decision on the initial claim, and that help from an accredited Veterans Service Organization representative is always free. The fee rule itself is in [38 CFR 14.636](https://www.law.cornell.edu/cfr/text/38/14.636). If you charge separately for planning work that isn’t claim preparation, explain the difference in plain words, and have an ethics adviser review the wording.
+- **Keep it honest about eligibility.** Avoid headlines like “Get VA to pay for assisted living.” Explain that eligibility depends on service, medical need, income and assets, and that you will tell a family honestly if the benefit is a poor fit.
+
+![A veteran in a service organization cap and blazer handing a folded American flag to a younger man at an outdoor ceremony](https://images.unsplash.com/photo-1777058984354-08410c03a275?auto=format&fit=crop&w=1400&q=75)
+
+## How should you write about Medicaid planning without overpromising?
+
+Medicaid planning is the heart of many elder law practices, and it is also the topic most surrounded by bad advice online. Families arrive having read that they should “give everything to the kids” or that a lawyer can “shield all your assets.” Your site is the place to correct both, calmly.
+
+The federal law sets the frame. Under [42 U.S.C. 1396p(c)](https://www.law.cornell.edu/uscode/text/42/1396p), when someone applies for Medicaid long-term care, the state looks back at transfers of assets made for less than fair value. For transfers made on or after February 8, 2006, the look-back period is 60 months. Transfers inside that window can delay coverage. States run their own programs within the federal rules, so details such as how they count a home, what a community spouse may keep, and how they recover costs from estates vary by state.
+
+A useful Medicaid planning page usually covers:
+
+1. **What Medicaid pays for** in a nursing home, and how that differs from Medicare.
+2. **The look-back in plain words,** with the 60-month figure and an honest note that gifts made inside the window can cause a penalty period.
+3. **What a healthy spouse can usually keep,** described in general terms, with a pointer to your state’s current rules.
+4. **Planning in advance versus in a crisis,** and what is still possible when a parent is already in a facility.
+5. **What you need from the family** for a first meeting: recent statements, deeds, insurance policies and any existing documents.
+6. **What planning will not do.** Say plainly that you can’t promise eligibility or protect every asset, and that some strategies carry tax or family costs.
+
+Avoid phrases like “keep everything,” “never lose your home” or “Medicaid loopholes.” They are the kind of claims state bars treat as misleading, and they read as a sales pitch to the discharge planners and social workers you most want as referral sources. Google’s guidance on [helpful, reliable, people-first content](https://developers.google.com/search/docs/fundamentals/creating-helpful-content) asks whether a page demonstrates first-hand expertise and leaves a reader feeling they learned enough to act. An honest Medicaid page does both.
+
+## Who is the client when an adult child makes the first call?
+
+This is a question elder law clients rarely think about and elder law attorneys think about constantly. The son who fills in the form is often not the client. The mother whose house and savings are at issue usually is. Explaining that kindly on the website prevents hurt feelings at the first meeting and protects the firm.
+
+Professional conduct rules in every state include a version of Rule 1.14, which deals with clients whose capacity to decide is reduced. The District of Columbia’s version, for example, says the lawyer shall, as far as reasonably possible, “maintain a typical client-lawyer relationship with the client” ([D.C. Bar Rule 1.14](https://dcbar.org/for-lawyers/legal-ethics/rules-of-professional-conduct/client-lawyer-relationship/client-with-diminished-capacity)). In practice that means the lawyer will want to talk with the older person, often alone for part of the meeting, even when family members are paying or organizing.
+
+Put a short, warm section on your contact page and your long-term care page that says something like:
+
+> **Note:** We’re glad when families call us. If we’re helping your parent, your parent is our client. We’ll want to speak with them directly, sometimes privately, so we know their wishes. We’ll explain what we can share with you and what we need their permission to share.
+
+Then make the form fit that reality. Ask whether the person filling it in is the older adult or a family member, and if a family member, their relationship and whether the parent knows they are reaching out. That one question tells the attorney how to start the call.
+
+## What should an elder law intake form ask?
+
+Keep the first form short. People in a care crisis will abandon a long one. Ask:
+
+1. Name, phone, email and the best time to call.
+2. **Who you are:** the older adult, a spouse, an adult child, another relative, or a professional referring a family.
+3. **What’s happening:** planning ahead, a nursing home stay now or soon, VA benefits, a power of attorney or guardianship question, suspected financial abuse, or something else.
+4. **Where the older adult lives,** by city or county, since that decides which state’s rules apply.
+5. **Is there a deadline?** A discharge date, a Medicaid application deadline or a court date.
+6. **Other people involved,** such as siblings or a current agent under a power of attorney, so the firm can check for conflicts before calling back.
+
+Say near the button that the visitor shouldn’t send account numbers, medical records or Social Security numbers yet, and that submitting the form doesn’t make anyone a client, worded the way your state bar expects. On the thank-you page, say when someone will call and what to gather in the meantime.
+
+![A caregiver in a red top holding hands with a smiling older woman who is sitting in a chair with a walker beside her](https://images.unsplash.com/photo-1773227055624-07b515ba87c5?auto=format&fit=crop&w=1400&q=75)
+
+## How should an elder law site be designed for older readers?
+
+Design is not a matter of taste on an elder law site. If a 79-year-old can’t read your home page on a tablet, she won’t call you, and her daughter will notice. Build for comfort:
+
+- **Large body text and generous line spacing,** with strong contrast between text and background. Light gray text on white looks elegant and reads badly.
+- **One clear phone number at the top,** tappable on phones, and the same number in the footer.
+- **Plain navigation** with words people use: “Nursing home planning,” not “Asset preservation solutions.”
+- **No pop-ups or timed chat windows** that cover the text and confuse readers using magnifiers.
+- **Buttons and links large enough to tap** with an unsteady hand.
+- **Real photos of your attorneys and office,** so visitors know who they will meet and that the office is accessible.
+- **Accessibility as a baseline.** The Justice Department’s [guidance on web accessibility under the ADA](https://www.ada.gov/resources/web-guidance/) explains why accessible websites matter, and older visitors are among those who benefit most: alt text on images, headings in order, forms that work with a keyboard and screen readers.
+
+Speed matters too. Families often search from a phone in a hospital hallway on weak signal. A page that loads quickly and gets to the answer is worth more than any animation.
+
+## What credentials should elder law attorney profiles show?
+
+Visitors want to know whether the attorney does this work every day or now and then. Show it with facts, not adjectives.
+
+- **Bar admissions and years in practice,** with a link to each state bar’s public lookup.
+- **Certification, stated precisely.** The [National Elder Law Foundation](https://www.nelf.org/) says it is the only national organization accredited by the American Bar Association to certify attorneys in elder and special needs law, through the Certified Elder Law Attorney (CELA) designation. If an attorney holds it, name it in full and link the certifier. Many states restrict the words “certified” and “specialist,” so check your state’s rule before using either.
+- **VA accreditation,** as described above, on the profiles of the people who hold it.
+- **What the attorney actually handles:** Medicaid applications, guardianships, special needs trusts, and so on.
+- **Languages spoken,** if a client’s family would rather talk in Spanish, Vietnamese or another language.
+
+Mark up each attorney as a Person in structured data using only what the page shows. Google’s [structured data policies](https://developers.google.com/search/docs/appearance/structured-data/sd-policies) require markup to describe content visible to the reader.
+
+## Should an elder law firm publish its fees?
+
+Families facing nursing home bills want to know what legal help will cost before they call. You don’t have to publish exact prices, but a fee page builds trust. A good one says:
+
+- whether the first consultation is free or paid, and how long it lasts;
+- which services you usually handle for a flat fee, such as a set of planning documents, and which are hourly, such as guardianship litigation;
+- what drives cost up, such as a contested guardianship, a crisis Medicaid application or a family disagreement;
+- who pays when a family member is paying for a parent’s legal work, and that the parent remains the client;
+- how VA claim work is billed, in line with the VA fee rule above.
+
+If you aren’t ready to publish numbers, describe how you set fees and what a first meeting costs. Whatever you publish must match what you actually charge.
+
+## What resources page helps families (and earns referrals)?
+
+A resources page is one of the most useful pages an elder law firm can build, and one of the most linked by hospitals, senior centers and care managers. Keep it short, local and current:
+
+- **Your state’s Medicaid agency** and where to apply.
+- **The Eldercare Locator,** a public service of the federal Administration for Community Living that connects families with local services, by phone at 1-800-677-1116 or through the [Eldercare Locator website](https://eldercare.acl.gov/).
+- **The Consumer Financial Protection Bureau’s** free [Managing Someone Else’s Money guides](https://www.consumerfinance.gov/consumer-tools/managing-someone-elses-money/), written for agents under a power of attorney, trustees, guardians and others handling an older person’s finances.
+- **VA’s page on getting help from an accredited representative,** for veterans who want free help from a service organization.
+- **Your local adult protective services contact,** for suspected abuse or exploitation.
+
+Date the page and review it every few months. A dead phone number on a resources page undoes the trust the rest of the site built.
+
+## How should an elder law firm handle local search and AI answers?
+
+Most elder law clients want an office they can drive to, or an attorney who will come to a hospital or care home. Set up your Google Business Profile for your real office with the firm’s real name, following Google’s [Business Profile guidelines](https://support.google.com/business/answer/3038177), which also cover listings for individual practitioners such as lawyers. If you serve several counties, write one honest service area page that names them and explains how you meet clients outside the office. Don’t publish near-identical pages for every town; Google’s [spam policies](https://developers.google.com/search/docs/essentials/spam-policies) call pages made to rank for city variations that funnel visitors to one place doorway abuse.
+
+AI answers tend to quote pages that state a fact and then explain it. “Medicaid looks back 60 months at gifts and transfers for most applicants; here is what that means for your family” is easy to quote correctly. A page that opens with “Protect your legacy” is not. Our guide to [pages AI answers can quote](/blog/write-pages-ai-answers-can-quote) shows the pattern, and the [law firm website checklist](/blog/law-firm-website-checklist) covers the basics every firm needs.
+
+## Elder law attorney website checklist
+
+- [ ] A page for each service you actually provide, each opening with a direct answer
+- [ ] VA benefits help offered only by accredited people, named on their profiles
+- [ ] A link to VA’s accreditation search and a plain note on when fees can be charged
+- [ ] A Medicaid page that explains the 60-month look-back and says state rules vary
+- [ ] No “keep everything,” “loophole” or guaranteed-eligibility language
+- [ ] A kind explanation of who the client is when family members call
+- [ ] An intake form that asks who is writing, what is happening and any deadline
+- [ ] A warning not to send account numbers or medical records through the form
+- [ ] Large, high-contrast text, one tappable phone number and no pop-ups
+- [ ] Certifications named in full and checked against your state’s specialist rule
+- [ ] A fee page that explains how you charge and who the client is when family pays
+- [ ] A dated resources page with your state’s Medicaid agency and local services
+- [ ] An honest Business Profile and one service area page instead of copied city pages
+- [ ] LegalService and Person structured data that matches what is on the page
+
+## How SaySites builds an elder law firm website
+
+SaySites is a website builder for small businesses with a plan made for law firms. For an elder law practice, the Law Firm Starter plan gives you the structure this guide describes: a page for each practice area you list, a profile for each attorney where bar admissions, certifications and VA accreditation can sit together, office pages, and a consultation form on every page. You can add optional intake questions to the form, such as the estate planning set that asks what the visitor needs and whether it is for them or a family member You can also write your own note under the form, such as the request not to send account numbers or medical records. Search engines read the firm, its attorneys and its practice areas through structured data that describes only what is on the page. Every page has to pass a speed check before it goes live.
+
+You keep the site current by saying what you want in plain words, for example “add a page on VA pension for assisted living that names our accredited attorney and links VA’s search” or “add a note to the contact page explaining that the parent is our client.” Each change waits as a draft until you approve it. Credentials, fees and results come only from you; SaySites never invents them and never promises rankings or a number of new clients. New inquiries land in a leads pipeline where you and your staff can call back, add notes and set follow-ups.
+
+The Law Firm Starter plan is $79 a month. Everything it includes is on the [pricing page](/pricing), and you can see how firm sites are built on our [websites for law firms](/websites-for/law-firms) page. If you are comparing costs, our guide to [what a law firm website should cost](/blog/law-firm-website-cost) lays it out. When you’re ready, [request a free redesign](/redesign) to see your current site rebuilt with your own attorneys and services, or [start a 7-day free trial](/signup) and build it yourself.`,
+    faq: [
+      { q: 'Does an elder law attorney need VA accreditation to help with VA benefits?', a: 'Yes, to help prepare, present or prosecute a VA benefits claim. Federal regulation 38 CFR 14.629 says no individual may assist claimants with claims without VA accreditation, and a law license alone is not enough. Attorneys apply through VA’s Office of the General Counsel and must complete continuing education on VA practice. A firm site should name who is accredited and link VA’s search.' },
+      { q: 'When can an accredited attorney charge fees for VA claim work?', a: 'VA says accredited attorneys and claims agents may charge fees once VA has made a decision on the initial claim, for work such as a Supplemental Claim, Higher-Level Review or appeal. Help from an accredited Veterans Service Organization representative is always free. An elder law website should explain this plainly so families understand what they will and won’t pay for.' },
+      { q: 'What is the Medicaid look-back period?', a: 'Under federal law, when someone applies for Medicaid long-term care, the state reviews transfers of assets made for less than fair value. For transfers on or after February 8, 2006, the look-back is generally 60 months. Gifts inside that window can delay coverage. States run their own programs, so a firm’s site should explain the federal rule and note that state details vary.' },
+      { q: 'Who is the client when an adult child contacts an elder law firm?', a: 'Usually the older adult whose property, care or documents are at issue, even if a son or daughter makes the call or pays. State versions of Rule 1.14 ask lawyers to keep as normal a client relationship as possible with a client whose capacity is reduced. A firm’s website should explain kindly that the attorney will want to speak with the parent directly.' },
+      { q: 'Can an elder law attorney call themselves a specialist on their website?', a: 'Only if your state’s rules allow it. Many states restrict the words specialist and certified to lawyers certified by an approved organization, and require naming it. The National Elder Law Foundation says it is the only national organization accredited by the American Bar Association to certify elder and special needs law attorneys. Check your state rule before using either word.' },
+      { q: 'What should an elder law website’s contact form ask?', a: 'Keep it short: contact details, whether the writer is the older adult, a relative or a professional, what is happening, where the older adult lives, any deadline such as a discharge date, and other people involved for conflict checks. Ask visitors not to send account numbers, medical records or Social Security numbers until the firm has agreed to help.' },
+      { q: 'How much does a SaySites website for an elder law firm cost?', a: 'The Law Firm Starter plan is $79 a month after a 7-day free trial. It includes practice area pages, attorney profiles, office pages, a consultation form on every page with optional intake questions, structured data, hosting and a leads pipeline. You can also request a free redesign first, to see your current site rebuilt with your own attorneys and services.' },
+    ],
+    about: ['Elder law attorney website', 'VA accreditation', 'Medicaid planning', 'Attorney advertising'],
+    published: '2026-12-12',
+    status: 'published',
+  },
+  {
+    slug: 'houston-medical-practice-website-design',
+    title: 'Houston Medical Practice Websites: Texas Board Rules',
+    description: 'How a Houston medical practice website should handle Texas Medical Board ad rules, board certification wording, HB 300 privacy notices and patient intake.',
+    kind: 'guide',
+    summary: [
+      'The Texas Medical Board treats several common website habits as misleading advertising: testimonials without a credentials disclaimer and a disclosure of any compensation, models not labeled as models, “free” claims when a third party is billed, and unsubstantiated claims of unique skill.',
+      'In Texas a physician may say “board certified” only for current certification by an ABMS member board, the AOA Bureau of Osteopathic Specialists, the American Board of Oral and Maxillofacial Surgery, or a board the TMB has approved. “Board eligible” is treated as misleading.',
+      'Texas’s medical privacy law (HB 300) requires notice when patient information may be disclosed electronically, and it names posting the notice on the practice’s website as one way to give it.',
+      'SB 1188, passed in 2025, requires disclosure to patients when AI is used for diagnostic purposes and requires electronic health records of Texas patients to be kept in the United States. Ask every web and portal vendor where your data lives.',
+      'Houston is spread out and many practices have more than one office. Give each location its own page with hours, parking and the freeway exits patients actually use, and keep each Google Business Profile matched to it.',
+    ],
+    hero: { src: 'https://images.unsplash.com/photo-1771207734088-b1ce6d34b3bd?auto=format&fit=crop&w=1600&h=1000&q=75', alt: 'The downtown Houston skyline under a bright blue sky with large white clouds, seen from across an empty road' },
+    body: `A Houston medical practice website has to answer a patient’s practical questions in seconds (are you taking new patients, do you take my insurance, which office is closest, how do I get an appointment) while staying inside the Texas Medical Board’s advertising rules and Texas’s medical privacy law. The short answer for a practice planning a site: describe credentials exactly as the board allows, handle testimonials and photos the Texas way, post your electronic disclosure notice, keep the request form free of clinical details, give every location its own page, and write each service page for a real patient question.
+
+This guide is general information for practices planning a website, not legal or compliance advice. Texas rules change, and federal privacy law applies on top of them. Read the current rule text and ask your health care attorney or your malpractice carrier’s risk team when a page raises a question.
+
+## What do Houston patients look for on a practice website?
+
+Patients searching for a doctor in Houston are usually doing one of a few things, and each one needs a page that answers it quickly:
+
+- **Finding a new primary care doctor** after a move, a job change or a doctor’s retirement. They want to know who is accepting new patients, near home or work.
+- **Checking insurance.** Many will leave a site that doesn’t list accepted plans, or that lists them on a page nobody updated.
+- **Looking for a specialist** after a referral, often comparing two or three names the referring office gave them.
+- **Getting seen soon** for something that can’t wait weeks: a same-week visit, a school or sports physical, or a follow-up after an urgent care visit.
+- **Checking a doctor** before a first appointment: training, board certification, languages spoken and what other patients say.
+- **Finding the right office** when a practice has several, and working out parking.
+
+The words differ: “primary care doctor accepting new patients Katy,” “cardiologist Medical Center Blue Cross,” “pediatrician Pearland Saturday hours.” A good site has pages that match those searches honestly, with the answer near the top.
+
+## What does the Texas Medical Board say about website advertising?
+
+Texas allows physicians to advertise their practice and qualifications, but the board’s rule on prohibited acts in advertising, [22 Tex. Admin. Code 164.3](https://www.law.cornell.edu/regulations/texas/22-Tex-Admin-Code-SS-164-3), says the information “cannot be false, deceptive, or misleading.” The rule then lists things the board considers misleading. A practice website is advertising, so check each of these against your pages:
+
+| The rule treats as misleading | What to do on your site |
+|---|---|
+| “Board eligible,” “board qualified” or similar wording meant to suggest board certification | Say “board certified” only when it is true, and name the board |
+| Offering a permanent cure for an incurable disease | Describe what treatment can help with, in plain and careful words |
+| A testimonial without a disclaimer about the credentials of the person giving it and a disclosure of any compensation | Add both to every testimonial, or leave testimonials out |
+| Failing to identify models or actors as such, instead of actual patients | Label stock photos and models clearly where they could be taken for patients |
+| Untruthful or deceptive claims about costs and fees, including “free” services when a third party is billed | Don’t say “free” when insurance or another payer is billed |
+| Claiming a unique or exclusive skill without substantiation | Describe training and experience as facts instead of claiming to be the only one |
+| Not disclosing that an advertisement is a paid presentation | Label sponsored content and paid placements |
+| Not disclosing medical directorship, supervision or delegation at a location where care follows standing orders | Say who supervises care at satellite or non-physician-run locations |
+
+That last item matters for practices with clinics staffed day to day by nurse practitioners or physician assistants. If care at a location follows standing orders and protocols, the location page should say which physician supervises it.
+
+> **Watch out:** Patient reviews you copy onto your own site become your testimonials. Under the Texas rule, each one needs the credentials disclaimer and a disclosure of any compensation. If you offered a gift card or discount for reviews, say so, or better, don’t offer one.
+
+## How can a Texas physician advertise board certification?
+
+“Board certified” is the credential patients look for most, and Texas defines it narrowly. Under [22 Tex. Admin. Code 164.4](https://www.law.cornell.edu/regulations/texas/22-Tex-Admin-Code-SS-164-4), a physician may use the term only if currently certified by a member board of the American Board of Medical Specialties, the American Osteopathic Association Bureau of Osteopathic Specialists, the American Board of Oral and Maxillofacial Surgery, or another certifying organization the board has approved after showing its requirements are substantially equivalent to those of ABMS or the AOA bureau.
+
+On a provider profile, that translates into a few habits:
+
+- **Name the specific board,** for example “Board certified in internal medicine by the American Board of Internal Medicine.” It is clearer for patients and easy to verify.
+- **Keep it current.** Certifications lapse and get renewed. Put a recurring reminder on the calendar to check every provider’s profile against their certification status.
+- **Never use “board eligible” or “board qualified.”** The rule lists both as misleading. If a new physician is preparing for boards, describe their residency and fellowship instead.
+- **List memberships separately from certifications.** A society membership is not a board certification, and mixing the two on one line blurs the difference.
+
+The same care applies to nurse practitioners and physician assistants. Use each person’s actual title and credentials, and never let a page suggest a non-physician is a doctor.
+
+![A doctor with gray hair, glasses and a stethoscope talking with a patient across a desk in a clinic office](https://images.unsplash.com/photo-1758691461935-202e2ef6b69f?auto=format&fit=crop&w=1400&q=75)
+
+## What does Texas privacy law mean for your website and forms?
+
+Federal HIPAA rules apply to most practices, but Texas adds its own layer in Chapter 181 of the Health and Safety Code, which House Bill 300 expanded in 2011. Two parts of [HB 300’s enrolled text](https://capitol.texas.gov/tlodocs/82R/billtext/html/HB00300F.HTM) are worth knowing when you plan a website:
+
+- **Notice of electronic disclosure (section 181.154).** A covered entity “shall provide notice” to patients whose health information is subject to electronic disclosure. The law lists three ways to give general notice: posting it in the place of business, “posting a notice on the covered entity’s Internet website,” or posting it anywhere else patients are likely to see it. Most practices already have this notice in the office. Put it on the website too, linked from the footer next to your HIPAA notice of privacy practices.
+- **Separate authorization.** The same section generally requires a patient’s separate authorization before each electronic disclosure of their information, with exceptions written into the law (such as disclosures to other covered entities for treatment, payment or operations). Your website shouldn’t be quietly sending patient information anywhere either.
+- **Training (section 181.101).** Employees must be trained on state and federal health privacy law within 60 days of being hired and at least once every two years. That includes the front desk staff who answer website inquiries.
+
+For the website, the practical rules are simple:
+
+1. **Keep the contact or appointment request form non-clinical.** Ask for name, phone, email, new or returning patient, insurance and preferred times. Say clearly that patients shouldn’t describe symptoms or send records through the form.
+2. **Keep marketing tags off patient pages.** Be cautious with tracking scripts on portal logins, bill pay and anything a patient fills in. Ask your web vendor exactly what each script sends and where.
+3. **Send portal and bill-pay links to the vendor’s secure system,** and say so, so patients know when they are leaving your public site.
+
+## What does SB 1188 change for Houston practices?
+
+Texas passed Senate Bill 1188 in 2025. The Texas Medical Association’s [summary of the law](https://www.texmed.org/Template.aspx?id=66759) and a [law firm overview](https://www.hunton.com/privacy-and-information-security-law/texas-enacts-electronic-health-record-data-localization-law) describe several parts that touch a practice’s technology choices:
+
+- **AI disclosure.** Practitioners who use artificial intelligence for diagnostic purposes must disclose that use to patients and review AI-created records against medical records standards.
+- **Records kept in the U.S.** Covered entities must physically keep electronic health records of Texas patients in the United States or its territories, including records held by cloud vendors. The data localization provisions took effect January 1, 2026.
+- **Parent and guardian access.** Parents and guardians of minor patients get access to the minor’s electronic records, subject to exceptions in law or court orders.
+- **Enforcement.** Licensing agencies, including the TMB, can discipline repeated violations, and the Attorney General can seek civil penalties.
+
+Your public website usually isn’t where health records live, but the tools around it might be. Ask every vendor that touches patient information (portal, online forms, scheduling, chat, reminders) where their servers are and put the answer in writing. If you use an AI tool to help with diagnosis, decide how you will tell patients and whether a short, plain page on your site explaining how you use technology would help. Keep any such page factual and reviewed by your compliance adviser.
+
+## Which pages should a Houston medical practice website have?
+
+Build pages for the care you actually provide, and write each for the patient who is about to call:
+
+1. **Home page:** what kind of practice you are, the neighborhoods you serve, a clear note on whether you are accepting new patients, a tap-to-call number and the appointment request button.
+2. **A page per service:** annual physicals, chronic disease care, women’s health, pediatric visits, sports and school physicals, or the procedures your specialty performs. Each page should say what happens, who it is for, how to prepare and whether a referral is needed.
+3. **Provider profiles:** a real photo, training, board certification worded as above, languages spoken and clinical interests. Never inflate.
+4. **New patients:** what to bring, how long the first visit takes, forms to complete before arriving, and your cancellation policy.
+5. **Insurance and billing:** accepted plans, kept current, plus self-pay information if you offer it.
+6. **One page per location,** covered below.
+7. **Privacy notices:** your HIPAA notice of privacy practices and your Texas electronic disclosure notice.
+8. **An emergency note on every page:** this site isn’t for emergencies, call 911.
+
+Our [medical practice website checklist](/blog/medical-practice-website-checklist) covers these pages in more depth. If you run a dental office as well, the [Houston dental practice website guide](/blog/houston-dental-practice-website-texas-rules) covers the separate rules from the Texas dental board.
+
+> **Tip:** Put the answer to “Are you accepting new patients?” in the first screen of the home page and on every provider profile. It is the question patients most often call to ask, and a current answer saves your front desk time every day.
+
+## How should a multi-location Houston practice set up its location pages?
+
+Houston’s size changes how patients choose. A family in Cypress won’t drive to Pearland for a routine visit, and a patient who works downtown may want the office near work instead of home. If you have more than one office, give each its own page with:
+
+- **Address, phone, hours and the providers who see patients there,** with their own days if they rotate.
+- **Directions people use:** the nearest freeway exit, which side of the feeder road the entrance is on, and the building and suite number.
+- **Parking:** garage or surface lot, validation, and where the accessible spaces and entrance are.
+- **What is offered there,** if not every service is available at every office.
+- **Weather updates.** Houston practices close or change hours for storms and flooding. Keep a banner you can switch on quickly, and update your Google Business Profile too: Google’s [Business Profile guidelines](https://support.google.com/business/answer/3038177) let you set special hours for particular days.
+
+The same guidelines cover listings for individual practitioners such as doctors, alongside the practice’s own profile. Read that section before creating profiles for each physician, and keep every name, address and phone number identical between each location page and its profile. Don’t create pages for suburbs where you have no office. Google’s [spam policies](https://developers.google.com/search/docs/essentials/spam-policies) describe pages made for city after city that funnel visitors to one place as doorway abuse. One honest page that lists the areas each office serves is better.
+
+![A white reception desk in a quiet clinic lobby under a lit sign that reads Reception](https://images.unsplash.com/photo-1764727291644-5dcb0b1a0375?auto=format&fit=crop&w=1400&q=75)
+
+## Should a Houston practice website be in Spanish?
+
+It depends on who your patients are, and most Houston practices already know: look at the languages your front desk hears on the phone and the interpreter requests in your schedule. Patients often choose a practice because someone there speaks their language. Before translating everything, start with what matters most:
+
+- **Say which languages each provider and the front desk speak,** on profiles and location pages.
+- **Translate the pages patients need before a first visit:** new patients, insurance, location and contact pages, and the request form’s labels.
+- **Use real translation,** reviewed by a fluent staff member. Machine translation of medical instructions can mislead.
+- **Keep each language on its own pages,** and let Google know they are versions of one another, rather than mixing two languages on one page.
+
+If you also serve Vietnamese, Chinese or other communities, the same approach works: note languages first, translate the essentials next.
+
+## How do Houston practices show up in Google and AI answers?
+
+Patients ask search engines and AI assistants questions like “Which pediatricians near Bellaire take new patients on Saturdays?” The pages that get used are the ones that answer plainly: “Dr. Nguyen and Dr. Patel see new patients at our Bellaire office. Saturday hours are 8 to noon.” Write each service and location page that way. Google’s guidance on [helpful, reliable, people-first content](https://developers.google.com/search/docs/fundamentals/creating-helpful-content) asks whether content shows first-hand expertise and whether a reader leaves having learned what they needed, which is what a good medical page does anyway.
+
+Structured data helps search engines read the facts on the page: the practice type, each location’s address and hours, and the providers. Google’s [structured data policies](https://developers.google.com/search/docs/appearance/structured-data/sd-policies) require markup to match what readers can see, so never mark up reviews, ratings or credentials that aren’t on the page. For a look at how other cities’ rules differ, see our [Chicago medical practice website guide](/blog/chicago-medical-practice-website-design).
+
+## Houston medical practice website checklist
+
+- [ ] “Board certified” used only for qualifying boards, with the board named
+- [ ] No “board eligible” or “board qualified” anywhere on the site
+- [ ] Every testimonial carries a credentials disclaimer and a compensation disclosure
+- [ ] Models and stock photos labeled where they could be taken for patients
+- [ ] No “free” claims where insurance or another payer is billed
+- [ ] Supervising physicians named for locations that run on standing orders
+- [ ] Texas electronic disclosure notice and HIPAA notice linked from every page
+- [ ] A request form with no clinical questions and a note saying not to send any
+- [ ] Vendors asked in writing where patient data is stored, after SB 1188
+- [ ] A plan for telling patients about AI used for diagnosis, if you use it
+- [ ] “Accepting new patients” answered on the home page and every profile
+- [ ] One page per real office, with parking, freeway exits and providers
+- [ ] A storm-closure banner ready, and special hours set on each Business Profile
+- [ ] Languages listed, and the essential pages translated by a fluent reviewer
+- [ ] Structured data that describes only what is visible on the page
+
+## How SaySites builds a Houston medical practice website
+
+SaySites is a website builder for small businesses, with a layout made for medical practices. On the Site plan you get a page for each service, provider profiles with photos and real bios, a new patients and insurance page, a page for each location with hours and directions, and an appointment request form that asks patients not to send medical details through it. Every medical site carries a note that the site isn’t for emergencies and that anyone with an urgent need should call 911. Search engines read the practice’s name, address, phone, hours and providers through structured data that matches the page, and every page must pass a speed check before it goes live. You can have the whole site written in Spanish if that is the language your patients read.
+
+You keep it current by asking in plain words: “add Dr. Ramirez to the Sugar Land page,” “update our insurance list to add Cigna,” “put a banner on every page saying we’re closed Tuesday for the storm.” Each change waits as a draft until you approve it. Credentials, reviews and outcomes come only from you; SaySites never invents them and never promises rankings or a number of new patients. Appointment requests arrive in a leads pipeline for your front desk to call back.
+
+The Site plan is $15 a month, with no setup fee and no contract. See what it includes on the [pricing page](/pricing) and how practice sites are built on our [websites for medical practices](/websites-for/medical-practices) page. If you have a site already, [request a free redesign](/redesign) to see it rebuilt with your own providers and services, or [start a 7-day free trial](/signup) and build it yourself.`,
+    faq: [
+      { q: 'Can a Houston medical practice use patient testimonials on its website?', a: 'Yes, within the Texas Medical Board’s rule. Under 22 Tex. Admin. Code 164.3, a testimonial without a disclaimer about the credentials of the person giving it and a disclosure of any compensation is treated as misleading. Reviews you copy onto your own site count as testimonials, so add both to each one or leave them off.' },
+      { q: 'When can a Texas physician say “board certified” on a website?', a: 'Only when currently certified by a member board of the American Board of Medical Specialties, the AOA Bureau of Osteopathic Specialists, the American Board of Oral and Maxillofacial Surgery, or a certifying organization the Texas Medical Board has approved. The board treats “board eligible” and “board qualified” as misleading. Naming the specific board on each profile is clearest for patients.' },
+      { q: 'Does a Texas medical practice need a privacy notice on its website?', a: 'Texas law requires notice to patients whose health information is subject to electronic disclosure, and it lists posting the notice on the practice’s website as one way to give it. Most practices also link their HIPAA notice of privacy practices. Put both in the site footer so patients can find them from any page, and keep them current.' },
+      { q: 'What does Texas SB 1188 mean for a medical practice website?', a: 'SB 1188 requires practitioners who use AI for diagnostic purposes to disclose it to patients, and requires electronic health records of Texas patients to be physically kept in the United States, with data localization in effect from January 1, 2026. A public website rarely stores records, but portals, forms and scheduling tools might, so ask each vendor where data is stored.' },
+      { q: 'Should each Houston office have its own page?', a: 'Yes. Patients choose by distance in a city as large as Houston, and each office needs its own address, hours, providers, parking and directions. Keep each page’s name, address and phone identical to that office’s Google Business Profile. Don’t create pages for suburbs where you have no office; Google treats city pages that funnel visitors to one place as doorway abuse.' },
+      { q: 'What should a medical practice’s appointment request form ask?', a: 'Keep it non-clinical: name, phone, email, whether the person is a new or returning patient, insurance provider and preferred appointment times. Add a clear note asking patients not to describe symptoms or send records through the form, and say the site isn’t for emergencies. Clinical details belong in your secure systems, handled by trained staff.' },
+      { q: 'How much does a SaySites website for a Houston medical practice cost?', a: 'The Site plan is $15 a month, with no setup fee and no contract, after a 7-day free trial. It includes service pages, provider profiles, location pages, an appointment request form, an emergency note on every page, structured data, hosting and a leads pipeline. You can also request a free redesign to see your current site rebuilt first.' },
+    ],
+    about: ['Medical practice website', 'Houston medical practices', 'Texas Medical Board advertising rules', 'Texas medical privacy law'],
+    published: '2026-12-12',
+    status: 'published',
+  },
   // The pillar guides, one a day after these (lib/articles-pillars).
   ...PILLAR_ARTICLES,
 ]
