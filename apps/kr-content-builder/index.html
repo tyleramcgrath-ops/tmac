@@ -1987,7 +1987,7 @@ runIntelCore = async function (sample) {
 const _renderIntel = renderIntel;
 renderIntel = function () {
   _renderIntel(); const i = S.intel, box = $('intelOut'); if (!i || !box) return;
-  if (window.__KR_LIVE && i.live === false && i.covered && i.covered.length) box.insertAdjacentHTML('afterbegin', '<div class="msg" style="margin-bottom:12px">Live web search is not available on the current AI Gateway plan, so this research comes from Claude\'s knowledge. The competitor page reader below still reads live pages.</div>');
+  if (window.__KR_LIVE && i.live === false && i.covered && i.covered.length) box.insertAdjacentHTML('afterbegin', '<div class="msg" style="margin-bottom:12px">Live web search is not available on the current AI Gateway plan, so this research comes from the model\'s own knowledge (Gemini on the free plan). Paste competitor addresses below and the page reader reads them live.</div>');
   if (i.sources && i.sources.length) box.insertAdjacentHTML('beforeend', '<h3>Pages Claude found on the live web</h3><ul class="srcfound">' + i.sources.slice(0, 12).map((s) => '<li>' + esc(s.title || s.url) + ' <span class="cmini">' + esc(s.url.replace(/^https?:\/\/(www\.)?/, '').slice(0, 80)) + '</span></li>').join('') + '</ul>');
   renderComp();
 };
