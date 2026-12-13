@@ -14,3 +14,12 @@ The Kaufman Rossin Content Builder v6, running as a live site with the competito
 ## Rebuilding from a new v6 file
 
 `python3 build/build.py path/to/v6.html index.html` (run from `build/`, it reads the snippets next to it).
+
+## Sign-in (front door)
+
+The live site opens on a login page with a guest option. Sign-in is switched on by setting
+`KR_PASSWORD` on the Vercel project (Sensitive). Allowed emails: any `@kaufmanrossin.com`
+address, or set `KR_EMAILS` to a comma list (or `KR_EMAIL_DOMAIN` to another domain).
+When sign-in is on, `/api/sample` (AI) and `/api/crawl` (page reader) need a signed-in session;
+guest view can still paste a draft, run every check and export. While `KR_PASSWORD` is unset,
+the site stays open and guest view has everything.

@@ -1,3 +1,4 @@
+const auth = require('./_auth');
 // Competitor page reader for the KR Content Builder (port of the SEO Competitor
 // Intelligence extractor). Fetches each competitor page directly from its own site
 // and returns what is measurably on it. No third-party API is involved.
@@ -110,6 +111,7 @@ async function readBody(req) {
 }
 module.exports = async (req, res) => {
   if (req.method !== 'POST') { res.statusCode = 405; return res.end('POST only'); }
+  if (!auth.guard(req, res)) return;
   const o = req.headers.origin; if (o) { try { if (new URL(o).host !== req.headers.host) { res.statusCode = 403; return res.end('Forbidden'); } } catch (e) { res.statusCode = 403; return res.end('Forbidden'); } }
   let b; try { b = await readBody(req); } catch (e) { res.statusCode = 400; return res.end('Bad JSON'); }
   const urls = Array.from(new Set((Array.isArray(b.urls) ? b.urls : []).map((x) => String(x).trim()).filter(Boolean))).slice(0, 8);

@@ -169,6 +169,7 @@ function compSummary() {
 }
 async function crawlUrls(urls, hintEl) {
   if (!window.__KR_LIVE) throw new Error('reading competitor pages needs the live site');
+  if (window.__KR_GUEST) throw new Error('Sign in (top right) to read competitor pages. Guest view can still run every check');
   const r = await fetch('/api/crawl', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ urls }), signal: ctl && ctl.signal });
   if (!r.ok) throw new Error((await r.text()).slice(0, 200));
   const j = await r.json(); S.comp = { at: j.at, topic: S.brief.topic, pages: j.pages }; persist(); renderComp(); renderGapCheck(); return S.comp;
@@ -183,7 +184,7 @@ async function runCrawl() {
 
 /* research: live web search on the live site, then read the pages it found */
 const _errCopy = errCopy;
-errCopy = function (e) { if (e && e.code === 'gateway_credit' && !(ctl && ctl.signal.aborted)) return e.message + '.'; return _errCopy(e); };
+errCopy = function (e) { if (e && (e.code === 'gateway_credit' || e.code === 'guest') && !(ctl && ctl.signal.aborted)) return e.message + '.'; return _errCopy(e); };
 const _buildIntelPrompt = buildIntelPrompt;
 buildIntelPrompt = function () {
   let p = _buildIntelPrompt();

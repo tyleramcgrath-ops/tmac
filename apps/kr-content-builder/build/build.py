@@ -26,6 +26,11 @@ rep("' · found ' + S.intel.gaps.length + ' gaps'",
 a = out.index('function buildSearchUrls() {'); b = out.index('function buildIntelPrompt() {')
 out = out[:a] + out[b:]
 rep("const urls=buildSearchUrls(), box=$('searchLinks');", "const urls=[], box=$('searchLinks');")
+# 5c. front door: login page and guest view (live site only)
+logo = re.search(r'<img class="logo" alt="Kaufman Rossin" src="([^"]+)"', out).group(1)
+rep('<body>\n', '<body>\n' + open('login.html').read().replace('__LOGO__', logo))
+rep('</style>', open('login.css').read() + '</style>')
+rep('<script>window.__DISC=', open('gate.js').read() + '<script>window.__DISC=')
 # 6. built-in tools code, before init()
 rep('\ninit();\n', '\n' + open('addon.js').read() + '\ninit();\n')
 open(sys.argv[2], 'w', encoding='utf-8').write(out)

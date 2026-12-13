@@ -1,3 +1,4 @@
+const auth = require('./_auth');
 // Claude for the KR Content Builder, through Vercel AI Gateway.
 // Auth: AI_GATEWAY_API_KEY if the project has one (lets a key from another Vercel team pay),
 // otherwise the deployment's own Vercel OIDC token.
@@ -26,6 +27,7 @@ async function readBody(req) {
 module.exports = async (req, res) => {
   if (req.method !== 'POST') { res.statusCode = 405; return res.end('POST only'); }
   if (!sameOrigin(req)) { res.statusCode = 403; return res.end('Forbidden'); }
+  if (!auth.guard(req, res)) return;
   let b; try { b = await readBody(req); } catch (e) { res.statusCode = 400; return res.end('Bad JSON'); }
   const prompt = String(b.prompt || '');
   if (!prompt || prompt.length > 400000) { res.statusCode = 400; return res.end('Missing or oversized prompt'); }
