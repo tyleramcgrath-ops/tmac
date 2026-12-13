@@ -1,5 +1,6 @@
 // Claude for the KR Content Builder, through Vercel AI Gateway.
-// Auth: the deployment's own Vercel OIDC token (no API key stored anywhere).
+// Auth: AI_GATEWAY_API_KEY if the project has one (lets a key from another Vercel team pay),
+// otherwise the deployment's own Vercel OIDC token.
 // POST { prompt, web?: boolean, maxTokens?: number, stream?: boolean }
 //  stream=true  -> text/plain stream of the reply as it is written
 //  stream=false -> JSON { text, sources: [{url,title}] }
@@ -9,7 +10,7 @@ const GATEWAY = 'https://ai-gateway.vercel.sh/v1/messages';
 const MODELS = (process.env.KR_MODELS || 'anthropic/claude-sonnet-5.5,anthropic/claude-sonnet-4.6,anthropic/claude-haiku-5.5,anthropic/claude-haiku-4.5').split(',').map((x) => x.trim()).filter(Boolean);
 
 function token(req) {
-  return req.headers['x-vercel-oidc-token'] || process.env.VERCEL_OIDC_TOKEN || process.env.AI_GATEWAY_API_KEY || '';
+  return process.env.AI_GATEWAY_API_KEY || req.headers['x-vercel-oidc-token'] || process.env.VERCEL_OIDC_TOKEN || '';
 }
 function sameOrigin(req) {
   const o = req.headers.origin; if (!o) return true;
