@@ -49,11 +49,11 @@ module.exports = async (req, res) => {
         if (/free tier|no_providers_available/i.test(t) && !/web.?search/i.test(t)) continue; // model not on this plan
         web = false; up = await call(model, false); // web search not available: answer from knowledge
       }
-      if (!up.ok && up.status === 403) { const t = await up.text(); lastErr = t; if (/free tier|no_providers_available/i.test(t)) continue; res.statusCode = 403; return res.end('Claude error 403: ' + t.slice(0, 600)); }
+      if (!up.ok && up.status >= 400 && up.status < 500 && up.status !== 429) { const t = await up.text(); lastErr = t; continue; } // this model is not usable here: try the next one
       used = model; break;
     }
   } catch (e) { res.statusCode = 502; return res.end('Could not reach Claude: ' + e.message); }
-  if (!used) { res.statusCode = 402; return res.end('Claude is not switched on for this site yet. The Vercel AI Gateway on this account is on the free tier, which does not include Claude models. Add AI Gateway credit in Vercel (AI Gateway, Top up) and drafting works with no other change. Until then, use Paste a draft: every check and the competitor tools still work'); }
+  if (!used) { console.error('no usable model:', lastErr.slice(0, 800)); res.statusCode = 402; return res.end('Claude is not switched on for this site yet. The Vercel AI Gateway on this account is on the free tier, which does not include Claude models. Add AI Gateway credit in Vercel (AI Gateway, Top up) and drafting works with no other change. Until then, use Paste a draft: every check and the competitor tools still work'); }
   if (!up.ok) { const t = await up.text(); res.statusCode = up.status; return res.end('Claude error ' + up.status + ': ' + t.slice(0, 600)); }
   res.setHeader('x-kr-model', used); res.setHeader('x-kr-web', web ? 'on' : 'off');
 
