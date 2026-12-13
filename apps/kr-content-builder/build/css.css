@@ -1,0 +1,11 @@
+.ctool{margin-top:22px;padding:18px 18px 16px;border:1px solid var(--line);background:#fff}
+.ctool .lead{margin-bottom:12px}
+.cmini{font-size:12px;color:var(--muted)}
+.gapscores{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:6px 0 14px}
+.gapscores div{border:1px solid var(--line);padding:12px;text-align:center}
+.gapscores b{display:block;font:700 28px var(--sans);color:var(--kr-blue)}
+.gapscores span{font:700 11px var(--sans);letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.tbl.compact td,.tbl.compact th{padding:7px 8px;font-size:13px}
+.srcfound{font-size:13px;margin:6px 0 0;padding-left:18px}
+.srcfound li{margin:2px 0;word-break:break-word}
+@media(max-width:700px){.gapscores{grid-template-columns:1fr}}

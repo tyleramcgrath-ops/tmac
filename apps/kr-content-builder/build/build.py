@@ -1,0 +1,32 @@
+import sys, re
+src = open(sys.argv[1], encoding='utf-8').read()
+out = src
+def rep(old, new, count=1):
+    global out
+    n = out.count(old)
+    if n != count: raise SystemExit('expected %d of %r, found %d' % (count, old[:80], n))
+    out = out.replace(old, new)
+
+# 1. competitor research panel: same place, links out replaced by built-in tools
+start = out.index('      <details class="opt"><summary>Competitor research')
+end = out.index('</details>', start) + len('</details>\n')
+out = out[:start] + open('panel.html').read() + out[end:]
+# 2. competitor gap card on the Check screen, after the measured categories
+rep('        <div id="cats"></div>\n', '        <div id="cats"></div>\n' + open('gapcard.html').read())
+# 3. styles
+rep('</style>', open('css.css').read() + '</style>')
+# 4. live-site bridge before the app script
+rep('<script>window.__DISC=', open('shim.js').read() + '<script>window.__DISC=')
+# 5. pipeline wording for the live research step
+rep("S.brief.serp.trim() ? 'Researching competitors (Claude knowledge + your notes)' : 'Researching competitors with Claude'",
+    "window.__KR_LIVE ? 'Searching the web and reading competitor pages' : (S.brief.serp.trim() ? 'Researching competitors (Claude knowledge + your notes)' : 'Researching competitors with Claude')")
+rep("' · found ' + S.intel.gaps.length + ' gaps'",
+    "' · found ' + S.intel.gaps.length + ' gaps' + (S.comp && S.comp.pages && S.comp.topic === S.brief.topic ? ' · read ' + S.comp.pages.filter((x) => x.ok).length + ' competitor pages' : '')")
+# 5b. no outbound search links any more
+a = out.index('function buildSearchUrls() {'); b = out.index('function buildIntelPrompt() {')
+out = out[:a] + out[b:]
+rep("const urls=buildSearchUrls(), box=$('searchLinks');", "const urls=[], box=$('searchLinks');")
+# 6. built-in tools code, before init()
+rep('\ninit();\n', '\n' + open('addon.js').read() + '\ninit();\n')
+open(sys.argv[2], 'w', encoding='utf-8').write(out)
+print('ok', len(src), '->', len(out))
