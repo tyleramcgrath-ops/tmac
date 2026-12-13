@@ -6,8 +6,8 @@
 //  stream=false -> JSON { text, sources: [{url,title}] }
 const GATEWAY = 'https://ai-gateway.vercel.sh/v1/messages';
 // First model the team's AI Gateway plan allows. Sonnet 5.5 needs AI Gateway credit; on the
-// free tier the gateway refuses it and the next model in the list answers instead.
-const MODELS = (process.env.KR_MODELS || 'anthropic/claude-sonnet-5.5,anthropic/claude-sonnet-4.6,anthropic/claude-haiku-5.5,anthropic/claude-haiku-4.5').split(',').map((x) => x.trim()).filter(Boolean);
+// free tier the gateway refuses Claude, so Gemini 2.5 Flash (allowed on the free tier) answers instead.
+const MODELS = (process.env.KR_MODELS || 'anthropic/claude-sonnet-5.5,anthropic/claude-haiku-4.5,google/gemini-2.5-flash,deepseek/deepseek-v4-flash').split(',').map((x) => x.trim()).filter(Boolean);
 
 function token(req) {
   return process.env.AI_GATEWAY_API_KEY || req.headers['x-vercel-oidc-token'] || process.env.VERCEL_OIDC_TOKEN || '';
@@ -31,8 +31,9 @@ module.exports = async (req, res) => {
   if (!prompt || prompt.length > 400000) { res.statusCode = 400; return res.end('Missing or oversized prompt'); }
   const tok = token(req);
   if (!tok) { res.statusCode = 500; return res.end('No AI Gateway credential on this deployment'); }
+  const want = Math.min(Math.max(parseInt(b.maxTokens, 10) || 8000, 256), 16000);
   const base = {
-    max_tokens: Math.min(Math.max(parseInt(b.maxTokens, 10) || 8000, 256), 16000),
+    max_tokens: 0,
     messages: [{ role: 'user', content: prompt }],
     stream: !!b.stream
   };
@@ -43,6 +44,9 @@ module.exports = async (req, res) => {
   let up, used = '', web = !!b.web, lastErr = '';
   try {
     for (const model of MODELS) {
+      const claude = model.startsWith('anthropic/');
+      web = !!b.web && claude; // the built-in web search tool only exists on Claude models
+      base.max_tokens = claude ? want : Math.max(want, 4000); // other models spend part of the budget thinking
       up = await call(model, web);
       if (!up.ok && web && up.status >= 400 && up.status < 500) {
         const t = await up.text(); lastErr = t;
