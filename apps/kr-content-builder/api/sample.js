@@ -4,7 +4,9 @@
 //  stream=true  -> text/plain stream of the reply as it is written
 //  stream=false -> JSON { text, sources: [{url,title}] }
 const GATEWAY = 'https://ai-gateway.vercel.sh/v1/messages';
-const MODEL = 'anthropic/claude-sonnet-5.5';
+// First model the team's AI Gateway plan allows. Sonnet 5.5 needs AI Gateway credit; on the
+// free tier the gateway refuses it and the next model in the list answers instead.
+const MODELS = (process.env.KR_MODELS || 'anthropic/claude-sonnet-5.5,anthropic/claude-sonnet-4.6,anthropic/claude-haiku-5.5,anthropic/claude-haiku-4.5').split(',').map((x) => x.trim()).filter(Boolean);
 
 function token(req) {
   return req.headers['x-vercel-oidc-token'] || process.env.VERCEL_OIDC_TOKEN || process.env.AI_GATEWAY_API_KEY || '';
@@ -28,21 +30,31 @@ module.exports = async (req, res) => {
   if (!prompt || prompt.length > 400000) { res.statusCode = 400; return res.end('Missing or oversized prompt'); }
   const tok = token(req);
   if (!tok) { res.statusCode = 500; return res.end('No AI Gateway credential on this deployment'); }
-  const body = {
-    model: MODEL,
+  const base = {
     max_tokens: Math.min(Math.max(parseInt(b.maxTokens, 10) || 8000, 256), 16000),
     messages: [{ role: 'user', content: prompt }],
     stream: !!b.stream
   };
-  if (b.web) body.tools = [{ type: 'web_search_20250305', name: 'web_search', max_uses: 5 }];
   const ac = new AbortController(); req.on('close', () => { if (!res.writableEnded) ac.abort(); });
-  let up;
+  const call = (model, web) => fetch(GATEWAY, { method: 'POST', signal: ac.signal,
+    headers: { 'content-type': 'application/json', 'anthropic-version': '2023-06-01', authorization: 'Bearer ' + tok },
+    body: JSON.stringify(Object.assign({ model }, base, web ? { tools: [{ type: 'web_search_20250305', name: 'web_search', max_uses: 5 }] } : {})) });
+  let up, used = '', web = !!b.web, lastErr = '';
   try {
-    up = await fetch(GATEWAY, { method: 'POST', signal: ac.signal,
-      headers: { 'content-type': 'application/json', 'anthropic-version': '2023-06-01', authorization: 'Bearer ' + tok },
-      body: JSON.stringify(body) });
+    for (const model of MODELS) {
+      up = await call(model, web);
+      if (!up.ok && web && up.status >= 400 && up.status < 500) {
+        const t = await up.text(); lastErr = t;
+        if (/free tier|no_providers_available/i.test(t) && !/web.?search/i.test(t)) continue; // model not on this plan
+        web = false; up = await call(model, false); // web search not available: answer from knowledge
+      }
+      if (!up.ok && up.status === 403) { const t = await up.text(); lastErr = t; if (/free tier|no_providers_available/i.test(t)) continue; res.statusCode = 403; return res.end('Claude error 403: ' + t.slice(0, 600)); }
+      used = model; break;
+    }
   } catch (e) { res.statusCode = 502; return res.end('Could not reach Claude: ' + e.message); }
+  if (!used) { res.statusCode = 403; return res.end('No Claude model is available on this AI Gateway plan: ' + lastErr.slice(0, 400)); }
   if (!up.ok) { const t = await up.text(); res.statusCode = up.status; return res.end('Claude error ' + up.status + ': ' + t.slice(0, 600)); }
+  res.setHeader('x-kr-model', used); res.setHeader('x-kr-web', web ? 'on' : 'off');
 
   if (!b.stream) {
     const j = await up.json(); const text = [], sources = [], seen = new Set();
@@ -51,7 +63,7 @@ module.exports = async (req, res) => {
       if (blk.type === 'web_search_tool_result' && Array.isArray(blk.content)) for (const r of blk.content) if (r.url && !seen.has(r.url)) { seen.add(r.url); sources.push({ url: r.url, title: r.title || '' }); }
     }
     res.setHeader('content-type', 'application/json'); res.setHeader('cache-control', 'no-store');
-    return res.end(JSON.stringify({ text: text.join(''), sources, stop: j.stop_reason || '' }));
+    return res.end(JSON.stringify({ text: text.join(''), sources, stop: j.stop_reason || '', model: used, web }));
   }
   res.setHeader('content-type', 'text/plain; charset=utf-8'); res.setHeader('cache-control', 'no-store'); res.setHeader('x-accel-buffering', 'no');
   const reader = up.body.getReader(), dec = new TextDecoder(); let buf = '';

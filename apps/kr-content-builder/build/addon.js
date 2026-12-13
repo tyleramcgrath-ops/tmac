@@ -190,13 +190,13 @@ buildIntelPrompt = function () {
   return p;
 };
 runIntelCore = async function (sample) {
-  let j, sources = [];
+  let j, sources = [], webOn = false;
   if (window.__KR_LIVE) {
     const r = await sample(buildIntelPrompt(), { web: true, signal: ctl && ctl.signal, maxTokens: 6000 });
-    sources = r.sources || []; const m = String(r.text).match(/\{[\s\S]*\}/); j = JSON.parse(m ? m[0] : r.text);
+    sources = r.sources || []; webOn = r.web !== false; const m = String(r.text).match(/\{[\s\S]*\}/); j = JSON.parse(m ? m[0] : r.text);
   } else j = await askJson(sample, buildIntelPrompt());
   const arr = (x) => (Array.isArray(x) ? x.map(String).slice(0, 8) : []);
-  S.intel = { covered: arr(j.covered), gaps: arr(j.gaps), questions: arr(j.questions), h2s: arr(j.h2s), entities: arr(j.entities), competitors: arr(j.competitors), angle: String(j.angle || ''), phrase: String(j.phrase || ''), sources: sources.slice(0, 20), live: !!window.__KR_LIVE };
+  S.intel = { covered: arr(j.covered), gaps: arr(j.gaps), questions: arr(j.questions), h2s: arr(j.h2s), entities: arr(j.entities), competitors: arr(j.competitors), angle: String(j.angle || ''), phrase: String(j.phrase || ''), sources: sources.slice(0, 20), live: webOn };
   persist();
   if (window.__KR_LIVE) {
     const found = compUrlsFrom(sources), box = $('c_urls');
@@ -209,6 +209,7 @@ runIntelCore = async function (sample) {
 const _renderIntel = renderIntel;
 renderIntel = function () {
   _renderIntel(); const i = S.intel, box = $('intelOut'); if (!i || !box) return;
+  if (window.__KR_LIVE && i.live === false && i.covered && i.covered.length) box.insertAdjacentHTML('afterbegin', '<div class="msg" style="margin-bottom:12px">Live web search is not available on the current AI Gateway plan, so this research comes from Claude\'s knowledge. The competitor page reader below still reads live pages.</div>');
   if (i.sources && i.sources.length) box.insertAdjacentHTML('beforeend', '<h3>Pages Claude found on the live web</h3><ul class="srcfound">' + i.sources.slice(0, 12).map((s) => '<li>' + esc(s.title || s.url) + ' <span class="cmini">' + esc(s.url.replace(/^https?:\/\/(www\.)?/, '').slice(0, 80)) + '</span></li>').join('') + '</ul>');
   renderComp();
 };
