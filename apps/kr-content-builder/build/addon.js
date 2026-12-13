@@ -182,6 +182,8 @@ async function runCrawl() {
 }
 
 /* research: live web search on the live site, then read the pages it found */
+const _errCopy = errCopy;
+errCopy = function (e) { if (e && e.code === 'gateway_credit' && !(ctl && ctl.signal.aborted)) return e.message + '.'; return _errCopy(e); };
 const _buildIntelPrompt = buildIntelPrompt;
 buildIntelPrompt = function () {
   let p = _buildIntelPrompt();

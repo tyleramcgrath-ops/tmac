@@ -10,7 +10,7 @@
     opts = opts || {}; const stream = typeof opts.onText === 'function';
     const r = await fetch('/api/sample', { method: 'POST', headers: { 'content-type': 'application/json' }, signal: opts.signal,
       body: JSON.stringify({ prompt: prompt, stream: stream, web: !!opts.web, maxTokens: opts.maxTokens || 12000 }) });
-    if (!r.ok) { const t = await r.text(); const e = new Error((t || ('error ' + r.status)).slice(0, 300)); if (r.status === 429) e.code = 'rate_limited'; throw e; }
+    if (!r.ok) { const t = await r.text(); const e = new Error((t || ('error ' + r.status)).slice(0, 300)); if (r.status === 429) e.code = 'rate_limited'; if (r.status === 402) e.code = 'gateway_credit'; throw e; }
     if (!stream) { const j = await r.json(); return { text: j.text || '', sources: j.sources || [], web: j.web, model: j.model }; }
     const rd = r.body.getReader(), dec = new TextDecoder(); let text = '';
     for (;;) {

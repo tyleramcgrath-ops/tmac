@@ -52,7 +52,7 @@ module.exports = async (req, res) => {
       used = model; break;
     }
   } catch (e) { res.statusCode = 502; return res.end('Could not reach Claude: ' + e.message); }
-  if (!used) { res.statusCode = 403; return res.end('No Claude model is available on this AI Gateway plan: ' + lastErr.slice(0, 400)); }
+  if (!used) { res.statusCode = 402; return res.end('Claude is not switched on for this site yet. The Vercel AI Gateway on this account is on the free tier, which does not include Claude models. Add AI Gateway credit in Vercel (AI Gateway, Top up) and drafting works with no other change. Until then, use Paste a draft: every check and the competitor tools still work'); }
   if (!up.ok) { const t = await up.text(); res.statusCode = up.status; return res.end('Claude error ' + up.status + ': ' + t.slice(0, 600)); }
   res.setHeader('x-kr-model', used); res.setHeader('x-kr-web', web ? 'on' : 'off');
 
