@@ -267,6 +267,12 @@ details.opt details{border-radius:14px}
 .srcfound{font-size:13px;margin:6px 0 0;padding-left:18px}
 .srcfound li{margin:2px 0;word-break:break-word}
 @media(max-width:700px){.gapscores{grid-template-columns:1fr}}
+.ideas{display:grid;gap:10px;margin-top:14px}
+.idea{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 14px;align-items:center;padding:14px 16px;border:1px solid var(--line);border-radius:14px;background:#fff}
+.idea b{font-size:16px;line-height:1.35}
+.idea p{grid-column:1;margin:0;font-size:14px;color:var(--muted)}
+.idea .use{grid-row:1 / span 2;grid-column:2}
+@media (max-width:600px){.idea{grid-template-columns:minmax(0,1fr)}.idea .use{grid-row:auto;grid-column:1;justify-self:start}}
 .gate{position:fixed;inset:0;z-index:9999;overflow:auto;color:#f5e8d6;font-family:"Museo Sans",system-ui,sans-serif;
   background:radial-gradient(120% 90% at 0% 60%,#3a3026 0%,#2e251d 55%,#2a2119 100%);
   background-image:linear-gradient(rgba(255,255,255,.028) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.028) 1px,transparent 1px),radial-gradient(120% 90% at 0% 60%,#3a3026 0%,#2e251d 55%,#2a2119 100%);
@@ -323,11 +329,8 @@ details.opt details{border-radius:14px}
           <button type="button" id="gGuest" class="gate-guest">Continue as guest</button>
         </div>
         <p id="gMsg" class="gate-msg" role="alert"></p>
-        <p class="gate-note">Forgot your password? Ask Maria or Karen for a new link.</p>
-        <p class="gate-note">Guest view lets you look around, paste a draft, run every check and export. Drafting with AI and reading competitor pages need a sign-in.</p>
       </form>
     </div>
-    <p class="gate-foot">Kaufman Rossin · Content Builder. Ask Maria or Karen for access.</p>
   </div>
   <svg class="gate-sails" viewBox="0 0 760 460" aria-hidden="true">
     <path d="M0 230 Q155 205 250 0 L250 460 Q155 255 0 230Z" fill="#3b342b" opacity=".85"/>
@@ -369,6 +372,44 @@ details.opt details{border-radius:14px}
 
     <!-- 1 REQUEST -->
     <section id="st-brief">
+      <div class="card" id="ideaCard">
+        <div class="eyebrow">Not sure what to write?</div>
+        <h2>Get topic ideas</h2>
+        <p class="lead">Ideas are picked for the service line you're writing for (top of the page). Add a focus if you have one. If you've read competitor pages below, the ideas also cover what they publish that KR doesn't. Click an idea to use it as your topic.</p>
+        <div class="f" style="margin-bottom:10px"><label for="ideaFocus">Focus <span style="font-weight:400;color:var(--muted)">(optional)</span></label>
+          <input type="text" id="ideaFocus" placeholder="e.g. year-end planning, family businesses, real estate, a new IRS rule" autocomplete="off"></div>
+        <div class="row"><button class="btn alt sm" id="btnIdeas">Suggest topics</button><span class="hint" id="ideaHint"></span></div>
+        <div id="ideaOut" class="ideas hidden"></div>
+      </div>
+      <details class="opt"><summary>Competitor research<span class="sum" id="sumComp">Claude searches the web, reads the competitor pages and scores the gap, all in this page</span></summary>
+        <div class="optin">
+          <p class="lead">Click <b>Research competitors</b>. Claude searches the live web for what firms like BDO, RSM and Grant Thornton publish on this topic, what Google shows and what AI answers say, then finds the gap KR should fill. The pages it finds are read and measured right here, and your draft is scored against them. Nothing opens in another tab.</p>
+          <div class="row" style="margin-bottom:4px">
+            <button class="btn alt sm" id="btnIntel">Research competitors</button>
+            <span class="hint" id="intelHint"></span>
+          </div>
+          <div id="searchLinks" class="toolrow hidden" style="margin:10px 0 4px"></div>
+          <div id="intelOut" class="hidden" style="margin-top:14px"></div>
+          <div class="ctool">
+            <div class="eyebrow">Built-in tool 1 · SEO Competitor Intelligence</div>
+            <h3 style="margin-top:4px">Read the competitor pages</h3>
+            <p class="lead">One address per line, up to 8. Filled in automatically from the research above, or paste your own. Each page is read on its own site and measured: headings, length, lists, tables, figures, schema and the concepts it covers.</p>
+            <div class="f" style="margin-bottom:10px"><label for="c_urls">Competitor pages</label>
+              <textarea id="c_urls" style="min-height:90px" placeholder="https://www.rsmus.com/insights/...&#10;https://www.bdo.com/insights/..."></textarea></div>
+            <div class="row"><button class="btn alt sm" id="btnCrawl">Read and measure these pages</button><span class="hint" id="crawlHint"></span></div>
+            <div id="compOut" class="hidden" style="margin-top:14px"></div>
+          </div>
+          <div class="ctool">
+            <div class="eyebrow">Built-in tool 2 · Citation Gap</div>
+            <h3 style="margin-top:4px">Your draft against the top pages</h3>
+            <div id="gapBrief"><div class="msg">Read the competitor pages and write or paste a draft. The ranking and AI-citation scores appear here and on the Check screen.</div></div>
+          </div>
+          <div class="f" style="margin-top:16px">
+            <label for="b_serp">Add your own notes <span style="font-weight:400;color:var(--muted)">(optional)</span></label>
+            <textarea id="b_serp" style="min-height:100px" placeholder="Anything extra you know about this topic or the competition. Claude adds it to its research."></textarea>
+          </div>
+        </div>
+      </details>
       <div class="card">
         <div class="eyebrow">Start here</div>
         <h2>What should we write about?</h2>
@@ -408,35 +449,6 @@ details.opt details{border-radius:14px}
         </div>
       </details>
 
-      <details class="opt"><summary>Competitor research<span class="sum" id="sumComp">Claude searches the web, reads the competitor pages and scores the gap, all in this page</span></summary>
-        <div class="optin">
-          <p class="lead">Click <b>Research competitors</b>. Claude searches the live web for what firms like BDO, RSM and Grant Thornton publish on this topic, what Google shows and what AI answers say, then finds the gap KR should fill. The pages it finds are read and measured right here, and your draft is scored against them. Nothing opens in another tab.</p>
-          <div class="row" style="margin-bottom:4px">
-            <button class="btn alt sm" id="btnIntel">Research competitors</button>
-            <span class="hint" id="intelHint"></span>
-          </div>
-          <div id="searchLinks" class="toolrow hidden" style="margin:10px 0 4px"></div>
-          <div id="intelOut" class="hidden" style="margin-top:14px"></div>
-          <div class="ctool">
-            <div class="eyebrow">Built-in tool 1 · SEO Competitor Intelligence</div>
-            <h3 style="margin-top:4px">Read the competitor pages</h3>
-            <p class="lead">One address per line, up to 8. Filled in automatically from the research above, or paste your own. Each page is read on its own site and measured: headings, length, lists, tables, figures, schema and the concepts it covers.</p>
-            <div class="f" style="margin-bottom:10px"><label for="c_urls">Competitor pages</label>
-              <textarea id="c_urls" style="min-height:90px" placeholder="https://www.rsmus.com/insights/...&#10;https://www.bdo.com/insights/..."></textarea></div>
-            <div class="row"><button class="btn alt sm" id="btnCrawl">Read and measure these pages</button><span class="hint" id="crawlHint"></span></div>
-            <div id="compOut" class="hidden" style="margin-top:14px"></div>
-          </div>
-          <div class="ctool">
-            <div class="eyebrow">Built-in tool 2 · Citation Gap</div>
-            <h3 style="margin-top:4px">Your draft against the top pages</h3>
-            <div id="gapBrief"><div class="msg">Read the competitor pages and write or paste a draft. The ranking and AI-citation scores appear here and on the Check screen.</div></div>
-          </div>
-          <div class="f" style="margin-top:16px">
-            <label for="b_serp">Add your own notes <span style="font-weight:400;color:var(--muted)">(optional)</span></label>
-            <textarea id="b_serp" style="min-height:100px" placeholder="Anything extra you know about this topic or the competition. Claude adds it to its research."></textarea>
-          </div>
-        </div>
-      </details>
 
       <details class="opt"><summary>Sources and KR pages<span class="sum" id="sumSrc">chosen automatically</span></summary>
         <div class="optin">
@@ -2109,7 +2121,7 @@ checksToIssues = function (R) {
 const _renderCheck = renderCheck;
 renderCheck = function () { const R = _renderCheck(); renderGapCheck(); return R; };
 const _writeBrief = writeBrief;
-writeBrief = function () { _writeBrief(); const b = $('c_urls'); if (b) b.value = S.compUrls || ''; renderComp(); };
+writeBrief = function () { _writeBrief(); const b = $('c_urls'); if (b) b.value = S.compUrls || ''; renderComp(); if (typeof renderIdeas === 'function') renderIdeas(); };
 const _startNew = startNew;
 startNew = function () { const r = _startNew(); const b = $('c_urls'); if (b && !S.compUrls) b.value = ''; renderComp(); return r; };
 document.addEventListener('DOMContentLoaded', () => {});
@@ -2117,6 +2129,48 @@ document.addEventListener('DOMContentLoaded', () => {});
   const b = $('btnCrawl'); if (b) b.addEventListener('click', runCrawl);
   const u = $('c_urls'); if (u) u.addEventListener('input', () => { S.compUrls = u.value; persist(); });
   if (window.__KR_LIVE) { const h = $('intelHint'); if (h && !h.textContent) h.textContent = 'Live web search is on.'; }
+})();
+/* ---------- topic ideas ---------- */
+function ideaPrompt(focus) {
+  const line = LINES[S.brief.line] || 'General';
+  const ok = S.comp && S.comp.pages ? S.comp.pages.filter((x) => x.ok) : [];
+  const comp = ok.length ? '\nCOMPETITOR PAGES ALREADY READ (' + ok.map((x) => x.domain).join(', ') + '). Their headings:\n' + ok.flatMap((x) => [x.h1].concat(x.h2 || [])).filter(Boolean).slice(0, 60).join(' | ') : '';
+  return 'You suggest article topics for Kaufman Rossin, an independent CPA and advisory firm based in South Florida.\n' +
+    'SERVICE LINE: ' + line + '\nFOCUS FROM THE WRITER: ' + (focus || 'none') + comp + '\n' +
+    'Today is ' + today() + '. Suggest 6 article topics a KR client or prospect is actively searching for or asking an AI assistant about now. Mix timely topics (deadlines, new rules, seasonal decisions) with evergreen questions. ' +
+    (ok.length ? 'At least 2 should fill a gap the competitor headings above leave open. ' : '') +
+    'Each topic is one plain sentence a writer can paste into a brief, specific enough to write 1,200 words on. Do not invent statistics, rule numbers or dates you are not sure of. ' +
+    'Return ONLY JSON: {"ideas":[{"topic":"...","why":"one sentence on why readers want this now","phrase":"the 2 to 5 word search phrase"}]}';
+}
+async function runIdeas() {
+  const hint = $('ideaHint'), out = $('ideaOut'), btn = $('btnIdeas');
+  const sample = await getSample(); if (!sample) { hint.textContent = 'Claude is not available in this view.'; return; }
+  ctl = new AbortController(); btn.disabled = true; hint.textContent = 'Thinking of topics. About 10 to 20 seconds.';
+  try {
+    const j = await askJson(sample, ideaPrompt($('ideaFocus').value.trim()));
+    const ideas = (Array.isArray(j.ideas) ? j.ideas : []).filter((x) => x && x.topic).slice(0, 8).map((x) => ({ topic: String(x.topic), why: String(x.why || ''), phrase: String(x.phrase || '') }));
+    if (!ideas.length) throw new Error('No ideas came back. Try again.');
+    S.ideas = ideas; persist(); renderIdeas(); hint.textContent = 'Click an idea to use it.';
+  } catch (e) { hint.textContent = errCopy(e); } finally { btn.disabled = false; ctl = null; }
+}
+function renderIdeas() {
+  const out = $('ideaOut'); if (!out) return; const ideas = S.ideas || [];
+  if (!ideas.length) { out.classList.add('hidden'); out.innerHTML = ''; return; }
+  out.classList.remove('hidden');
+  out.innerHTML = ideas.map((x, i) => '<div class="idea"><b>' + esc(x.topic) + '</b><p>' + esc(x.why) + (x.phrase ? ' · Search phrase: ' + esc(x.phrase) : '') + '</p><button class="btn ghost sm use" data-idea="' + i + '">Use this topic</button></div>').join('');
+}
+function useIdea(i) {
+  const x = (S.ideas || [])[i]; if (!x) return;
+  $('b_topic').value = x.topic; if (x.phrase) $('b_phrase').value = x.phrase; readBrief(); persist();
+  $('b_topic').scrollIntoView({ behavior: 'smooth', block: 'center' }); $('b_topic').focus({ preventScroll: true });
+  toast('Topic set. Click Research competitors or Write the article.');
+}
+(function bindIdeas() {
+  const b = $('btnIdeas'); if (b) b.addEventListener('click', runIdeas);
+  const o = $('ideaOut'); if (o) o.addEventListener('click', (e) => { const t = e.target.closest('[data-idea]'); if (t) useIdea(+t.dataset.idea); });
+  renderIdeas();
+  // every section of the request starts open
+  document.querySelectorAll('#st-brief details').forEach((d) => { d.open = true; });
 })();
 
 init();

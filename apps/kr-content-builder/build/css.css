@@ -9,3 +9,9 @@
 .srcfound{font-size:13px;margin:6px 0 0;padding-left:18px}
 .srcfound li{margin:2px 0;word-break:break-word}
 @media(max-width:700px){.gapscores{grid-template-columns:1fr}}
+.ideas{display:grid;gap:10px;margin-top:14px}
+.idea{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 14px;align-items:center;padding:14px 16px;border:1px solid var(--line);border-radius:14px;background:#fff}
+.idea b{font-size:16px;line-height:1.35}
+.idea p{grid-column:1;margin:0;font-size:14px;color:var(--muted)}
+.idea .use{grid-row:1 / span 2;grid-column:2}
+@media (max-width:600px){.idea{grid-template-columns:minmax(0,1fr)}.idea .use{grid-row:auto;grid-column:1;justify-self:start}}

@@ -12,7 +12,7 @@ module.exports = async (req, res) => {
   const email = String(b.email || '').trim().toLowerCase();
   if (!auth.allowedEmail(email) || !auth.samePass(b.password || '')) {
     await new Promise((r) => setTimeout(r, 600));
-    res.statusCode = 401; return res.end(JSON.stringify({ error: "That email and password don't match. Ask Maria or Karen for a new link." }));
+    res.statusCode = 401; return res.end(JSON.stringify({ error: "That email and password don't match." }));
   }
   res.setHeader('set-cookie', cookie(auth.make(email), 14 * 86400));
   return res.end(JSON.stringify({ ok: true, user: email }));

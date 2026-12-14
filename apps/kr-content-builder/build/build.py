@@ -11,6 +11,11 @@ def rep(old, new, count=1):
 start = out.index('      <details class="opt"><summary>Competitor research')
 end = out.index('</details>', start) + len('</details>\n')
 out = out[:start] + open('panel.html').read() + out[end:]
+# 1b. topic ideas, then competitor research, above the topic box
+pstart = out.index('      <details class="opt"><summary>Competitor research')
+pend = out.index('</details>\n', out.index('id="b_serp"', pstart)) + len('</details>\n')
+panel = out[pstart:pend]; out = out[:pstart] + out[pend:]
+rep('    <section id="st-brief">\n', '    <section id="st-brief">\n' + open('suggest.html').read() + panel)
 # 2. competitor gap card on the Check screen, after the measured categories
 rep('        <div id="cats"></div>\n', '        <div id="cats"></div>\n' + open('gapcard.html').read())
 # 3. styles

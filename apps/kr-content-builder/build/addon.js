@@ -226,7 +226,7 @@ checksToIssues = function (R) {
 const _renderCheck = renderCheck;
 renderCheck = function () { const R = _renderCheck(); renderGapCheck(); return R; };
 const _writeBrief = writeBrief;
-writeBrief = function () { _writeBrief(); const b = $('c_urls'); if (b) b.value = S.compUrls || ''; renderComp(); };
+writeBrief = function () { _writeBrief(); const b = $('c_urls'); if (b) b.value = S.compUrls || ''; renderComp(); if (typeof renderIdeas === 'function') renderIdeas(); };
 const _startNew = startNew;
 startNew = function () { const r = _startNew(); const b = $('c_urls'); if (b && !S.compUrls) b.value = ''; renderComp(); return r; };
 document.addEventListener('DOMContentLoaded', () => {});
@@ -234,4 +234,46 @@ document.addEventListener('DOMContentLoaded', () => {});
   const b = $('btnCrawl'); if (b) b.addEventListener('click', runCrawl);
   const u = $('c_urls'); if (u) u.addEventListener('input', () => { S.compUrls = u.value; persist(); });
   if (window.__KR_LIVE) { const h = $('intelHint'); if (h && !h.textContent) h.textContent = 'Live web search is on.'; }
+})();
+/* ---------- topic ideas ---------- */
+function ideaPrompt(focus) {
+  const line = LINES[S.brief.line] || 'General';
+  const ok = S.comp && S.comp.pages ? S.comp.pages.filter((x) => x.ok) : [];
+  const comp = ok.length ? '\nCOMPETITOR PAGES ALREADY READ (' + ok.map((x) => x.domain).join(', ') + '). Their headings:\n' + ok.flatMap((x) => [x.h1].concat(x.h2 || [])).filter(Boolean).slice(0, 60).join(' | ') : '';
+  return 'You suggest article topics for Kaufman Rossin, an independent CPA and advisory firm based in South Florida.\n' +
+    'SERVICE LINE: ' + line + '\nFOCUS FROM THE WRITER: ' + (focus || 'none') + comp + '\n' +
+    'Today is ' + today() + '. Suggest 6 article topics a KR client or prospect is actively searching for or asking an AI assistant about now. Mix timely topics (deadlines, new rules, seasonal decisions) with evergreen questions. ' +
+    (ok.length ? 'At least 2 should fill a gap the competitor headings above leave open. ' : '') +
+    'Each topic is one plain sentence a writer can paste into a brief, specific enough to write 1,200 words on. Do not invent statistics, rule numbers or dates you are not sure of. ' +
+    'Return ONLY JSON: {"ideas":[{"topic":"...","why":"one sentence on why readers want this now","phrase":"the 2 to 5 word search phrase"}]}';
+}
+async function runIdeas() {
+  const hint = $('ideaHint'), out = $('ideaOut'), btn = $('btnIdeas');
+  const sample = await getSample(); if (!sample) { hint.textContent = 'Claude is not available in this view.'; return; }
+  ctl = new AbortController(); btn.disabled = true; hint.textContent = 'Thinking of topics. About 10 to 20 seconds.';
+  try {
+    const j = await askJson(sample, ideaPrompt($('ideaFocus').value.trim()));
+    const ideas = (Array.isArray(j.ideas) ? j.ideas : []).filter((x) => x && x.topic).slice(0, 8).map((x) => ({ topic: String(x.topic), why: String(x.why || ''), phrase: String(x.phrase || '') }));
+    if (!ideas.length) throw new Error('No ideas came back. Try again.');
+    S.ideas = ideas; persist(); renderIdeas(); hint.textContent = 'Click an idea to use it.';
+  } catch (e) { hint.textContent = errCopy(e); } finally { btn.disabled = false; ctl = null; }
+}
+function renderIdeas() {
+  const out = $('ideaOut'); if (!out) return; const ideas = S.ideas || [];
+  if (!ideas.length) { out.classList.add('hidden'); out.innerHTML = ''; return; }
+  out.classList.remove('hidden');
+  out.innerHTML = ideas.map((x, i) => '<div class="idea"><b>' + esc(x.topic) + '</b><p>' + esc(x.why) + (x.phrase ? ' · Search phrase: ' + esc(x.phrase) : '') + '</p><button class="btn ghost sm use" data-idea="' + i + '">Use this topic</button></div>').join('');
+}
+function useIdea(i) {
+  const x = (S.ideas || [])[i]; if (!x) return;
+  $('b_topic').value = x.topic; if (x.phrase) $('b_phrase').value = x.phrase; readBrief(); persist();
+  $('b_topic').scrollIntoView({ behavior: 'smooth', block: 'center' }); $('b_topic').focus({ preventScroll: true });
+  toast('Topic set. Click Research competitors or Write the article.');
+}
+(function bindIdeas() {
+  const b = $('btnIdeas'); if (b) b.addEventListener('click', runIdeas);
+  const o = $('ideaOut'); if (o) o.addEventListener('click', (e) => { const t = e.target.closest('[data-idea]'); if (t) useIdea(+t.dataset.idea); });
+  renderIdeas();
+  // every section of the request starts open
+  document.querySelectorAll('#st-brief details').forEach((d) => { d.open = true; });
 })();
