@@ -19816,6 +19816,370 @@ The Site plan is $15 a month, with no setup fee and no contract. See what it inc
     published: '2026-12-13',
     status: 'published',
   },
+  {
+    slug: 'medical-malpractice-lawyer-website',
+    title: 'Medical Malpractice Lawyer Website: Screening and Trust',
+    description: 'What a medical malpractice lawyer website needs: honest case screening, state merit and notice rules, records help, careful results and a safe intake form.',
+    kind: 'guide',
+    summary: [
+      'Malpractice visitors are often grieving or still sick, and many of the cases a firm hears about are not ones it can take. Say what you look for and how you review a case, kindly and early.',
+      'States add steps before or soon after filing: Texas requires an expert report within 120 days of each defendant’s answer, New York a certificate of merit, Florida 90 days of presuit notice. Explain your state’s version in plain words.',
+      'A records page earns trust. HHS says a provider normally has up to 30 days to give patients their records, with one possible 30-day extension, and may charge only a reasonable fee.',
+      'Results need context. Rule 7.1 comments warn that truthful results can still mislead if they suggest the same outcome for every client. Pair any figure with the facts that drove it.',
+      'The intake form should screen without collecting a medical history: dates, the provider or facility, and a warning not to send records until the firm asks.',
+    ],
+    hero: { src: 'https://images.unsplash.com/photo-1777269749032-d8d458ae594d?auto=format&fit=crop&w=1600&h=1000&q=75', alt: 'An empty hospital corridor with benches along one wall and a row of closed patient room doors' },
+    body: `A medical malpractice lawyer website is read by people at one of the worst points in their lives. A parent whose baby was injured at birth, a man whose cancer was missed for a year, a daughter who lost her mother after a medication error. They arrive with a question that sounds simple ("Do I have a case?") and is, in fact, the hardest question in injury law to answer quickly. The short answer for a firm planning its site: explain honestly how you decide which cases you can take, describe your state's merit and notice rules in plain language, help visitors get their medical records, present results with the facts that produced them, and use an intake form that screens without asking anyone to type their medical history into a web page.
+
+This guide walks through each of those, with the rules that apply and the wording that works.
+
+## Why is a medical malpractice website different from other injury sites?
+
+On a car crash page, most visitors who call have a claim worth reviewing. Malpractice is the opposite. A bad outcome is not the same as negligence, cases need medical experts before they can even be filed in many states, and the cost of preparing one is high, so firms decline many of the inquiries they receive. Your website has to carry that message without sounding cold.
+
+Three things follow from it:
+
+- **Screening is part of the service.** A visitor who learns from your site what a reviewable case usually involves (a departure from accepted care, a real injury caused by it, and a claim still within the deadline) is better prepared for the call, and less hurt if the answer is no.
+- **State procedure matters to the reader.** Visitors hear about "certificates" and "expert reports" from friends and online forums. A page that explains your state's actual steps answers a question they already have.
+- **The other side is a doctor or a hospital.** That changes how you write about cases, people and places, as later sections explain.
+
+The general rules for injury firms still apply, and our guide to a [personal injury lawyer website](/blog/personal-injury-lawyer-website) covers contingency fee wording and solicitation. This guide covers what is specific to malpractice.
+
+## What does a malpractice visitor need to see first?
+
+Before anything else, three answers, ideally on the home page and every case page:
+
+1. **What you handle.** Name the kinds of cases: misdiagnosis and delayed diagnosis, surgical errors, birth injuries, medication errors, anesthesia errors, nursing home neglect if you take it. People search by what happened to them, not by the phrase "medical negligence."
+2. **How a review works.** Who reads their story, whether a doctor or nurse consultant looks at records, roughly how long a first review takes, and whether it costs anything. If you charge nothing for a review, say so; if you do not, say that too.
+3. **That time is limited.** Every state has a deadline for filing, often with special rules for children and for injuries discovered late. You do not need to state a number on every page, and you should not state one you have not checked for your state. You do need to tell visitors not to wait.
+
+Write these in the first paragraph of each page, not below three screens of firm history. A reader who is scared and tired will not scroll to find them.
+
+![A person working on a laptop at a desk with a green stethoscope beside the keyboard](https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&fit=crop&w=1200&q=75)
+
+## Which pages should a medical malpractice law firm website have?
+
+A practical structure for a firm that focuses on malpractice, or a general injury firm with a serious malpractice practice:
+
+- **Home page.** Who you represent, what you handle, how a review works and how to reach you.
+- **One page per case type.** Misdiagnosis, surgical errors, birth injuries, medication errors and so on. Each should open with a plain definition, give a few examples of what goes wrong, and explain what a review of that kind of case looks at.
+- **"How we review a case."** The single most useful page on a malpractice site. Walk through the steps: the first conversation, gathering records, review by a medical professional, the decision, and what happens next either way.
+- **State procedure page.** Your state's merit, expert or notice requirements, in plain language, with a link to the statute.
+- **Medical records page.** How patients request their records and what to expect (more below).
+- **Deadlines page.** What a statute of limitations is, why malpractice deadlines can be tricky, and why to call early. Check every date you publish against your state's statute.
+- **Results page.** Outcomes with context, if your state's rules allow them and your clients agree.
+- **Attorney profiles.** Malpractice clients want to know who will actually handle their case and what medical background the team has, such as a nurse on staff or attorneys who have tried these cases.
+- **Fees page.** How contingency fees work in your state, including any statutory limits on malpractice fees where your state has one.
+- **Contact page.** Phone, form, office address and hours.
+
+If you also take other injury work, keep malpractice pages distinct. A combined "accidents and malpractice" page serves neither visitor well.
+
+## How should your site explain merit certificates, expert reports and presuit notice?
+
+Many states require a lawyer to do something medical before a malpractice case can go forward, and the details vary a great deal. Three large states show the range:
+
+| State | What the law requires | Source |
+| --- | --- | --- |
+| Texas | A claimant must serve an expert report on each physician or health care provider "not later than the 120th day after the date each defendant's original answer is filed." If none is served, the court must dismiss the claim with prejudice and award fees on the defendant's motion. | [Tex. Civ. Prac. & Rem. Code § 74.351](https://texas.public.law/statutes/tex._civ._practice_%26_remedies_code_section_74.351) |
+| New York | The complaint must come with an attorney's certificate stating the attorney reviewed the facts and consulted at least one physician the attorney "reasonably believes is knowledgeable in the relevant issues," and concluded there is "a reasonable basis for the commencement of such action." | [N.Y. CPLR § 3012-a](https://nysenate.gov/legislation/laws/CVP/3012-A) |
+| Florida | After a presuit investigation and before filing, the claimant must notify each prospective defendant. A suit "may not be filed for a period of 90 days after notice is delivered," and the statute of limitations is tolled during that period. | [Fla. Stat. § 766.106](https://m.flsenate.gov/statutes/766.106) |
+
+What does this mean for your website? Two things.
+
+First, a state procedure page helps visitors understand why your review takes time and why you ask for records early. "Texas law requires an expert report soon after a case is filed, so we have a doctor review your records before we file" is a sentence that turns a frustrating delay into a sign of care.
+
+Second, it gives you honest language for declining. "We could not find a qualified physician willing to say the care fell below the standard" is a real reason under these statutes, and explaining it on the site in general terms prepares people for that outcome.
+
+Keep these pages accurate. Link to the statute itself, put a "last reviewed" date on the page, and review it when your legislature meets. A procedure page that describes a repealed rule does more harm than no page.
+
+## How should a malpractice website talk about deadlines?
+
+Carefully. Malpractice deadlines often turn on when the injury was discovered, the patient's age, whether a government hospital was involved, and whether a foreign object was left behind. A single number in a headline ("You have 2 years!") is likely to be wrong for some readers.
+
+Better practice:
+
+- State the general rule for your state with a link to the statute, then list the main exceptions in plain words.
+- Say clearly that claims against public hospitals or government employees can have much shorter notice requirements, if that is true in your state.
+- End every deadline section with the same instruction: call now, because the firm needs time to get records and an expert review before the deadline.
+- Never imply a visitor's claim is still open. You do not know until you review it.
+
+## Should your website help people get their medical records?
+
+Yes, and it is one of the most useful things a malpractice site can do. Records are the first thing a reviewer needs, and patients often do not know they have a legal right to them.
+
+The U.S. Department of Health and Human Services explains that right on its [right to access page](https://www.hhs.gov/hipaa/for-individuals/right-to-access/): a doctor "normally has up to 30 days to provide you a copy," may charge "a reasonable fee," and the fee "may not be a per page fee" if the records are stored electronically. Patients can also ask their provider to send their information directly to others. HHS's [timing FAQ for providers](https://www.hhs.gov/hipaa/for-professionals/faq/how-timely-must-a-covered-entity-be/index.html) adds that a provider may take up to an additional 30 calendar days if it gives the patient a written statement of the reasons for the delay within the first 30.
+
+A good records page:
+
+- Explains in a few sentences what records are and which ones matter (the chart, imaging, lab results, nursing notes, billing records).
+- Tells the visitor they can request their own records and links to HHS's page.
+- Says whether your firm requests records for clients after they sign, so they do not have to.
+- Asks visitors not to email or upload records until the firm has agreed to review the case, and explains why: confidentiality and conflict checks.
+
+![An empty hospital bed in a quiet patient room with medical equipment on the wall](https://images.unsplash.com/photo-1538108149393-fbbd81895907?auto=format&fit=crop&w=1200&q=75)
+
+## How should you write about doctors and hospitals on your site?
+
+Malpractice firms are tempted to write news-style posts about local hospitals and named physicians. Be careful. A post that names a doctor and describes a claim as fact before any finding can create risk for the firm and for your client's case, and an accusation that turns out to be wrong is hard to take back once it is indexed and quoted.
+
+Safer patterns:
+
+- **Write about kinds of errors, not people.** "How delayed sepsis diagnosis happens in emergency rooms" is useful, findable and fair.
+- **When you discuss a public case,** link to the court record or official source, describe what was alleged or decided accurately, and avoid adjectives.
+- **Describe your own results without naming providers** unless the outcome is public and your client agrees.
+- **Do not build pages around a hospital's name** to catch people searching for it. Beyond the fairness problem, Google's [spam policies](${SPAM}) warn against pages made mainly to rank for searches rather than to help people.
+
+## How should results, settlements and reviews appear?
+
+Malpractice outcomes can be large, and firms want to show them. Most states allow it, with conditions. The Massachusetts version of Rule 7.1 is typical: a lawyer "shall not make a false or misleading communication," and [comment 3](https://www.mass.gov/supreme-judicial-court-rules/rules-of-professional-conduct-rule-71-communications-concerning-a-lawyers-services) says a truthful report of results "may be misleading if presented so as to lead a reasonable person to form an unjustified expectation that the same results could be obtained for other clients in similar matters." It also says an appropriate disclaimer "may preclude a finding" that a statement misleads. Check your own state's rule, which may require specific disclaimer language or filing.
+
+In practice:
+
+- Describe each result with its facts: the kind of error, the injury, and whether it was a verdict or settlement.
+- Note that results depend on each case's facts and do not predict future outcomes, in whatever words your state requires.
+- Many settlements have confidentiality terms. Only publish what the agreement and your client allow.
+- Testimonials need the client's permission. Do not write them yourself, and do not add review star markup for reviews you collected on your own site.
+
+## What should a malpractice intake form ask, and what should it never ask?
+
+The form has two jobs: give the firm enough to decide whether to call back today, and protect the visitor's privacy. Medical detail can wait for the phone call.
+
+**Ask:**
+
+- Name, phone and email, and the best time to call.
+- Approximately when the treatment happened.
+- The name of the doctor, hospital or facility involved, for a conflict check.
+- In a sentence or two, what happened, with a prompt like "a short summary is enough."
+- Whether the patient is the person filling in the form, and if not, their relationship.
+
+**Do not ask for:**
+
+- Diagnoses, medications or a full medical history.
+- Uploads of records, photos or bills.
+- Insurance policy numbers or Social Security numbers.
+
+Add a short note above the button: "Please don't send medical records or detailed health information through this form. If we can help, we'll tell you how to share them securely." And say what happens next: who will call, and roughly when.
+
+> **Tip:** If you want a reviewable case pipeline, measure how many form submissions turn into reviews. A form that collects less detail but gets more people on the phone usually beats a long one.
+
+If your current site cannot do this without a developer, that is a fixable problem. SaySites will rebuild your existing site as a [free redesign](/redesign) so you can see the structure in this guide with your own attorneys and case types before you decide anything.
+
+## How do medical malpractice firms show up in Google and AI answers?
+
+The same way any firm does, with a few malpractice-specific points.
+
+**Local search.** Most clients still want a lawyer licensed in their state. Keep your Google Business Profile accurate, with the firm's real name and office address. Google's [Business Profile guidelines](${GBP_GUIDELINES}) say not to add unnecessary information to the business name, so the firm's name is fine and a name stuffed with "malpractice lawyer" is not. Google says local results are mainly based on relevance, distance and popularity ([how local ranking works](${LOCAL_RANKING})).
+
+**Pages that answer real questions.** People search "can I sue for misdiagnosis," "how long do I have to file a malpractice claim in Texas," "birth injury lawyer near me." A page that answers the question in its first paragraph and then explains is what Google's guidance on [helpful, people-first content](${HELPFUL}) describes, and it is also what AI answer tools can quote accurately. Our guide to [writing pages AI answers can quote](/blog/write-pages-ai-answers-can-quote) shows the pattern, and [how AI Overviews treat law firms](/blog/google-ai-overviews-for-law-firms) covers what to expect.
+
+**Structured data.** Describe the firm with [LegalService](https://schema.org/LegalService) markup and mark up only what the page shows. Google's [local business structured data guide](${LOCAL_SD}) explains the fields.
+
+**No city doorway pages.** Separate pages for every town you might take a case from, with only the name swapped, are the kind of scaled pages Google's [spam policies](${SPAM}) describe. Write location pages only for real offices.
+
+## Medical malpractice website checklist
+
+- [ ] Each case type has its own page that opens with a plain definition
+- [ ] A "how we review a case" page explains every step, including declines
+- [ ] Your state's merit, expert or notice rule is explained and linked to the statute
+- [ ] Deadline pages give the general rule, the main exceptions and a "call now" message
+- [ ] Every date and number on the site is checked against your state's law
+- [ ] A medical records page explains patients' rights and links to HHS
+- [ ] No posts that accuse named doctors or hospitals of malpractice as fact
+- [ ] Results include their facts and your state's required disclaimer
+- [ ] Settlement details are published only where agreements and clients allow
+- [ ] Testimonials are real, permitted and not marked up with review stars
+- [ ] The intake form asks for dates, the provider and a short summary only
+- [ ] A note on the form asks visitors not to send records or health details
+- [ ] Attorney profiles name who handles malpractice cases and the team's medical support
+- [ ] A Google Business Profile with the firm's real name and office
+- [ ] LegalService structured data that matches the page
+
+## How SaySites builds a medical malpractice firm website
+
+SaySites is a website builder for small businesses with plans made for law firms. The Law Firm Starter plan gives a malpractice practice the structure in this guide: a page for each practice area you list, attorney profiles, office pages and a consultation form on every page. On a malpractice page, SaySites suggests the injury intake questions (what happened, when it happened, whether the person has seen a doctor, and the name of the other person or company involved, so you can run a conflict check before you call back), and you choose whether to turn them on. Every question is optional, so nobody is stopped from sending the form.
+
+Search engines read the firm as a LegalService and each attorney as a Person, through structured data built only from what the page shows. Every page must pass a 95+ speed check before it goes live. You keep the site current by asking in plain words, such as "add a page explaining Florida's 90-day presuit notice and link the statute," and each change waits as a draft until you approve it. Results, fees and credentials come only from you: SaySites never invents them and never promises rankings or a number of new cases. New inquiries arrive in a leads pipeline where your team can call back, add notes and set follow-ups.
+
+The Law Firm Starter plan is $79 a month or $790 a year. See what every plan includes on the [pricing page](/pricing) and how firm sites are built on [websites for law firms](/websites-for/law-firms). For the pages every firm needs, use our [law firm website checklist](/blog/law-firm-website-checklist), and for writing case pages that convert, see [practice area pages that earn calls](/blog/practice-area-page-that-earns-calls). When you are ready, [start a 7-day free trial](/signup) and draft your case review page today, or [request a free redesign](/redesign) and see your current site rebuilt first.`,
+    faq: [
+      { q: 'What pages should a medical malpractice lawyer website have?', a: 'A home page, one page per case type (misdiagnosis, surgical errors, birth injuries, medication errors), a page explaining how the firm reviews a case, a page on your state’s merit or notice rules, a medical records page, a deadlines page, results with context, attorney profiles, a fees page and a contact page. The case review page is often the most useful one, because it explains why many inquiries are declined.' },
+      { q: 'Should a malpractice firm explain why it turns down cases?', a: 'Yes, in general terms. Many states require a medical expert’s support before or soon after filing, such as Texas’s expert report or New York’s certificate of merit, and preparing a case is costly. Explaining that a bad outcome is not always negligence, and that a doctor reviews records before the firm decides, prepares visitors for either answer and makes the firm look careful rather than cold.' },
+      { q: 'What is a certificate of merit in a medical malpractice case?', a: 'It is a statement, required in some states, that a lawyer reviewed the case with a qualified medical professional before filing. In New York, CPLR 3012-a requires the attorney to certify consulting at least one knowledgeable physician and concluding there is a reasonable basis for the suit. Texas instead requires an expert report within 120 days after each defendant answers. Rules differ by state, so link yours.' },
+      { q: 'How long does a hospital have to give a patient their records?', a: 'Under HIPAA, HHS says a provider normally has up to 30 days to give patients a copy of their records. It may take up to 30 more days if it tells the patient in writing, within the first 30, why it needs the extra time. The provider may charge a reasonable fee, and not a per-page fee for electronic records. A records page on your site can explain this.' },
+      { q: 'Can a malpractice law firm post settlement amounts on its website?', a: 'Usually, if your state’s rules, the settlement terms and the client allow it. Rule 7.1 comments in most states warn that truthful results can still mislead if they suggest every client will get the same outcome, and an appropriate disclaimer helps. Describe the facts behind each result, add any wording your state requires, and leave out anything covered by a confidentiality agreement.' },
+      { q: 'What should a malpractice contact form ask?', a: 'Name and contact details, roughly when the treatment happened, the doctor or facility involved for a conflict check, a short summary of what happened, and whether the person filling it in is the patient. Do not ask for diagnoses, medications, record uploads or Social Security numbers. Add a note asking visitors not to send health details until the firm explains how to share them securely.' },
+      { q: 'Is it safe to blog about local hospitals and doctors?', a: 'Write about kinds of errors rather than named people. A post explaining how delayed diagnoses happen is useful and fair; a post accusing a named doctor before any finding can create risk for the firm and the client. When you discuss a public case, link the court record and describe what was alleged or decided accurately. Avoid pages built around a hospital’s name to attract its searches.' },
+      { q: 'How much does a SaySites website for a malpractice firm cost?', a: 'The Law Firm Starter plan is $79 a month or $790 a year after a 7-day free trial. It includes practice area pages, attorney profiles, office pages, a consultation form on every page with optional injury intake questions, structured data, hosting and a leads pipeline. You can also request a free redesign to see your current site rebuilt with your own case types first.' },
+    ],
+    about: ['Medical malpractice lawyer website', 'Attorney advertising', 'Certificate of merit', 'HIPAA right of access'],
+    published: '2026-12-15',
+    status: 'published',
+  },
+  {
+    slug: 'boston-plumber-website-design',
+    title: 'Boston Plumber Website Design: License Numbers and Permits',
+    description: 'Build a Boston plumbing website that follows Massachusetts law: license number in every ad, honest license wording, ISD permits and BWSC lead service lines.',
+    kind: 'guide',
+    summary: [
+      'Massachusetts law says any sign, listing or advertisement of a master or journeyman plumber must contain the plumber’s designation and license number. A website counts: put both in the header or footer of every page.',
+      'Only master and journeyman plumbers licensed by the state Board may do plumbing work, and apprentices work under their direct supervision. Describe each team member by the license they actually hold.',
+      'Boston issues plumbing and gas permits only to licensed contractors through ISD’s online portal, and the licensed contractor must be on site for the inspection. Say plainly that you pull the permit.',
+      'The Boston Water and Sewer Commission replaces qualifying lead service pipes at no cost to the owner, but only when the owner agrees to have BWSC do the work. Don’t imply you run that program.',
+      'The state’s HIC guidance lists plumbing as work done by licensed trades, not under Home Improvement Contractor registration. Show the license that applies, not a registration you don’t need.',
+    ],
+    hero: { src: 'https://images.unsplash.com/photo-1780752930209-3b77105e5f3c?auto=format&fit=crop&w=1600&h=1000&q=75', alt: 'Downtown Boston skyline seen from the harbor, with boats moored in the foreground' },
+    body: `A Boston plumber's website has a short list of legal requirements and a long list of chances to earn trust. The legal part is specific to Massachusetts: state law requires your designation and license number on every sign, listing and advertisement, the state Board decides who may do plumbing work at all, and the City of Boston issues permits only to licensed contractors. The trust part comes from showing homeowners and landlords, quickly, that you are licensed, that you handle the permit, and that you understand the older homes and water systems they live with. The short answer for a plumbing company planning a site: put your license type and number on every page, describe each team member by the license they hold, explain permits and inspections in plain words, handle the lead service line question honestly, and set up Google Business Profile as a service-area business if customers don't visit your shop.
+
+Here is how each of those works, with the rules behind them.
+
+## What does Massachusetts law require on a plumber's website?
+
+The core rule is in the state's plumbing statute. [M.G.L. chapter 142, section 3](https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXX/Chapter142/Section3) says any sign, listing or advertisement of a master plumber must "contain his designation and license number," and the same requirement covers journeyman plumbers. The Board's regulations repeat it as a disciplinary matter: [248 CMR 3.06](https://www.law.cornell.edu/regulations/massachusetts/248-CMR-3-06) lists advertising practices that are "considered fraudulent, false, deceptive or misleading and are prohibited," including any sign, listing or advertisement "which does not contain his or her designation and license number."
+
+The state's [consumer fact sheet for plumbers and gas fitters](https://www.mass.gov/info-details/plumbers-and-gas-fitters-consumer-fact-sheet) puts it simply for homeowners: "license type and number must be shown on any sign, listing, or advertisement." Your website is an advertisement, and so are your Google Business Profile, your social media pages and any directory listing.
+
+What that means in practice:
+
+- **Every page, not just the About page.** Put "Master Plumber, License No. 12345" (with your real designation and number) in the site header or footer, so it appears on every page someone might land on from a search.
+- **Use the exact designation.** Master Plumber, Journeyman Plumber, Master Gas Fitter and so on, as your license reads.
+- **Match it everywhere.** The license number on your site should match your truck, your estimates, your Google Business Profile and your directory listings. Inconsistent numbers make careful customers hesitate.
+- **No inflated claims.** The same regulation bars advertising that "contains a misrepresentation of facts or false statements" about a licensee's skills or qualifications. "Boston's best plumber" is an opinion you can't prove; "licensed master plumber, 15 years in Dorchester" is a fact you can, if it's true.
+
+The regulation also says a licensee "shall not provide any services beyond the scope of their Board issued license(s)." If you hold a plumbing license but not a gas fitting license, don't list gas line work as a service unless a properly licensed person on your team does it.
+
+## Master, journeyman, apprentice: how should your site describe the team?
+
+Homeowners rarely know the difference, and a short explanation on your About page helps them. The state's fact sheet says "only a master or journeyman plumber examined and licensed by the Board" can do plumbing work in a home or business, and an apprentice is "registered with the Board and works under the direct supervision of a master or journeyman plumber." It describes a master as someone who "has worked for a minimum of one year as a journeyman" and keeps a regular place of business where the license is displayed, and a journeyman as someone who "has worked for three years as an apprentice," with 300 hours of theory.
+
+On your site:
+
+- **Team pages should name each person's license.** "Maria, Journeyman Plumber" or "Kevin, Apprentice (works under our master plumber)" is honest and reassuring.
+- **Don't call apprentices plumbers** in captions or bios, and don't describe the whole team as "master plumbers" unless every one of them is.
+- **Tell customers how to check.** The fact sheet tells consumers to verify licensure with the Board. A line like "You can verify our license with the Massachusetts Board of State Examiners of Plumbers and Gas Fitters" shows confidence.
+
+![Red brick row buildings along a Boston street on a clear day](https://images.unsplash.com/photo-1522031087282-e821539000b9?auto=format&fit=crop&w=1200&q=75)
+
+## Does a plumbing business need its own license, and whose name goes on the site?
+
+Often, yes. Under [248 CMR 3.03](https://law.cornell.edu/regulations/massachusetts/248-CMR-3-03), businesses "that have plumbing or gas fitting employees are required to maintain a business license," while "individuals practicing under their own name or a DBA do not require a business license." Business licenses are issued to an applicant who is a master plumber or master gas fitter.
+
+For your website, this means:
+
+- If you operate as a company with employees, show the business license as well as the master plumber's license, in the form the Board issued them.
+- If you are a solo plumber working under your own name or a DBA, your individual license number is the one to show.
+- Use the business name exactly as licensed and registered. A site called "Back Bay Plumbing Pros" for a business licensed as "Sullivan Plumbing LLC" confuses customers and can confuse Google too.
+
+## Do Boston plumbers need Home Improvement Contractor registration?
+
+For plumbing itself, the state says generally not. The Massachusetts [HIC contractor resources page](https://www.mass.gov/info-details/hic-contractor-resources) explains that contractors doing residential work on existing owner-occupied homes of one to four units must register as Home Improvement Contractors, but its job chart marks plumbing as not requiring HIC registration, with the note "By licensed trades, as required by law." The chart is labeled general guidance, so check your own situation if you also do remodeling work such as tile, carpentry or full bathroom renovations, which can bring HIC registration into play.
+
+If you do hold an HIC registration because you take on broader renovation work, the same page says advertising for residential contracting must contain the registration number. In that case, show both numbers and make clear which work each covers.
+
+## What should a Boston plumber's site say about permits?
+
+Permits are one of the clearest ways to separate a licensed plumber from an unlicensed one, and Boston's rules make the point for you.
+
+The city's [plumbing permit page](https://www.boston.gov/permitting/permits/plumbing-permit) says "Plumbing permits are available to licensed contractors only," issued by the Inspectional Services Department, and tells homeowners they "must hire a licensed contractor to apply for the permit and complete the work." The [gas permit page](https://www.boston.gov/permitting/permits/gas-permit) says the same for gas work. Applications go through ISD's online portal with a copy of the trade license, proof of liability insurance and a workers' compensation affidavit. The city says work must not begin before the permit is issued, and that "the licensed contractor must be onsite during the inspection."
+
+At the state level, the fact sheet notes that permits are issued only to licensed plumbers, and that minor repairs such as "fixing a leaky faucet" don't need one.
+
+How to use this on your site:
+
+- **A short "Permits and inspections" section** on each service page that usually needs one (water heater replacement, new fixtures, repiping, gas appliance hookups): "We pull the permit with Boston ISD and are on site for the inspection."
+- **An FAQ that answers the question homeowners actually ask:** "Do I need a permit for this?" Say which jobs usually do and which minor repairs usually don't, and that you'll tell them before work starts.
+- **No promises about timelines you don't control.** Say you apply promptly; don't promise the city will issue a permit by a certain day.
+- **If you work outside Boston,** note that Cambridge, Somerville, Quincy and other towns have their own permit offices, and that you pull permits wherever you work.
+
+## How should you talk about lead service lines in Boston?
+
+Lead is a real concern for Boston homeowners and landlords, and the Boston Water and Sewer Commission runs a program that every plumber's site should describe accurately.
+
+According to BWSC's [Lead Replacement Incentive Program page](https://www.bwsc.org/environment-education/lead-your-water/lead-replacement-incentive-program), "the lead replacement will come at no cost to the owner" for qualifying properties. Eligibility includes that "the property owner agrees to have the work done by BWSC," a service pipe of 2 inches or smaller that contains lead, and an active water and sewer account that isn't delinquent. BWSC says work is generally done from April to October, subject to availability, and owners apply through its Lead Hotline.
+
+That shapes what you can honestly say:
+
+- **Don't imply you're part of the program** unless BWSC has told you so. Under the program as BWSC describes it, BWSC does the work. A page titled "Free lead pipe replacement" on a private plumber's site misleads.
+- **Do point customers to it.** "If your service line contains lead, BWSC may replace it at no cost to you. Here's their page." That kind of honesty builds the trust that wins the next job.
+- **Explain what you do offer.** Inspecting the plumbing inside the home, identifying lead or galvanized pipe in the building, replacing interior piping and fixtures, or handling a service line for owners who don't qualify or choose not to use the program.
+- **Avoid health claims you can't support.** Link to official sources for health information rather than writing your own.
+
+![A hand turning on a kitchen faucet over a sink](https://images.unsplash.com/photo-1542013936693-884638332954?auto=format&fit=crop&w=1200&q=75)
+
+## Which pages should a Boston plumbing website have?
+
+Boston homeowners search by problem and by neighborhood: "burst pipe Dorchester," "water heater replacement Jamaica Plain," "emergency plumber South Boston." A site built around those searches, with real substance on each page, tends to serve customers best.
+
+**Core pages:**
+
+- **Home.** What you do, where you work, your license line, a tap-to-call button and a short request form.
+- **One page per service.** Emergency repairs, drain cleaning, water heaters, fixture installation, repiping, gas line work if licensed for it, and backflow testing if you're certified. Each should say what the job involves, whether it usually needs a permit, and how you price it (fixed price, hourly, or estimate first).
+- **Service area page.** List the neighborhoods and nearby towns you actually serve. A single honest page with real details (response times, parking realities in dense neighborhoods, whether you work in condos and multi-family buildings) helps more than a stack of thin neighborhood pages.
+- **About and team.** Who you are, licenses, insurance, and photos of your real crew and trucks.
+- **Emergency page.** What to do while waiting: where the main shutoff usually is, how to shut off a water heater, when to call the gas company first. Keep it practical, and tell people to call the gas utility or 911 if they smell gas.
+- **Reviews.** Real customer reviews, with permission, or links to your Google reviews.
+- **Contact.** Phone, form, hours, and whether you answer after hours.
+
+**On multi-family buildings.** Boston has many two- and three-family houses and condo buildings, where a leak in one unit becomes a problem in another. If you work with landlords, condo associations or property managers, give them their own page: how you schedule access, how you invoice, whether you handle shared systems.
+
+**On languages.** If members of your team speak Spanish, Portuguese, Haitian Creole, Vietnamese or another language well enough to serve customers in it, say so on the site, and consider a page in that language. Only do it if someone can actually answer the phone in that language.
+
+**What not to build.** Don't create dozens of near-identical "Plumber in [Neighborhood]" pages with only the name changed. Google's [spam policies](${SPAM}) describe doorway abuse as pages created to rank for specific, similar searches that lead people to pages less useful than the final destination. One genuine service area page, plus service pages that mention specific neighborhoods where you have real experience, is the honest version.
+
+If your current site is missing most of this, you don't have to start from nothing. SaySites will rebuild your existing site as a [free redesign](/redesign) so you can see your services, license line and service area laid out this way before you decide.
+
+## How should a Boston plumber set up Google Business Profile?
+
+Most plumbers go to the customer, so Google treats them as service-area businesses. Google's [service area guidance](${SERVICE_AREAS}) says a business that serves customers at their locations can list a service area, and says that if you don't serve customers at your business address, you should remove the address from your profile. Google also says the boundaries of your overall area shouldn't be more than about 2 hours of driving time from where your business is based.
+
+A few points that matter for Boston plumbers:
+
+- **Use your real business name.** Google's [Business Profile guidelines](${GBP_GUIDELINES}) don't allow unnecessary information in the name, so "Sullivan Plumbing" is right and "Sullivan Plumbing Emergency Plumber Boston 24/7" isn't.
+- **Show hours you actually keep.** If you take emergency calls overnight, set your hours to match and say so on the site. If you don't, don't imply it.
+- **Ask for reviews the right way.** Google's [review guidance](${REVIEW_TIPS}) says offering incentives, like free or discounted services, in exchange for reviews is considered fake engagement. A short text after the job with a direct link is enough. Our guide on [asking for Google reviews](/blog/ask-for-google-reviews-the-right-way) covers the details.
+- **Put your license number in the description,** consistent with your website, since Massachusetts treats listings as advertising too.
+
+Google says local results are mainly based on relevance, distance and popularity ([how local ranking works](${LOCAL_RANKING})). A complete profile, consistent details and steady real reviews help with popularity; a clear website helps with relevance. For more on profiles without a storefront, see our guide to [service-area businesses on Google](/blog/service-area-business-google).
+
+**Structured data.** On the site, describe the business with [Plumber](https://schema.org/Plumber) structured data, a type of local business. Google's [local business structured data guide](${LOCAL_SD}) explains the fields. Include only details that appear on the page: name, phone, hours and service area.
+
+## Boston plumbing website launch checklist
+
+- [ ] License designation and number in the header or footer of every page
+- [ ] Business license shown too, if your company has plumbing employees
+- [ ] Each team member described by the license they actually hold
+- [ ] No services listed beyond the scope of your licenses, including gas work
+- [ ] No "best" or "top" claims you can't prove
+- [ ] A permits section on every service page that usually needs one
+- [ ] An FAQ on which jobs need a Boston ISD permit
+- [ ] An accurate lead service line page that points to BWSC's program
+- [ ] One genuine service area page instead of thin neighborhood copies
+- [ ] A landlord and condo association page if you serve them
+- [ ] An emergency page with shutoff tips and gas safety guidance
+- [ ] Real photos of your crew, trucks and work
+- [ ] Google Business Profile as a service-area business, address removed if customers don't visit
+- [ ] License number in your Google Business Profile description and every directory listing
+- [ ] Plumber structured data that matches the page
+
+## How SaySites helps Boston plumbers
+
+SaySites is a website builder for small businesses, and plumbers get a site laid out for how homeowners hire: a page for each service, a tap-to-call number, and a job request form whose optional questions ask how soon the customer needs you, the ZIP code of the job, and whether they own or rent the property, so you can tell an emergency from a quote and a landlord from a tenant before you call back. Your site tells search engines in structured data that you're a Plumber, with your name, phone number and hours. Ask Sofie, the SaySites assistant, to "add Master Plumber License No. 12345 to the footer," and it appears on every page. Every page must pass a 95+ speed check before it goes live, so the site loads quickly on a phone in a flooded basement.
+
+Licenses, prices and reviews come only from you. SaySites never invents them and never promises rankings or a number of calls. New requests land in a leads pipeline where you can see each job, add notes and follow up.
+
+The Site plan is $15 a month or $150 a year, hosting included, and you can see everything on the [pricing page](/pricing) and how plumbing sites are built on [websites for plumbers](/websites-for/plumbers). For the pages every trade site needs, use our [home service website checklist](/blog/home-service-website-checklist), and for what local search looks at, read [how Google picks local businesses](/blog/how-google-picks-local-businesses). When you're ready, [start your 7-day free trial](/signup) and put your license line on every page today, or [request a free redesign](/redesign) and see your current site rebuilt first.`,
+    faq: [
+      { q: 'Does a Massachusetts plumber have to show a license number on a website?', a: 'Yes. Massachusetts law says any sign, listing or advertisement of a master or journeyman plumber must contain the plumber’s designation and license number, and the Board’s regulation 248 CMR 3.06 treats leaving it off as prohibited advertising. A website is an advertisement, so put your designation and number in the header or footer of every page, and on your Google Business Profile and directory listings.' },
+      { q: 'Who is allowed to do plumbing work in a Boston home?', a: 'Only a master or journeyman plumber licensed by the Massachusetts Board of State Examiners of Plumbers and Gas Fitters. Apprentices may work, but they are registered with the Board and must be under the direct supervision of a master or journeyman. A plumber’s website should describe each person by the license they actually hold, and invite customers to verify the license with the Board.' },
+      { q: 'Do I need a permit for plumbing work in Boston?', a: 'Many jobs do. Boston’s Inspectional Services Department issues plumbing and gas permits to licensed contractors only, so a homeowner must hire a licensed contractor to apply and do the work, and the contractor must be on site for the inspection. The state notes that minor repairs, such as fixing a leaky faucet, don’t need a permit. A good plumber will tell you which applies before starting.' },
+      { q: 'Does BWSC replace lead service lines for free?', a: 'The Boston Water and Sewer Commission says qualifying lead replacements come at no cost to the owner. Eligibility includes agreeing to have BWSC do the work, a service pipe of 2 inches or smaller that contains lead, and an active account that isn’t delinquent. Work is generally done April to October, subject to availability. Owners apply through BWSC’s Lead Hotline, not through a private plumber.' },
+      { q: 'Do Boston plumbers need Home Improvement Contractor registration?', a: 'Generally not for plumbing itself. The state’s HIC guidance marks plumbing as work done by licensed trades rather than under HIC registration. A plumbing company that also takes on broader remodeling, such as tile or carpentry for full bathroom renovations, should check whether registration applies, and if it holds an HIC number, show it in advertising for that residential work.' },
+      { q: 'Should a Boston plumber make a page for every neighborhood?', a: 'Not near-identical copies. Google’s spam policies describe doorway abuse: pages created to rank for specific, similar searches that are less useful than the final destination. One honest service area page listing the neighborhoods and towns you serve, plus service pages that mention places where you have real experience, serves customers better. Add a separate page only when you have something different to say, such as a second shop.' },
+      { q: 'How much does a SaySites website for a plumber cost?', a: 'The Site plan is $15 a month or $150 a year after a 7-day free trial, with hosting included. It includes a page for each service, a tap-to-call number, a job request form that asks about urgency, the job ZIP code and whether the customer owns or rents, Plumber structured data and a leads pipeline. You can also request a free redesign to see your current site rebuilt first.' },
+    ],
+    about: ['Plumber websites', 'Massachusetts plumbing license rules', 'Boston plumbing permits', 'Boston, Massachusetts'],
+    published: '2026-12-15',
+    status: 'published',
+  },
   // The pillar guides, one a day after these (lib/articles-pillars).
   ...PILLAR_ARTICLES,
 ]
