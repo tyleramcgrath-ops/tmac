@@ -20180,6 +20180,387 @@ The Site plan is $15 a month or $150 a year, hosting included, and you can see e
     published: '2026-12-15',
     status: 'published',
   },
+  {
+    slug: 'truck-accident-lawyer-website',
+    title: 'Truck Accident Lawyer Website: FMCSA Evidence Pages',
+    description: 'What a truck accident lawyer website needs: pages on federal trucking records and how long they last, carrier lookups, careful specialist claims and intake.',
+    kind: 'guide',
+    summary: [
+      'Truck crash clients need to understand one thing fast: the carrier keeps records, and federal rules let some of them go after months, not years. A page that explains this earns the call.',
+      'Federal retention periods differ by record: six months for hours-of-service logs and supporting documents, three years for the carrier’s accident register, longer for driver files.',
+      'Help visitors identify the carrier. Interstate trucks need a USDOT number, and FMCSA’s free Company Snapshot can be searched by that number, an MC number or a company name.',
+      'Say "certified" or "specialist" only if it is true and named. The National Board of Trial Advocacy certifies lawyers in Truck Accident Law, and state boards decide whether that certification can be advertised.',
+      'The intake form should ask what a truck case turns on: the date, where it happened, the company name or USDOT number if the visitor saw it, and whether police came.',
+    ],
+    hero: { src: 'https://images.unsplash.com/photo-1741495515999-0567609a236e?auto=format&fit=crop&w=1600&h=1000&q=75', alt: 'A row of tractor-trailer cabs in white, blue, navy and red parked side by side in a paved lot' },
+    body: `A truck accident lawyer website has a job that a general injury site does not: it has to explain, in plain words and quickly, why the first weeks after a commercial truck crash matter so much. The short answer for a firm planning one: build pages around the evidence a trucking case depends on (driver logs, electronic logging data, maintenance files, post-crash drug and alcohol tests), say accurately how long federal rules require carriers to keep each one, help visitors identify the trucking company, describe your experience without unsupported "specialist" claims, and use an intake form that collects the facts that let you act the same day.
+
+This guide covers each of those, with the federal rules linked so you can check every number before it goes on your site.
+
+## Why does a truck accident practice need its own website, not one page on an injury site?
+
+Most injury firms have a "truck accidents" page. A firm that wants truck cases needs more, because the people who search for a truck accident lawyer have questions a car crash page never answers:
+
+- **Who is responsible?** A car crash usually has one driver and one insurer. A truck crash can involve the driver, the motor carrier, the company that owns the trailer, the shipper that loaded it and a maintenance shop. Visitors want to know whether "the company" can be held responsible, and a good page explains how that depends on the facts.
+- **What records exist?** Interstate trucking runs on federal paperwork. Visitors who learn that logs, inspection reports and test results exist, and that some can be discarded after a set period, understand why calling early is in their interest.
+- **How much insurance is there?** Federal rules set minimum liability coverage for interstate carriers. People often ask whether a trucking company "has enough" to pay for a serious injury, and you can explain the minimums accurately without promising anything.
+
+Our guide to a [personal injury lawyer website](/blog/personal-injury-lawyer-website) covers fees, results, reviews and the line between advertising and solicitation for every kind of injury firm. This guide covers what is specific to trucking, so you can build pages that a general injury site does not have.
+
+## Which pages should a truck accident lawyer website have?
+
+Plan the site around the questions above. A practical structure:
+
+| Page | What it answers |
+|---|---|
+| Home | Who you help, where you take cases, how a free review works, how to reach you now |
+| One page per crash type you handle | Jackknife, rollover, underride, wide-turn, rear-end, cargo spill and brake failure crashes: what usually causes them and what evidence matters |
+| Trucking evidence and deadlines | Which records carriers keep, how long federal rules require them to keep each, and what your firm does to preserve them |
+| Who can be responsible | Driver, motor carrier, trailer owner, shipper, broker, maintenance company, in general terms with "depending on the facts" |
+| Federal trucking rules in plain words | Hours of service, driver qualification, drug and alcohol testing, inspections, insurance minimums |
+| Finding the trucking company | How to read the door of the cab, how to search FMCSA's Company Snapshot |
+| What to do after a truck crash | Photos, the police report, medical care, not signing statements for the carrier's insurer |
+| Attorney profiles | Trucking cases handled, trials, certifications with the certifier named |
+| Results | Each with the facts behind it and the disclaimer your state requires |
+| Contact | A short form and a phone number that is answered |
+
+Each crash type page should stand on its own and be written from real experience: what you look for first in an underride case is different from what you look for in a cargo spill. Our guide to [writing practice area pages that earn calls](/blog/practice-area-page-that-earns-calls) shows how to structure them so each page answers its own question instead of repeating the same three paragraphs.
+
+![A flatbed tractor-trailer climbing a two-lane road past a dry hillside and a yellow curve warning sign](https://images.unsplash.com/photo-1734903251828-b8d4c0423e56?auto=format&fit=crop&w=1200&q=75)
+
+## What federal records should your evidence page explain?
+
+This is the page that sets a trucking firm apart. Interstate motor carriers are governed by the Federal Motor Carrier Safety Regulations, and several of them require carriers to create and keep records that matter in a crash case. Explain each in a sentence or two, link the regulation, and avoid overstating what any rule requires.
+
+**Hours-of-service records.** Drivers record their duty status, usually through an electronic logging device. Under [49 CFR 395.8(k)(1)](https://www.ecfr.gov/current/title-49/subtitle-B/chapter-III/subchapter-B/part-395/subpart-A/section-395.8), carriers must keep records of duty status and supporting documents "for a period of not less than 6 months from the date of receipt." FMCSA repeats the point in its own [answer on record retention](https://www.fmcsa.dot.gov/hours-service/elds/how-long-must-motor-carriers-retain-records-duty-status-rods-and-supporting): "motor carriers must retain RODS and supporting documents for six months from the date of receipt."
+
+**Post-crash drug and alcohol tests.** Under [49 CFR 382.303](https://www.ecfr.gov/current/title-49/subtitle-B/chapter-III/subchapter-B/part-382/subpart-C/section-382.303), an employer must test a surviving driver after a crash that involved a death. After a crash where someone was treated away from the scene, or a vehicle had to be towed, testing is required only if the truck driver received a citation for a moving violation: within 8 hours for the alcohol rule and within 32 hours for the drug rule. The timing is strict. If an alcohol test is not given within eight hours, or a drug test within 32 hours, the employer must stop trying and record why. Your page can say plainly that whether a test was required, and whether it happened, is one of the first things you ask about.
+
+**The carrier's accident register.** [49 CFR 390.15](https://www.law.cornell.edu/cfr/text/49/390.15) requires motor carriers to keep an accident register "for 3 years after the date of each accident," listing the date, the place, the driver's name, injuries, fatalities and whether hazardous materials were released, along with copies of accident reports required by states or insurers.
+
+**Driver qualification files.** Under [49 CFR 391.51](https://www.ecfr.gov/current/title-49/subtitle-B/chapter-III/subchapter-B/part-391/subpart-F/section-391.51), each driver's qualification file must be kept "for as long as a driver is employed by that motor carrier and for three years thereafter."
+
+**Inspection and maintenance records.** [49 CFR 396.3(c)](https://www.law.cornell.edu/cfr/text/49/396.3) requires these records to be kept "for a period of 1 year and for 6 months after the motor vehicle leaves the motor carrier's control."
+
+A short table helps readers see the differences at a glance:
+
+| Record | Federal rule | How long the carrier must keep it |
+|---|---|---|
+| Duty status logs and supporting documents | 49 CFR 395.8(k) | At least 6 months from receipt |
+| Accident register | 49 CFR 390.15 | 3 years after each accident |
+| Driver qualification file | 49 CFR 391.51 | Employment plus 3 years |
+| Inspection and maintenance records | 49 CFR 396.3(c) | 1 year, and 6 months after the vehicle leaves the carrier's control |
+
+Two cautions belong on the page. First, these are minimums for routine record keeping, not a promise that anything will survive or a statement of what a court will do. Second, some evidence, such as data stored in the truck's engine control module or a carrier's dash camera footage, is not covered by the retention periods above, which is exactly why firms send preservation requests early. Say what your firm does in the first days of a case, in concrete terms, and stop there.
+
+> **Watch out:** Keep the numbers current. Federal rules change, and an evidence page with an outdated retention period is worse than one with none. Add a "last checked" date to the page and review the citations at least once a year.
+
+## How can your website help visitors identify the trucking company?
+
+A surprising number of people who call after a truck crash do not know which company the truck belonged to. The name on the trailer may not be the carrier, and the police report may take time to arrive. A page that helps them find out is useful even before they hire anyone, and it shows you know the industry.
+
+FMCSA explains on its [USDOT number page](https://www.fmcsa.dot.gov/registration/do-i-need-usdot-number) that companies operating commercial vehicles "hauling cargo in interstate commerce must be registered with the FMCSA and must have a USDOT Number," which covers vehicles with a weight rating of 10,001 pounds or more. Trucks usually show this number on the side of the cab. FMCSA's [Company Snapshot](https://safer.fmcsa.dot.gov/CompanySnapshot.aspx) is free, and "Users can search by DOT Number, MC/MX Number or Company Name."
+
+So the page can give simple steps:
+
+1. If it is safe, photograph both sides of the truck cab, the trailer and any numbers painted on them.
+2. Write down the company name and any number that starts with "USDOT" or "MC."
+3. Search the number on FMCSA's Company Snapshot to see the registered company.
+4. Bring what you have to the consultation, even if you are not sure it is right.
+
+This content also reads well in search results and AI answers, because it answers a concrete question ("how do I find out who owned the truck that hit me") in clear numbered steps.
+
+## What should you say about trucking insurance?
+
+Visitors ask about insurance because they are worried about bills. Federal law sets minimums for interstate carriers, and you can state them accurately. Under [49 CFR 387.9](https://www.ecfr.gov/current/title-49/subtitle-B/chapter-III/subchapter-B/part-387/subpart-A/section-387.9), a for-hire interstate carrier hauling nonhazardous property in a vehicle rated 10,001 pounds or more must carry at least $750,000 in financial responsibility. The minimum is $1,000,000 for oil and certain hazardous materials, and $5,000,000 for hazardous substances carried in bulk and some other listed cargo.
+
+Keep three things clear on the page:
+
+- These are minimums required by federal rules, not the amount any case will recover.
+- Some trucks and trips fall outside these rules (intrastate carriers and certain smaller vehicles follow state requirements).
+- Whether more coverage exists, and from whom, depends on the companies involved, which is part of what your review finds out.
+
+Written that way, the page reassures without promising, which is what every state's version of Rule 7.1 expects.
+
+![A red semi tractor pulling a lowboy trailer carrying a yellow excavator through a city intersection](https://images.unsplash.com/photo-1709687854460-5302b969d599?auto=format&fit=crop&w=1200&q=75)
+
+## Can a truck accident lawyer call themselves a specialist?
+
+Only if it is true, verifiable and allowed in your state. The National Board of Trial Advocacy offers a [Truck Accident Law certification](https://www.nbtalawyers.org/truckaccidentlaw/), describing the field as dealing with "the procedural, substantive and practical issues unique to collision cases involving commercial tractor-trailers." State boards decide which certifications a lawyer may advertise. Indiana's [attorney specialization page](https://www.in.gov/courts/ace/lawyer-education/specialization) lists the National Board of Trial Advocacy as accredited in Indiana for areas including Truck Accident Law, and Minnesota's Board of Legal Certification lists it among its [accredited agencies](https://blc.mn.gov/accredited-agencies/) with Truck Accident Law "since 2019."
+
+What this means for your website:
+
+- **If a lawyer holds the certification,** name the certifying organization every time you mention it, on that lawyer's profile and anywhere else it appears, and follow any wording your state requires.
+- **If no one holds it,** describe experience in facts instead of labels: the number of trucking cases a lawyer has handled, trials, the kinds of crashes, the courts. "Has represented families in trucking cases in federal and state court since 2012" says more than "truck accident specialist," and does not risk a rule violation.
+- **Check page titles and ad copy,** not just body text. "Truck Accident Specialist" in a title tag or a Google ad is still a claim, and a search result has no room for a disclaimer.
+
+## What should a truck accident intake form ask?
+
+A trucking case is time-sensitive, so the form should collect what lets you act the same day, without asking for anything sensitive. Keep it short:
+
+1. Name, phone and email, and the best time to call.
+2. The date of the crash and where it happened (road and city, or a nearby exit).
+3. The trucking company's name or USDOT number, if the visitor saw it, with a note that "not sure" is fine.
+4. Whether police came to the scene.
+5. Whether anyone was hurt and whether they have seen a doctor.
+6. Whether anyone has spoken with an insurance company.
+7. The names of other people or companies involved, for a conflict check.
+
+Leave out Social Security numbers, medical details and uploads. Add one line under the form telling visitors not to send medical records or photos of injuries until someone from the firm asks, and make the phone number tappable on every page, because many truck crash inquiries come from a phone in a hospital or a body shop.
+
+If you want help thinking through the structure, our [law firm website checklist](/blog/law-firm-website-checklist) covers the pages and settings every firm site needs.
+
+## Should you build a page for every highway or city?
+
+Be careful here. Trucking firms are often tempted to build a page for every interstate, county and town in their state, each saying the same thing with a different place name. Google's guidance on [creating helpful, reliable, people-first content](https://developers.google.com/search/docs/fundamentals/creating-helpful-content) asks whether content is produced to attract search visits rather than to help people, and its [spam policies](https://developers.google.com/search/docs/essentials/spam-policies) treat near-identical location pages as doorway abuse.
+
+What works instead:
+
+- **One page per office** you actually staff, with its address, hours and directions.
+- **A page per court or region only where you have something real to say:** how trucking cases move through that federal district, the corridors where you see repeated crash patterns, the hospitals your clients are usually taken to.
+- **One service area statement** that lists where you take cases, rather than fifty thin pages.
+
+For your Google Business Profile, Google's [guidelines](https://support.google.com/business/answer/3038177) treat lawyers as individual practitioners: "Doctors, dentists, lawyers, financial planners, and insurance or real estate agents are all individual practitioners." Where several lawyers work from one office, "The organization should create a Business Profile for this location, separate from that of the practitioner." Use your real firm name, not "Truck Accident Lawyer Near Me."
+
+## How do truck accident pages earn a place in Google and AI answers?
+
+Search engines and AI assistants quote pages that answer one question clearly and back it with sources. Trucking is a good fit, because most of the questions have factual answers in federal rules. To make your pages easy to understand and cite:
+
+- **Answer first.** Put the direct answer to the page's question in its first two sentences, then the detail.
+- **Use question headings** that match how people ask: "How long does a trucking company keep driver logs?" rather than "Evidence Considerations."
+- **Link the regulation** every time you state a requirement, as this guide does.
+- **Mark up only what is visible.** LegalService structured data for the firm, Person for each lawyer and FAQPage for a visible questions section, all matching the text on the page. Google's [structured data guidelines](https://developers.google.com/search/docs/appearance/structured-data/sd-policies) are clear that markup must describe the page's own content.
+- **Show who wrote it.** A byline from the lawyer who handles trucking cases, with a link to their profile, tells readers and search engines the content comes from experience.
+
+None of this guarantees a position in search results or an AI answer, and no one can promise either. It does give your pages the best chance of being chosen when they are the most useful answer.
+
+## Truck accident lawyer website checklist
+
+- [ ] One page per crash type you actually handle, written from experience
+- [ ] An evidence page with each federal retention period linked to its regulation
+- [ ] A "last checked" date on any page that states a federal rule or number
+- [ ] A page explaining who can be responsible, in "depending on the facts" terms
+- [ ] Steps for identifying the carrier, with a link to FMCSA's Company Snapshot
+- [ ] Insurance minimums stated as minimums, with no promise of recovery
+- [ ] Certifications named with the certifying organization; no unsupported "specialist"
+- [ ] Results with their facts and your state's disclaimer
+- [ ] An intake form asking for date, place, company or USDOT number, police and injuries
+- [ ] A note asking visitors not to send medical records through the form
+- [ ] A tappable phone number on every page
+- [ ] No near-identical city or highway pages
+- [ ] A Google Business Profile under the firm's real name
+- [ ] Structured data that matches the visible page
+
+## How can SaySites help a truck accident firm build this site?
+
+SaySites is a website builder for small businesses, with plans made for law firms. The Law Firm Starter plan, $79 a month or $790 a year, gives a trucking practice the pages in this guide: one page for each practice area you list, attorney profiles, office pages and a consultation form on every page. On injury pages, the form can show optional questions that ask what happened (with "Truck accident" as one of the choices), when, whether the person was hurt, whether they have spoken with an insurer, and the other party's name, so you can check for conflicts before you call back. Answers arrive with the lead in your Leads list.
+
+Search engines read the firm as a LegalService and each lawyer as a Person, through structured data built only from what is on the page, and every page has to pass a 95+ speed check before it goes live. Sites can be published in English or Spanish. You change the site by saying what you want in plain words, such as "add a table of federal record retention periods to the evidence page and link each regulation," and every change waits as a draft until you approve it. Results, certifications and reviews come only from you; SaySites never invents them and never promises rankings or a number of cases.
+
+See how firm sites are built on [websites for law firms](/websites-for/law-firms), compare plans on the [pricing page](/pricing), and read what goes into the total on our guide to [law firm website cost](/blog/law-firm-website-cost). If you already have a site, [request a free redesign](/redesign) and see your own content rebuilt around the evidence your cases depend on. Or [start a 7-day free trial](/signup) and build your truck accident pages yourself this week.`,
+    faq: [
+      { q: 'What pages should a truck accident lawyer website have?', a: 'A home page, one page per crash type the firm handles, an evidence page explaining which records carriers keep and for how long, a page on who can be responsible, plain-language federal trucking rules, steps for identifying the trucking company, what to do after a crash, attorney profiles, results with context and a short contact form. Each page should answer its own question rather than repeat the others.' },
+      { q: 'How long must a trucking company keep driver logs?', a: 'Under 49 CFR 395.8(k)(1), motor carriers must keep records of duty status and supporting documents for at least six months from the date they receive them. Other records last longer: the accident register three years, driver qualification files for the driver’s employment plus three years. Because some evidence can be discarded after months, a truck accident page should encourage visitors to call early.' },
+      { q: 'When is a truck driver drug and alcohol tested after a crash?', a: 'Under 49 CFR 382.303, testing is required after any crash involving a death. After a crash with an injury treated away from the scene, or a vehicle towed away, it is required only if the truck driver was cited for a moving violation. Alcohol tests must happen within eight hours and drug tests within 32 hours, or the employer stops trying and records why.' },
+      { q: 'How can someone find out which company owned a truck?', a: 'Photograph the truck cab and trailer if it is safe, and note any number starting with USDOT or MC. Interstate carriers of cargo in vehicles rated 10,001 pounds or more need a USDOT number. FMCSA’s free Company Snapshot can be searched by DOT number, MC or MX number, or company name. A truck accident website that explains these steps helps visitors before they even call.' },
+      { q: 'How much insurance does a trucking company need?', a: 'Federal rule 49 CFR 387.9 sets minimums for interstate carriers: $750,000 for for-hire carriers of nonhazardous property in vehicles rated 10,001 pounds or more, $1,000,000 for oil and certain hazardous materials, and $5,000,000 for bulk hazardous substances and some other cargo. These are minimums, not what a case will recover, and some trucks follow state rules instead.' },
+      { q: 'Can a lawyer advertise as a truck accident specialist?', a: 'Only with a qualifying certification, named every time it is mentioned, and only where the state allows it. The National Board of Trial Advocacy certifies lawyers in Truck Accident Law, and boards such as Indiana’s and Minnesota’s list it as accredited. Lawyers without certification should describe experience in facts, such as cases handled and trials, instead of using the word specialist.' },
+      { q: 'Should a trucking firm make a page for every highway or town?', a: 'No, not if the pages say the same thing with a different place name. Google’s spam policies treat that as doorway content. Build one page per staffed office, add a regional page only where you have real local knowledge to share, such as how cases move through a particular court, and list your service area once instead of in dozens of thin pages.' },
+      { q: 'What does a SaySites law firm website include for a trucking practice?', a: 'The Law Firm Starter plan includes practice area pages, attorney profiles, office pages, a consultation form on every page with optional injury questions where truck accident is a choice, LegalService and Person structured data, hosting, a 95+ speed check on every page and a Leads list. It costs $79 a month or $790 a year after a 7-day free trial.' },
+    ],
+    about: ['Truck accident lawyer website', 'Federal Motor Carrier Safety Regulations', 'Attorney advertising', 'Commercial truck crash evidence'],
+    published: '2026-12-16',
+    status: 'published',
+  },
+  {
+    slug: 'minneapolis-dental-practice-website-design',
+    title: 'Minneapolis Dentist Website: Specialty and Fee Rules',
+    description: 'A Minneapolis dental website guide: Minnesota Board of Dentistry rules on specialists, fees and patient photos, plus dental therapists and Medical Assistance.',
+    kind: 'guide',
+    summary: [
+      'Minnesota lets a dentist advertise as a specialist only in 12 recognized areas and only after an accredited postdoctoral program. A general dentist who limits their practice must say the care comes from a general dentist (Minn. R. 3100.7000).',
+      'Advertised fees are a promise: Minnesota requires them to be honored for the period stated, or at least 30 days if none is stated, and fee ranges must explain what drives the final price (Minn. R. 3100.6600).',
+      'Patient photos, names and stories need a prior written waiver, and former dentists’ names must come off ads after one year (Minn. R. 3100.7100).',
+      'Minnesota licenses dental therapists and advanced dental therapists. A team page should give each person their accurate title and say what they do.',
+      'Adult dental benefits were restored for Medical Assistance and MinnesotaCare in 2024, and most enrollees are in managed care plans, so an insurance page should name the plans you take.',
+    ],
+    hero: { src: 'https://images.unsplash.com/photo-1592860071323-6d8632626f14?auto=format&fit=crop&w=1600&h=1000&q=75', alt: 'Aerial view of the Mississippi River in Minneapolis with a long arched stone bridge, the lock and dam and the downtown riverfront' },
+    body: `A Minneapolis dental practice website has to do two things at once: help a patient in Uptown, Northeast or downtown decide to book with you, and stay inside the advertising rules the Minnesota Board of Dentistry enforces. The short answer for a practice planning one: use "specialist" only if you qualify under Minnesota's rule, honor every fee you publish for the period the rules require, get written permission before you show any patient, give dental therapists and hygienists their correct titles, and build pages for the things Minneapolis patients actually ask about: which insurance and Medical Assistance plans you take, which languages your team speaks, and how to reach an office in the skyway or by the light rail.
+
+This guide walks through each of those, with the Minnesota rules linked so you can check the wording yourself.
+
+## Which Minnesota rules apply to a dental practice website?
+
+Dental advertising in Minnesota is governed mainly by the Board of Dentistry's rules in chapter 3100 of Minnesota Rules. Four parts matter most for a website:
+
+| Rule | What it covers | What it means on your site |
+|---|---|---|
+| [Minn. R. 3100.6500](https://www.revisor.mn.gov/rules/3100.6500/) | False, misleading or deceptive public communication | No claims you cannot back up, no half-truths, accurate credentials |
+| [Minn. R. 3100.6600](https://www.revisor.mn.gov/rules/3100.6600/) | Advertising fees and services | What a listed service includes, fee ranges, how long a price must be honored |
+| [Minn. R. 3100.7000](https://www.revisor.mn.gov/rules/3100.7000/) | Advertising a specialty practice | Who may use "specialist," and what general dentists must say |
+| [Minn. R. 3100.7100](https://www.revisor.mn.gov/rules/3100.7100/) | Prohibited advertisements | Patient identity, and names of dentists who have left |
+
+A website is public communication about your services, so treat every page as advertising: the home page, treatment pages, the team page, special offers and your Google Business Profile description. The Board can discipline a dentist for violating its rules under [Minn. Stat. 150A.08](https://www.revisor.mn.gov/statutes/cite/150A.08), so these are not style suggestions.
+
+## Can a Minneapolis dentist call themselves a specialist?
+
+Only in a recognized area, and only with the right training. Minn. R. 3100.7000 lists 12 areas "recognized as suitable for the announcement of specialty dental practices": dental anesthesiology, dental public health, endodontics, oral and maxillofacial pathology, oral and maxillofacial radiology, oral and maxillofacial surgery, oral medicine, orofacial pain, orthodontics and dentofacial orthopedics, pediatric dentistry, periodontics and prosthodontics. A dentist may advertise as a specialist in one of them with evidence of graduating from a postdoctoral program in that area accredited by the Commission on Dental Accreditation.
+
+The rule also covers general dentists who focus their practice. If you limit your work to certain kinds of care but do not meet the specialist criteria, you "must not use the terms 'specialist,' 'specialty,' 'specializing,' or 'limited to,'" and your advertising "must state that the services are being provided by a general dentist."
+
+In practice, on a website:
+
+- **A periodontist who completed an accredited residency** can be described as a specialist in periodontics on their profile and service pages.
+- **A general dentist who places implants or does a lot of orthodontic work** can describe that work in detail, but the page should say the care is provided by a general dentist, and should avoid "implant specialist," "specializing in Invisalign" and "practice limited to."
+- **Cosmetic dentistry** is not one of the 12 areas, so "cosmetic specialist" is not available to anyone in Minnesota.
+
+Check page titles, image alt text and meta descriptions as well as the visible text. "Minneapolis Implant Specialist" in a search result is a claim just as much as a heading is.
+
+## How should a Minnesota dental website list fees?
+
+Many practices avoid prices online. If you do publish them, Minn. R. 3100.6600 sets clear terms, and following them builds trust:
+
+1. **Say what a routine service includes.** For services such as an exam, radiographs, a denture, a cleaning or an extraction, either the advertised service must include the listed components or the ad must disclose what is missing.
+2. **Set fees are allowed** "for any service where the dentist intends to charge a standard price for the service."
+3. **Name related services that cost extra.** If a whitening price does not include the exam it requires, say so next to the price.
+4. **Explain ranges.** If you list a range, such as for crowns, "the advertisement must disclose the basic factors on which the actual fees will be determined," for example the material or the number of surfaces.
+5. **Honor the price.** "Advertised fees must be honored for those seeking the advertised services during the entire time period stated." If no period is stated, the rule sets it at 30 days or until the next scheduled publication, whichever is later.
+
+That last point matters for websites, which do not have editions the way a newspaper ad does. Put a "valid through" date next to any advertised fee or new patient special, and keep a simple record of when each price went up and came down. A page that quietly changes a price overnight leaves you unsure which promise a patient saw.
+
+> **Tip:** A single "Fees and insurance" page with dated prices and a plain sentence on what changes the cost is easier to keep compliant than prices scattered across ten treatment pages.
+
+![A Minneapolis skyline at golden hour seen from the University of Minnesota, with railway tracks running below a curved glass building](https://images.unsplash.com/photo-1591037837878-974dbce5abd3?auto=format&fit=crop&w=1200&q=75)
+
+## Can you show patient photos and reviews?
+
+Carefully, and with permission in writing first. Minn. R. 3100.7100 says advertisements shall not "reveal a patient's identity or personally identifiable facts, data, or information obtained in a professional capacity" without a prior written waiver of confidentiality from the patient.
+
+For a website, that covers more than names:
+
+- **Before-and-after photos** of a recognizable smile or face.
+- **Patient stories** that mention a neighborhood, job or event someone could recognize.
+- **Replies to online reviews** that confirm someone is your patient or mention their treatment.
+- **Videos** filmed in your operatories where patients appear in the background.
+
+Get the written waiver before anything is published, store it with the patient's record, and caption photos honestly, including whether they show a typical result. Minn. R. 3100.6500 separately treats as deceptive a statement that "is likely to mislead or deceive because in context it makes only a partial disclosure of relevant facts," which is the risk with a gallery of only your best cases and no context.
+
+For reviews, link to your Google profile rather than copying reviews onto your site with star markup. Google's [review snippet guidelines](https://developers.google.com/search/docs/appearance/structured-data/review-snippet) do not allow a business to mark up reviews about itself on its own site for star results.
+
+## What happens to the website when a dentist leaves or retires?
+
+Minneapolis has plenty of practice sales and partner changes, and Minnesota has a specific rule for them. Under Minn. R. 3100.7100, advertisements shall not, "after one year, include the name of any dentists formerly practicing at or associated with" the advertised location.
+
+So when a dentist leaves:
+
+- Update the team page right away to show who is practicing now.
+- If you keep a note such as "Dr. Lindqvist's patients are welcome to continue their care with Dr. Ahmed," date it and remove it within the year.
+- Check every place the name appears: page titles, the footer, the practice name in your Google Business Profile, directory listings and image file names.
+
+The same rule is a reason to keep your practice name tied to the business rather than to one person, if you expect partners to change.
+
+## How should the team page describe dental therapists?
+
+Minnesota is one of the places where dental therapists are licensed, and that changes what a team page should say. Under [Minn. Stat. 150A.105](https://www.revisor.mn.gov/statutes/cite/150A.105), a dental therapist "shall practice under the supervision of a Minnesota-licensed dentist" and must have "a written collaborative management agreement with a Minnesota-licensed dentist" before performing services. Dental therapists are limited to primarily practicing in settings that serve low-income, uninsured and underserved patients, or in a dental health professional shortage area. [Minn. Stat. 150A.106](https://www.revisor.mn.gov/statutes/cite/150A.106) adds the advanced dental therapist certification, with additional training and a defined list of services.
+
+If your practice has a dental therapist or advanced dental therapist, the website should:
+
+- Use the exact licensed title, not "Dr." and not a vague "provider."
+- Explain in a sentence what they do at your practice and who supervises them.
+- Avoid wording that suggests a dental therapist is a dentist, which Minn. R. 3100.6500 would treat as a misrepresentation of credentials.
+
+The same care applies to hygienists and assistants. Minnesota patients can check any license on the Board of Dentistry's [license verification page](https://mn.gov/boards/dentistry/public/verify-license.jsp), so make sure the names and titles on your site match it.
+
+## What should a Minneapolis insurance and Medical Assistance page say?
+
+This page often gets more visits than any treatment page, and in Minnesota it needs more detail than "we accept most insurance." The Minnesota Department of Human Services says [comprehensive dental benefits](https://mn.gov/dhs/medicaid-matters/population-health/oral-health/) "were restored for adults enrolled in Medical Assistance and MinnesotaCare effective Jan. 1, 2024," and that "More than 80% of public health care program enrollees get their coverage through a managed care plan." The same page notes that enrollees "experience higher rates of dental disease and greater difficulty accessing dental services" than Minnesotans with private dental insurance.
+
+For your page, that means:
+
+- **Name the plans,** not just the programs. A patient with Medical Assistance knows the name of their managed care plan; tell them whether you take it.
+- **Say whether you are accepting new patients** with public coverage, and update it when that changes.
+- **List private dental plans by name** and explain what happens if you are out of network.
+- **Give a plain sentence on payment:** when you collect, whether you offer payment plans, and who to call with billing questions.
+
+A clear answer here saves your front desk calls and helps patients who have struggled to find a dentist book with confidence.
+
+![A dental assistant in a blue cap and mask adjusting the overhead light above a patient in a pink-walled treatment room](https://images.unsplash.com/photo-1681939282781-341ac4f61996?auto=format&fit=crop&w=1200&q=75)
+
+## Which languages should a Minneapolis dental site cover?
+
+The City of Minneapolis's [language access plan](https://www2.minneapolismn.gov/government/departments/ncr/language-services/language-access-plan) names its primary languages besides English as Spanish, Somali, Hmong, Amharic, Vietnamese, Lao and Oromo. Your patients may speak any of these, and many search for a dentist who speaks their language.
+
+You do not need a full site in every language to help. Practical steps:
+
+- **List the languages each team member speaks** on their profile, only if they speak it well enough to discuss treatment.
+- **Say how you provide interpreters** for other languages, and whether patients need to ask ahead.
+- **Publish key pages in Spanish** if many of your patients speak it, written by someone fluent rather than machine-translated without review.
+- **Add the languages to your Google Business Profile description** where they are true.
+
+## How do Minneapolis patients find and reach your office?
+
+Local details are what make a page useful, and they are exactly what thin, copied city pages leave out. For a Minneapolis practice:
+
+- **Downtown offices in the skyway** should say which building, which level, and how to get there from the street or the nearest parking ramp. Patients searching on a phone in January want the indoor route.
+- **Offices near the light rail** should name the nearest station and how far the walk is.
+- **Winter policies** deserve a line: how you handle snow days, how you contact patients if the office closes, and whether late arrivals during a storm can still be seen.
+- **Parking and accessibility:** street parking rules, a lot or ramp, the accessible entrance and elevator.
+
+For Google, keep your [Business Profile](https://support.google.com/business/answer/3038177) accurate. Google treats dentists as individual practitioners, so a group practice should have a profile for the practice at each location, separate from any profile a dentist has, and each dentist's profile should carry only their own name. Use your real practice name, not "Best Dentist Minneapolis."
+
+If you have more than one office, give each one its own page with its own address, hours, team and directions. Google's [spam policies](https://developers.google.com/search/docs/essentials/spam-policies) warn against pages made for many cities that say the same thing, so skip the page for every suburb you do not have an office in.
+
+For the pages every dental site needs, our guide on [how to choose a dental practice website](/blog/how-to-choose-a-dental-practice-website) gives 12 questions to ask, and our [medical practice website checklist](/blog/medical-practice-website-checklist) covers appointment forms and privacy for any patient-facing practice.
+
+## What should the appointment form and records page say?
+
+Minnesota's Health Records Act is stricter than many patients expect. [Minn. Stat. 144.293](https://www.revisor.mn.gov/statutes/cite/144.293) says a provider "may not release a patient's health records to a person without" a signed and dated consent from the patient or their representative, specific authorization in Minnesota law, or a representation from a provider that holds such a consent. A consent is generally valid for one year unless it says otherwise.
+
+Two things follow for the website:
+
+1. **Keep the appointment form simple.** Ask for name, phone, email, new or returning patient, insurance plan and a good time to call. Do not ask for health history, medications or X-ray uploads, and add a line asking visitors not to send medical details through the form.
+2. **Add a records page.** Explain how a patient requests a copy of their records or a transfer to a new dentist, that a signed and dated request is needed, and how long it usually takes your office. Offer the form as a download to sign, rather than collecting it through a web form.
+
+## Minneapolis dental website checklist
+
+- [ ] "Specialist" used only for dentists who meet Minn. R. 3100.7000, in one of the 12 areas
+- [ ] General dentists who focus their practice say care is provided by a general dentist
+- [ ] No "specializing in" or "limited to" for general dentists, in titles and descriptions too
+- [ ] Every advertised fee says what it includes and has a "valid through" date
+- [ ] Fee ranges explain what decides the final price
+- [ ] Written waivers on file before any patient photo, name or story appears
+- [ ] Former dentists' names removed within a year of their leaving
+- [ ] Dental therapists, hygienists and assistants listed with exact titles
+- [ ] Names and titles match the Board of Dentistry's license lookup
+- [ ] Insurance page names the Medical Assistance and MinnesotaCare plans you accept
+- [ ] Languages listed for each team member who speaks them
+- [ ] Skyway, light rail, parking and winter details on each office page
+- [ ] Appointment form asks nothing clinical; a records page explains consent
+- [ ] One Google Business Profile for the practice per location, under its real name
+
+## How SaySites builds a Minneapolis dental website
+
+SaySites is a website builder for small businesses, and dental practices are one of the industries it is built for. Your site comes with a page for each treatment you offer, a new patients page, an insurance and payment page, a team page, a contact page with your address and hours, and an appointment request form. The form asks whether the person is a new or returning patient, their insurance provider and the best time for an appointment, and it tells visitors not to include detailed medical information. Requests arrive in a Leads list, so your front desk can see who still needs a call back.
+
+Search engines read your practice as a Dentist, through structured data built only from what the page shows, and every page must pass a 95+ speed check before it goes live. Pages can be published in English or Spanish, and team bios hold the degrees, titles and languages you give them; SaySites never invents reviews, results or credentials.
+
+You run the site by saying what you want: "add a valid-through date of March 31 to our whitening price," "say that Dr. Hassan is a general dentist on the implants page," or "add the skyway directions from the Nicollet Mall entrance." Each change waits as a draft until you approve it, so a licensed dentist stays in control of every word the Board could read. SaySites never promises rankings or a number of new patients.
+
+Plans start at $15 a month; see what each includes on the [pricing page](/pricing) and how dental sites are put together on [websites for dentists](/websites-for/dentists). If you already have a website, [request a free redesign](/redesign) to see your own content rebuilt with Minnesota's rules in mind. Or [start a 7-day free trial](/signup) and build your Minneapolis practice site yourself.`,
+    faq: [
+      { q: 'Can a general dentist in Minnesota advertise as an implant specialist?', a: 'No. Minn. R. 3100.7000 allows specialist claims only in 12 recognized areas, such as periodontics or oral and maxillofacial surgery, and only after an accredited postdoctoral program. A general dentist who focuses on implants must not use specialist, specialty, specializing or limited to, and the advertising must say the services are provided by a general dentist. Describing the work in detail is fine.' },
+      { q: 'How long must a Minnesota dentist honor an advertised price?', a: 'For the entire period stated in the ad, under Minn. R. 3100.6600. If no period is stated, the price must be honored for 30 days or until the next scheduled publication, whichever is later. On a website, the safest approach is a clear valid-through date beside every advertised fee or special, plus a record of when each price changed.' },
+      { q: 'Can a Minneapolis dental website show before-and-after photos?', a: 'Yes, with the patient’s prior written waiver. Minn. R. 3100.7100 bars ads that reveal a patient’s identity or identifying information obtained in a professional capacity without one. That includes recognizable smiles, stories and videos. Caption photos honestly, including whether results are typical, because a gallery of only the best cases can mislead under Minn. R. 3100.6500.' },
+      { q: 'What happens to a retired dentist’s name on the practice website?', a: 'It has to come off. Minn. R. 3100.7100 says advertisements may not, after one year, include the name of any dentist formerly practicing at or associated with the advertised location. Update the team page when the dentist leaves, date any transition note, and check page titles, the footer, image names and your Google Business Profile for the old name.' },
+      { q: 'What is a dental therapist in Minnesota?', a: 'A licensed provider who practices under the supervision of a Minnesota-licensed dentist through a written collaborative management agreement, under Minn. Stat. 150A.105. Dental therapists primarily practice in settings serving low-income, uninsured and underserved patients or in shortage areas. Advanced dental therapists have extra training and certification. A website should use their exact title and never imply they are dentists.' },
+      { q: 'Does Minnesota Medical Assistance cover adult dental care?', a: 'Yes. The Minnesota Department of Human Services says comprehensive dental benefits were restored for adults in Medical Assistance and MinnesotaCare on January 1, 2024. It also says more than 80 percent of public program enrollees are covered through managed care plans, so a dental website should list the specific plans the practice accepts and whether it is taking new patients.' },
+      { q: 'Should a Minneapolis dentist have a website in Somali or Hmong?', a: 'Not necessarily a full site. Minneapolis names Spanish, Somali, Hmong, Amharic, Vietnamese, Lao and Oromo as its primary languages besides English. List the languages each team member speaks well enough to discuss treatment, explain how you arrange interpreters, and consider key pages in Spanish or another language if many patients use it, written by a fluent speaker.' },
+      { q: 'How much does a SaySites dental website cost?', a: 'Plans start at $15 a month, after a 7-day free trial, and include treatment pages, new patient, insurance and team pages, an appointment form that asks nothing clinical, Dentist structured data, hosting and a Leads list. Every page must pass a 95+ speed check. You can also request a free redesign to see your current site rebuilt before you decide.' },
+    ],
+    about: ['Dental practice websites', 'Minnesota Board of Dentistry advertising rules', 'Dental therapists', 'Minneapolis, Minnesota'],
+    published: '2026-12-16',
+    status: 'published',
+  },
   // The pillar guides, one a day after these (lib/articles-pillars).
   ...PILLAR_ARTICLES,
 ]
