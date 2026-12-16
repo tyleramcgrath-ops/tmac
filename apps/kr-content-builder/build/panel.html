@@ -1,0 +1,29 @@
+      <details class="opt"><summary>Competitor research<span class="sum" id="sumComp">Claude searches the web, reads the competitor pages and scores the gap, all in this page</span></summary>
+        <div class="optin">
+          <p class="lead">Click <b>Research competitors</b>. Claude searches the live web for what firms like BDO, RSM and Grant Thornton publish on this topic, what Google shows and what AI answers say, then finds the gap KR should fill. The pages it finds are read and measured right here, and your draft is scored against them. Nothing opens in another tab.</p>
+          <div class="row" style="margin-bottom:4px">
+            <button class="btn alt sm" id="btnIntel">Research competitors</button>
+            <span class="hint" id="intelHint"></span>
+          </div>
+          <div id="searchLinks" class="toolrow hidden" style="margin:10px 0 4px"></div>
+          <div id="intelOut" class="hidden" style="margin-top:14px"></div>
+          <div class="ctool">
+            <div class="eyebrow">Built-in tool 1 · SEO Competitor Intelligence</div>
+            <h3 style="margin-top:4px">Read the competitor pages</h3>
+            <p class="lead">One address per line, up to 8. Filled in automatically from the research above, or paste your own. Each page is read on its own site and measured: headings, length, lists, tables, figures, schema and the concepts it covers.</p>
+            <div class="f" style="margin-bottom:10px"><label for="c_urls">Competitor pages</label>
+              <textarea id="c_urls" style="min-height:90px" placeholder="https://www.rsmus.com/insights/...&#10;https://www.bdo.com/insights/..."></textarea></div>
+            <div class="row"><button class="btn alt sm" id="btnCrawl">Read and measure these pages</button><span class="hint" id="crawlHint"></span></div>
+            <div id="compOut" class="hidden" style="margin-top:14px"></div>
+          </div>
+          <div class="ctool">
+            <div class="eyebrow">Built-in tool 2 · Citation Gap</div>
+            <h3 style="margin-top:4px">Your draft against the top pages</h3>
+            <div id="gapBrief"><div class="msg">Read the competitor pages and write or paste a draft. The ranking and AI-citation scores appear here and on the Check screen.</div></div>
+          </div>
+          <div class="f" style="margin-top:16px">
+            <label for="b_serp">Add your own notes <span style="font-weight:400;color:var(--muted)">(optional)</span></label>
+            <textarea id="b_serp" style="min-height:100px" placeholder="Anything extra you know about this topic or the competition. Claude adds it to its research."></textarea>
+          </div>
+        </div>
+      </details>
