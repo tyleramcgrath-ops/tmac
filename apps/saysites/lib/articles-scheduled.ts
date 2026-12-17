@@ -20561,6 +20561,354 @@ Plans start at $15 a month; see what each includes on the [pricing page](/pricin
     published: '2026-12-16',
     status: 'published',
   },
+  {
+    slug: 'dui-lawyer-website',
+    title: 'DUI Lawyer Website: License Deadlines and Intake',
+    description: 'What a DUI lawyer website needs: the separate license hearing and its short deadline, your state’s name for the charge, careful test pages and fast intake.',
+    kind: 'guide',
+    summary: [
+      "A DUI arrest starts two cases: the criminal charge and an administrative action against the driver's license. The license side often has a deadline of days, and a DUI site should say so on the first screen.",
+      'Deadlines differ by state. California gives 10 days to request a DMV hearing, Texas 15 days from service of the notice, and Florida 10 days. Quote your own state from its official page.',
+      'Use the words your state uses. Wisconsin calls it OWI, Massachusetts OUI, Texas DWI and California DUI, and people search with the term on their paperwork.',
+      'Explain breath and blood tests, interlocks and penalties accurately, and never promise a dismissal or a kept license.',
+      'Ask the arrest date and the date on any license notice in the first contact, because those two dates decide what has to happen this week.',
+    ],
+    hero: { src: 'https://images.unsplash.com/photo-1617906855223-a69f14c9841d?auto=format&fit=crop&w=1600&q=75', alt: 'A police SUV with red and blue roof lights flashing and headlights on, driving down a wet city street at night' },
+    body: `A DUI lawyer website has to do something most law firm sites never do: tell a frightened visitor, within seconds, that a clock started running the night of the arrest. The direct answer for a firm planning one: build the site around the two proceedings a DUI arrest sets off (the criminal case and the separate action against the driver's license), state your own state's hearing deadline accurately and link the official source, use the name your state gives the offense, explain testing and penalties without promising outcomes, and make the first contact collect the arrest date and the date of any license notice.
+
+This guide walks through each of those, with the official pages linked so you can check every number before it goes on your site.
+
+## Why does a DUI practice need more than a page on a criminal defense site?
+
+A general [criminal defense lawyer website](/blog/criminal-defense-lawyer-website) is built for people facing many kinds of charges. Someone arrested for drunk driving has questions that a theft or assault client doesn't:
+
+- **Can I still drive?** For many people the license matters more in the first week than the criminal charge, because they need to get to work.
+- **Do I have to do something before my court date?** Often yes, and the visitor usually doesn't know it.
+- **What happens with the breath or blood test?** People want to know what the numbers mean and whether the test can be questioned.
+- **Will I need a device in my car?** Ignition interlocks worry people as much as fines do.
+
+Drunk driving cases are also common enough that a firm can build a real practice on them. NHTSA's [drunk driving page](https://www.nhtsa.gov/risky-driving/drunk-driving) reports that "In 2024, 11,904 people died in alcohol-impaired driving traffic deaths," and that it is illegal "in all 50 states, the District of Columbia and Puerto Rico to drive with a BAC of .08 or higher," with Utah set lower at .05. That last detail is a good example of why a DUI site has to be written for one state's law, not borrowed from a national template.
+
+## What should a DUI website say about the license hearing deadline?
+
+This is the single most useful thing a DUI site can explain, and the one most sites bury. In most states, an arrest triggers an administrative action by the motor vehicle agency that runs separately from the criminal case. Missing the request deadline can mean the suspension goes ahead without a hearing.
+
+Three examples from official sources show how much the details vary:
+
+| State | Agency and program | Deadline to request a hearing |
+|---|---|---|
+| California | DMV administrative per se action | "within 10 days of receipt of the suspension or revocation order" |
+| Texas | DPS Administrative License Revocation (ALR) | "15 days from the date the notice is served," or 20 days from mailing in blood test cases |
+| Florida | FLHSMV formal or informal review | Within 10 days of the arrest or the notice of suspension, whichever is later |
+
+The sources: the California DMV's [driving under the influence page](https://www.dmv.ca.gov/portal/driver-education-and-safety/dmv-safety-guidelines-actions/driving-under-the-influence/) says the suspension "is an immediate administrative action taken against your driving privilege only." The Texas Department of Public Safety explains its [ALR program](https://www.dps.texas.gov/section/driver-license/administrative-license-revocation-alr-program), including the 15-day and 20-day windows. Florida's deadline appears on the state's own [application for formal or informal review](https://www.flhsmv.gov/pdf/forms/78065.pdf) (form HSMV 78065).
+
+What this means for your website:
+
+1. **Put the deadline near the top of the home page and every DUI page.** One sentence is enough: "If you were arrested for DUI in California, you have 10 days to ask the DMV for a hearing. Call us today." Link the official page.
+2. **Write a page just for the license side.** Explain what the notice looks like, what the hearing decides, what happens if no one asks for one, and how it differs from the criminal case. Use your state's agency and program names exactly.
+3. **Count from the right event.** California counts from receipt of the order, Texas from service of the notice, Florida from the arrest or the notice. Copy your state's wording rather than writing "you have 10 days from your arrest" if that is not what the rule says.
+4. **Date the page.** Add "last checked" with a date, and review it whenever your state changes its procedure.
+
+> **Watch out:** A deadline stated wrong is worse than no deadline. If your firm covers more than one state, give each state its own page with its own source, rather than one page that says "you usually have 10 to 15 days."
+
+## Do people search for DUI, DWI, OWI or OUI?
+
+They search with the words on their paperwork, and those words come from state law. The Wisconsin DMV's [impaired driving page](https://wisconsindot.gov/Pages/dmv/license-drvs/susp-or-rvkd/owi.aspx) says: "In Wisconsin statutes, this violation is called Operating While Intoxicated (OWI)." Massachusetts uses OUI; its RMV page on [alcohol and drug suspensions](https://www.mass.gov/info-details/alcohol-and-drug-suspensions-for-over-21-years-of-age) refers to "an OUI suspension/revocation." Texas uses DWI, as the [ALR program page](https://www.dps.texas.gov/section/driver-license/administrative-license-revocation-alr-program) shows, and California uses DUI.
+
+For your site:
+
+- **Lead with your state's term** in page titles, headings and the first sentence. A Milwaukee firm's main page should say OWI.
+- **Mention the other terms once, naturally.** "Wisconsin calls it OWI; you may also hear DUI or drunk driving." Visitors who moved from another state will recognize it, and you haven't stuffed keywords.
+- **Don't build separate pages for each acronym.** A "DUI lawyer" page and a "DWI lawyer" page that say the same thing compete with each other and help no one.
+
+![A police light bar glowing red and blue against a dark night sky](https://images.unsplash.com/photo-1608095476825-d4e0f916372f?auto=format&fit=crop&w=1200&q=75)
+
+## Which pages should a DUI lawyer website have?
+
+Plan pages around the questions people bring to the first call:
+
+| Page | What it answers |
+|---|---|
+| Home | Who you represent, which courts, the license deadline in one sentence, a phone number answered after hours if that is true |
+| Your license after an arrest | The administrative process, the deadline, what the hearing decides, temporary permits where your state has them |
+| What happens in court | Arraignment, pretrial, possible outcomes in general terms, typical timeline in your county |
+| Breath and blood tests | What the tests are, what refusal means under your state's implied consent law, what the firm reviews |
+| Penalties | First, second and felony DUI under your statute, interlock rules, with the statute linked |
+| Underage and commercial drivers | Lower limits and license consequences that apply to them, if you handle these cases |
+| Attorney profiles | Years handling DUI cases, trials, training, certifications with the certifier named |
+| Fees | Flat or hourly, what is included, whether the license hearing is separate |
+| Contact | A short form, a tappable phone number, office location and parking |
+
+Each page should answer its own question in the first paragraph and stand on its own. Our guide to [practice area pages that earn calls](/blog/practice-area-page-that-earns-calls) shows how to write them so they don't repeat each other.
+
+**Fees deserve a real page.** DUI clients shop on price more than most legal clients, and many firms charge flat fees. If you do, say what the fee covers: the license hearing, pretrial motions, trial, an expert. A clear fees page saves your intake staff time and filters out callers who were never going to hire you.
+
+## How should a DUI website explain breath and blood tests?
+
+Carefully, and without telling anyone what to do at a future traffic stop. Visitors read these pages after the fact, wondering whether their test can be challenged. The page should explain what the law is in general terms and stop short of advice.
+
+One federal point is worth stating, with the source. In [Birchfield v. North Dakota](https://www.law.cornell.edu/supremecourt/text/14-1468) (2016), the U.S. Supreme Court held that "The Fourth Amendment permits warrantless breath tests incident to arrests for drunk driving but not warrantless blood tests." That holding explains why blood draws usually involve a warrant or consent, and it is a question your firm will look at in a blood test case.
+
+Beyond that, testing law is state law. Implied consent rules, refusal penalties, and how a test result is used in court vary, so:
+
+- Link your state's statute and DMV page rather than summarizing from memory.
+- Describe what your firm reviews (how the test was given, the timing, the equipment's records, the paperwork) rather than promising that a test can be thrown out.
+- Never write anything that reads as advice to refuse a test in the future. Keep the page about cases that already happened.
+
+> **Tip:** These are the pages AI answers quote most readily, because they answer a specific question in a few plain sentences. Put the answer in the first two sentences of each section, then the detail.
+
+![A courthouse entrance with a statue standing on a pedestal in front of the steps](https://images.unsplash.com/photo-1752424505187-a17e1cdfc451?auto=format&fit=crop&w=1200&q=75)
+
+## What can a DUI site say about penalties, interlocks and results?
+
+Accurate penalty information is useful. Promises are not, and every state's version of the lawyer advertising rules forbids misleading claims about outcomes.
+
+**Penalties.** Quote your statute and link it. Explain the difference between a first offense, a repeat offense and a felony, and say that what applies depends on the facts, prior record and the court.
+
+**Ignition interlocks.** NHTSA's summary of [alcohol ignition interlocks](https://www.nhtsa.gov/book/countermeasures-that-work/alcohol-impaired-driving/countermeasures/other-strategies-behavior-2) describes the device: it "prevents a vehicle from starting or being operated unless the driver provides a breath sample" below a preset level. NHTSA also notes that every state and the District of Columbia allows interlocks for some offenders. Requirements differ widely. Florida's [DUI and IID page](https://www.flhsmv.gov/driver-licenses-id-cards/education-courses/dui-and-iid/florida-dui-administrative-suspension-laws/), for example, lists a "Mandatory ignition interlock device (IID) for up to six months for BAL of .15." Explain your state's rule the same way, with the source linked.
+
+**Results.** If you publish case outcomes, give each one its facts and the disclaimer your state requires, and avoid phrases like "we beat DUI charges" or "keep your license." A visitor reads those as a prediction. Better: a factual line such as "In 2025 the firm handled [number] first-offense DUI cases in [county] courts," only if you can show the number, followed by a plain statement that every case depends on its own facts.
+
+If your site is old and full of claims like these, a rebuild is often faster than editing page by page. SaySites will [rebuild your current site for free](/redesign) so you can see it reorganized around the license deadline before deciding anything.
+
+## Can a DUI firm send letters to people who were just arrested?
+
+Many DUI practices get clients through direct mail built from arrest records, and the website is where those letters send people. State rules govern the letters, and the landing page has to match what the letter says.
+
+Two examples of how states handle it:
+
+- **Texas.** The Texas Center for Legal Ethics publishes [Rule 7.03](https://www.legalethicstexas.com/resources/rules/texas-disciplinary-rules-of-professional-conduct/solicitation-and-other-prohibited-communications/), which bars written solicitations that are not plainly marked or clearly designated an "ADVERTISEMENT", and a comment says that for email the first word in the subject line must be "ADVERTISEMENT" in all capital letters.
+- **Florida.** The Florida Bar's [direct mail checklist](https://www.floridabar.org/ethics/etad/checklist-direct-mail/) applies a 30-day wait only to mail that concerns "an action for personal injury or wrongful death," but requires the "Advertisement" marking on the envelope and each enclosure for direct mail generally.
+
+Check your own state's rules before sending anything, and make sure the page a letter points to repeats nothing the letter couldn't say, including fee offers and deadlines.
+
+## What should a DUI intake form ask?
+
+The form has one job: get the facts that tell you what must happen this week, without inviting the visitor to write out the story of the night. Keep it short:
+
+1. Name, phone, email and the best time to call.
+2. The date of the arrest.
+3. The county or city where it happened.
+4. Whether they received a notice of suspension, and its date.
+5. The court date, if they have one.
+6. Whether they hold a commercial driver's license.
+7. Whether the person is in custody now (if a family member is filling it in).
+
+Leave out questions about how much they drank, the test result or anything else about what happened. Add a line under the form: "Please don't describe what happened here; we'll talk it through on the phone." And make the phone number tappable on every page, because many DUI calls come from someone who was released that morning and is reading your site on a phone.
+
+## Should a DUI firm build a page for every court or city?
+
+Only where you have something different to say. Google's [spam policies](${SPAM}) describe doorway abuse as pages made to rank for similar searches that send people somewhere less useful, including pages aimed at specific regions or cities. Twenty pages that read "Looking for a DUI lawyer in [town]? Call us" with only the name changed fit that description.
+
+A courthouse page that explains where the court is, how first appearances work there, where to park and what the local diversion program requires is different. It is useful to someone who has a date in that court next week, and it shows experience no template has. Write those for the courts you actually appear in, and list the rest of your service area on one page.
+
+## How should a DUI firm set up its Google Business Profile?
+
+Use the firm's real name, with no added keywords. Google's [guidelines for representing your business](${GBP_GUIDELINES}) ask for the name you use consistently on your storefront, website and stationery, so "Smith Law" stays "Smith Law," not "Smith Law DUI Attorney." Set hours you actually keep. If you answer calls around the clock, say so on the website and in the profile; if a voicemail picks up at night, don't list 24 hours. Match the phone number, address and hours on the site to the profile exactly.
+
+![A long-exposure photo of a highway at night, with headlights and taillights stretched into streaks of light](https://images.unsplash.com/photo-1516319915504-015b432d407c?auto=format&fit=crop&w=1200&q=75)
+
+## DUI lawyer website checklist
+
+- [ ] The license hearing deadline for your state, quoted and linked, near the top of the home page
+- [ ] A separate page on the license side of the case, using your agency's program name
+- [ ] Your state's term (DUI, DWI, OWI or OUI) in titles and headings
+- [ ] One page each for court process, testing, penalties and fees
+- [ ] Birchfield and your state's implied consent law linked, with no advice about future stops
+- [ ] Interlock rules for your state, linked to the official source
+- [ ] Results with facts and disclaimers, and no promises of dismissal or a kept license
+- [ ] Direct mail and its landing page checked against your state's rules
+- [ ] An intake form that asks for the arrest date and notice date, and nothing about what happened
+- [ ] Courthouse pages only for courts where you appear
+- [ ] Google Business Profile under the real name, with hours you keep
+- [ ] A "last checked" date on every page that quotes a deadline or a penalty
+
+For the pages and settings every firm site needs, see our [law firm website checklist](/blog/law-firm-website-checklist).
+
+## How can SaySites help a DUI defense firm build this site?
+
+SaySites is a website builder for small businesses, with plans made for law firms. The Law Firm Starter plan, $79 a month or $790 a year, gives a DUI practice a page for each practice area you list, attorney profiles, office pages and a consultation form on every page. On criminal defense pages, the form can show optional questions that ask what the charge is (with "DUI or DWI" as one of the choices), the court date, and whether the person is in custody now. Answers arrive with the lead in your Leads list, so the first call starts with the charge and the date already in front of you.
+
+Search engines read the firm as a LegalService and each lawyer as a Person, through structured data built only from what is on the page, and every page has to pass a 95+ speed check before it goes live, which matters when the visitor is on a phone the morning after an arrest. Sites can be published in English or Spanish. You change the site by asking in plain words, such as "add a box to the home page saying Texas drivers have 15 days to request an ALR hearing, linked to DPS," and every change waits as a draft until you approve it. Results, fees and reviews come only from you; SaySites never invents them and never promises rankings or a number of cases.
+
+See how firm sites are put together on [websites for law firms](/websites-for/law-firms), compare plans on the [pricing page](/pricing), and read what drives the total in our guide to [law firm website cost](/blog/law-firm-website-cost). If you have a site already, [request a free redesign](/redesign) and see your own pages rebuilt around the license deadline. Or [start a 7-day free trial](/signup) and put your state's deadline on your home page today.`,
+    faq: [
+      { q: 'What is the most important thing on a DUI lawyer website?', a: "The license hearing deadline. In most states a DUI arrest starts an administrative action against the driver's license that runs apart from the criminal case, and the window to request a hearing is short: 10 days in California and Florida, 15 days from service in Texas. Quote your state's rule near the top of the home page and link the official source." },
+      { q: 'Should my site say DUI, DWI, OWI or OUI?', a: "Use the term your state uses, because visitors search with the words on their paperwork. Wisconsin statutes call it OWI, Massachusetts uses OUI, Texas uses DWI and California uses DUI. Put your state's term in titles and headings, mention the other names once in plain words, and don't create separate near-identical pages for each acronym." },
+      { q: 'Can a DUI firm website say it will save my license?', a: 'No. A promise of an outcome is the kind of misleading claim lawyer advertising rules prohibit, and visitors read it as a prediction. Explain what the license hearing decides, what your firm does to prepare for it, and that results depend on the facts of each case. Publish past results only with their facts and the disclaimer your state requires.' },
+      { q: 'Can police take a blood test without a warrant after a DUI arrest?', a: 'In Birchfield v. North Dakota (2016), the U.S. Supreme Court held that the Fourth Amendment permits warrantless breath tests incident to drunk driving arrests but not warrantless blood tests. State implied consent laws then govern refusals and how results are used. A DUI website should link the decision and your state statute rather than paraphrasing from memory.' },
+      { q: 'What should a DUI intake form ask?', a: "Name and contact details, the arrest date, where it happened, whether a suspension notice was received and its date, any court date, whether the person holds a commercial license, and whether someone is in custody. Leave out questions about drinking or test results, and ask visitors not to describe what happened in the form." },
+      { q: 'Can a DUI lawyer send letters to people who were just arrested?', a: "It depends on the state, so check your own rules first. Texas Rule 7.03 requires written solicitations to be plainly marked ADVERTISEMENT, with the word first in an email subject line. Florida applies its 30-day wait only to personal injury and wrongful death mail, but requires the Advertisement marking on direct mail. The page a letter points to must follow the same rules." },
+      { q: 'Should a DUI firm make a page for every city it serves?', a: "Not near-identical ones. Google's spam policies describe doorway pages aimed at specific cities that say little beyond the place name. Write a page for each court where you actually appear, with how first appearances, parking and local programs work there, and list the rest of your service area on a single page." },
+      { q: 'What does a SaySites website for a DUI firm include?', a: 'The Law Firm Starter plan includes practice area pages, attorney profiles, office pages, a consultation form on every page with optional criminal defense questions where "DUI or DWI" is a choice, LegalService and Person structured data, hosting, a 95+ speed check on every page and a Leads list. It costs $79 a month or $790 a year after a 7-day free trial.' },
+    ],
+    about: ['DUI lawyer website', 'Administrative license suspension', 'Attorney advertising', 'Criminal defense law firm marketing'],
+    published: '2026-12-17',
+    status: 'published',
+  },
+  {
+    slug: 'denver-hvac-website-design',
+    title: 'Denver HVAC Website Design: Licenses and Rebates',
+    description: 'Plan a Denver HVAC website: show the right city license, explain Quick Permits, keep 2026 heat pump credits accurate and serve the suburbs honestly.',
+    kind: 'guide',
+    summary: [
+      'Denver licenses HVAC contractors itself, in two steps: a supervisor certificate (such as Heating and Ventilating Class A or Class B) and then a contractor license. Colorado has no statewide HVAC license, so show the Denver license and say which other cities you are registered in.',
+      'Denver requires a permit for mechanical work unless the code exempts it, and replacement equipment, including swapping a gas furnace for a heat pump, usually goes through a Quick Permit.',
+      'The incentive picture changed for 2026: the federal 25C credit ended for equipment installed after 2025, Denver sunset its rebate programs in 2025, and Xcel paused most Colorado heat pump rebate payments until 2027.',
+      "Colorado's heat pump tax credit still runs in 2026 ($1,000 for air-source systems), but only registered contractors can claim it and they must pass part of it on as a discount. If you are registered, say so.",
+      'Date every incentive section, link the official page, and update it when programs change. An outdated rebate promise costs trust and can mislead customers.',
+    ],
+    hero: { src: 'https://images.unsplash.com/photo-1663289236654-47c18050f4c0?auto=format&fit=crop&w=1600&q=75', alt: 'The Denver skyline in winter with construction cranes in view and the snow-capped Rocky Mountains behind the city' },
+    body: `A Denver HVAC website has to answer three questions before a homeowner calls: are you licensed to do this work in Denver, will the job be permitted, and what will it really cost after credits and rebates? The direct answer for a contractor planning a site: display the Denver contractor license and the supervisor certificate behind it, explain that most equipment replacements need a city permit and that you pull it, keep a dated page on the 2026 heat pump incentives that are still available (and the ones that have ended), and describe your service area honestly, town by town, because licensing in Colorado is local.
+
+This guide covers each of those with links to the city, state and federal pages, so you can check every detail before it goes on your site.
+
+## What does Denver require of an HVAC contractor?
+
+Denver issues its own licenses, and its system is different from most cities'. The city's [contractor licenses page](https://www.denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Community-Planning-and-Development/Contractor-Licensing/Contractor-Licenses) explains that "Contractor licensing in Denver is a two-step process": an applicant must hold a supervisor certificate, or employ someone who does, before applying for the contractor's license.
+
+For heating and cooling work, the city's [mechanical certificates page](https://www.denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Community-Planning-and-Development/Contractor-Licensing/Supervisor-Certificates/Mechanical-Certificates) lists the certificates, including:
+
+- **Heating and Ventilating Class A Supervisor**
+- **Heating and Ventilating Class B Supervisor, Residential Only**, which covers installing and repairing systems such as warm air heating in one- and two-family dwellings and townhomes
+- **Refrigeration Class A Supervisor** and **Refrigeration Class B Supervisor, Residential Only**
+- **Gas Service Contractor Supervisor**, along with boiler and hot water certificates
+
+Denver also says it "does not accept or reciprocate contractor licenses and/or certificates from other counties or states" ([contractor licensing](https://www.denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Community-Planning-and-Development/Contractor-Licensing)).
+
+Colorado itself licenses plumbers and electricians but not HVAC contractors. Boulder County's [contractor license page](https://bouldercounty.gov/property-and-land/land-use/building/building-publications/contractor-license-b60/) requires its own license "except for Plumbers or Electricians as those two trades are licensed with the State of Colorado," and Summit County says plainly that "Mechanical contractors are not required to be licensed through the state" ([Summit County contractor registrations](https://www.summitcountyco.gov/services/community_development/building_inspection/contractor_registrations/index.php)).
+
+What this means for your website:
+
+1. **Show the Denver license in the footer of every page,** with the license number and the certificate class it rests on. A residential-only company should say so, which also tells commercial callers to look elsewhere before they waste a call.
+2. **List the other jurisdictions you are licensed or registered in.** A homeowner in Aurora, Lakewood or Englewood wants to know you can pull a permit there. Name them only if it is true.
+3. **Don't let a state license imply HVAC coverage.** If your company also holds a state plumbing or electrical license, show it for that work, and keep it separate from the mechanical license.
+
+## Does a furnace or heat pump replacement in Denver need a permit?
+
+Usually, yes, and saying so on your site sets you apart from crews who skip permits. Denver's [permit guide for home projects](https://www.denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Community-Planning-and-Development/Plan-Review-Permits-and-Inspections/Single-Family-and-Duplex-Projects/Permitting-Process/Do-I-Need-Permits) says: "All mechanical and plumbing work requires a building permit unless listed as exempt," and lists new or replacement mechanical equipment as a Quick Permit. The city's page on [permitting a heat pump](https://denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Community-Planning-and-Development/Building-Codes-Policies-and-Guides/Denver-Energy-Code/Denver-Commercial-Energy-Code/Permitting-a-Heat-Pump) adds that a Quick Permit can be used "to replace existing equipment with more efficient units, including upgrading gas-fired equipment with heat pumps," while a new heat pump where none existed goes through a different application.
+
+On your site, a short "Permits and inspections" section on each installation page does the job:
+
+- Say that your company pulls the permit and schedules the inspection, if that is your practice.
+- Say whether the permit fee is included in your quote.
+- Explain in one sentence that an inspector checks the work after installation, and that this protects the homeowner.
+
+This is the kind of plain, checkable detail that makes a homeowner comfortable, and it answers a question people ask AI assistants before they ever pick up the phone.
+
+![A grey outdoor heat pump unit standing on grass beside a building clad in pink-beige stone panels](https://images.unsplash.com/photo-1776860150272-653efc74193c?auto=format&fit=crop&w=1200&q=75)
+
+## What heat pump credits and rebates can a Denver HVAC site promise in 2026?
+
+Fewer than in 2025, and this is where many contractor sites are now wrong. If your site still advertises a federal tax credit or a city rebate, check it today. Here is where the main programs stand, from their own pages:
+
+| Program | Status for 2026 | Source |
+|---|---|---|
+| Federal 25C Energy Efficient Home Improvement Credit | Ended: "The credit will not be allowed for any property placed in service after December 31, 2025." | [IRS FAQs](https://www.irs.gov/newsroom/faqs-for-modification-of-sections-25c-25d-25e-30c-30d-45l-45w-and-179d-under-public-law-119-21-139-stat-72-july-4-2025-commonly-known-as-the-one-big-beautiful-bill-obbb) |
+| Denver Climate Action residential rebates | Sunset in 2025, as new regional and utility funding arrived | [Denver 2025 annual report](https://denvergov.org/files/assets/public/v/3/climate-action/documents/cpf/annual-reports/casr-2025-annual-report-2026-10-05.pdf) |
+| Xcel Energy Colorado heat pump rebates | Payments paused through the residential HVAC program until 2027, except IQ and NPA rebates | [Xcel Energy heat pumps](https://co.my.xcelenergy.com/s/residential/heating-cooling/heat-pumps) |
+| Colorado Heat Pump Tax Credit | Available for 2026 installations, through registered contractors | [Colorado Energy Office](https://energyoffice.colorado.gov/hptc) |
+
+The Colorado credit is the one to explain well, because it works differently from a rebate the homeowner applies for. According to the [Colorado Energy Office](https://energyoffice.colorado.gov/hptc), for systems installed on or after January 1, 2026 the credit is $1,000 for an air-source heat pump, $2,000 for ground, water or combined source systems, and $250 for a heat pump water heater. The credit "can only be claimed by registered contractors offering discount," and the contractor must pass on at least a set minimum to the customer: $333, $667 and $83 respectively. The office also says December 31, 2026 is the final date to register to claim credits for 2026 installations, and that registered contractors have had to complete quarterly webinars and a quiz since April 2026.
+
+How to put this on your website:
+
+1. **If you are a registered contractor, say so** on your heat pump page, and show how the discount appears on your quote.
+2. **If you are not,** don't imply that customers will get the state credit through you.
+3. **Mention Xcel's Trade Partner Network only if you belong to it.** Xcel says a system sized to heat at least half of the home "must be installed by a contractor in our Trade Partner Network." Even with payments paused, customers will ask.
+4. **Put a "last checked" date on the incentives section** and review it monthly. Incentives in Colorado have changed several times in two years.
+5. **Never quote a net price that depends on a program you can't confirm** for that customer.
+
+If your current site still shows 2025 incentives, the fix is quick. SaySites will [rebuild your existing site for free](/redesign), so you can see it with a dated, accurate incentives section before you decide anything.
+
+## How should a Denver HVAC site explain heat pumps?
+
+Denver homeowners are curious about heat pumps and skeptical about winter. Your page will do better with honest specifics than with slogans. Write from what your crews actually install:
+
+- **The equipment you recommend for Front Range winters,** by type (ducted, ductless, dual-fuel with a furnace backup), and why.
+- **How you size a system.** Describe your load calculation and what you look at in the home. A page that explains the process earns more trust than "the right size every time."
+- **What backup heat you include,** and when it runs.
+- **What the customer should expect** on the first cold night: sounds, defrost cycles, thermostat settings.
+
+Avoid performance claims you can't support, such as "works at any temperature" or "cuts your heating bill in half." If you cite manufacturer ratings, link the specification sheet for the model.
+
+## What should a Denver HVAC site say about the refrigerant change?
+
+Customers have heard that "the old refrigerant is going away" and worry about their system. Give them the accurate version. The EPA's [technology transitions page](https://www.epa.gov/hfcs/technology-transitions-hfc-restrictions-sector) says that "Beginning January 1, 2025, certain technologies may no longer use high global warming potential (GWP) hydrofluorocarbons," and lists a limit of 700 GWP for new residential and light commercial air conditioning and heat pump systems from that date, with an allowance for systems whose components were all made or imported before then. The same table lists variable refrigerant flow systems at January 1, 2027.
+
+A short page or FAQ that says which refrigerant your new installs use, whether you still service existing systems, and what that means for repair versus replacement is useful to homeowners and reads well in AI answers.
+
+![A house in a Denver neighborhood covered in fresh snow beside a bare tree, the morning after a snowstorm](https://images.unsplash.com/photo-1702136413923-585f8ff680b4?auto=format&fit=crop&w=1200&q=75)
+
+## Should a Denver HVAC company mention Energize Denver?
+
+If you do commercial or multifamily work, yes, and accurately. The city's [Energize Denver page](https://denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Climate-Action-Sustainability-and-Resiliency/Regulations/Energize-Denver) says the building performance policy applies to commercial and multifamily buildings of 5,000 square feet and larger, with separate tracks for small and large buildings. The same page is explicit about what it is not: "A requirement to electrify heating or cooling systems" or "A mandate to replace HVAC equipment before the end of its useful life."
+
+The city's [2025 commercial energy code amendments](https://www.denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Community-Planning-and-Development/Building-Codes-Policies-and-Guides/Denver-Energy-Code/Denver-Commercial-Energy-Code/2025-Denver-Energy-Code-Key-Commercial-Amendments) also say that only new buildings, not new equipment in existing buildings, are now prohibited from using fossil-fuel furnaces and similar equipment, with exceptions. A building owner who reads a scare-headline about "Denver banning gas furnaces" will appreciate a contractor page that explains the actual rule and links it.
+
+## How should you show your service area around Denver?
+
+Most Denver HVAC companies work across the metro area, and because each city and county runs its own licensing and permits, your service area page has a real job: tell people where you are licensed and pull permits.
+
+- **One service area page** listing the cities and counties you work in, grouped sensibly, with a note on where you hold a license or registration.
+- **A separate page only where you have something different to say,** such as a second shop, or real detail about a mountain community where you service homes at altitude.
+- **No near-identical town pages.** Google's [spam policies](${SPAM}) describe doorway abuse, including pages aimed at specific cities that funnel people to the same place. "Furnace repair in Arvada" and "Furnace repair in Westminster" with only the name swapped is exactly that.
+
+In your Google Business Profile, use your real business name with no keywords, per Google's [guidelines](${GBP_GUIDELINES}). If customers don't come to your shop, set it up as a service-area business: Google's [service area guidance](${SERVICE_AREAS}) explains how to hide your address and list the areas you serve.
+
+For what Google looks at in local results, see [how Google picks local businesses](/blog/how-google-picks-local-businesses), and for the setup itself our guide to [service area businesses on Google](/blog/service-area-business-google).
+
+## What should the job request form ask?
+
+Keep it fast, because "no heat" requests arrive in a hurry:
+
+1. Name, phone and the best way to reach them.
+2. How soon they need you: emergency, this week, or planning ahead.
+3. The ZIP code, so you know which jurisdiction's permit applies.
+4. Whether they own or rent. A tenant usually needs the landlord's approval for a replacement.
+5. What the problem is, in a sentence, or what they are thinking of installing.
+
+Put a tappable phone number at the top of every page, and say what happens after hours. If you offer emergency service, give the hours it covers and whether a different rate applies.
+
+## Denver HVAC website checklist
+
+- [ ] Denver contractor license number and supervisor certificate class in the footer
+- [ ] Other cities and counties where you are licensed or registered, listed by name
+- [ ] Permit and inspection section on every installation page
+- [ ] A dated incentives section: 25C ended, Denver rebates sunset, Xcel payments paused, state credit available
+- [ ] Registered contractor status for the Colorado credit stated only if true, with how the discount shows on the quote
+- [ ] Trade Partner Network membership stated only if true
+- [ ] Heat pump pages that explain sizing and backup heat, with no unsupported performance claims
+- [ ] A refrigerant page or FAQ that matches EPA's rule
+- [ ] Energize Denver explained accurately on commercial pages
+- [ ] One service area page; separate pages only with something different to say
+- [ ] Google Business Profile under the real name, set as a service-area business if you have no storefront
+- [ ] A short job request form and a tappable phone number on every page
+
+For the pages every trade site needs, use our [home service website checklist](/blog/home-service-website-checklist).
+
+## How SaySites builds a Denver HVAC website
+
+SaySites is a website builder for small businesses, and HVAC companies are one of the trades it is built for. Your site gets a page for each service (furnace repair, AC repair, heat pumps, installs, ductwork), a maintenance plan page, a service area page and a tap-to-call number. The job request form can show optional questions that ask how soon the customer needs you, the ZIP code of the job and whether they own or rent, so you can sort an emergency from a quote before you call back. Search engines read your company as an HVACBusiness through structured data built from your address, phone and hours, and every page has to pass a 95+ speed check before it goes live.
+
+You keep it current by asking Sofie, the SaySites assistant, in plain words: "add our Denver license number and Heating and Ventilating Class B certificate to the footer," or "update the incentives section to say Xcel has paused heat pump rebate payments until 2027." Each change waits as a draft until you approve it. License numbers, prices, incentives and reviews come only from you; SaySites never invents them and never promises rankings or a number of calls. New requests land in your Leads list, where you can see each job and follow up.
+
+The Site plan is $15 a month or $150 a year, hosting included. See what it includes on the [pricing page](/pricing) and how heating and air sites are built on [websites for HVAC companies](/websites-for/hvac-companies). If you already have a site, [request a free redesign](/redesign) and see it rebuilt with your license and a dated incentives section. Or [start your 7-day free trial](/signup) and have your heat pump page right before the next cold snap.`,
+    faq: [
+      { q: 'What license does an HVAC contractor need in Denver?', a: 'Denver licenses contractors in two steps. The company needs someone holding a supervisor certificate, such as Heating and Ventilating Class A or Class B (residential only), or a refrigeration certificate, and then applies for a Denver contractor license. Denver does not reciprocate licenses or certificates from other counties or states, so each Denver job depends on the Denver license.' },
+      { q: 'Does Colorado have a statewide HVAC license?', a: 'No. Colorado licenses plumbers and electricians at the state level, but mechanical contractors are licensed or registered by cities and counties. Summit County states that mechanical contractors are not required to be licensed through the state. An HVAC website serving the Denver metro should list each jurisdiction where the company actually holds a license or registration.' },
+      { q: 'Do I need a permit to replace a furnace or AC in Denver?', a: 'Usually. Denver says all mechanical work requires a building permit unless the code lists it as exempt, and new or replacement mechanical equipment is handled through a Quick Permit. Replacing a gas furnace with a heat pump can also use a Quick Permit. A good contractor pulls the permit, schedules the inspection and tells you whether the fee is in the quote.' },
+      { q: 'Is there still a federal tax credit for heat pumps in 2026?', a: 'No. The IRS says the Energy Efficient Home Improvement Credit under section 25C is not allowed for any property placed in service after December 31, 2025. Heat pumps installed in 2026 do not qualify. Any Denver HVAC website still advertising the federal credit for new installations should be updated.' },
+      { q: 'How does the Colorado heat pump tax credit work in 2026?', a: 'Registered contractors claim it, not homeowners. For 2026 installations the Colorado Energy Office lists $1,000 for air-source heat pumps, $2,000 for ground or water source systems and $250 for heat pump water heaters. The contractor must give the customer a minimum discount: $333, $667 or $83. December 31, 2026 is the last day to register for 2026 installations.' },
+      { q: 'Are Xcel Energy heat pump rebates available in Colorado?', a: 'Xcel says it has paused payment of Colorado heat pump and heat pump water heater rebates through its residential HVAC program until 2027, except IQ and NPA rebates, though completed applications can still be submitted. Systems sized to heat at least half the home must be installed by a contractor in Xcel’s Trade Partner Network. Check Xcel’s page for current terms.' },
+      { q: 'Does Energize Denver force buildings to replace gas furnaces?', a: 'No. Energize Denver applies to commercial and multifamily buildings of 5,000 square feet and larger, and the city says it is not a requirement to electrify heating or cooling or to replace equipment before the end of its useful life. Under the 2025 Denver energy code, the fossil-fuel furnace restriction applies to new buildings, not new equipment in existing ones, with exceptions.' },
+      { q: 'How much does a SaySites website for an HVAC company cost?', a: 'The Site plan is $15 a month or $150 a year after a 7-day free trial, hosting included. It comes with service pages, a maintenance plan page, a service area page, a job request form with optional urgency, ZIP code and own-or-rent questions, HVACBusiness structured data and a Leads list. You can also request a free redesign to see your current site rebuilt first.' },
+    ],
+    about: ['HVAC contractor websites', 'Denver contractor licensing', 'Colorado heat pump tax credit', 'Denver, Colorado'],
+    published: '2026-12-17',
+    status: 'published',
+  },
   // The pillar guides, one a day after these (lib/articles-pillars).
   ...PILLAR_ARTICLES,
 ]
