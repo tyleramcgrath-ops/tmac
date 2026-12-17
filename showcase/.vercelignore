@@ -1,3 +1,4 @@
 *.py
 README.md
 __pycache__/
+EMAIL.md
