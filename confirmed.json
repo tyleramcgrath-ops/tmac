@@ -75,5 +75,12 @@
   "kind": "spam",
   "begin": "2026-12-08T08:29:00+00:00",
   "end": "2026-12-09T12:45:00+00:00"
+ },
+ {
+  "id": "fU879N8NogSGvAqh2dqp",
+  "name": "January 2027 core update",
+  "kind": "core",
+  "begin": "2026-12-16T18:00:00+00:00",
+  "end": null
  }
 ]
