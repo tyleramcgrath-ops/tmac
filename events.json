@@ -1,1 +1,23 @@
-[]
+[
+ {
+  "id": "evt-2026121015",
+  "start": "2026-12-10T15:54:15.227Z",
+  "peak": 6.109540352092127,
+  "peakAt": "2026-12-10T15:54:15.227Z",
+  "peakBreadth": 0.75,
+  "faults": [
+   "health",
+   "finance",
+   "ecommerce",
+   "local",
+   "travel",
+   "tech",
+   "food",
+   "howto"
+  ],
+  "quietSince": "2026-12-17T00:58:20.856Z",
+  "sweeps": 12,
+  "lastAlerted": 6.109540352092127,
+  "end": "2026-12-18T14:05:18.736Z"
+ }
+]
