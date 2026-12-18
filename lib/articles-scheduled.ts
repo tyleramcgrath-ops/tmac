@@ -20909,6 +20909,297 @@ The Site plan is $15 a month or $150 a year, hosting included. See what it inclu
     published: '2026-12-17',
     status: 'published',
   },
+  {
+    slug: 'solo-attorney-website',
+    title: 'Solo Attorney Website: What a One-Lawyer Firm Needs',
+    description: 'Build a solo attorney website that wins clients honestly: firm names that don’t imply a team, office address rules, one Google profile and easy upkeep.',
+    kind: 'guide',
+    summary: [
+      'A solo practice’s best selling point is that the client works with you. Build the site around your own profile, a few practice pages you really handle and an easy way to book time with you.',
+      'Don’t borrow a bigger firm’s voice. Florida’s rules say a sole practitioner may not use “and Associates,” “group” or “team,” and Texas bars holding yourself out as partnered or associated with lawyers you aren’t.',
+      'Your address matters twice. Florida requires ads to name the city of a bona fide office, and Google won’t accept a virtual office or an unstaffed co-working desk for a Business Profile.',
+      'One lawyer usually means one Google Business Profile, under the firm’s real name, not one profile per practice area.',
+      'Keep the site small enough that you can keep it accurate: a stale fee or a lapsed bar admission on a solo site is your name on the line.',
+    ],
+    hero: { src: 'https://images.unsplash.com/photo-1551836022-8b2858c9c69b?auto=format&fit=crop&w=1600&h=1000&q=75', alt: 'A woman writing notes on paper at a table beside an open laptop' },
+    body: `A solo attorney website should do one thing a large firm's site can't: make the reader feel they have already met the lawyer who will handle their matter. The short answer for a one-lawyer firm planning a site is to build it around you (your profile, your practice areas, your fees and your calendar), use a firm name and wording that don't suggest a team you don't have, list an office address that meets both your bar's rules and Google's, and keep the whole site small enough to stay accurate without a marketing department.
+
+This guide covers each of those decisions, with the rules linked so you can read them yourself. It is general information, not ethics advice; your own state's rules and ethics counsel decide close questions.
+
+## Why does a solo practice need a different website than a firm?
+
+Because the person reading it is choosing you, not a brand. A visitor to a large firm's site is asking "is this firm good?" A visitor to a solo site is asking "will this person understand my problem, and will they actually call me back?"
+
+That changes what earns the call:
+
+- **Your profile is the main page.** It should be the second-most visited page on the site, after the home page. Write it in the first person, with your bar admissions, the courts you appear in, the kinds of matters you handle every week and why you practice the way you do.
+- **Direct access is the offer.** "You'll talk to me, not a call center" is a real advantage. Say it plainly, but only if it is true for every inquiry.
+- **Fewer practice pages, written better.** Two or three practice areas you handle every month beat twelve you handle once a year. Each page should show you know that work in detail.
+- **Booking matters more than a form.** Solos lose clients to voicemail. A calendar link for a first consultation, with a short form behind it, lets people commit while they are still on the page.
+
+Google's guidance on [helpful, people-first content](https://developers.google.com/search/docs/fundamentals/creating-helpful-content) asks whether content shows first-hand expertise and whether it's clear who created it. A solo site can answer both better than any firm: one named lawyer, writing about the work they do.
+
+![A man and a woman talking across a white table in a bright office](https://images.unsplash.com/photo-1642522029691-029b5a432954?auto=format&fit=crop&w=1200&q=75)
+
+## What can a solo lawyer call the firm?
+
+Your own name is always the safe choice. The trouble comes from names and phrases that make a one-lawyer office sound bigger.
+
+**"And Associates," "Group" and "Team."** The comment to Florida's Rule 4-7.21 says a sole practitioner may not use "and Associates" in the firm name because it is misleading when the firm employs no associates, and that a sole practitioner's use of "group" or "team" implies more than one lawyer and is misleading too ([Rules Regulating The Florida Bar, Chapter 4](https://www-media.floridabar.org/uploads/2026/12/2027_06-DEC-Chapter-4-RRTFB.pdf)).
+
+**Partners you don't have.** Texas Rule 7.01(d) says a lawyer shall not hold themselves out as a partner, shareholder or associate of other lawyers unless they in fact are. Its comment warns that lawyers who only share office expenses may not use a name like "Smith and Jones" or "Smith and Associates," because it suggests joint responsibility for clients ([Texas Rule 7.01](https://legalethicstexas.com/resources/rules/texas-disciplinary-rules-of-professional-conduct/firm-names-and-letterhead/)).
+
+**Trade names.** States differ sharply. Texas Rule 7.01(a) generally forbids practicing under a trade name, and its comment says trade names are generally considered inherently misleading. Florida allows a trade name that isn't deceptive, but Rule 4-7.21(c) says you may advertise under it only if the same name appears on your letterhead, business cards, office sign and fee contracts, and with your signature on pleadings. Texas Rule 7.01(e) sets the same consistency test for the names it permits.
+
+The same logic applies to the words on your pages. If you practice alone, rewrite "our attorneys," "our legal team" and "our trial lawyers" as "I" or "the firm." Describe staff honestly ("my paralegal, Ana, will send you the intake packet"). If you work with co-counsel on some matters, say that, and say when.
+
+> **Watch out:** Templates are the usual culprit. Many law firm themes ship with "Meet Our Team" pages and stock photos of groups in suits. Delete them. A single real photo of you beats a stock team every time, and it is not misleading.
+
+## Can a solo attorney use a home office or virtual office address?
+
+On the website, you need an honest answer to "where will I meet you?" For Google, you need an address that meets Google's rules. They are different tests.
+
+**Bar rules.** Florida's Rule 4-7.12(a) requires every advertisement to include the name of at least one lawyer responsible for its content and the city, town or county of one or more bona fide offices of the lawyer who will do the work. The comment defines a bona fide office as a physical location where the lawyer expects to provide legal services in a substantial way on a regular and continuing basis, and says a place with little or no staff, where the lawyer isn't regularly present, does not count. It also says an ad may truthfully state that a lawyer is "available for consultation" or "available by appointment," or has a "satellite" office, at a place that isn't a bona fide office ([Florida Bar rules, Chapter 4](https://www-media.floridabar.org/uploads/2026/12/2027_06-DEC-Chapter-4-RRTFB.pdf)). Other states set their own office and address rules, so check yours before you list a shared suite or a meeting room.
+
+**Google's rules.** Google's [Business Profile guidelines](https://support.google.com/business/answer/3038177) say a rented mailing address where the business doesn't operate (a virtual office) isn't eligible for a profile, and an office at a co-working space qualifies only if it has clear signage, receives customers during business hours and is staffed by your own people during those hours. P.O. boxes and remote mailboxes aren't acceptable.
+
+In practice, for a solo:
+
+1. **If you have a real office,** list it everywhere: website footer, contact page, Google profile. Use exactly the same address format each time.
+2. **If you meet clients by appointment in a conference room you rent by the hour,** say "consultations by appointment at [place]" on the site. Don't present it as your office, and don't use it for a Google profile unless it meets Google's tests.
+3. **If you work from home and meet clients by video,** say so; many clients prefer it. Check your state's rules on whether you must publish a street address in your ads, and be aware your home may not qualify for a Google profile unless you actually receive clients there.
+
+## How should a solo lawyer set up Google Business Profile?
+
+One profile, under your real firm name, at an eligible address. Google treats lawyers as individual practitioners. Its guidelines say a practitioner shouldn't have multiple profiles to cover different specializations, and that a practitioner who is the only public-facing lawyer at a location and represents a branded firm should share one profile with the firm, named in the format "[brand/company]: [practitioner name]" ([Google Business Profile guidelines](https://support.google.com/business/answer/3038177)). If your firm is simply your name, one profile in that name is the clean setup.
+
+Then:
+
+- Choose the primary category that matches your main practice, and add secondary ones only for work you really do.
+- Use the same phone number and website as your site.
+- Ask satisfied clients for reviews in a way your state's rules allow, and never offer anything in exchange.
+- Leave keywords out of the name. "Jane Ortiz Law" is fine; "Jane Ortiz Law Best Divorce Lawyer Tampa" violates Google's naming rules.
+
+Our [Google Business Profile setup guide](/blog/google-business-profile-setup-guide) walks through each field.
+
+## Which pages should a solo attorney website have?
+
+Fewer than you think. Every page you publish is a page you have to keep accurate yourself.
+
+| Page | What it does | Keep it honest by |
+|---|---|---|
+| Home | Who you help, where, and how to book | Naming your real practice areas and service area |
+| About you | Bar admissions, courts, experience, how you work | Updating it when admissions or roles change |
+| Practice pages (2 to 4) | One per area you handle regularly | Leaving out work you'd refer elsewhere |
+| Fees | Flat fees, hourly rates or contingency, and costs | Honoring any fee you publish |
+| Contact and booking | Calendar link, phone, short form, office or meeting place | Saying how fast you reply, and keeping to it |
+| Common questions | The questions you answer on every first call | Answering in your own words, not boilerplate |
+
+Each practice page should start with a direct answer to the question a client brings ("Can I change a custody order in Florida if I move?"), then show how you handle it. Our guide to [writing a practice area page that earns calls](/blog/practice-area-page-that-earns-calls) goes section by section. If you're not sure what belongs on the home page, see [what to put on your home page](/blog/what-to-put-on-your-home-page).
+
+**Referrals.** Many solos refer some matters out. Florida's Rule 4-7.12(b) says that if the case or matter will be referred to another lawyer or firm, the advertisement must say so. If you take in matters you plan to pass to co-counsel, say so on the relevant practice page.
+
+**Languages.** If you serve clients in Spanish or another language, build real pages in that language. Florida's Rule 4-7.12(c) requires any statement the rules make mandatory to appear in each language an ad uses, so a Spanish page needs its required disclosures in Spanish too. Google explains how to link language versions in its guide to [localized versions of pages](https://developers.google.com/search/docs/specialty/international/localized-versions).
+
+![Two men shaking hands and smiling across a table after a meeting](https://images.unsplash.com/photo-1549923746-c502d488b3ea?auto=format&fit=crop&w=1200&q=75)
+
+## How does a solo attorney keep a website current without staff?
+
+Plan for an hour a month, not a weekend a year. Solo sites go stale in predictable places, and a stale fee or an old court name is a credibility problem when your name is the firm.
+
+- **Fees.** Florida's Rule 4-7.14(a)(7) requires a lawyer who advertises a specific fee or range to honor it for at least 90 days unless the ad says a shorter period. Wherever you practice, a fee on your site should be one you will charge today.
+- **Availability claims.** "Available 24/7" or "same-day response" must stay true during trials, vacations and illness. Prefer something you can always meet, like "I return calls by the next business day."
+- **Bar status and courts.** Update your profile when you're admitted somewhere new, change your focus or stop appearing in a court.
+- **Results and reviews.** Only real results with the client's permission and context, and only real reviews.
+- **Law changes.** When a statute or rule your practice page explains changes, update the page and its date. Don't change the date without changing the content.
+
+If your current site is a template with a team page you never used and practice areas you no longer handle, rebuilding can take less time than cleaning it up. SaySites will [redesign your current site for free](/redesign) so you can see it rebuilt around you before you decide anything.
+
+## Solo attorney website checklist
+
+- [ ] Firm name and wording that don't imply partners, associates or a team you don't have
+- [ ] The same firm name on the site, letterhead, cards, sign and fee agreements
+- [ ] A real profile page in your own voice, with bar admissions and courts
+- [ ] Two to four practice pages for work you handle regularly
+- [ ] A fees page with only fees you will honor, and costs explained
+- [ ] An office address that meets your bar's rules, or an honest "by appointment" note
+- [ ] One Google Business Profile, real name, eligible address, no keywords in the name
+- [ ] A calendar link for consultations and a short contact form
+- [ ] A reply-time promise you can keep when you're in trial
+- [ ] Referral and co-counsel arrangements disclosed where your rules require it
+- [ ] Required disclosures repeated on any page in another language
+- [ ] A monthly hour on the calendar to check fees, bios and law changes
+
+For everything a firm site of any size needs, use our [law firm website checklist](/blog/law-firm-website-checklist), and for budgeting see [what a law firm website should cost](/blog/law-firm-website-cost).
+
+## How does SaySites work for a solo attorney?
+
+SaySites is a website builder for small businesses, with a plan made for law firms, and it suits a one-lawyer practice because it keeps the site small and easy to change. The Law Firm Starter plan, $79 a month or $790 a year, includes a page for each practice area you list, an attorney profile, office pages and a consultation form on every page that can ask questions fitted to the practice area. Answers arrive with the lead in your Leads list, so you can see what each person needs before you call back.
+
+Search engines read your firm as a LegalService and you as a Person through structured data built only from what is on the page, and every page has to pass a 95+ speed check before it goes live. Sites can be published in English or Spanish. You change the site by asking in plain words, like "change 'our attorneys' to 'I' on every page" or "add that consultations are by appointment at the downtown conference center," and each change waits as a draft until you approve it. Your fees, results and reviews come only from you; SaySites never invents them and never promises rankings or a number of clients.
+
+See what's included on [websites for law firms](/websites-for/law-firms) and compare plans on the [pricing page](/pricing). If you already have a site, [request a free redesign](/redesign) and see your own content rebuilt around you. Or [start a 7-day free trial](/signup) and have your solo practice's site ready this week.`,
+    faq: [
+      { q: 'What should a solo attorney website include?', a: 'A home page saying who you help and where, a detailed profile page in your own voice, two to four practice pages for work you handle regularly, a fees page, a contact page with a calendar link and short form, and a page of common questions. Keep it small enough that you can check every page yourself, because each claim on a solo site is personally yours.' },
+      { q: 'Can a solo lawyer use "and Associates" in the firm name?', a: 'Not if there are no associates. The comment to Florida Rule 4-7.21 says a sole practitioner may not use "and Associates" and that "group" or "team" is misleading for a one-lawyer firm. Texas Rule 7.01 bars holding yourself out as a partner or associate of other lawyers unless you really are. Using your own name is the safe choice everywhere.' },
+      { q: 'Can a solo attorney list a virtual office on Google?', a: 'No. Google’s Business Profile guidelines say a rented mailing address where the business doesn’t operate is not eligible. A co-working office qualifies only with clear signage, customers received during business hours and your own staff present during those hours. On the website itself, you can truthfully say you meet clients by appointment at a location, if your state’s rules allow.' },
+      { q: 'Does a solo lawyer need an office address on the website?', a: 'Many states require ads to show some location. Florida Rule 4-7.12 requires the city, town or county of a bona fide office, meaning a place where the lawyer regularly provides legal services. Florida also lets a lawyer truthfully say they are available by appointment at a place that is not a bona fide office. Check your own state’s rule before publishing.' },
+      { q: 'Should a solo attorney have separate Google profiles for each practice area?', a: 'No. Google’s guidelines say a practitioner shouldn’t have multiple Business Profiles to cover different specializations. A solo lawyer who is the only public-facing practitioner at a branded firm should share one profile named in the format brand: practitioner name. If the firm is simply your name, one profile in that name is the clean setup.' },
+      { q: 'How many practice areas should a solo lawyer put on the website?', a: 'Only the ones you handle regularly, usually two to four. Each page should show detailed, current knowledge of that work, which is hard to do for a long list. If you refer some matters to other lawyers, some states, including Florida, require ads to say so, so note it on the relevant page rather than listing the area as your own.' },
+      { q: 'How often should a solo attorney update the website?', a: 'Plan for about an hour a month. Check that every published fee is one you will still charge (Florida requires honoring an advertised fee for at least 90 days unless a shorter period is stated), that availability promises still hold, that bar admissions and courts are current, and that practice pages reflect recent changes in the law. Only change a page’s date when its content changes.' },
+      { q: 'How much does a SaySites website cost for a solo attorney?', a: 'The Law Firm Starter plan is $79 a month or $790 a year after a 7-day free trial. It includes practice area pages, an attorney profile, office pages, a consultation form on every page with questions fitted to each practice area, LegalService and Person structured data, hosting, a 95+ speed check on every page and a Leads list. A free redesign of your current site is also available.' },
+    ],
+    about: ['Solo attorney websites', 'Law firm names', 'Lawyer advertising rules', 'Google Business Profile for lawyers'],
+    published: '2026-12-18',
+    status: 'published',
+  },
+  {
+    slug: 'kansas-city-plumber-website-design',
+    title: 'Kansas City Plumber Websites: Licenses on Both Sides',
+    description: 'Build a Kansas City plumber website that fits both states: KCMO plumbing certificates, Kansas license rules, Johnson County lookups, backflow and sewer lines.',
+    kind: 'guide',
+    summary: [
+      'A Kansas City plumbing company usually works under several licensing offices at once: Kansas City, Missouri, Johnson County, the Unified Government in Kansas City, Kansas, and other cities. Your site should say which ones you are licensed with.',
+      'Kansas City, Missouri requires Journeyman or Master Plumber certificates for people doing or supervising plumbing work, plus a contractor license and a business license.',
+      'Johnson County runs a public contractor license search, so customers in Overland Park, Olathe and nearby cities can check you. Use the exact company name printed on your license.',
+      'Local topics earn trust: KC Water’s service line inventory, Missouri’s certified backflow testers and who owns the sewer line between the house and the main.',
+      'Set up one Google Business Profile as a service-area business with your real cities on both sides of State Line, then build one service area page instead of a page for every suburb.',
+    ],
+    hero: { src: 'https://images.unsplash.com/photo-1784398309827-37289dddc83b?auto=format&fit=crop&w=1600&h=1000&q=75', alt: 'Aerial view of the Kansas City skyline behind Union Station on a clear day with blue sky' },
+    body: `A Kansas City plumber website has a job most plumbing sites do not: it has to work for customers in two states and a dozen licensing jurisdictions at once. The short answer for a plumbing company planning one is to list every jurisdiction you are licensed in and how a customer can check it, build a page for each service you actually sell (with emergency and winter work up front), add a few pages on local water and sewer questions homeowners really ask, and set up one Google Business Profile as a service-area business covering the cities you truly serve on both sides of State Line.
+
+This guide covers each part, with the city, county and state sources linked so you can check every detail before it goes on your site. Rules change, so confirm anything you publish with the office that issues your license.
+
+## Who licenses plumbers in the Kansas City metro?
+
+There is no single answer, which is exactly why your website should spell it out. In this metro, plumbing licenses are issued by cities and counties, and which one applies depends on where the job is.
+
+**Kansas City, Missouri.** The city's Permits Division regulates contractor licenses for work inside the city limits. The city's BizCare office says plumbing certifications "are required for individuals performing or supervising plumbing work," in two types, Journeyman Plumber and Master Plumber, covering water supply, sanitary drainage, fixtures and piping. The steps run in order: get a city business license, apply for a Certificate of Qualification through CompassKC (submitted by the qualified individual), then apply for the contractor license, which must stay active to perform work and pull permits ([KCMO BizCare: contractor licensing](https://bizcare.kcmo.gov/contractor-licensing); [KCMO City Planning and Development: contractor licensing](https://kcmo.gov/city-hall/departments/city-planning-development/contractor-licensing)).
+
+**The Kansas side.** Kansas law lets cities and counties license plumbers and sets common ground for them. K.S.A. 12-1508 names the standard exams for plumbing contractors and master and journeyman plumbers: those of the International Code Council, IAPMO or Prometric ([K.S.A. 12-1508](https://www.kslegislature.gov/li_2020/s/statute/012_000_0000_chapter/012_015_0000_article/012_015_0008_section/012_015_0008_k.pdf)). K.S.A. 12-1509 makes a certificate earned on one of those exams, with the required experience, valid proof of competency in any Kansas county or city that licenses plumbers. It also sets the experience bar: two years of field experience for a journeyman certificate, and two years as a journeyman or four years of field experience for a master certificate, plus continuing education to renew ([K.S.A. 12-1509](https://www.kslegislature.gov/li_2020/s/statute/012_000_0000_chapter/012_015_0000_article/012_015_0009_section/012_015_0009_k.pdf)). A license based on a local alternative exam, by contrast, is good only in the jurisdiction that granted it unless there is a reciprocal agreement ([K.S.A. 12-1510](https://www.kslegislature.gov/li_2020/s/statute/012_000_0000_chapter/012_015_0000_article/012_015_0010_section/012_015_0010_k.pdf)).
+
+**Johnson County.** The county's Contractor Licensing office issues and tracks 11 types of construction contractor licenses and runs a public [contractor search](https://cls.jocogov.org/searchcontractor) ([Johnson County Contractor Licensing](https://www.jocogov.org/department/contractor-licensing)). Its exam table lists the plumbing class as "Master Plumbing with Gas," using ICC exam 557, and the county recognizes ICC, Prometric and IAPMO exams if the content is equivalent ([Johnson County exam information](https://jocogov.org/department/contractor-licensing/contractor-education/exam-information)).
+
+**Kansas City, Kansas and Wyandotte County.** The Unified Government's Building Inspection division says trade masters must carry a master's license with Building Inspections, that replacing any plumbing system needs a permit, and that contractors working in Wyandotte County need a city occupational tax (business) license ([Unified Government building inspection applications](https://www.wycokck.org/Departments/Neighborhood-Resource-Center/Divisions/Building-Inspection/Applications)).
+
+![Pipes and valves running along the wall of a utility room beside an orange table](https://images.unsplash.com/photo-1650551182991-b07558247564?auto=format&fit=crop&w=1200&q=75)
+
+## How should a Kansas City plumber show licenses on the website?
+
+Put them where a customer looks before calling: the footer of every page and a short "Licensed and insured" section on the home page. Because there is no one statewide plumbing license to point to, a list is clearer than a single number. For example:
+
+- Kansas City, Missouri: Master Plumber certificate and plumbing contractor license (with your numbers)
+- Johnson County Contractor Licensing: license class and number
+- Kansas City, Kansas / Wyandotte County: master's license with Building Inspections
+- Any other city where you hold a license, such as Independence or Lee's Summit
+
+Next to the Johnson County entry, link to the county's public contractor search so a homeowner in Overland Park or Lenexa can confirm it in a minute. Two details matter:
+
+1. **Use the exact licensed name.** Johnson County's permit page tells applicants to use "the exact company name printed on the license." If your website, Google Business Profile and trucks use a shortened brand, add the legal name in the footer ("Smith Plumbing is a trade name of Smith Mechanical LLC") so the names line up when someone checks ([Johnson County permit page](https://jocogov.org/department/building-codes/building-permits/roofing-electrical-plumbing-and-mechanical-permit)).
+2. **Only list what is current.** A lapsed license on your site is worse than no list at all. Put a reminder on your renewal dates to update the page the same week.
+
+> **Tip:** Say which side of State Line you don't serve, if any. "We serve Kansas City, Missouri, North Kansas City and Clay County, not Johnson County" saves you calls you cannot take and tells the customer you know the licensing difference.
+
+## Which pages should a Kansas City plumbing website have?
+
+Build around the jobs people call about, and give each its own page with what is specific to that job here.
+
+| Page | What to include | Local angle |
+|---|---|---|
+| Emergency plumbing | Hours, how fast you can usually arrive, what to do before you get there | Where to find the main water shutoff |
+| Frozen and burst pipes | Signs of a frozen line, how to thaw safely, when to call | Winter cold snaps across the metro |
+| Water heaters | Repair, replacement, tankless, permits | Permit rules differ in KCMO, Johnson County cities and KCK |
+| Drain and sewer | Clogs, camera inspection, line repair | Who owns the line from the house to the main |
+| Water lines | Service line repair and replacement | KC Water's service line material inventory |
+| Backflow testing | Annual tests, repairs, certified testers | Missouri and Kansas water providers' testing rules |
+| Service area | Cities you serve and where you are licensed | Both states on one page |
+
+Each page should answer the customer's real question in the first paragraph ("Do I need a permit to replace my water heater in Overland Park?"), then explain. Our [home service website checklist](/blog/home-service-website-checklist) covers the parts every trade site needs, from the tap-to-call button to the job request form.
+
+## Do plumbing jobs in Kansas City need a permit?
+
+Often, and a website that explains it honestly earns trust. Kansas City, Missouri says permits "are needed before beginning most electrical, plumbing, or heating and ventilating work," with exemptions for certain minor repairs such as replacing a faucet or other fixture. In a single-family home, an owner may pull the permit only if they live there and do the work themselves; in two-family, multifamily and commercial buildings, plumbing permits may be issued only to licensed contractors ([KCMO electrical, plumbing and mechanical permits](https://www.kcmo.gov/city-hall/departments/city-planning-development/electrical-plumbing-and-mechanical-permits)).
+
+On the Kansas side, permits come from the city where the job is. Johnson County itself issues permits only for unincorporated addresses and sends everyone else to their city; its plumbing permits call for a description of work and valuation, and inspections such as plumbing rough-in, underground, gas and final ([Johnson County permit page](https://jocogov.org/department/building-codes/building-permits/roofing-electrical-plumbing-and-mechanical-permit)).
+
+On your site, keep it simple and true: "We pull the permits your city requires and schedule the inspections. The permit fee is included in your quote." Do not quote another city's fee or promise a permit is never needed; point people to their city instead.
+
+## What local water and sewer topics should your site cover?
+
+These are the questions Kansas City homeowners search, and short, sourced answers make your site the one worth reading.
+
+**Service line material.** KC Water released its first Service Line Inventory in October 2024. Its records showed zero known lead lines, but also 23,109 galvanized lines and 24,842 lines of unknown material, and the utility has been verifying unknown lines through field inspections and a process that lets homeowners identify their own line and report it ([KC Water update, City of Kansas City](https://www.kcmo.gov/Home/Components/News/News/2739/16)). A page that explains how to look at the pipe where it enters the house, and what you can do if it is galvanized, answers a real worry without overstating it.
+
+**Who owns the sewer line.** In Kansas City, Kansas and Wyandotte County, the Unified Government tells residents they own and are responsible for the interior plumbing and the exterior sewer service line from the house to the public main, including maintenance and repair ([Unified Government environmental services](https://www.wycokck.org/Departments/Public-Works/Environmental-Services/Residents)). Many homeowners learn this only when the line backs up. A sewer page that explains it, then describes a camera inspection and repair options, meets them at that moment. If you serve other cities, check each one's rule before saying it applies there.
+
+**Backflow testing.** Missouri's Department of Natural Resources explains that backflow is the unwanted reversal of flow into drinking water through a cross-connection, that Missouri allows only double check valve assemblies, reduced pressure principle assemblies or an approved air gap as containment devices, and that testers are certified by passing written and hands-on exams from the American Backflow Prevention Association or the American Society of Sanitary Engineering ([Missouri DNR backflow prevention](https://dnr.mo.gov/water/business-industry-other-entities/technical-assistance-guidance/public-drinking-water-systems/backflow-prevention); [certified assembly testers](https://dnr.mo.gov/water/business-industry-other-entities/technical-assistance-guidance/public-drinking-water-systems/backflow-prevention/certified-assembly-testers)). If your technicians hold tester certification, name it on the backflow page. Commercial customers and property managers look for it.
+
+![Several wrenches and mechanic's tools laid out together, with one in sharp focus](https://images.unsplash.com/photo-1530124566582-a618bc2615dc?auto=format&fit=crop&w=1200&q=75)
+
+## How should a Kansas City plumber set up Google Business Profile?
+
+As a service-area business, unless customers really come to your shop. Google's help page uses plumbers as its example of a service-area business: one that visits customers but does not serve them at its address. Such businesses get only one profile for the whole area they serve, should remove the address from the profile if they do not serve customers there, and can list up to 20 service areas by city, postal code or other area ([Google: manage your service areas](https://support.google.com/business/answer/9157481)). Google's [Business Profile guidelines](https://support.google.com/business/answer/3038177) add that a service-area business cannot list a virtual office unless it is staffed during business hours.
+
+For a metro split by a state line, that means:
+
+- One profile, with service areas chosen from the cities you actually serve, on both sides, up to Google's limit of 20.
+- Your real business name, not "Best Emergency Plumber Overland Park KC."
+- The same phone number on the profile, the website and the trucks.
+- Reviews asked for honestly, after the job. Our guide to [asking for Google reviews the right way](/blog/ask-for-google-reviews-the-right-way) explains what Google allows.
+
+For the full setup, step by step, see our guide to [service-area businesses on Google](/blog/service-area-business-google).
+
+## Should you build a page for every suburb?
+
+No, not if the pages say the same thing with a new name. Google's [spam policies](https://developers.google.com/search/docs/essentials/spam-policies) describe doorway pages, including multiple pages for nearby cities that funnel visitors to one place, as a spam practice. Twenty pages reading "Plumber in Lenexa," "Plumber in Shawnee," "Plumber in Merriam" with the same paragraphs help nobody.
+
+Do this instead:
+
+- **One service area page** listing your cities on both sides of State Line and the license that covers each.
+- **A separate page only where you have something different to say**, such as a page for Johnson County customers explaining the county license search and city permits, or one for Kansas City, Kansas explaining Wyandotte County sewer line ownership.
+- **Real jobs, not filler.** A short write-up of a recent sewer line repair in Brookside, with permission and without the customer's address, says more about your local work than any list of ZIP codes.
+
+## What should a plumbing job request form ask?
+
+Just enough to sort an emergency from a quote. A good form asks how soon they need you, the ZIP code of the job (which, here, also tells you which state and which license applies), whether they own or rent, and a short description. Put a tap-to-call button above the form for anyone with water on the floor, and tell them when someone will call back. If your crew includes Spanish speakers and you can serve customers in Spanish, say so and build real Spanish pages; if not, do not claim it.
+
+If your current site is a single page with a phone number from years ago, starting over can be quicker than patching it. SaySites will [rebuild your current site for free](/redesign) so you can see it organized by service and by state line before you decide anything.
+
+## Kansas City plumber website checklist
+
+- [ ] Every license listed by jurisdiction (KCMO, Johnson County, KCK, other cities), all current
+- [ ] Link to Johnson County's public contractor search beside that license
+- [ ] Legal company name in the footer, matching the name on your licenses
+- [ ] Tap-to-call phone number at the top of every page
+- [ ] Pages for emergency work, frozen pipes, water heaters, drains and sewer, water lines and backflow
+- [ ] Honest permit language: you pull what the city requires, with no promises about other cities
+- [ ] A sewer line page that explains who owns the line, checked city by city
+- [ ] Backflow tester certifications named, if your techs hold them
+- [ ] One service area page covering both states, not a page per suburb
+- [ ] Google Business Profile as a service-area business with real cities and your real name
+- [ ] A short job request form that asks urgency, ZIP code and own or rent
+
+## How SaySites builds a Kansas City plumbing website
+
+SaySites is a website builder for small businesses, and plumbing companies are one of the trades it is built for. Your site gets a page for each service you list (emergency repairs, water heaters, drains, sewer lines, backflow testing), a service area page and a tap-to-call number on every page. The job request form can show optional questions that ask how soon the customer needs you, the ZIP code of the job and whether they own or rent, so you know before you call back whether it is a burst pipe in Olathe or a quote in the Northland. Search engines read your company as a Plumber through structured data built from your real address, phone and hours, and every page has to pass a 95+ speed check before it goes live.
+
+You keep it current by asking in plain words: "add our Johnson County license number and a link to the county license search to the footer," or "add a winter section to the frozen pipes page." Each change waits as a draft until you approve it. Licenses, prices and reviews come only from you; SaySites never invents them and never promises rankings or calls.
+
+The Site plan is $15 a month or $150 a year, hosting included. See what it includes on [websites for plumbers](/websites-for/plumbers) and compare plans on the [pricing page](/pricing). For how another city handles plumber licensing, see our [Dallas plumber website guide](/blog/dallas-plumber-website-design). If you already have a site, [request a free redesign](/redesign) to see it rebuilt, or [start a 7-day free trial](/signup) and have your new site up this week.`,
+    faq: [
+      { q: 'Who licenses plumbers in Kansas City?', a: 'It depends on where the job is. Kansas City, Missouri issues Journeyman and Master Plumber certificates and contractor licenses for work inside its city limits. On the Kansas side, cities and counties license plumbers under state law, including Johnson County’s Contractor Licensing office and the Unified Government in Kansas City, Kansas, which requires trade masters to hold a master’s license with Building Inspections.' },
+      { q: 'How can I check a plumber’s license in Johnson County, Kansas?', a: 'Johnson County Contractor Licensing runs a free public contractor search at cls.jocogov.org, linked from the county’s contractor licensing page. Search by company or person. A plumbing company’s website should link to that search beside its license number, and use the exact company name printed on the license so customers can match it.' },
+      { q: 'Is a Kansas plumbing license valid in every Kansas city?', a: 'A certificate earned on a standard exam named in K.S.A. 12-1508, such as an ICC or IAPMO exam, with the required experience is valid proof of competency in any Kansas county or city that licenses plumbers, under K.S.A. 12-1509. A license based on a local alternative exam is valid only where it was granted unless the jurisdictions have a reciprocal agreement.' },
+      { q: 'Do I need a permit to do plumbing work in Kansas City, Missouri?', a: 'Usually. The city says permits are needed before most plumbing work, with exemptions for some minor repairs like replacing a faucet. A homeowner can pull a permit for a single-family home only if they live there and do the work themselves. In two-family, multifamily and commercial buildings, plumbing permits may be issued only to licensed contractors.' },
+      { q: 'Does Kansas City have lead water service lines?', a: 'KC Water’s first Service Line Inventory, released in October 2024, showed zero known lead lines, along with 23,109 galvanized lines and 24,842 lines of unknown material. The utility has been verifying unknown lines through field inspections and lets homeowners identify their own line and report it. A plumber’s website can explain how to check the pipe where it enters the house.' },
+      { q: 'Who is responsible for the sewer line in Kansas City, Kansas?', a: 'The Unified Government of Wyandotte County and Kansas City, Kansas tells residents they own and are responsible for their interior plumbing and the exterior sewer service line from the house to the public sewer main, including maintenance and repair. Other cities in the metro set their own rules, so a plumber’s site should check each city before describing it.' },
+      { q: 'Should a Kansas City plumber make a page for every suburb?', a: 'No. Google’s spam policies treat many near-identical pages for nearby cities as doorway pages. Build one service area page listing the cities you serve on both sides of State Line and the license for each, and add a separate page only when you have something genuinely different to say, such as Johnson County’s license search or Wyandotte County’s sewer line rule.' },
+      { q: 'How much does a SaySites website for a plumbing company cost?', a: 'The Site plan is $15 a month or $150 a year after a 7-day free trial, hosting included. It includes service pages, a service area page, a job request form with optional urgency, ZIP code and own-or-rent questions, Plumber structured data, a 95+ speed check on every page and a Leads list. You can also request a free redesign of your current site first.' },
+    ],
+    about: ['Plumbing company websites', 'Kansas City plumbing licensing', 'Johnson County contractor licensing', 'Kansas City, Missouri'],
+    published: '2026-12-18',
+    status: 'published',
+  },
   // The pillar guides, one a day after these (lib/articles-pillars).
   ...PILLAR_ARTICLES,
 ]
