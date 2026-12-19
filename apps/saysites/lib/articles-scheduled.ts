@@ -316,6 +316,27 @@ const IL_DENT_45 = 'https://ilga.gov/legislation/ilcs/documents/022500250K45.htm
 const IL_1220_421 = 'https://ilga.gov/commission/jcar/admincode/068/068012200D04210R.html'
 const DATAUSA_CHI = 'https://datausa.io/profile/geo/16000US1714000'
 const IL_PA_104_151 = 'https://ilga.gov/documents/legislation/PublicActs/104/104-0151.htm'
+// December 19, 2026: Dallas law firms and Los Angeles HVAC (checked that day).
+const TX_FILING_RULE = 'https://www.legalethicstexas.com/resources/rules/texas-disciplinary-rules-of-professional-conduct/filing-requirements-for-advertisements-and-solicitation-communications/'
+const TX_AD_TYPES = 'https://www.texasbar.com/Content/NavigationMenu/ForLawyers/MembershipInformation/AdvertisingReview2/TypesOfAds.htm'
+const TBLS = 'https://www.tbls.org/'
+const COA5 = 'https://www.txcourts.gov/5thcoa/about-the-court/'
+const COA2 = 'https://www.txcourts.gov/2ndcoa/'
+const COA15 = 'https://www.txcourts.gov/15thcoa/'
+const BIZ_COURT = 'https://www.txcourts.gov/businesscourt/about-the-court/'
+const DALLAS_CIVIL = 'https://www.dallascounty.org/government/courts/civil_district/'
+const TX_LRS = 'https://www.texasbar.com/Content/NavigationMenu/ForThePublic/DOYouNeedaLawyer/CertifiedLawyerReferralServices1/default.htm'
+const CENSUS_DALLAS = 'https://www.census.gov/quickfacts/dallascountytexas'
+const SD_POLICIES = 'https://developers.google.com/search/docs/appearance/structured-data/sd-policies'
+const REVIEW_SNIPPET = 'https://developers.google.com/search/docs/appearance/structured-data/review-snippet'
+const CSLB_C20 = 'https://www.cslb.ca.gov/About_Us/Library/Licensing_Classifications/C-20_-_Warm-Air_Heating_Ventilating_And_Air-Conditioning.aspx'
+const LADBS_EXPRESS = 'https://dbs.lacity.gov/sites/default/files/efs/forms/pc17/ib-p-gi-2020-003-express-permits.pdf'
+const CEC_HERS = 'https://www.energy.ca.gov/programs-and-topics/programs/home-energy-rating-system-hers-program'
+const CEC_2025_PAGE = 'https://www.energy.ca.gov/programs-and-topics/programs/building-energy-efficiency-standards/2025-building-energy-efficiency'
+const LADWP_CRP = 'https://www.ladwp.com/crp'
+const AQMD_1111 = 'https://www.aqmd.gov/home/rules-compliance/rules/scaqmd-rule-book/proposed-rules/rule-1111-and-rule-1121'
+const EPA_TT = 'https://www.epa.gov/system/files/documents/2026-05/fact-sheet-san-12166-technology-transitions-frm.pdf'
+const IRS_25C = 'https://www.irs.gov/credits-deductions/energy-efficient-home-improvement-credit'
 
 export const SCHEDULED_ARTICLES: Article[] = [
   {
@@ -21199,6 +21220,318 @@ The Site plan is $15 a month or $150 a year, hosting included. See what it inclu
     about: ['Plumbing company websites', 'Kansas City plumbing licensing', 'Johnson County contractor licensing', 'Kansas City, Missouri'],
     published: '2026-12-18',
     status: 'published',
+  },
+  {
+    slug: 'dallas-law-firm-website-design',
+    title: 'Dallas Law Firm Websites Built for DFW Courts and Clients',
+    description: 'A Dallas law firm website guide: Texas filing rules for the home page, showing which DFW courts you handle, Business Court pages, Spanish and suburbs.',
+    kind: 'guide',
+    summary: [
+      'Every page of a Texas law firm website must follow Rules 7.01 and 7.02, but only the home page may need to be filed with the State Bar, and only if its content is not exempt.',
+      'North Texas splits between two appellate courts: the Fifth Court of Appeals in Dallas hears Dallas, Collin, Grayson, Hunt, Kaufman and Rockwall counties, while Denton and Tarrant go to the Second Court in Fort Worth. Say which courts you actually handle.',
+      'The Texas Business Court’s First Division sits in Dallas, and appeals go to the statewide Fifteenth Court of Appeals. Business litigators should explain fit and limits on a dedicated page instead of a passing mention.',
+      'In Dallas County, 42.9% of residents age 5 and up speak a language other than English at home, so a Spanish version written for real clients is worth more than a translation widget.',
+      'Build pages around offices and real practice, not a page for every suburb. Google’s spam policies treat swapped-city pages as doorways.',
+    ],
+    body: `A Dallas law firm website needs three things before it needs a new look: pages that meet the Texas advertising rules, a clear picture of which North Texas courts and counties the firm really handles, and content that matches how Dallas-area clients search, often in Spanish and often by suburb. Get those right and the design has something true to carry. Get them wrong and even a beautiful site can mislead a client, or sit unfiled with the State Bar.
+
+This guide is for firms in Dallas County and the rest of the metroplex. It covers what Texas requires of a website, how to describe the courts you appear in, what to do if you handle cases in the new Texas Business Court, and how to build for clients in Plano, Garland, Irving or Fort Worth without creating thin location pages.
+
+![Downtown Dallas towers seen from across the Trinity River floodplain on a clear afternoon](DALLAS_IMG_1)
+
+## What does Texas require of a Dallas law firm website?
+
+The whole website must comply with Rules 7.01 and 7.02 of the Texas Disciplinary Rules of Professional Conduct. That means no false or misleading statements about the firm or its lawyers, no statements likely to create unjustified expectations about results, and the other content rules in Part VII. The [comment to Rule 7.07](${TX_FILING_RULE}) puts it plainly: while the entire website must be compliant with Rules 7.01 and 7.02, "the only material on the website that may need to be filed" is the contents of the homepage, and even the homepage does not need to be filed if its contents are exempt. Rule 7.04(c) lets a lawyer voluntarily ask for pre-approval of any material on the site.
+
+Two practical consequences for a Dallas firm:
+
+1. **Treat the home page as the filed document.** When you redesign, rewrite the headline or add a results banner, check whether the new home page needs to go to the [State Bar's Advertising Review Department](${TX_AD_TYPES}). The State Bar says that if a non-exempt ad that should have been filed comes to its attention, it may assess a $250 fine and a $100 review fee, and a substantively changed ad needs a new application.
+2. **Hold every inner page to the same standard.** Practice pages, attorney bios and blog posts are not filed, but they are still advertising. A bio that calls someone "the best divorce lawyer in Dallas" is the same problem on page six as on page one.
+
+Houston firms face the same statewide rules, and we went through the required content (the responsible lawyer, the office location, the exact "Board Certified" wording) in our [Houston law firm website guide](/blog/houston-law-firm-website-design). Rather than repeat it, the rest of this guide covers what is different about practicing in Dallas and the metroplex. For board certification, link each certified lawyer to the [Texas Board of Legal Specialization](${TBLS}) so a client can check the claim in one click.
+
+## How should a Dallas firm show which courts it handles?
+
+Clients rarely know court names, but they know where they live and where the other side filed. A website that says "we practice throughout Texas" tells them nothing. A website that says which counties and courts the firm regularly appears in answers their first real question: can this lawyer handle my case where it is?
+
+North Texas is split in a way that matters here. The [Fifth Court of Appeals at Dallas](${COA5}) hears appeals from district and county courts in Dallas, Collin, Grayson, Hunt, Kaufman and Rockwall counties. Denton and Tarrant counties are not on that list: they belong to the [Second Court of Appeals in Fort Worth](${COA2}), along with Parker, Wise, Hood and several other counties. A firm in Uptown that handles appeals from Frisco (Collin) and Denton is working before two different intermediate courts, and an appellate page should say so.
+
+At the trial level, Dallas County's [civil district courts page](${DALLAS_CIVIL}) lists 13 civil district courts, from the 14th to the 298th, alongside separate county courts at law, family district courts, criminal district courts, juvenile courts and probate courts. You do not need to list every courtroom. You do need the site to reflect the real shape of your work:
+
+- **Family law firms** should say which counties' family courts they appear in, because a Collin County custody case and a Dallas County one run through different courthouses, local rules and judges.
+- **Criminal defense firms** should name the counties where they take cases, since an arrest in Garland and one in Arlington start in different counties.
+- **Civil litigators** should separate trial work from appeals and say whether they handle cases in federal court in the Northern District of Texas, if they do.
+- **Probate and estate firms** should note that Dallas County has its own probate courts, and say which counties' probate matters they take.
+
+Keep the list honest. Listing a county where you have never filed a case creates exactly the kind of unjustified expectation Rule 7.02 is about.
+
+> **Tip:** Add a short "Where we take cases" block to each practice page instead of one long list on a separate page. It answers the question at the moment the reader has it.
+
+If your current site says "serving all of Texas" and nothing else, SaySites can show you a version that names your counties and courts. [Request a free redesign](/redesign) and compare it with what you have.
+
+## Should your website mention the Texas Business Court?
+
+Only if you handle, or genuinely want, the cases it hears. Since September 2024 Texas has had a specialized Business Court. Its [operational divisions](${BIZ_COURT}) are located in Dallas (the First Division), Austin, San Antonio, Fort Worth and Houston, with one clerk's office in Austin. Appeals go to the [Fifteenth Court of Appeals](${COA15}), a statewide court in Austin whose initial term began September 1, 2024 and which has exclusive jurisdiction over appeals from the Business Court.
+
+The court hears certain large business disputes defined in Government Code chapter 25A, which the Legislature amended in 2025 through House Bill 40. Think governance and internal-affairs disputes, claims between owners and managers, some securities matters and some large contract disputes, subject to dollar thresholds and a list of exclusions. The court's own page links the chapter and both bills, and that is where a client or your own associate should go for the current thresholds rather than a number copied onto your website.
+
+For a Dallas commercial litigation or corporate firm, a dedicated page can be genuinely useful to a general counsel or business owner deciding where a dispute belongs. A good one:
+
+- Explains in plain words what kinds of disputes the Business Court hears and that it does not hear everything, linking the statute instead of paraphrasing thresholds that may change.
+- Says what your firm does there: removal decisions, motion practice, trial, appeals to the Fifteenth Court, or advising on forum clauses in new contracts.
+- Avoids implying a track record you do not have. A court that opened in 2024 has a short history; describe your experience accurately, without counting wins.
+- Links your [business attorney pages](/blog/business-attorney-website) together so a reader moves from "we form companies" to "we handle disputes when they go wrong."
+
+If the Business Court is not part of your practice, leave it off. A personal injury firm adding a Business Court section to look sophisticated adds nothing for its clients, and the statute excludes claims for bodily injury or death.
+
+![Two people reviewing printed documents together at a wooden table in a bright office](DALLAS_IMG_2)
+
+## How do Dallas-area clients look for a lawyer?
+
+Most start with a search that includes a place: "custody lawyer Plano," "DWI attorney Dallas County," "business litigation Dallas." Some start with a referral. The State Bar's list of [certified lawyer referral services](${TX_LRS}) includes the Dallas Bar Association, which says it can refer people to Dallas-area attorneys including Collin County, the North Dallas Bar Association, and the Tarrant County Bar Association for the Fort Worth side. If your firm takes referrals from one of these services, saying so on your contact page is a real trust signal, as long as it is current.
+
+Language matters too. According to the [Census Bureau's QuickFacts for Dallas County](${CENSUS_DALLAS}), 42.9% of residents age 5 and older speak a language other than English at home (2020 to 2024), and 42.3% of residents are Hispanic or Latino. A large share of the county's households also rent: the owner-occupied rate is 50.8%. Those numbers shape which practice pages earn attention. Landlord and tenant questions, wage claims, immigration-adjacent family matters and car crash cases all come up in two languages.
+
+What that means for the site:
+
+1. **Write Spanish pages for the practice areas where you can serve Spanish speakers in person.** Not every page needs a translation. The ones where a Spanish-speaking lawyer or staff member will answer the phone do.
+2. **Translate the substance, not just the words.** Fee terms, what to bring to a consultation and how deadlines work should all read naturally in Spanish. Required disclosures go on the Spanish pages too.
+3. **Link the language versions properly.** Google's guidance on [localized versions](${HREFLANG}) explains how to tell search engines that two pages are the same content in different languages, so the right one shows to the right reader.
+4. **Say plainly who speaks Spanish.** "Hablamos español" on a page where nobody answers in Spanish is a false statement, and Rule 7.02 applies to it.
+
+## Should you build a page for every Dallas suburb?
+
+No. Google's [spam policies](${SPAM}) describe doorway pages as pages created to rank for similar searches that lead users to essentially the same content, and they list "multiple cities or regions" pages as an example. A firm that clones its DWI page into Plano, Frisco, McKinney, Allen, Garland and Mesquite versions with only the city name changed is building exactly that.
+
+What works instead:
+
+- **One page per real office.** If you have an office in Dallas and another in Frisco, each gets a page with its own address, parking or transit notes, hours, the lawyers who work there and the courts it is closest to.
+- **County pages only where the content differs.** A Collin County criminal defense page can honestly explain how cases there move through Collin's courts and which appellate court hears them. That is different content, not a swapped name.
+- **Service areas in plain text.** List the counties you serve on the contact page and in each practice page's "Where we take cases" block.
+
+Google Business Profile follows the same logic. Google's [Business Profile guidelines](${GBP_GUIDELINES}) say not to create more than one profile for each location, that P.O. boxes are not acceptable addresses, and that businesses showing an address should maintain permanent signage there. Lawyers are named as individual practitioners who may have their own profiles, which matters for a multi-lawyer Dallas firm. Decide deliberately which lawyers get individual profiles and keep the firm's profile tied to a real, staffed office. A virtual office in a tower you have never worked in is not a location.
+
+## What should a Dallas practice area page include?
+
+A practice page earns trust when it answers the questions a local client has before they call. A useful structure:
+
+1. **Who this page is for, in one sentence.** "We represent parents in custody cases in Dallas and Collin County family courts."
+2. **What usually happens next.** The first steps of the process, in order, with the deadlines a client could miss. Link Texas sources for anything statutory.
+3. **Where the case will be heard.** Which county courts, and which appellate court if it goes further.
+4. **What you charge and how.** If you advertise contingency fees, the [Texas advertising rules](${TX_RULES}) require the ad to state whether the client will be obligated to pay other expenses, such as the costs of litigation. If you charge flat fees for some matters, list them.
+5. **Who will handle it.** Name the lawyers who do this work and link their bios.
+6. **Common questions.** Five or six honest answers in plain language.
+7. **A short form or a phone number on every screen.** Ask for the county and the kind of matter, not the whole story.
+
+Google's guidance on [helpful, people-first content](${HELPFUL}) asks whether a page provides original information and substantial value compared with other pages in search results. A practice page that explains Dallas-specific steps clears that bar. A page of general legal definitions does not.
+
+![Courtroom gallery benches facing the judge's bench under warm wood paneling](DALLAS_IMG_3)
+
+## What structured data should a Dallas firm use?
+
+Structured data helps search engines read the facts already on your pages: the firm's name, address, phone, hours and the lawyers who work there. Google's [local business structured data documentation](${LOCAL_SD}) covers the format. Two rules from Google matter most for law firms. First, Google's [structured data guidelines](${SD_POLICIES}) say not to mark up content that is not visible to readers of the page, so leave out practice areas, ratings or awards that do not appear in the content. Second, Google's [review snippet documentation](${REVIEW_SNIPPET}) supports local business reviews only for sites that capture reviews about other businesses, so star ratings built from your own testimonials have no place in your markup.
+
+For a multi-office DFW firm, each office page should carry its own address and phone in markup, matching the Business Profile for that office exactly.
+
+## A Dallas law firm website checklist
+
+Use this before launch or before your next redesign:
+
+- [ ] Home page reviewed against Part VII, and filed with the State Bar unless exempt
+- [ ] Inner pages free of "best," "top," or results claims you cannot support
+- [ ] Board certified lawyers linked to the Texas Board of Legal Specialization
+- [ ] Each practice page says which counties and courts you handle
+- [ ] Appellate pages separate the Fifth Court (Dallas) and Second Court (Fort Worth) counties correctly
+- [ ] Business Court page only if you handle those cases, linking chapter 25A instead of quoting thresholds
+- [ ] Spanish pages for practice areas where someone answers in Spanish, with disclosures translated
+- [ ] One page per real office; no cloned suburb pages
+- [ ] One Business Profile per office, plus individual lawyer profiles where you choose them
+- [ ] Structured data that matches the visible page
+- [ ] Contingency fee pages say who pays case expenses
+
+For everything a firm site needs regardless of city, see our [law firm website checklist](/blog/law-firm-website-checklist), and for budgeting, [what a law firm website should cost](/blog/law-firm-website-cost).
+
+## How does SaySites build a website for a Dallas firm?
+
+SaySites is a website builder for small businesses with a plan made for law firms. The Law Firm Starter plan is $79 a month or $790 a year, after a 7-day free trial. It gives each practice area you list its own page and builds attorney profiles and office pages from your details. Every page has a consultation form, and it can ask questions fitted to that practice area, so a family law lead arrives with the county and the kind of case already filled in. Leads land in your Leads list in the dashboard.
+
+Search engines read the firm as a LegalService and each lawyer as a Person through structured data built only from what is on the page, and every page must pass a 95+ speed check before it goes live. Sites can be published in English or Spanish. You make changes by asking in plain words, for example "add Collin County to the courts we handle on the custody page," and each change waits for your approval. SaySites never invents results, reviews or credentials, and it never promises rankings or a number of new clients. Filing your home page with the State Bar stays your responsibility, and the site makes it easy to see exactly what is on that page when you file.
+
+See the features on [websites for law firms](/websites-for/law-firms) and compare plans on [pricing](/pricing). If you already have a site, [ask for a free redesign](/redesign) and see your own content rebuilt around your courts and counties. Or [start a 7-day free trial](/signup) and have a draft of your Dallas firm's site to review today.`,
+    faq: [
+      { q: 'Does a Dallas law firm have to file its website with the State Bar of Texas?', a: 'Usually only the home page, and only if its contents are not exempt. The comment to Texas Rule 7.07 says the entire website must comply with Rules 7.01 and 7.02, but the homepage is the only website material that may need to be filed. A lawyer can also ask for voluntary pre-approval of any other page under Rule 7.04(c).' },
+      { q: 'Which appellate court hears appeals from Collin and Denton counties?', a: 'They go to different courts. The Fifth Court of Appeals at Dallas hears appeals from Dallas, Collin, Grayson, Hunt, Kaufman and Rockwall counties. Denton County, like Tarrant, is in the Second Court of Appeals district in Fort Worth. A firm handling appeals across the metroplex should say which courts it appears in.' },
+      { q: 'Where is the Texas Business Court in Dallas?', a: 'The First Business Court Division is located in Dallas. The court also has operating divisions in Austin, San Antonio, Fort Worth and Houston, served by one clerk’s office in Austin. Appeals from the Business Court go to the Fifteenth Court of Appeals, a statewide court that began its first term on September 1, 2024.' },
+      { q: 'Should a Dallas firm put Business Court dollar thresholds on its website?', a: 'It is safer to link the source. The thresholds and exclusions are set in Government Code chapter 25A, which the Legislature amended in 2025 through House Bill 40. Linking the court’s own page and the statute keeps the website accurate if the law changes again, and avoids a stale number misleading a client.' },
+      { q: 'Do I need Spanish pages on a Dallas law firm website?', a: 'Often yes. Census QuickFacts reports that 42.9% of Dallas County residents age 5 and older speak a language other than English at home. Build Spanish pages for the practice areas where someone at your firm can actually serve Spanish-speaking clients, and include the same required disclosures on those pages.' },
+      { q: 'Can my firm create pages for Plano, Frisco and Fort Worth?', a: 'Only if each page has genuinely different content, such as a real office or county-specific court information. Google’s spam policies list pages for multiple cities that lead to essentially the same content as doorway pages. A cloned practice page with a new city name is a risk, not an asset.' },
+      { q: 'Can each lawyer at a Dallas firm have a Google Business Profile?', a: 'Google’s guidelines treat lawyers as individual practitioners, who may have their own profiles. The firm should keep one profile per real, staffed office with permanent signage, and should not use P.O. boxes or virtual offices. Decide which lawyers get profiles and keep their names and details consistent with the website.' },
+      { q: 'How much does a SaySites website for a Dallas law firm cost?', a: 'The Law Firm Starter plan is $79 a month or $790 a year after a 7-day free trial. It includes practice area pages, attorney profiles, office pages, consultation forms with questions fitted to each practice area, LegalService and Person structured data, hosting, a 95+ speed check on every page and a Leads list.' },
+    ],
+    about: ['Law firm websites', 'Texas lawyer advertising rules', 'Texas Business Court', 'Dallas, Texas'],
+    published: '2026-12-19',
+    status: 'draft', // Photos still needed (hero + 3 in body) before this can publish.,
+  },
+  {
+    slug: 'los-angeles-hvac-website-design',
+    title: 'Los Angeles HVAC Website Design: Permits, HERS and Rebates',
+    description: 'What a Los Angeles HVAC website should show: your CSLB C-20 number, LADBS permits, HERS testing, LADWP heat pump rebates and current refrigerant rules.',
+    kind: 'guide',
+    summary: [
+      'California requires your contractor license number in all advertising, and the CSLB says that includes websites. Put your C-20 number by the phone number on every page, and never call yourself "bonded" in an ad.',
+      'In California, properly permitted HVAC work triggers any required HERS testing, homeowners may hire their own independent rater, and HERS paperwork is still needed to close the permit even when a test is exempt.',
+      'LADBS lists replacing A/C units with the same size and type, and gas furnaces under 500,000 Btu/h, as Express Permit work. A permits page that explains this builds trust before the first call.',
+      'LADWP pays up to $2,500 per ton for qualifying heat pump HVAC systems bought and installed on or after November 1, 2025, and requires a final approved Building and Safety permit. Link the program page instead of promising amounts.',
+      'South Coast AQMD’s board voted down the proposed zero-emission furnace amendments in June 2025, and EPA now lets pre-2025 air conditioner inventory be installed until it runs out. Pages that scare customers with outdated mandates mislead them.',
+    ],
+    body: `A Los Angeles HVAC website should answer the questions homeowners in the city ask before they let anyone into the attic: are you licensed, will you pull a permit, what is this HERS test the inspector wants, and can I get a rebate for a heat pump? In short, show your CSLB license number on every page, explain how permits and HERS verification work for a replacement, link the LADWP or utility rebate pages with the conditions that apply, and keep anything about refrigerants and furnace rules dated and accurate. Most HVAC sites in the region skip all four and lead with "fast, friendly service." The contractor who explains the process wins the homeowner who has already been burned once.
+
+This guide covers what California and Los Angeles require, the pages that earn calls from LA homeowners and property managers, and how to keep incentive and regulation content honest.
+
+![Single-story Los Angeles homes with palm trees along a quiet residential street on a sunny day](LA_IMG_1)
+
+## What does California require on an HVAC contractor's website?
+
+The Contractors State License Board's [advertising guidelines](${CSLB_ADS}) say licensed contractors "must include their license number in all construction contracts, subcontracts, and calls for bid, and all forms of advertising," and they define advertising to include "any website or post that solicits business on the Internet." The civil penalty for leaving it off is between $100 and $1,000 for a first offense. For an HVAC company that number belongs to the [C-20 Warm-Air Heating, Ventilating and Air-Conditioning classification](${CSLB_C20}), or to a B general license if that is what you hold.
+
+The same CSLB guidance sets three other limits that show up on HVAC sites all the time:
+
+1. **Don't say "bonded."** The law prevents contractors from noting in advertising that they are bonded, because it can make a bond sound like more protection than it is. Delete it from the header, the footer and the trust badges.
+2. **Advertise only within your classification.** If you hold a C-20 but not a C-10 electrical license, don't advertise panel upgrades or EV chargers as your own work. Say you coordinate with licensed partners if that is true.
+3. **No false or misleading claims.** The guidelines call false, misleading or deceptive advertising that could mislead clients a misdemeanor. That covers made-up "years in business," stock photos captioned as your crew and rebates you can't actually get for the customer.
+
+Put the license number next to the phone number in the header, in the footer, on the estimate request page and on every quote PDF the site sends. A visitor who checks it on the CSLB site and finds a match is a visitor who calls.
+
+Our [Los Angeles plumber website guide](/blog/los-angeles-plumber-website-design) covers how the same license rule applies to plumbers. HVAC adds a layer plumbers rarely deal with: state energy code testing.
+
+## Do Los Angeles HVAC replacements need a permit?
+
+In the City of Los Angeles, yes for the common jobs, and the good news is that most residential work is simple to permit. The LADBS bulletin on [Express Permits](${LADBS_EXPRESS}), which covers work that does not require any type of plan review, lists these HVAC items among others:
+
+- Comfort heating and cooling installations under 500,000 Btu/h aggregate input (about 41 tons)
+- Gas heaters and gas furnaces, including forced air units, under 500,000 Btu/h
+- Replacing A/C units with the same size and type
+- Adding air conditioning equipment rated 5 tons or less
+- Relocating A/C units within the same building
+- Ductwork alterations or additions in buildings without a smoke control system
+
+The bulletin names the Metro, Van Nuys, West Los Angeles, San Pedro and South Los Angeles permitting counters. Many homes in the LA area sit in other cities, such as Burbank, Glendale, Pasadena or Santa Monica, or in unincorporated county areas, each with its own building department. A permits page should say which building departments you pull permits with, rather than implying one process covers the whole basin.
+
+Why put this on your website? Because customers get quotes from unpermitted installers who are cheaper by exactly the cost of doing it properly. A page titled "Do I need a permit to replace my AC in Los Angeles?" that explains the process, who pulls it (you), how long the inspection takes and what it protects lets the customer compare quotes on equal terms.
+
+## What is HERS testing, and should your website explain it?
+
+It should, because the inspector will ask for it and the homeowner will not know what it is. The California Energy Commission's [HERS program page](${CEC_HERS}) explains that HERS raters are qualified to verify the work of licensed HVAC contractors, and answers the questions customers have:
+
+- **Is HERS testing mandatory?** The CEC says it may be, depending on the work, and that "properly permitted work will trigger any necessary HERS testing." A contractor should be able to explain it as part of the permit conversation.
+- **Who hires the rater?** It is the homeowner's right to hire their own HERS rater, though contractors may offer to take care of it. Many contractors work with raters they know; the homeowner can still choose one who is independent.
+- **What happens at the visit?** The rater identifies themselves with a photo badge, explains the tests and may need access to the HVAC equipment, ducts, vents, thermostat, breaker panel, roof, attic or crawlspace.
+- **What if a test can't be done?** Some conditions, such as suspected asbestos in duct insulation, can exempt certain tests like duct leakage testing. The CEC notes that HERS documentation is still required to close the permit.
+
+A page that covers these four points in plain words, and says how your company schedules the rater, does two jobs. It answers a question homeowners search for, and it signals you are the kind of contractor who closes permits.
+
+The [2025 Building Energy Efficiency Standards](${CEC_2025_PAGE}) also apply to buildings whose permit applications are submitted on or after January 1, 2026. The CEC says the 2025 code expands the use of heat pumps in newly constructed homes. If you work with builders or ADU contractors, a short page on what the 2025 code means for your new-construction work is useful; keep it to what the CEC says and link the code rather than summarizing every requirement.
+
+> **Tip:** Add a "What to expect on install day" page with permit, rater and inspection steps in order. It is the page people forward to a spouse or landlord before saying yes.
+
+If your current site says nothing about permits or HERS, SaySites can rebuild it with those pages in place so you can see the difference. [Request a free redesign](/redesign) of your existing site.
+
+![HVAC technician kneeling beside an outdoor air conditioning unit with gauges connected](LA_IMG_2)
+
+## How should an LA HVAC website present rebates?
+
+Accurately, with dates and links, because rebate programs change during the year. The LADWP [Consumer Rebate Program](${LADWP_CRP}) is the main one for customers inside its service area. As of today its page says:
+
+- Heat pump HVAC systems are eligible for up to $2,500 per ton, with rebates increased for equipment purchased and installed on or after November 1, 2025.
+- Heat pump systems need at least 7.7 HSPF2 and 15.2 SEER2, and the program covers central, split, mini-split and multi-split systems, but not packaged terminal heat pumps.
+- Central or split air conditioners rated 15.2 SEER2 qualify for $100 per ton, and 16.0 SEER2 for $120 per ton.
+- Applications need a paid, itemized invoice and a final approved Building and Safety permit, and new construction, additions and ADUs are not eligible.
+
+That last condition is worth repeating on your heat pump page: no closed permit, no rebate. It ties your permit page to a reason customers care about.
+
+Not every homeowner in the LA area is an LADWP customer, and other utilities run their own programs. Say which utilities' programs you help customers with, and link each program's own page. Avoid writing "get $10,000 back" in a banner. Write "LADWP lists up to $2,500 per ton for qualifying heat pumps (checked December 2026)" and link it. When the program changes, update the date.
+
+One more correction many contractor sites in California still need: the IRS says the federal [Energy Efficient Home Improvement Credit](${IRS_25C}) can be claimed for improvements made through December 31, 2025, so it does not cover 2026 installs, as we also noted in our [Denver HVAC website guide](/blog/denver-hvac-website-design). Remove it from any page that promotes 2026 installs.
+
+## What about the furnace ban and refrigerant changes?
+
+These are two topics where outdated content can mislead customers into rushed decisions, so get them right.
+
+**Gas furnaces in the South Coast region.** South Coast AQMD proposed amendments to Rule 1111 that would have moved the region toward zero-emission furnaces. According to the [district's own rule page](${AQMD_1111}), on June 6, 2025 its Governing Board voted 7 to 5 not to approve the proposed amendments, and the previously amended rule language remains in effect. If your site still warns that gas furnaces are banned on a set date, it is wrong. You can still make the honest case for heat pumps on comfort and rebates, but don't present a rejected proposal as law.
+
+**Refrigerants.** EPA's technology transitions rule set lower global warming potential limits for new residential air conditioning and heat pump systems. On May 21, 2026, EPA [finalized revisions](${EPA_TT}) that remove the January 1, 2026 installation compliance date for residential systems made or imported before January 1, 2025, and allow that pre-2025 inventory to be installed until supply runs out. A refrigerant page should explain, in plain terms, what refrigerant the systems you install use, why newer equipment uses different refrigerants, and that existing systems can keep being serviced. Link EPA instead of repeating rumors about "illegal" units.
+
+Date these pages and review them each spring before cooling season.
+
+## What pages should a Los Angeles HVAC website have?
+
+Build around the jobs that bring LA homeowners and property managers to you, one page each:
+
+1. **AC repair** with what you check first, typical response times you can actually keep and what a diagnostic visit costs if you charge one.
+2. **AC replacement** with the permit and HERS process, how you size the system and what affects price.
+3. **Heat pumps** with how a heat pump replaces both furnace and AC, the LADWP or utility rebate conditions and how mini-splits work for homes without ducts.
+4. **Furnace repair and replacement** with gas safety notes and the honest Rule 1111 status.
+5. **Ductwork** with why duct leakage testing exists and what sealing involves.
+6. **Maintenance plans** with exactly what each visit includes.
+7. **Permits and inspections** as its own page, linked from every install page.
+8. **Service area** listing the cities and building departments you work with.
+9. **About and licensing** with your C-20 number, who owns the company and the technicians' training you can verify.
+
+For apartment owners and property managers, a separate page on multi-unit work (scheduling around tenants, permit handling across units) speaks to a buyer the homeowner pages miss.
+
+## How do you rank in Los Angeles without fake location pages?
+
+Los Angeles is huge, and the temptation is to publish a page for every neighborhood: "AC repair Sherman Oaks," "AC repair Silver Lake," and so on, each with the name swapped. Google's [spam policies](${SPAM}) call these doorway pages and name pages for multiple cities or regions that funnel users to essentially the same content as an example.
+
+A better approach:
+
+- **One service area page** that lists the cities and neighborhoods you cover and the building departments you work with, with honest response times by area if they differ.
+- **City pages only where the content is different,** such as a page for a city whose permit process you know well and can explain. Burbank's process and the City of LA's are genuinely different topics.
+- **A Google Business Profile set up correctly.** Google's [guidelines](${GBP_GUIDELINES}) say service-area businesses should have one profile for the central office with a designated service area, and can't list a virtual office unless it is staffed during business hours. Google also explains how [service areas](${SERVICE_AREAS}) work. Don't create profiles for shared desks or mailboxes in other neighborhoods.
+
+Content written for real questions does more than any number of thin pages. Our guide to [service-area businesses on Google](/blog/service-area-business-google) goes deeper, and the [home service website checklist](/blog/home-service-website-checklist) covers what every trade site needs.
+
+![Close view of a home thermostat on a white wall showing the cooling setting](LA_IMG_3)
+
+## Should your HVAC website be in Spanish?
+
+If your technicians and office can serve Spanish-speaking customers, yes. Write real Spanish pages for your main services, and put the license number, permit information and rebate conditions on them too. Link the two versions so search engines know they match, using Google's guidance on [localized versions](${HREFLANG}). If nobody in the office speaks Spanish, don't add a Spanish page that promises a conversation you can't have. A translated page with an English-only phone line frustrates the very customer you wanted.
+
+## A Los Angeles HVAC website checklist
+
+- [ ] CSLB license number by the phone number on every page, quotes and PDFs
+- [ ] No "bonded" claims anywhere
+- [ ] Services listed only within your license classification
+- [ ] Permits page naming the building departments you work with
+- [ ] HERS explainer, including the homeowner's right to an independent rater
+- [ ] Heat pump page with dated, linked rebate conditions and the permit requirement
+- [ ] Federal home improvement tax credit removed from 2026 promotions
+- [ ] Rule 1111 and refrigerant pages that match current law, with links
+- [ ] One service area page instead of cloned neighborhood pages
+- [ ] Google Business Profile for one real office with a service area
+- [ ] Spanish pages only where someone can answer in Spanish
+- [ ] A short request form: what's wrong, ZIP code, how urgent
+
+## How does SaySites build an HVAC website for Los Angeles?
+
+SaySites is a website builder for small businesses, and HVAC companies are one of the trades it is made for. The Site plan is $15 a month or $150 a year after a 7-day free trial, with hosting included. Your site starts with a page for each service you offer, plus a maintenance plan page and a service area page, and a tap-to-call number on phones. The request form can ask how soon the customer needs you, the ZIP code of the job and whether they own or rent, so a no-cooling emergency in Van Nuys and a spring tune-up quote in Pasadena don't look the same when they arrive. Every request goes to your Leads list.
+
+Structured data describes your business as an HVACBusiness using the name, address, phone and hours on your pages, and each page must pass a 95+ speed check before it goes live. Sites can be published in English or Spanish. To make a change, you tell Sofie, the SaySites assistant, what you want in plain words, like "add our C-20 license number next to the phone number" or "update the heat pump page with today's LADWP rebate conditions," and the change waits for your approval before it goes live. License numbers, prices and rebate details come from you. SaySites never makes up reviews or results, and it never promises rankings or calls.
+
+See what's included on [websites for HVAC companies](/websites-for/hvac-companies) and compare plans on [pricing](/pricing). If you already have a site, [get a free redesign](/redesign) and see it rebuilt with permit, HERS and rebate pages. Or [start your 7-day free trial](/signup) and have a working draft of your Los Angeles HVAC site today.`,
+    faq: [
+      { q: 'Does an HVAC contractor in California have to show a license number on its website?', a: 'Yes. The CSLB says licensed contractors must include their license number in all forms of advertising, including any website or post that solicits business online. The civil penalty for leaving it off is $100 to $1,000 for a first offense. HVAC contractors usually hold the C-20 classification, so show that number next to your phone number.' },
+      { q: 'Do I need a permit to replace my air conditioner in Los Angeles?', a: 'In the City of Los Angeles, replacing an A/C unit with the same size and type is listed by LADBS as Express Permit work, along with gas furnaces under 500,000 Btu/h. Express permits cover work that needs no plan review. Homes in other cities, like Burbank or Pasadena, go through their own building departments, so ask your contractor which one applies.' },
+      { q: 'What is a HERS test for an HVAC replacement?', a: 'A HERS rater checks and tests certain HVAC work to verify it meets California’s energy code. The Energy Commission says properly permitted work triggers any required HERS testing. Homeowners have the right to hire an independent rater, and HERS documentation is still needed to close the permit even when a specific test is exempt.' },
+      { q: 'How much is the LADWP heat pump rebate?', a: 'LADWP’s Consumer Rebate Program lists up to $2,500 per ton for qualifying heat pump HVAC systems purchased and installed on or after November 1, 2025. Systems need at least 7.7 HSPF2 and 15.2 SEER2. The application needs a paid itemized invoice and a final approved Building and Safety permit. Check the program page before you buy, since terms change.' },
+      { q: 'Are gas furnaces being banned in Los Angeles?', a: 'Not under current South Coast AQMD rules. The district’s Governing Board voted 7 to 5 on June 6, 2025 not to approve proposed amendments to Rule 1111 that would have pushed toward zero-emission furnaces, so the previously amended rule remains in effect. Heat pumps may still make sense for comfort and rebates, but no ban date applies.' },
+      { q: 'Can my contractor still install an air conditioner built before 2025?', a: 'In many cases, yes. EPA’s final rule of May 21, 2026 removed the January 1, 2026 installation deadline for residential air conditioning and heat pump systems made or imported before January 1, 2025, and lets that inventory be installed until supply runs out. Newer equipment uses lower global warming potential refrigerants.' },
+      { q: 'Should an LA HVAC company make a page for every neighborhood?', a: 'No. Google’s spam policies treat near-identical pages for many cities or regions as doorway pages. Use one service area page listing the areas and building departments you cover, and add separate city pages only when you have genuinely different information, such as a permit process you know well.' },
+      { q: 'How much does a SaySites website for an HVAC company cost?', a: 'The Site plan is $15 a month or $150 a year after a 7-day free trial, with hosting included. It includes service pages, a maintenance plan page, a service area page, a request form with optional urgency, ZIP code and own-or-rent questions, HVACBusiness structured data and a Leads list. A free redesign of your current site is also available.' },
+    ],
+    about: ['HVAC contractor websites', 'California contractor licensing', 'HERS verification', 'Los Angeles, California'],
+    published: '2026-12-19',
+    status: 'draft', // Photos still needed (hero + 3 in body) before this can publish.,
   },
   // The pillar guides, one a day after these (lib/articles-pillars).
   ...PILLAR_ARTICLES,
