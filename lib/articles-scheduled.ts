@@ -21200,6 +21200,379 @@ The Site plan is $15 a month or $150 a year, hosting included. See what it inclu
     published: '2026-12-18',
     status: 'published',
   },
+  {
+    slug: 'law-firm-website-redesign',
+    title: 'Law Firm Website Redesign: Keep Your Rankings and Calls',
+    description: 'Plan a law firm website redesign that keeps search traffic and stays within bar rules: URL maps, 301 redirects, ad filing, copies and a launch checklist.',
+    kind: 'guide',
+    summary: [
+      'Most of the risk in a law firm redesign sits in the page addresses, not the design. List every old URL, decide where each one goes and redirect it permanently.',
+      'Google recommends server-side permanent redirects (301 or 308), kept generally at least a year, and warns that rankings can fluctuate for a few weeks or more while it reprocesses a medium-sized site.',
+      'Change one thing at a time. Google’s own example: move the domain first, then change the layout.',
+      'A new site is new advertising. Texas requires a non-exempt home page to be filed within 10 days of going live, and California requires a copy of an ad to be kept for a year.',
+      'Keep your practice pages’ substance. A prettier site that drops the content clients and search engines relied on is a step backward.',
+    ],
+    hero: { src: 'https://images.unsplash.com/photo-1600132806608-231446b2e7af?auto=format&fit=crop&w=1600&h=1000&q=75', alt: 'A hand-drawn website wireframe on white paper, with boxes for a header, text blocks and buttons, and an orange pen resting on the sheet' },
+    body: `A law firm website redesign should give you a better site without losing what the old one had earned: the pages that rank, the links other sites point at, and the calls that come in from both. The short answer to "how do we redesign without losing traffic?" is to map every old page address to its new home, redirect each one permanently on the server, keep the substance of your practice pages, change one big thing at a time, and treat launch day as new advertising under your bar's rules.
+
+This guide walks through each step in the order you would do it, with Google's documentation and the bar rules linked so you can check them yourself. It is general information, not legal or ethics advice; your state's rules and ethics counsel decide close questions.
+
+## When is a law firm website worth redesigning?
+
+A redesign is worth it when the site is getting in the way of clients, not when it simply looks dated to you. Good reasons:
+
+- **Phones struggle with it.** Most people looking for a lawyer in a hurry are on a phone. If the number isn't tappable, the menu hides your practice areas or pages are slow, that costs consultations.
+- **You can't change it yourself.** If adding a new attorney or a fee change means emailing a developer and waiting two weeks, pages go stale, and stale pages carry real risk for a law firm.
+- **The structure is wrong.** One "Practice Areas" page listing twelve services, with no page for any of them, gives neither clients nor search engines much to work with.
+- **It says things you can't stand behind.** Old award badges, a "results guaranteed" headline someone wrote years ago, a lawyer who left in 2023.
+
+Weak reasons: a competitor launched a new site, or you're bored of the colors. Those can be fixed with a lighter refresh that keeps every address the same, which carries almost no search risk.
+
+The distinction matters because Google treats changing a site's look and changing its addresses very differently. Google's guide to [moving a site with URL changes](https://developers.google.com/search/docs/crawling-indexing/site-move-with-url-changes) covers HTTP to HTTPS moves, domain changes and path changes such as one page address becoming another. A new design on the same addresses is not a site move at all.
+
+## What actually causes traffic loss after a redesign?
+
+Almost always it's one of these, not the new design:
+
+1. **Old addresses that now return errors.** Your "/car-accidents.html" page had links from a local news story and a bar association directory. The new site calls it "/practice-areas/car-accident-lawyer/" and nothing redirects. Visitors following those links land on an error page.
+2. **Everything redirected to the home page.** It feels tidy, but a person looking for your probate page who lands on the home page has to start over, and the old page's relevance doesn't transfer to a page about something else.
+3. **Content that quietly disappeared.** The designer trimmed a 1,400-word practice page to three sentences and a photo because it "looked cleaner." The page that answered real questions now answers none.
+4. **The development site's blocks left in place.** Google notes that some owners block crawling or add noindex rules while a site is in development, and tells you to prepare the list of what to remove when the move starts. Forgetting this hides the new site from search.
+5. **Several big changes at once.** New domain, new platform, new structure and new copy in one weekend makes problems hard to diagnose. Google's site move guide says to change one thing at a time and gives the example of moving to a new domain first, then changing the layout.
+
+![Hands sketching a web page layout on paper, with a header bar and boxes for sections](https://images.unsplash.com/photo-1581291518570-03a26006fb21?auto=format&fit=crop&w=1200&q=75)
+
+## Step 1: Inventory every page you have now
+
+Before anyone opens a design tool, build a spreadsheet of every address on the current site. Google's site move guide suggests starting with your important URLs and finding them in your sitemaps, your analytics (the pages with the most traffic) and the Links report in Search Console, which shows pages with internal and external links. It also reminds you to include images, videos and files like PDFs, because those get links and search traffic too.
+
+For a law firm, the pages that matter most are usually:
+
+- each practice area page and any sub-pages (for example "rear-end collisions" under car accidents)
+- attorney profiles, which people search by name
+- office or location pages
+- blog posts or articles that bring in visitors or have links from other sites
+- downloadable guides, intake forms and fee schedules
+- the contact and consultation pages
+
+Add a column for each page's monthly visits, a column for whether other sites link to it, and a column for what happens to it: keep as is, merge into another page, or retire.
+
+## Step 2: Decide where each old address goes
+
+This is the URL map, and it's the single most useful document in the project. Google's guide says that once you have the listing of old URLs, you decide where each one should redirect to.
+
+Rules of thumb that hold up:
+
+- **Keep addresses the same when you can.** If the new platform allows "/probate/" to stay "/probate/", keep it. No redirect is better than a good redirect.
+- **One old page, one closest new page.** "/dui-defense.html" goes to the new DUI page, not to "/criminal-defense/" and not to the home page.
+- **Merges go to the page that absorbed the content.** If three thin car-accident pages become one strong page, all three redirect there.
+- **Retired content returns an error, honestly.** Google's guide says that if you're not moving some old content, those URLs should return a 404 or 410 on the new site. A page about a law that no longer exists, or a lawyer who has left the firm, can simply go. (Your state may have its own rules about announcing a departed lawyer; check them before removing a bio.)
+
+## Step 3: Redirect permanently, on the server
+
+Google recommends server-side permanent redirects, such as HTTP 301 or 308, from the old URLs to the new ones in your map. If server-side redirects aren't possible, client-side redirects are a last resort. It also advises redirecting straight to the final destination rather than chaining redirects, even though Googlebot can follow up to 10 hops.
+
+Two reassurances from the same guide are worth knowing before you panic over numbers:
+
+- **Link value carries over.** Google says 301 and other permanent redirects don't cause a loss in PageRank.
+- **Some fluctuation is normal.** Google says that with any significant change you may see ranking fluctuations while it recrawls and reindexes, and that for medium-sized websites it can take a few weeks or more for Google to start showing the new URLs instead of the old ones.
+
+How long to keep the redirects? Google's site move guide says to keep them for as long as possible, generally at least one year. If you are also changing domains, the [Change of Address tool](https://support.google.com/webmasters/answer/9370220) page says to keep redirects for at least 180 days, longer if Google Search still sends traffic to them, and recommends paying for the old domain for at least a year so nobody else can buy it and use it. In practice: keep the redirects indefinitely and keep renewing the old domain. It costs very little and protects links you can't replace.
+
+> **Note:** The Change of Address tool is only for moving from one domain or subdomain to another. Google's help page says not to use it for switching from http to https or for moving pages around within your own site; redirects and updated sitemaps handle those.
+
+## Step 4: Keep (and improve) the substance of every practice page
+
+A redesign is the best chance you'll get to fix your content, and the worst time to lose it. Google's guidance on [helpful, people-first content](https://developers.google.com/search/docs/fundamentals/creating-helpful-content) asks whether content provides original information, a substantial and complete description of the topic, and clear signs of who created it. Practice pages that already do that should come across whole.
+
+For each practice page, the new version should still answer:
+
+- who the firm represents in this kind of matter, and where
+- how the process works, step by step, in plain words
+- what it costs or how fees work, including any disclosures your state requires
+- which lawyer handles it, linked to their profile
+- the questions people actually ask at the first consultation
+
+If the old page was thin, this is the time to write it properly. Our guide to [a practice area page that earns calls](/blog/practice-area-page-that-earns-calls) goes through the parts in detail.
+
+Update the internal links too. Google's guide says to change internal links on the new site from the old URLs to the new ones, using your map. Redirects catch outside links; internal links you control, so point them at the final address. Each new page should also carry a self-referencing canonical tag, per the same guide.
+
+## Step 5: Treat the new site as new advertising
+
+A redesign changes what your firm says to the public, so the bar's advertising rules apply to launch day the way they apply to a new billboard.
+
+**Filing.** In Texas, [Rule 7.04](https://www.legalethicstexas.com/resources/rules/texas-disciplinary-rules-of-professional-conduct/filing-requirements-for-advertisements-and-solicitation-communications/) requires a lawyer to file a copy of an advertisement, an application and a fee with the State Bar's Advertising Review Committee no later than ten days after it is disseminated, unless it is exempt under [Rule 7.05](https://www.legalethicstexas.com/resources/rules/texas-disciplinary-rules-of-professional-conduct/communications-exempt-from-filing-requirements/). Rule 7.05(b) exempts information and links on a law firm website except the contents of the home page, and its comment says the home page doesn't need filing if its contents are otherwise exempt (for example, if it holds only the kinds of basic information listed in 7.05(i)). The whole site must still comply with Rules 7.01 and 7.02. A redesigned home page with new descriptive copy is the part to look at. The State Bar of Texas's page on [what must be submitted](https://www.texasbar.com/Content/NavigationMenu/ForLawyers/MembershipInformation/AdvertisingReview2/TypesOfAds.htm) adds that a substantively altered ad needs a new application and fee, and that an unfiled, non-exempt ad can bring a fine and a review fee. If you want certainty before launch, Rule 7.04(c) lets you ask for pre-approval at least 30 days before first dissemination.
+
+**Keeping copies.** California's Business and Professions Code [section 6159.1](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=BPC&sectionNum=6159.1) says a true and correct copy of any advertisement must be kept for one year by the person who pays for it. A redesign is exactly when an old version disappears for good, so save dated copies (PDFs or full-page captures) of the old home page and practice pages before switching over, and of the new ones on launch day.
+
+**Content review.** Read every new page as a bar counsel would. Designers and copywriters add phrases like "aggressive results," "top-rated" or "our team of experts" because they read well. Check each claim, badge, result and testimonial against your state's rules before launch, not after a grievance.
+
+Other states have their own filing, review and retention rules, so look up yours. Our [law firm website checklist](/blog/law-firm-website-checklist) covers the content basics every firm site needs.
+
+Want to see your own pages rebuilt before committing to anything? [Request a free redesign](/redesign) and you'll get a preview made from your current site's words and details, with nothing to sign.
+
+![A row of old leather-bound law books with gold lettering on their spines](https://images.unsplash.com/photo-1783523206220-58088a2c1f81?auto=format&fit=crop&w=1200&q=75)
+
+## Step 6: Test before you switch over
+
+Build the new site where search engines can't see it, then test it against your map before the switch:
+
+1. **Redirect test.** Request every old URL in your spreadsheet and confirm each one returns a single permanent redirect to the right page. Google's guide mentions using the URL Inspection tool for individual URLs and scripts for large lists.
+2. **Mobile test.** Open the five most-visited pages on a real phone. Tap the phone number, open the menu, submit the contact form.
+3. **Speed test.** Run the key pages through [PageSpeed Insights](https://pagespeed.web.dev/). Google's [Core Web Vitals](https://web.dev/articles/vitals) measure loading (LCP), responsiveness (INP) and visual stability (CLS); aim for the "good" thresholds on mobile, not just on your office computer.
+4. **Forms test.** Send a test inquiry from every form and confirm it reaches the right inbox, with no confidential details requested that you don't need at first contact.
+5. **Crawl settings.** Make sure the live site's robots.txt doesn't block anything you want found and that no page still carries a development noindex.
+6. **Structured data.** If your firm uses LocalBusiness or LegalService markup, check that the name, address and phone match what's visible on the page, following Google's [local business structured data](https://developers.google.com/search/docs/appearance/structured-data/local-business) guidance.
+
+## Step 7: Launch day and the weeks after
+
+On launch day:
+
+- Switch the redirects on at the same moment the new site goes live.
+- Submit the new sitemap in Search Console. Google's guide says submitting a sitemap can help the discovery process go quicker.
+- Make sure both the old and new sites are verified in Search Console if anything about the domain or protocol changed. Google's guide says to verify all variants of both.
+- Update the website link in your Google Business Profile if the address changed, and in the bar directories, court e-filing profiles and other listings you control.
+- Ask the sites that link to you most to update their links. Redirects work, but a direct link is better.
+
+In the following weeks, watch Search Console's indexing and performance reports, your analytics and, most of all, your phone log and inquiry form. A dip in one keyword's position for a couple of weeks is expected. Practice pages that stop receiving any visits, or forms that stop arriving, need a look the same day.
+
+## How long does a law firm website redesign take?
+
+Plan around the content and the map, not the design. For a small or mid-sized firm:
+
+| Stage | What gets done |
+| --- | --- |
+| Inventory and map | Every old address listed, each given a destination |
+| Content | Practice pages, profiles and fees reviewed and rewritten where thin |
+| Build | New design filled with the reviewed content, redirects set up |
+| Review | Bar-rule read-through, copies saved, filing prepared where required |
+| Launch | Redirects live, sitemap submitted, listings updated |
+| Watch | Weekly checks of search, analytics and inquiries for at least two months |
+
+Google's guide recommends moving small and medium sites all at once rather than section by section, which helps its systems detect the move and update the index faster. Larger sites can move a section at a time to make problems easier to spot.
+
+## Redesign or start fresh on a new platform?
+
+Either can work. What decides it is whether you'll be able to keep the site accurate after launch. A beautiful site the firm can't edit becomes a liability the first time a fee, a lawyer or a rule changes. Before choosing, ask any provider:
+
+- Can we change text, fees and bios ourselves, the same day?
+- Do old page addresses redirect automatically, or do we have to set each one up?
+- Will every page load fast on a phone, and how is that checked?
+- Who owns the domain, and can we leave with our content?
+
+For budgeting the project, see [what a law firm website should cost](/blog/law-firm-website-cost).
+
+## A law firm redesign checklist
+
+- [ ] Every current URL listed, with traffic and links noted
+- [ ] A destination chosen for each: keep, redirect to closest match, or retire with a 404 or 410
+- [ ] Server-side 301 or 308 redirects, no chains, kept indefinitely
+- [ ] Old domain renewed for years if the domain changes
+- [ ] Practice pages keep their substance; thin pages rewritten
+- [ ] Internal links updated to final addresses; self-referencing canonicals in place
+- [ ] Dated copies of old and new pages saved
+- [ ] Home page checked against your state's filing rules (in Texas, Rules 7.04 and 7.05)
+- [ ] Every claim, badge, result and review checked against your bar's advertising rules
+- [ ] Development blocks (robots.txt, noindex) removed at launch
+- [ ] Sitemap submitted; Business Profile and directory links updated
+- [ ] Phone, forms and key pages tested on a real phone
+- [ ] Two months of weekly checks on inquiries, indexing and traffic
+
+## How SaySites handles a law firm redesign
+
+SaySites is a website builder for small businesses, with plans made for law firms. If you already have a site, the [free redesign](/redesign) builds a preview from your own pages: your practice areas, attorney bios and words in a new design, plus a version in SaySites' own design so you can compare. Where your current site can be copied exactly, you can also see it as it is. Nothing is invented; the content comes from your pages. If you move to SaySites, the old addresses of the pages carried over from your site redirect to their new pages.
+
+After launch, you change the site by asking in plain words, like "add our new associate's profile" or "update the consultation fee on the family law page," and each change waits as a draft until you approve it. Every page has to pass a 95+ speed check before it goes live, and search engines read your firm as a LegalService and each attorney as a Person through structured data built only from what is on the page. The Law Firm Starter plan is $79 a month or $790 a year. SaySites never promises rankings or a number of clients; your results, reviews and fees come only from you.
+
+See what's included on [websites for law firms](/websites-for/law-firms), compare plans on the [pricing page](/pricing), or [start a 7-day free trial](/signup) and build the new site yourself this week, with your old addresses mapped before anything goes live.`,
+    faq: [
+      { q: 'Will redesigning my law firm website hurt my Google rankings?', a: 'It can if old page addresses break or content disappears. Google says permanent redirects such as 301s don’t lose PageRank, and that ranking fluctuations are normal while it recrawls; for medium-sized sites it can take a few weeks or more to show the new URLs. Mapping every old address to its closest new page and keeping the content is what protects your traffic.' },
+      { q: 'How long should a law firm keep redirects after a redesign?', a: 'Google’s site move guide says to keep redirects for as long as possible, generally at least one year. Its Change of Address help page says at least 180 days for domain moves, longer if Google still sends traffic to old URLs, and recommends paying for the old domain for at least a year. Keeping them indefinitely is the simplest and safest choice.' },
+      { q: 'Should old pages redirect to the new home page?', a: 'Only an old home page should. Every other page should redirect to the single closest match on the new site, such as an old DUI page to the new DUI page. Content you are retiring should return a 404 or 410, as Google’s site move guide advises, rather than sending people to a page that doesn’t answer what they were looking for.' },
+      { q: 'Does a Texas law firm have to file its redesigned website with the State Bar?', a: 'Possibly the home page. Texas Rule 7.05(b) exempts website information except the home page’s contents, and the home page itself is exempt if it holds only exempt information. A non-exempt home page must be filed within ten days of dissemination under Rule 7.04(a). Rule 7.04(c) allows voluntary pre-approval at least 30 days before launch.' },
+      { q: 'Should we change our domain name during a redesign?', a: 'Only if you have a strong reason, and preferably not at the same time as the redesign. Google advises changing one thing at a time, giving the example of moving to a new domain first and changing the layout afterward. If you do change domains, use the Change of Address tool in Search Console and keep renewing the old domain.' },
+      { q: 'What should a law firm save before launching a new website?', a: 'Dated copies of the old and new versions of your home page and practice pages, your URL map and your redirect list. California’s Business and Professions Code section 6159.1 requires keeping a true and correct copy of an advertisement for one year, and other states have their own rules. Copies also help if a question about past wording ever comes up.' },
+      { q: 'How much does a law firm website redesign with SaySites cost?', a: 'The preview is free: send your current site’s address and you get your pages rebuilt in a new design to compare, with no commitment. If you move over, the Law Firm Starter plan is $79 a month or $790 a year after a 7-day free trial, including practice pages, attorney profiles, hosting and a 95+ speed check on every page.' },
+    ],
+    about: ['Law firm website redesign', 'Site migrations and redirects', 'Lawyer advertising rules', 'Google Search Console'],
+    published: '2026-12-20',
+    status: 'published',
+  },
+  {
+    slug: 'indianapolis-plumber-website-design',
+    title: 'Indianapolis Plumber Websites: License, Lead and Sewer',
+    description: 'Build an Indianapolis plumber website that fits Indiana law: license number and name rules, Citizens Energy lead line and sewer lateral jobs, and service areas.',
+    kind: 'guide',
+    summary: [
+      'Indiana law says a plumbing contractor’s license number must be recognizably displayed in all written or printed advertising, and ads must carry the contractor’s or business’s name. Put both in your site’s footer.',
+      'Advertising as a plumbing contractor without a license is a Class A misdemeanor in Indiana, so only advertise work your licenses cover.',
+      'Citizens Energy Group says customer-owned lead service lines belong to the property owner, and estimates around 75,000 may still be in use. A clear lead line page answers a question many Indianapolis homeowners now have.',
+      'Sewer lateral repairs in Citizens’ area need a permit before work starts, and in Indianapolis the contractor must be listed, insured and bonded with the city. Say so if you are.',
+      'Build one honest service area page for Marion County and the suburbs you really serve, not a copied page per town.',
+    ],
+    hero: { src: 'https://images.unsplash.com/photo-1584385971010-71c147ba5dbd?auto=format&fit=crop&w=1600&h=1000&q=75', alt: 'Aerial view of downtown Indianapolis on an overcast day, with the skyline behind a wide convention center and city blocks' },
+    body: `An Indianapolis plumber's website has to do two things well: meet Indiana's plumbing advertising rules, and answer the specific questions Indianapolis homeowners bring, many of which start with a letter from Citizens Energy Group about their water line. The short version: show your plumbing contractor license number and business name on every page, only advertise work your license covers, give lead service lines and sewer laterals their own clear pages, say whether you are bonded with Citizens and the city for the work that requires it, and describe your service area honestly instead of cloning a page for every suburb.
+
+This guide covers each of those with the statute, rule or utility page linked, then lays out the pages a Marion County plumbing company needs. It is general information, not legal advice; check the current rules with the Indiana Plumbing Commission and your attorney.
+
+## What does Indiana require on a plumber's advertising?
+
+Two sections of Indiana's plumbing law apply directly to how you advertise.
+
+**The license number.** Indiana Code [25-28.5-1-35](https://codes.findlaw.com/in/title-25-professions-and-occupations/in-code-sect-25-28-5-1-35/) says the plumbing contractor's license number must be "recognizably displayed in all forms of written or printed advertising for plumbing services," and on all vehicles used to provide plumbing services. The same section requires the contractor's license to be displayed at the principal office and licenses to be carried on job sites and shown when an inspector or customer asks.
+
+**The name.** Indiana Code [25-28.5-1-31](https://codes.findlaw.com/in/title-25-professions-and-occupations/in-code-sect-25-28-5-1-31/)(c) makes it a violation to leave either the plumbing contractor's name or the name of the business the contractor is associated with off written or printed advertising for plumbing services and off service vehicles.
+
+The Indiana Plumbing Commission's rules explain what "recognizably displayed" means. The advertising chapter of its [general provisions](https://www.in.gov/pla/files/Article-1-General-Provisions.pdf) (860 IAC 1-4) says that in written or printed advertising the number must be of adequate size and within reasonable proximity of the advertising, so a person with normal vision can readily see it. Its list of covered advertising, which it says is not limited to the items named, includes directories, periodicals, newspaper entries, signs and circulars. Websites aren't named in the list, but a website is written advertising for plumbing services in every practical sense, and the cautious reading is to treat it like one.
+
+On a website, that means:
+
+- **Every page, not just "About."** Put the license number and business name in the site footer, where they appear on every page someone might land on from search or an ad.
+- **Readable, not microscopic.** Body-text size, in a color that contrasts with the background. A license number in pale gray at 9 pixels is hard to call recognizably displayed.
+- **The same name everywhere.** Use the business name registered with the commission. The commission's [licensing information page](https://www.in.gov/pla/professions/plumbing-home/plumbing-licensing-information/?newTab=true) says a business name must be registered with the commission, along with the business's address and telephone number.
+- **Ads and landing pages too.** Paid search landing pages, social posts promoting a service and printable coupons are all advertising. Build the number into the template so nobody forgets it.
+
+> **Tip:** Under 860 IAC 1-4-3, the number belongs on each side of any vehicle that shows your name. Using the exact same name and number on the website makes it easy for a homeowner to match the truck in their driveway to the company they found online.
+
+## Who can advertise plumbing work in Indianapolis?
+
+Only licensed people. The commission's licensing page says plainly that it is unlawful to act in the capacity of a plumbing contractor or journeyman plumber without a license, and that a corporation engaged in the business of a plumbing contractor must itself be licensed as a plumbing contractor. Indiana Code 25-28.5-1-31(a) makes acting or advertising as a plumbing contractor or journeyman plumber without first getting a license a Class A misdemeanor.
+
+That shapes what your website can say:
+
+- **Don't let a general "home services" page imply plumbing work you can't legally offer.** A handyman company that also does "minor plumbing" should be very careful with that phrase.
+- **Describe your team accurately.** The commission's rules say a contractor may not let unlicensed employees act as a plumbing contractor or journeyman plumber, with an exception for helpers, laborers, registered apprentices and other employees who don't hold themselves out to the public as plumbers. A team page that calls every technician a "plumber" can cause trouble; use the license each person actually holds (journeyman, apprentice) or a neutral title.
+- **Keep licenses current on the site.** The licensing page says plumbing contractor and journeyman licenses expire on December 31 of every odd year. Put a reminder on the calendar to check the license numbers on your site after each renewal.
+
+A license-verification link next to your number helps too. A homeowner who can confirm your license in two clicks has one less reason to keep looking.
+
+![Hands in work gloves turning a valve on a weathered outdoor pipe fitting](https://images.unsplash.com/photo-1662296416406-4ff3afef67fe?auto=format&fit=crop&w=1200&q=75)
+
+## Why does an Indianapolis plumber need a lead service line page?
+
+Because many of your potential customers have received a letter about it. Citizens Energy Group, which supplies water in Indianapolis, says in a [2024 announcement](https://blog.citizensenergygroup.com/news/citizens-energy-group-unveils-lead-service-line-inventory-portal-mailing-letters-to-customers-who-own-or-may-own-lead-water-service-lines) that it estimates more than 75,000 customers may still own and use lead service lines, that it launched a searchable service line inventory, and that it mails letters each year to every service address associated with a known or possible lead line until a physical inspection confirms the line isn't lead.
+
+Citizens' [lead service line replacement program](https://info.citizensenergygroup.com/lead-service-line-replacement-program) page explains the parts that matter for your website:
+
+- **Who owns the line.** Citizens says the water service line connecting the main to the building is owned by the property owner.
+- **Free replacement in project areas.** Inside designated project areas, Citizens replaces customer-owned lead lines at no cost to the customer, provided the owner signs an approved Right of Entry Agreement.
+- **Owner-initiated replacement.** Outside those areas, owners can contract directly with a plumber or contractor who is registered and bonded with Citizens. That plumber completes a service line modification permit, Citizens funds the portion in the public right-of-way, and Citizens says it replaces that portion within 45 days, barring unusual circumstances.
+
+Citizens' [lead and copper FAQ](https://info.citizensenergygroup.com/water/lead-and-copper-faqs) adds that the most definitive way to find out whether a service line and interior plumbing contain lead is to hire a licensed plumber.
+
+A useful lead line page for your site answers, in this order:
+
+1. **"I got a letter from Citizens. What does it mean?"** Link to Citizens' inventory map and explain, in plain words, what "lead," "galvanized" and "unknown" mean for their home.
+2. **"Is my street in a free replacement area?"** Send them to Citizens to check. Never imply that a homeowner in a project area should pay you for work Citizens will do at no cost.
+3. **"Can you inspect my line?"** Describe what your inspection involves, what it costs and how long it takes.
+4. **"Can you replace the private side?"** Say whether you are registered and bonded with Citizens, which the owner-initiated route requires. If you're not, don't offer that route.
+
+That page serves the reader, which is exactly what Google's guidance on [helpful, people-first content](https://developers.google.com/search/docs/fundamentals/creating-helpful-content) asks for. It also earns trust you can't buy with a slogan.
+
+## What should a sewer lateral page say?
+
+Sewer backups and broken laterals are high-stakes calls, and Citizens' rules decide who can do the work. Its page on [connecting a sewer service line](https://info.citizensenergygroup.com/connecting-a-sewer-service-line) says:
+
+- A property owner is responsible for maintaining the sanitary sewer lateral from the home to the connection point.
+- Sanitary sewer lateral work needs a permit before work begins. Typical cleaning and maintenance can be done without one, but repairs, cleanout installation and lining require a permit.
+- In Indianapolis, the contractor must be listed, insured and bonded with the City of Indianapolis.
+- Owners can't do this work themselves; Citizens says only a licensed contractor or plumber can.
+
+Citizens' [sanitary sewer service FAQ](https://info.citizensenergygroup.com/sanitary-sewer-service-faqs) adds the details homeowners worry about in an emergency: permit applications are handled online through its customer web portal (walk-in submittals are no longer available), residential lateral permits are normally reviewed and issued within 48 hours, and if a repair can't wait, you make the repair and apply for the permit at the earliest opportunity.
+
+Put that into your sewer page in the homeowner's language:
+
+- **"Is the sewer line my responsibility?"** Yes, from the house to the connection point, according to Citizens.
+- **"Do you pull the permit?"** Say yes if you do, and explain the timing.
+- **"Can you work in Indianapolis?"** If you're listed, insured and bonded with the city, say so near the top of the page.
+- **"What if it's backing up right now?"** Explain your emergency process, including how the after-the-fact permit works.
+
+If you offer cleaning, camera inspection, lining and full replacement, give each its own section or page with a straight explanation of when each makes sense. Remind readers to call 811 before digging; Citizens' page points there for line locates.
+
+![A worker in a cap digging in dirt beside a home's concrete foundation wall](https://images.unsplash.com/photo-1796004891687-5194db3c9d9c?auto=format&fit=crop&w=1200&q=75)
+
+## How do Indianapolis homeowners search for a plumber?
+
+Mostly on phones, often in a hurry, with the city or a suburb in the search: "plumber near me," "water heater replacement Carmel," "sewer line repair Indianapolis," "lead pipe inspection Indy." Google's explanation of [how local results are ranked](https://support.google.com/business/answer/7091) names relevance, distance and prominence. You can't change distance, but you can make your pages relevant and your business well known.
+
+What that means for the site:
+
+- **A tap-to-call number at the top of every page,** with your hours and whether you take emergency calls.
+- **One page per main service:** emergency repairs, drain cleaning, water heaters (tank and tankless), sump pumps, sewer laterals, lead service lines, repiping, backflow testing if you offer it.
+- **Prices or price ranges where you can.** Even "service call fee" and "free estimates for replacements" helps people decide to call.
+- **Real photos of your crew and trucks,** with your name and license number visible on the wrap.
+
+Indiana is not a single-language state either. An [Axios analysis of census data](https://www.axios.com/local/indianapolis/2025/06/23/charted-language-speak-indiana) found 566,800 Indiana residents speak a language other than English at home, 295,400 of them Spanish. If someone at your company speaks Spanish with customers, say so on the contact page and consider a Spanish version of your key pages, written by someone fluent. Don't offer a language your phone line can't handle.
+
+Not sure how your current site stacks up? [Request a free redesign](/redesign) and see your own business rebuilt with these pages, at no cost.
+
+## How should you cover Carmel, Fishers, Greenwood and the rest?
+
+With one honest service area page, not a stack of copies. Google's [spam policies](https://developers.google.com/search/docs/essentials/spam-policies) describe doorway pages, including several near-identical pages made for different cities, as a violation. Twenty pages that differ only by suburb name are exactly that.
+
+A better structure:
+
+- **A service area page** listing the counties and towns you really serve, with notes that are true and useful: which areas you cover for emergencies after hours, where you charge a trip fee, which utilities serve which areas.
+- **A dedicated page only where you have real local substance.** If you do a lot of lateral work under Citizens' rules in Indianapolis and different work elsewhere, a page about that is genuinely different. A copied page with "Noblesville" swapped in is not.
+- **A Google Business Profile set up correctly.** Google's [Business Profile guidelines](https://support.google.com/business/answer/3038177) say businesses that serve customers at their locations, like plumbers, should hide their address if they don't serve customers at it, and Google's [service area help](https://support.google.com/business/answer/9157481) explains how to list the areas you cover.
+
+Our guide to [service area businesses on Google](/blog/service-area-business-google) goes deeper on this.
+
+![A plumber in an orange shirt using a pipe cutter in front of a wall of hanging tools](https://images.unsplash.com/photo-1673870861507-d72aa6855d89?auto=format&fit=crop&w=1200&q=75)
+
+## Which pages should an Indianapolis plumbing website have?
+
+| Page | What it needs |
+| --- | --- |
+| Home | What you do, where, license number, phone, hours, emergency policy |
+| Emergency plumbing | What counts as an emergency, response process, after-hours fees |
+| Water heaters | Tank and tankless repair and replacement, what affects price |
+| Drains and sewer laterals | Cleaning, camera inspection, repair, lining, permits, city bonding status |
+| Lead service lines | Citizens' letters explained, inspection, owner-initiated replacement if you're registered and bonded |
+| Sump pumps and basements | Installation, battery backups, what to do when one fails |
+| Service area | Counties and towns, trip fees, utility notes |
+| About | Owners, license numbers, real team titles, years in business (only true numbers) |
+| Contact | Phone, form, hours, languages spoken |
+
+Search engines can read your business details through structured data. Google's [local business structured data](https://developers.google.com/search/docs/appearance/structured-data/local-business) documentation describes the properties; the type for your business is Plumber, and every value in the markup must match what's visible on the page. Our guide to [structured data for local businesses](/blog/structured-data-for-local-businesses) explains it in plain terms.
+
+## An Indianapolis plumber website checklist
+
+- [ ] Plumbing contractor license number in the footer of every page, readable size
+- [ ] Contractor's name or registered business name on every page and every ad
+- [ ] Team titles match each person's actual license (journeyman, apprentice) or are neutral
+- [ ] Only services your licenses cover are advertised
+- [ ] Lead service line page that explains Citizens' letters and program honestly
+- [ ] Citizens registration and bonding stated only if true
+- [ ] Sewer lateral page covering permits and city bonding status
+- [ ] Tap-to-call number and hours at the top of every page
+- [ ] One service area page; no near-identical suburb pages
+- [ ] Google Business Profile with address hidden if customers don't visit you
+- [ ] Plumber structured data matching the visible page
+- [ ] License numbers checked after each odd-year renewal
+
+For the general basics every trade site needs, see our [home service website checklist](/blog/home-service-website-checklist).
+
+## How SaySites builds an Indianapolis plumbing website
+
+SaySites is a website builder for small businesses, and plumbing companies are one of the trades it is built for. Your site gets a page for each service you list, a service area page and a tap-to-call number on every page. The job request form can show optional questions asking how soon the customer needs you, the ZIP code of the job and whether they own or rent, so you know before calling back whether it's a backed-up lateral in Irvington or a water heater quote in Fishers. Search engines read your company as a Plumber through structured data built from your real address, phone and hours, and every page has to pass a 95+ speed check before it goes live.
+
+You keep it current by asking in plain words: "put our Indiana plumbing contractor license number in the footer," or "add a section to the lead line page saying we're registered and bonded with Citizens." Each change waits as a draft until you approve it. License numbers, prices and reviews come only from you; SaySites never invents them and never promises rankings or calls. The Site plan is $15 a month or $150 a year.
+
+See what's included on [websites for plumbers](/websites-for/plumbers), compare plans on the [pricing page](/pricing), or [start a 7-day free trial](/signup) and have your plumbing site up before the next cold snap.`,
+    faq: [
+      { q: 'Does an Indiana plumber have to show a license number on the website?', a: 'Indiana Code 25-28.5-1-35 says the plumbing contractor’s license number must be recognizably displayed in all forms of written or printed advertising for plumbing services and on service vehicles. The commission’s rule lists media that it says are not the only ones covered. The safe approach is to treat your website as advertising and show the number in the footer of every page.' },
+      { q: 'What name has to appear on a plumbing ad in Indiana?', a: 'Indiana Code 25-28.5-1-31(c) requires either the plumbing contractor’s name or the name of the business the contractor is associated with on written or printed advertising for plumbing services and on service vehicles. Use the business name registered with the Indiana Plumbing Commission, and use it consistently on the website, trucks, Google Business Profile and invoices.' },
+      { q: 'Who pays to replace a lead water line in Indianapolis?', a: 'Citizens Energy Group says customer-owned lead service lines belong to the property owner. In designated project areas it replaces them at no cost if the owner signs a Right of Entry Agreement. Elsewhere, an owner can hire a plumber registered and bonded with Citizens to replace the private side, and Citizens funds the portion in the public right-of-way.' },
+      { q: 'Does a sewer lateral repair in Indianapolis need a permit?', a: 'Yes. Citizens Energy Group requires a sanitary sewer lateral permit before work starts; only typical cleaning and maintenance can be done without one. Repairs, cleanout installation and lining need a permit. In an emergency, Citizens says to make the repair and apply for the permit at the earliest opportunity. Residential permits are normally issued within 48 hours.' },
+      { q: 'Who is responsible for the sewer line from my house in Indianapolis?', a: 'Citizens Energy Group says the property owner is responsible for maintaining the sanitary sewer lateral from the home to the connection point. Owners can’t do lateral work themselves; Citizens says only a licensed contractor or plumber can, and in Indianapolis the contractor must be listed, insured and bonded with the city. A plumber’s website should say whether it meets that requirement.' },
+      { q: 'Should a plumber make a separate page for every Indianapolis suburb?', a: 'No. Google’s spam policies describe near-identical pages made for different cities as doorway pages. Build one service area page listing the counties and towns you serve, with true details such as trip fees and after-hours coverage, and create a separate local page only when you have genuinely different, useful information for that place.' },
+      { q: 'How much does a SaySites website for a plumbing company cost?', a: 'The Site plan is $15 a month or $150 a year after a 7-day free trial, with hosting included. It covers service pages, a service area page, a job request form with optional urgency, ZIP code and own-or-rent questions, Plumber structured data, a 95+ speed check on every page and a Leads list. A free redesign of your current site is also available.' },
+    ],
+    about: ['Plumbing company websites', 'Indiana plumbing licensing', 'Lead service line replacement', 'Indianapolis, Indiana'],
+    published: '2026-12-20',
+    status: 'published',
+  },
   // The pillar guides, one a day after these (lib/articles-pillars).
   ...PILLAR_ARTICLES,
 ]
