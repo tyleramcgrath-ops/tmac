@@ -21573,6 +21573,354 @@ See what's included on [websites for plumbers](/websites-for/plumbers), compare 
     published: '2026-12-20',
     status: 'published',
   },
+  {
+    slug: 'veterans-disability-lawyer-website',
+    title: 'Veterans Disability Lawyer Website: VA Fee and Ad Rules',
+    description: 'What a VA disability lawyer website needs: accreditation shown the right way, fee pages that match 38 CFR 14.636, decision review pages and honest claims.',
+    kind: 'guide',
+    summary: [
+      'VA accreditation is the first thing a careful veteran checks. Name it on every attorney profile and link VA’s own accreditation search so anyone can confirm it in one tap.',
+      'Fees are set by federal rule: an accredited attorney can charge only after VA’s notice of an initial decision, fees up to 20% of past-due benefits are presumed reasonable, and fees above 33 1/3% are presumed unreasonable (38 CFR 14.636).',
+      'VA and the CFPB warn veterans about "claims predators" who guarantee ratings, charge for initial claims or demand a cut of monthly benefits. Your site should visibly do the opposite.',
+      'The pages that earn calls explain VA’s three decision review options and their one-year deadlines in plain words, with links to VA’s pages.',
+      'VA accreditation doesn’t replace your state bar’s advertising rules. Both apply to the same website.',
+    ],
+    hero: { src: 'https://images.unsplash.com/photo-1716837682689-e834ac498c15?auto=format&fit=crop&w=1600&h=1000&q=75', alt: 'An older veteran in a white shirt and a red post commander cap walks past a row of American flags waving on poles' },
+    body: `A veterans disability lawyer website has to pass two tests before it can win a client. The first is VA’s: the attorney must be accredited by VA’s Office of General Counsel, fees must follow [38 CFR 14.636](https://www.law.cornell.edu/cfr/text/38/14.636), and VA’s own guidance says advertising tied to VA benefits representation "must be presented in an ethical manner." The second is the veteran’s. Many veterans have read VA’s warnings about people who promise a rating and take a slice of every monthly check. They arrive suspicious, and the site has a minute or two to show it is the real thing: accredited, clear about money, honest about outcomes and specific about the next step.
+
+This guide walks through the rules that shape the site, each linked to its source, then the pages, intake setup and checklist that turn those rules into trust. It is general information for law firms, not legal advice; VA’s Office of General Counsel and your state bar answer questions about your own practice.
+
+## Why is a VA disability law website different from other practice areas?
+
+Most practice areas sell to people who have never hired a lawyer and don’t know the rules. VA disability work sells to people who have been warned, repeatedly, by the agency that pays their benefits. VA News ran a piece in May 2024 on [how to identify predatory practices](https://news.va.gov/131047/how-to-identify-predatory-practices/) and another in August 2024 telling veterans to [beware claims predators](https://news.va.gov/133852/beware-claims-predators-want-to-prey-on-your-benefits/). The Consumer Financial Protection Bureau, writing with VA, published a warning about unaccredited ["coaches" and "consultants"](https://www.consumerfinance.gov/about-us/blog/coaches-consultants-advertise-ability-to-assist-with-va-benefits-claim-but-may-not-be-accredited/) that seek percentage-of-benefit contracts.
+
+That changes the job of the website. A personal injury site can lead with energy and big promises (within the bar’s limits). A VA disability site that does the same looks exactly like the thing veterans were told to avoid. The winning tone is calm and checkable: who is accredited, what it costs and when, what VA’s process looks like, and what the firm can and can’t do.
+
+It also changes who your competition is. A veteran can get free help with an initial claim from an accredited Veterans Service Organization representative; VA keeps a [VSO directory](https://www.va.gov/vso/). Your site doesn’t need to pretend otherwise. It needs to explain where a lawyer adds value: after a decision the veteran disagrees with.
+
+## How should a website show VA accreditation?
+
+Accreditation is the credential that matters most in this practice. Under [38 CFR 14.629](https://www.law.cornell.edu/cfr/text/38/14.629), an attorney applies to VA’s Office of General Counsel and certifies, at first and every year after, that they are in good standing "in every jurisdiction in which admitted." The rule also requires 3 hours of qualifying continuing legal education in the first 12 months after accreditation, and 3 more hours on veterans benefits law within 3 years of accreditation and every 2 years after that. VA’s [accreditation FAQ](https://va.gov/ogc/accred_faqs.asp) adds that paralegals can help only under an accredited attorney’s direct supervision, and can’t represent claimants on their own.
+
+On the website, that means:
+
+- **Say it on every attorney profile.** "Accredited by the U.S. Department of Veterans Affairs to represent claimants" next to the bar admissions, for every lawyer who is. If a lawyer at the firm is not accredited, don’t let the page imply they handle VA claims.
+- **Link VA’s search.** VA’s [Accreditation and Recognition Search](https://va.gov/ogc/apps/accreditation/index.asp) lets anyone look up an attorney or claims agent. A link labeled "Check our accreditation on VA’s website" does more for trust than any badge you could design.
+- **Describe staff accurately.** If paralegals or claims agents work on files, say who supervises them and who is accredited. Don’t give a non-accredited staff member a title that sounds like a VA representative.
+- **Don’t suggest VA endorses you.** VA’s [accreditation page](https://www.va.gov/ogc/accreditation.asp) says accreditation "does not imply" that VA endorses a representative, and that VA accreditation "may not be used for marketing financial products or promoting a financial services business." Avoid VA’s seal, "VA-approved," or "partnered with VA." Accredited is accurate; approved is not.
+
+> **Tip:** Put the accreditation line and the search link in the footer as well as on profiles. Veterans often land on a deep page from search, and the footer is the one place they will always see.
+
+## When can a VA disability lawyer charge, and how should the fees page explain it?
+
+This is the page veterans read most closely, because money is where the predators operate. The good news is that 38 CFR 14.636 makes it possible to be exact.
+
+The core points from the rule:
+
+- **Timing.** An accredited attorney may charge for representation only after an agency of original jurisdiction issues notice of an initial decision on the claim (for claims under VA’s modernized review system). VA News puts it plainly: never pay a fee for help with an initial claim.
+- **Presumptions.** A fee of up to 20 percent of past-due benefits is presumed reasonable when the representation continued through the decision awarding benefits. The rule says fees "which exceed 33 1/3 percent of any past-due benefits awarded shall be presumed to be unreasonable." Either presumption can be rebutted.
+- **Direct payment.** VA can pay the attorney directly out of past-due benefits, but only if the total fee is no more than 20 percent of past-due benefits and is contingent on a favorable result. VA charges an assessment of 5 percent of the fee paid, and the rule caps that assessment at $100.
+- **Paperwork.** The fee agreement must be in writing, signed by the claimant and the attorney, and filed with VA within 30 days of signing (with the agency of original jurisdiction for direct-pay agreements, with the Office of General Counsel otherwise).
+
+Turn that into a fees page that answers questions in the order veterans ask them:
+
+1. **Do I pay anything to start?** Your real answer, consistent with the rule that fees come only after an initial decision.
+2. **What is the fee, and what is it a percentage of?** "Past-due benefits" means back pay, not your future monthly payments. Say that in those words, because the percentage-of-monthly-benefits contract is exactly what VA warns about.
+3. **Who pays you, and how?** If you use VA direct payment, say so and explain that VA withholds the fee from the back pay award. VA’s predatory-practices article tells veterans to question anyone who refuses direct payment, so this sentence is a trust signal.
+4. **What if VA says no?** Your real answer on fees and on costs such as medical opinions or records.
+5. **Is the agreement filed with VA?** Yes, within 30 days, as the rule requires. Saying so shows you work inside the system.
+
+Link the rule itself at the bottom, and add the date you last checked it. A fees page with real numbers and a citation is also the page an AI answer is most likely to quote when someone asks "how much does a VA disability lawyer charge."
+
+![An older man in glasses and a striped shirt types on a laptop at a wooden desk by a row of windows](https://images.unsplash.com/photo-1683108339413-46e8d4a4bdeb?auto=format&fit=crop&w=1200&q=75)
+
+## How do you stand apart from claims predators without sounding defensive?
+
+VA’s article on predatory practices lists the warning signs: charging "absurd fees" or "a portion of your VA benefits," saying "No one can promise or guarantee a VA disability rating or an accelerated claims processing time," and pushing veterans to "Never sign a contract to pay an unauthorized individual or company a percentage of your benefit payment." It also flags firms that claim "special relationships with medical professionals."
+
+You don’t need a page attacking anyone. Build the site so every one of those signs is visibly absent:
+
+| What veterans were warned about | What your site shows instead |
+| --- | --- |
+| Promises of a specific rating or a faster decision | What you will do on the file, and a plain statement that VA decides the rating and the timing |
+| Fees for an initial claim | When your fee starts, tied to VA’s initial decision |
+| A cut of monthly benefits | A fee based only on past-due benefits, with the percentage stated |
+| No accreditation, or vague "consultant" titles | Accreditation on every profile, with VA’s search link |
+| Pressure to sign today | A free review of the decision letter with no obligation, if you offer one |
+| "Special relationships" with doctors | How you gather medical evidence, described honestly |
+
+A short page titled something like "How to check any VA claims helper, including us" can be one of the most useful pages on the site. Link VA’s accreditation search, the [CFPB warning](https://www.consumerfinance.gov/about-us/blog/coaches-consultants-advertise-ability-to-assist-with-va-benefits-claim-but-may-not-be-accredited/) and VA’s [fraud prevention page](https://benefits.va.gov/BENEFITS/fraud-prevention.asp). Helping a veteran protect themselves, even from someone other than you, is the clearest proof you are on their side.
+
+**Not sure your current site passes this test?** Ask for a [free redesign preview](/redesign): SaySites rebuilds your own pages in a new design, using only the content and credentials you already publish, so you can see the difference side by side.
+
+## Which pages should a veterans disability law firm website have?
+
+Keep the structure close to how veterans think about their claim: "VA said no, or gave me too low a rating. What now?"
+
+| Page | What it answers |
+| --- | --- |
+| Home | Who you help, accreditation, when fees start, one clear next step |
+| Decision reviews | VA’s three options, deadlines and what evidence each allows |
+| Denied or low-rated claims | What a decision letter means and how you review it |
+| Board appeals | The three dockets and what a hearing involves |
+| Fees | The 14.636 answers above, in plain words |
+| Attorney profiles | Bar admissions, VA accreditation, CLE, military service if any |
+| Check any claims helper | Accreditation search, warning signs, where to report |
+| Contact / free decision review | A short form and a phone number |
+
+Pages for specific conditions or ratings can help, but only when each one has substance: what evidence typically matters, what VA’s process looks like for that issue, and what your firm does. A page that swaps one condition name for another across a template is the kind of thin, repeated content Google’s [spam policies](https://developers.google.com/search/docs/essentials/spam-policies) call out.
+
+### What should the decision reviews page say?
+
+This is the page that does the most teaching, and it should quote VA directly. VA’s guide to [choosing a decision review option](https://www.va.gov/resources/choosing-a-decision-review-option/) describes three paths:
+
+- **Supplemental Claim**: needs new and relevant evidence. VA says "There’s no deadline for when you can submit a Supplemental Claim," but its [decision review FAQ](https://www.va.gov/decision-reviews/faq/) explains that filing within a year of the decision helps keep the effective date.
+- **Higher-Level Review**: a senior reviewer looks at the same evidence. VA says "You can only request this option within 1 year of the date on your most recent decision letter," and the reviewers "can’t consider any new evidence."
+- **Board Appeal**: a Veterans Law Judge decides, through one of three dockets (direct review, evidence submission or hearing). It must also be requested within one year of the decision letter, and new evidence isn’t allowed on the direct review docket.
+
+VA also notes that "Certain types of VA benefits have time limits that are less than 1 year," and that contested claims have 60 days. Put that warning near the top with a line telling veterans to check the date on their own decision letter, and make your phone number the next thing they see. VA posts average processing times for each option on the same page; link to them rather than copying numbers that change.
+
+![An older man in glasses and a navy sweater vest types on a laptop, with a stack of books on the table beside him](https://images.unsplash.com/photo-1758612898338-4eb032a133f5?auto=format&fit=crop&w=1200&q=75)
+
+## What can the site say about results and ratings?
+
+Your state bar’s advertising rules apply on top of VA’s. VA’s [accreditation FAQ](https://va.gov/ogc/accred_faqs.asp) points attorneys to ABA Model Rules 7.1 to 7.3 for advertising tied to VA representation. Model Rule 7.1 bars any false or misleading communication about a lawyer’s services, and most states build their own advertising rules on it, so a statement that is technically true can still be a problem if it leaves a veteran expecting an outcome your firm can’t promise. Check your own state’s version; many add disclaimer or filing requirements.
+
+In practice:
+
+- Don’t publish an average rating increase or a total of back pay recovered unless it is accurate, you can support it, and your state rules allow it with any required disclaimer.
+- Never phrase a result as a prediction ("we’ll get you to 100%").
+- Use real testimonials only, with the client’s permission and any disclaimer your state requires. Never write or edit a review yourself.
+- If an attorney served in the military, say so on their profile with the branch and years. It is relevant and true; just don’t let it stand in for accreditation.
+
+## Can a VA disability practice that works nationally still show up locally?
+
+Many VA practices represent veterans across the country, because VA claims are decided under federal law. Your website should say plainly where the firm’s lawyers are licensed and that they represent veterans before VA nationwide, if that is true for your practice.
+
+Two traps to avoid:
+
+- **Fifty state pages.** Making a "VA disability lawyer in [state]" page for every state with the same text and a new name is a doorway pattern under Google’s spam policies. One clear page about representing veterans everywhere, plus a genuinely local page for each real office, is the honest structure.
+- **Virtual offices on Google Maps.** Google’s [Business Profile guidelines](https://support.google.com/business/answer/3038177) require a real location where the business serves customers in person, or a service-area setup that hides the address. A mailbox or a shared desk you never staff doesn’t qualify. List only offices where you actually meet clients.
+
+For search engines and AI answers, describe the firm with structured data that matches the page: the firm as a legal service with its real address and phone number, each attorney as a person with their real credentials. Google’s guide to [local business structured data](https://developers.google.com/search/docs/appearance/structured-data/local-business) covers the fields. Mark up only what a visitor can see.
+
+## How should intake work for veterans?
+
+The first form should be short and safe. Ask for name, phone, email, the date on the most recent decision letter and which option they’re considering, if they know. That date matters more than anything else, because it tells your team how close a one-year deadline is.
+
+Don’t ask for a Social Security number, a VA file number or medical records on a public web form. Tell people not to include them, and explain that you’ll collect documents securely after you talk. If you offer a free review of the decision letter, say how they’ll send it to you and who will read it.
+
+Then make the follow-up fast. A veteran who submitted a form the evening before a deadline needs a call the next morning, not a newsletter. Whatever tool you use, someone should see new requests every business day.
+
+## Veterans disability lawyer website checklist
+
+- [ ] Every accredited attorney’s profile says so, with a link to VA’s accreditation search
+- [ ] No VA seal, "VA-approved" or wording that implies VA endorses the firm
+- [ ] The fees page states when fees start, the percentage, that it applies to past-due benefits only, and whether VA pays you directly
+- [ ] The fees page links 38 CFR 14.636 and shows the date it was last checked
+- [ ] A decision reviews page explains all three options, the one-year deadlines and the shorter deadlines some benefits have
+- [ ] No guaranteed ratings, timelines or "special relationships" anywhere on the site
+- [ ] Results and testimonials follow your state bar’s rules, with any required disclaimers
+- [ ] Bar admissions for every lawyer, and a clear statement of where you represent veterans
+- [ ] Business Profile listings only for real offices where you meet clients
+- [ ] The contact form asks for the decision letter date and warns against sending SSNs or medical records
+- [ ] Structured data matches what each page shows
+- [ ] Pages load quickly on a phone, because that is where most first visits happen
+
+## How SaySites builds a veterans disability law firm website
+
+SaySites is a website builder for small businesses, with a plan made for law firms. Your site comes with practice area pages, attorney profiles that hold the bar admissions, accreditations and service history you give them, a fees page, a contact page and a request form whose submissions land in a Leads list your team can work through. Search engines read the firm as a LegalService and each attorney as a Person, through structured data built only from what the page shows, and every page has to pass a 95+ speed check before it goes live. Pages can be published in English or Spanish.
+
+You change the site by asking in plain words: "add the decision letter date to our contact form," "update the fees page to say we use VA direct payment," or "link VA’s accreditation search in the footer." Each change waits as a draft until you approve it, so a lawyer signs off on every sentence a bar or VA could read. SaySites never invents reviews, results or credentials, and never promises rankings or a number of new clients.
+
+The Law Firm Starter plan is $79 a month. See what’s included on [websites for law firms](/websites-for/law-firms) and compare plans on the [pricing page](/pricing). If you have a site already, a [free redesign](/redesign) shows your own content rebuilt in a cleaner design. Or [start a 7-day free trial](/signup) and put your accreditation, fees and decision review pages in front of veterans this week.
+
+For related reading, see how [Social Security disability lawyers](/blog/social-security-disability-lawyer-website) explain federal fee caps, what a [law firm website should cost](/blog/law-firm-website-cost), and what a [solo attorney website](/blog/solo-attorney-website) needs when one lawyer does everything.`,
+    faq: [
+      { q: 'Does a lawyer need VA accreditation to handle disability claims?', a: 'Yes. VA’s Office of General Counsel accredits attorneys under 38 CFR 14.629, and its FAQ says accreditation is required to assist in preparing, presenting or prosecuting a claim, even pro bono. Accredited attorneys certify good standing with their bars every year and complete 3 hours of qualifying CLE in their first year, then more every 2 years after an initial 3-year window.' },
+      { q: 'How much can a VA disability lawyer charge?', a: 'Under 38 CFR 14.636, fees of up to 20 percent of past-due benefits are presumed reasonable, and fees above 33 1/3 percent are presumed unreasonable. VA pays the attorney directly from back pay only when the fee is 20 percent or less and contingent on a favorable result. Fees apply to past-due benefits, not to future monthly payments.' },
+      { q: 'Can a lawyer charge for help with an initial VA disability claim?', a: 'No. An accredited attorney may charge only after VA issues notice of an initial decision on the claim. VA tells veterans never to pay anyone for help filing an initial claim, and accredited Veterans Service Organization representatives help with claims for free. A firm’s website should say clearly when its fees begin.' },
+      { q: 'How can a veteran check whether a lawyer is VA-accredited?', a: 'Use VA’s Accreditation and Recognition Search on the Office of General Counsel website, which lists accredited attorneys, claims agents and VSO representatives. A trustworthy firm links to that search from its attorney profiles. VA also says accreditation does not mean VA endorses the representative, so compare fees and experience too.' },
+      { q: 'What is the deadline to challenge a VA disability decision?', a: 'For most benefits, a Higher-Level Review or Board Appeal must be requested within 1 year of the date on the decision letter. A Supplemental Claim has no deadline, though filing within a year helps protect the effective date. VA warns that some benefits have shorter limits, and contested claims allow 60 days, so check the letter itself.' },
+      { q: 'Should a VA disability law firm make a page for every state?', a: 'Not if the pages would be the same text with a new state name. Google’s spam policies treat that as doorway content. Write one strong page about representing veterans nationwide, state where your lawyers are licensed, and add a local page only for a real office with genuinely local information.' },
+      { q: 'How much does a SaySites website for a VA disability law firm cost?', a: 'The Law Firm Starter plan is $79 a month after a 7-day free trial. It includes practice area pages, attorney profiles with your accreditations, a request form that feeds a Leads list, LegalService and Person structured data and a 95+ speed check on every page. You can also request a free redesign preview of your current site.' },
+    ],
+    about: ['Veterans disability law firm websites', 'VA accreditation of attorneys', 'VA attorney fees', 'Attorney advertising'],
+    published: '2026-12-21',
+    status: 'published',
+  },
+  {
+    slug: 'portland-dental-practice-website-design',
+    title: 'Portland Dentist Website: Oregon Ad Rules and Fluoride',
+    description: 'Build a Portland dental practice website that meets Oregon Board of Dentistry ad rules, explains unfluoridated water and serves OHP patients clearly.',
+    kind: 'guide',
+    summary: [
+      'Oregon treats a dental website as advertising. OAR 818-015-0005 bars anything false, misleading or "not readily subject to verification," and unprovable claims of superiority.',
+      'The dentist is responsible for what a marketing agency or web designer publishes about them, unless they can prove by clear and convincing evidence it went against their specific directions.',
+      'Portland does not add fluoride to its water, and voters rejected it in 1956, 1962, 1980 and 2013. A clear, sourced fluoride page answers a question Portland parents really ask.',
+      'If you see Oregon Health Plan patients, say which dental plans you accept. OHP members are told to find a dentist through their CCO or plan, so your plan list is what they search for.',
+      'Show every team member’s real license type (dentist, specialist, dental therapist, hygienist) and link the Board’s license verification.',
+    ],
+    hero: { src: 'https://images.unsplash.com/photo-1575421377056-f78e26f4b173?auto=format&fit=crop&w=1600&h=1000&q=75', alt: 'Portland’s white arched Fremont Bridge rising above brick apartment blocks and houses, with snow-dusted mountains under a gray sky behind' },
+    body: `A Portland dental practice website is advertising in the eyes of the Oregon Board of Dentistry, so it has to be truthful, verifiable and honest about every credential it mentions. That is the legal floor. The local opportunity sits on top of it: Portland is a city where the tap water has no added fluoride, where many patients are covered by the Oregon Health Plan through a dental plan they must choose from, and where a patient may start their search in Vancouver, Gresham or Beaverton. A site that handles the rules cleanly and answers those local questions plainly gives a nervous new patient every reason to book.
+
+This guide covers Oregon’s advertising rule first, with links to the sources, then the Portland pieces: credentials, fluoride, OHP, language, Google Business Profile, a page plan and a pre-launch checklist. It is general information, not legal advice; the Board of Dentistry answers questions about a specific ad or license.
+
+## What do Oregon’s dental advertising rules require of a website?
+
+Division 15 of the Board’s rules covers advertising. The central rule is [OAR 818-015-0005](https://oregon.public.law/rules/oar_818-015-0005), "General Provisions," and it is short enough to read in full. Its five parts, in plain words:
+
+1. **Definition.** To advertise is to publicly communicate information about a licensee’s professional services or qualifications to solicit business. A practice website does exactly that.
+2. **No false or misleading claims.** Advertising can’t be "false, deceptive, misleading or not readily subject to verification," and can’t claim professional superiority that can’t be substantiated. The burden of proof is on the licensee.
+3. **No misleading credentials.** Nothing may mislead about credentials, education or licensing status, and no one may claim a degree or distinction they haven’t earned.
+4. **You answer for what others publish.** A licensee who lets someone else spread information about their services is responsible for it, unless they prove by clear and convincing evidence it was contrary to their specific directions.
+5. **Doctors’ titles.** Dentists must follow Oregon’s Doctors’ Title Act when they use "doctor."
+
+Division 15 has one more rule, OAR 818-015-0007. Read its current text on the Board’s site before anyone on your team is described as a specialist.
+
+### What "not readily subject to verification" means for your copy
+
+That phrase is the one most website copy trips over. "The best dentist in Portland," "the most advanced technology in Oregon" and "painless" are all claims nobody can check. Swap them for facts a patient can confirm:
+
+| Instead of | Write |
+| --- | --- |
+| "Portland’s best family dentist" | "Family dentistry in Sellwood since 2014, seeing patients from age 1" (with your real details) |
+| "State-of-the-art technology" | "Digital X-rays and same-day crowns made in our office" (only if true) |
+| "Painless dentistry" | "Nitrous oxide and oral sedation available; ask us what fits your treatment" |
+| "Top-rated" | A link to your Google reviews, so patients can read them themselves |
+
+### Why part 4 matters to anyone who hires a web designer
+
+Part 4 is the rule a busy dentist forgets. If a marketing company writes your service pages, invents a "board-certified" badge, or quietly adds a superlative to a page title, the Board can hold you responsible. Keep a record of what you asked for, read every page before it goes live, and use a website setup where nothing publishes without your approval.
+
+![A black-and-white photo of a dental treatment chair covered in a dark protective cape, beside a white spittoon unit and a sink in a small clinic room](https://images.unsplash.com/photo-1770321119162-05c18fbcfdb9?auto=format&fit=crop&w=1200&q=75)
+
+## How should a Portland practice present its dentists and team?
+
+Oregon licenses more kinds of dental professionals than many states, and the website is where patients figure out who will treat them. The Board’s [about page](https://www.oregon.gov/dentistry/pages/about-us.aspx) lists licenses and permits for general dentists, specialty dentists, dental therapists, dental hygienists and hygienists with an Expanded Practice Permit, along with anesthesia permits. It also lists the recognized specialties: dental public health, endodontics, oral and maxillofacial pathology, oral and maxillofacial surgery, oral and maxillofacial radiology, orthodontics and dentofacial orthopedics, pediatric dentistry, periodontics and prosthodontics.
+
+For each person on your team page:
+
+- **Use their exact license type.** "Dr. Ana Ruiz, DMD, general dentist" or "Sam Lee, RDH, dental hygienist," with your real names and titles. If your practice employs a dental therapist, say so and describe what they do in your office; it is a newer license in Oregon, and patients may not know the title.
+- **Keep specialties precise.** A general dentist who places implants or does root canals can describe those services, but shouldn’t be called an implant specialist or an endodontist. Reserve specialty titles for dentists licensed in that specialty.
+- **Link the Board’s license verification.** The Board offers an online [license verification](https://online.oregondentistry.org/#/verifylicense) tool. A small "Verify our licenses" link on the team page costs nothing and quietly separates you from anyone padding their credentials.
+- **List languages honestly.** Only list a language if that person can hold a full clinical conversation in it.
+
+## Why should a Portland dental website talk about fluoride?
+
+Because Portland is unusual, and patients ask. The Portland Water Bureau’s [2025 drinking water quality report](https://www.portland.gov/water/drinking-water-quality/about-drinking-water-quality/2025-drinking-water-quality-report) answers its own question, "Does Portland add fluoride to the water?", with "No. Fluoride naturally occurs in Portland’s water at very low levels." The report’s table lists fluoride at entry points ranging from below 0.025 to 0.090 parts per million. OPB’s [history of the issue](https://www.opb.org/news/article/portland-oregon-water-fluoridation-history-explained/) notes that Portland voters said no to fluoride in 1956, 1962 and 1980, and again in 2013, and calls Portland the largest city in the nation that does not fluoridate its drinking water.
+
+That creates a real content need. Parents who move to Portland from a fluoridated city often don’t know. Families on well water in the outer suburbs ask too. A dentist-reviewed page that explains the facts and what your practice recommends is the kind of page Google’s guidance on [helpful, people-first content](https://developers.google.com/search/docs/fundamentals/creating-helpful-content) describes: written from real expertise, for a real local question.
+
+A good fluoride page:
+
+- States the local fact with a link to the Water Bureau report, so you aren’t asking anyone to take your word for it.
+- Explains, in your dentists’ own words, what you recommend for children and adults in your office (varnish at checkups, toothpaste, or other options you actually offer).
+- Stays clinical and calm. Patients hold strong views on fluoride in both directions. The page should inform, not argue politics.
+- Notes that recommendations depend on the patient, and invites them to ask at their next visit.
+- Gets reviewed by a licensed dentist before it publishes, because under OAR 818-015-0005 the content is theirs.
+
+## How should the website serve Oregon Health Plan patients?
+
+The Oregon Health Plan’s [dental care page](https://www.oregon.gov/oha/HSD/OHP/Pages/dental-care.aspx) tells members what is covered, including checkups, X-rays, "Cleaning and fluoride varnish," fillings and extractions, with added benefits during pregnancy and for members under 21. It also tells members how to find a dentist: if their coordinated care organization (CCO) covers dental care, "call your CCO"; if not, it points them to other directories and to OHP’s phone lines.
+
+So an OHP member’s search usually starts with their plan name. If your practice accepts OHP:
+
+- **Name the exact dental plans or CCOs you are contracted with**, and update the list whenever contracts change. Never list a plan you don’t take.
+- **Say whether you are accepting new OHP patients.** A clear "yes, for children and adults" or "currently waitlisted" saves your front desk dozens of calls.
+- **Explain what to bring** to the first visit: the member ID card and the name of their dental plan.
+- **Link OHP’s dental care page** for coverage questions you can’t answer, instead of guessing at benefits.
+
+If you don’t accept OHP, a short, kind line saying so, with a link to OHP’s page, still helps the patient and keeps your phone free for people you can see.
+
+**Want to see this on your own site?** A [free redesign](/redesign) rebuilds your current pages in a new design using only your own content, so you can see how your team, plans and fluoride guidance would read before you commit to anything.
+
+## Should a Portland dental website be in more than one language?
+
+Only if your team can serve patients in that language. The Census Bureau’s [QuickFacts for Multnomah County](https://www.census.gov/quickfacts/multnomahcountyoregon) shows that 18.8% of residents age 5 and older spoke a language other than English at home in 2020 to 2024. That is a meaningful share of potential patients, but a translated page that leads to a phone call nobody can handle in that language is worse than no page.
+
+If you have bilingual staff, publish full versions of the pages that matter most (new patients, insurance and OHP, contact, emergency care) rather than a single translated paragraph. Make sure the appointment form and the confirmation message work in that language too.
+
+## How do you cover Portland and its suburbs without doorway pages?
+
+Patients cross the whole metro for a dentist they trust, including from Vancouver, Washington. It is tempting to build "Dentist in Beaverton," "Dentist in Gresham," "Dentist in Lake Oswego" and a dozen more pages with the same text. Google’s [spam policies](https://developers.google.com/search/docs/essentials/spam-policies) describe that pattern as doorway pages, and they rarely help.
+
+Do this instead:
+
+- **One location page per real office**, with the address, hours, parking, transit (MAX or bus lines that actually stop nearby), accessibility details and photos of that office.
+- **One "patients we see" section** on the home or contact page naming the neighborhoods and nearby cities your patients come from, with real directions or travel notes.
+- **A local page only when it has unique substance**, such as a second office or a school-based program in that community.
+
+![A gray-sided house with a dark shingled roof, a climbing rose bush in pink bloom and a chain-link fence in late afternoon sun](https://images.unsplash.com/photo-1566071634551-224a639a1c7d?auto=format&fit=crop&w=1200&q=75)
+
+## How should a Portland dentist set up Google Business Profile?
+
+Your Business Profile and your website should tell the same story. Google’s [Business Profile guidelines](https://support.google.com/business/answer/3038177) ask for your real-world business name with no added keywords or locations, a real address where patients are seen, and accurate hours. They also explain when individual practitioners, such as a dentist in a group practice, can have their own profiles.
+
+For a Portland practice:
+
+- Use the practice name exactly as it appears on your sign. "[Practice Name] Dental," not "[Practice Name] Dental Best Dentist Portland SE."
+- Pick the most specific primary category that fits, and add secondary categories only for services you actually provide.
+- Link each location’s profile to that location’s page on your site, not the home page.
+- Ask patients for reviews the same way every time, and never offer anything in exchange. Answer reviews without revealing that the reviewer is a patient or anything about their care.
+
+On the website, structured data helps search engines and AI answers read the practice. The schema.org [Dentist](https://schema.org/Dentist) type and Google’s guide to [local business structured data](https://developers.google.com/search/docs/appearance/structured-data/local-business) cover the name, address, phone, hours and geo-coordinates. Only mark up what is visible on the page.
+
+## What should a Portland dental practice website include?
+
+| Page | What it must do |
+| --- | --- |
+| Home | Who you treat, where you are, insurance and OHP status, one clear booking button |
+| New patients | What to bring, forms, first-visit steps, parking and transit |
+| Services | One page per service you actually provide, written by your dentists |
+| Team | Each person’s license type, education, languages and a verification link |
+| Insurance and OHP | The plans you take, payment options and what to bring |
+| Fluoride and prevention | Local facts with sources and your office’s recommendations |
+| Emergencies | What counts as urgent, after-hours instructions and when to go to the ER |
+| Contact / request an appointment | Address, hours, phone and a short form |
+
+Keep the appointment form simple: name, phone, email, new or returning patient, insurance or OHP plan, preferred times. Tell people not to type medical history into the form; you’ll collect it securely at intake.
+
+## Oregon dental website pre-launch checklist
+
+- [ ] Every claim on the site is true and verifiable; no "best," "top" or "painless" without proof
+- [ ] Every dentist’s degree and license type is shown and matches the Board’s records
+- [ ] Specialty titles appear only for dentists licensed in that specialty
+- [ ] OAR 818-015-0007 checked before any specialty wording goes live
+- [ ] A link to the Board’s license verification is on the team page
+- [ ] Anything written by a marketer or designer was reviewed and approved by a dentist, with a record kept
+- [ ] The fluoride page links the Water Bureau report and states your own recommendations
+- [ ] The OHP plans you accept are named exactly, with new-patient status
+- [ ] Languages are listed only where a team member can serve patients fully
+- [ ] One page per real office; no copy-paste suburb pages
+- [ ] Business Profile name, address and hours match the website
+- [ ] The appointment form warns against sending medical details
+- [ ] Every page loads quickly on a phone
+
+## How SaySites builds a Portland dental website
+
+SaySites is a website builder for small businesses, and dental practices are one of the industries it is built for. Your site comes with a page for each treatment you offer, a new patients page, an insurance and payment page, a team page, a contact page with your address and hours, and an appointment request form. The form asks whether the person is new or returning, their insurance and the best time to come in, and tells visitors not to include medical details. Requests land in a Leads list so the front desk can see who still needs a call back.
+
+Search engines read the practice as a Dentist, through structured data built only from what the page shows, and every page must pass a 95+ speed check before it goes live. Pages can be published in English or Spanish, and team profiles hold only the degrees, licenses and languages you give them. SaySites never invents reviews, results or credentials.
+
+You run the site by saying what you want: "add our OHP dental plans to the insurance page," "say Dr. Patel is a general dentist on the implants page," or "link the Water Bureau report on our fluoride page." Each change waits as a draft until you approve it, which fits Oregon’s rule that the dentist answers for what is published. SaySites never promises rankings or a number of new patients.
+
+The Site plan is $15 a month. See how dental sites are put together on [websites for dentists](/websites-for/dentists) and compare plans on the [pricing page](/pricing). Already have a site? [Request a free redesign](/redesign) to see it rebuilt with Oregon’s rules in mind, or [start a 7-day free trial](/signup) and build your Portland practice site yourself.
+
+More reading for dental practices: [how to choose a dental practice website](/blog/how-to-choose-a-dental-practice-website), and how Washington’s rules shape a [Seattle dental practice website](/blog/seattle-dental-practice-website-design).`,
+    faq: [
+      { q: 'Does the Oregon Board of Dentistry regulate dental websites?', a: 'Yes. OAR 818-015-0005 defines advertising as publicly communicating information about a licensee’s services or qualifications to solicit business, which covers a practice website. Advertising must not be false, deceptive, misleading or not readily subject to verification, and must not claim superiority that can’t be substantiated. The licensee carries the burden of proof.' },
+      { q: 'Is a dentist responsible for what a marketing company writes on their website?', a: 'In Oregon, generally yes. OAR 818-015-0005(4) makes a licensee who allows someone else to publish information about their services responsible for its content, unless they prove by clear and convincing evidence it was contrary to their specific directions. Review every page before it goes live and keep a record of your instructions.' },
+      { q: 'Does Portland put fluoride in its drinking water?', a: 'No. The Portland Water Bureau says it does not add fluoride, and that fluoride occurs naturally in its water at very low levels, listed at below 0.025 to 0.090 parts per million in its 2025 report. Portland voters rejected fluoridation in 1956, 1962, 1980 and 2013. Ask your dentist what they recommend for your family.' },
+      { q: 'Does the Oregon Health Plan cover dental care?', a: 'Yes. OHP’s dental care page lists checkups, X-rays, cleanings and fluoride varnish, fillings and extractions for members, with extra benefits during pregnancy and for members under 21. Members whose CCO covers dental care are told to call their CCO to find a dentist, so practices should name the exact plans they accept.' },
+      { q: 'Can a general dentist in Oregon call themselves an implant specialist?', a: 'They shouldn’t. The Oregon Board of Dentistry licenses specialty dentists in nine recognized specialties, and implant dentistry on its own is not one of them. A general dentist can describe the implant services they provide, but specialist titles should be kept for dentists licensed in that specialty. Read OAR 818-015-0007 before publishing specialty wording.' },
+      { q: 'Should a Portland dentist make a page for every suburb?', a: 'No. Google’s spam policies treat near-identical pages for different towns as doorway pages. Create one page for each real office with its address, hours, transit and photos, and list the neighborhoods and nearby cities you serve on your home or contact page. Add a local page only when it has genuinely unique information.' },
+      { q: 'How much does a SaySites website for a dental practice cost?', a: 'The Site plan is $15 a month after a 7-day free trial, with hosting included. It includes treatment pages, a new patients page, an insurance page, a team page, an appointment request form that feeds a Leads list, Dentist structured data and a 95+ speed check on every page. A free redesign preview of your current site is also available.' },
+    ],
+    about: ['Dental practice websites', 'Oregon Board of Dentistry advertising rules', 'Community water fluoridation in Portland', 'Portland, Oregon'],
+    published: '2026-12-21',
+    status: 'published',
+  },
   // The pillar guides, one a day after these (lib/articles-pillars).
   ...PILLAR_ARTICLES,
 ]
