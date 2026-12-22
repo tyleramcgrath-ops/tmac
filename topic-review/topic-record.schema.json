@@ -1,0 +1,248 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Topic record",
+  "description": "One record per topic, from the first signal to the published URL. Draft 1, for discussion.",
+  "type": "object",
+  "required": ["schemaVersion", "id", "status", "serviceLine", "title", "whyNow", "createdAt", "updatedAt", "externalIds", "source", "signals", "coverage", "history"],
+  "properties": {
+    "schemaVersion": { "const": 1 },
+    "id": { "type": "string", "minLength": 1, "description": "Assigned once by the hub. Never reused." },
+    "status": { "$ref": "#/$defs/status" },
+    "serviceLine": { "enum": ["tax", "assurance", "risk-advisory", "business-consulting"], "description": "Sample list. Replace with the agreed service lines." },
+    "title": { "type": "string", "minLength": 1, "description": "Working title. The published headline may differ." },
+    "whyNow": { "type": "string", "description": "Two or three sentences the SLM reads first." },
+    "audience": { "type": "string" },
+    "searchPhrase": { "type": "string", "description": "Suggested phrase. The brief sets the final one." },
+    "createdAt": { "$ref": "#/$defs/timestamp" },
+    "updatedAt": { "$ref": "#/$defs/timestamp" },
+    "externalIds": {
+      "description": "The same topic's id in each connected tool, so no tool has to give up its own ids.",
+      "type": "object",
+      "properties": {
+        "monitoring": { "type": "string" },
+        "siteCheck": { "type": "string" },
+        "builder": { "type": "string" },
+        "taskTracker": { "type": "string" },
+        "cms": { "type": "string" }
+      },
+      "additionalProperties": false
+    },
+    "source": {
+      "type": "object",
+      "required": ["type", "foundBy", "foundAt"],
+      "properties": {
+        "type": { "enum": ["competitor_posts", "trend", "site_gap", "page_refresh", "person"] },
+        "foundBy": { "enum": ["monitoring", "site_check", "person"] },
+        "foundAt": { "$ref": "#/$defs/timestamp" }
+      },
+      "additionalProperties": false
+    },
+    "signals": {
+      "description": "The evidence behind the suggestion. Empty only when a person suggested the topic.",
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["kind", "title", "url", "date", "takeaway"],
+        "properties": {
+          "kind": { "enum": ["competitor_post", "site_finding"] },
+          "publisher": { "type": "string" },
+          "title": { "type": "string" },
+          "url": { "$ref": "#/$defs/url" },
+          "date": { "type": "string", "format": "date" },
+          "takeaway": { "type": "string" }
+        },
+        "if": { "properties": { "kind": { "const": "competitor_post" } } },
+        "then": { "required": ["publisher"] },
+        "additionalProperties": false
+      }
+    },
+    "coverage": {
+      "type": "object",
+      "required": ["covered", "missed", "ourPages"],
+      "properties": {
+        "covered": { "$ref": "#/$defs/textList" },
+        "missed": { "$ref": "#/$defs/textList" },
+        "ourPages": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["title", "url", "publishedAt"],
+            "properties": {
+              "title": { "type": "string" },
+              "url": { "$ref": "#/$defs/url" },
+              "publishedAt": { "type": "string", "format": "date" }
+            },
+            "additionalProperties": false
+          }
+        }
+      },
+      "additionalProperties": false
+    },
+    "review": {
+      "description": "First SLM touch. Absent until the SLM decides.",
+      "type": "object",
+      "required": ["decision", "reviewer", "decidedAt"],
+      "properties": {
+        "decision": { "enum": ["approved", "rejected"] },
+        "reviewer": { "$ref": "#/$defs/person" },
+        "decidedAt": { "$ref": "#/$defs/timestamp" },
+        "angle": { "type": "string", "minLength": 1, "description": "The SLM's own words. No tool rewrites this field." },
+        "reason": { "enum": ["not_relevant", "already_covered", "wrong_timing", "too_risky", "other"] },
+        "note": { "type": "string", "minLength": 1 }
+      },
+      "allOf": [
+        { "if": { "properties": { "decision": { "const": "rejected" } } }, "then": { "required": ["reason"] } },
+        { "if": { "required": ["reason"], "properties": { "reason": { "const": "other" } } }, "then": { "required": ["note"] } }
+      ],
+      "additionalProperties": false
+    },
+    "brief": {
+      "type": "object",
+      "required": ["readyAt", "targetPhrase", "questions", "sources", "internalLinks", "mustCover"],
+      "properties": {
+        "readyAt": { "$ref": "#/$defs/timestamp" },
+        "targetPhrase": { "type": "string" },
+        "angle": { "type": "string", "description": "Copied from review.angle, word for word." },
+        "questions": { "$ref": "#/$defs/textList" },
+        "sources": { "$ref": "#/$defs/textList" },
+        "internalLinks": { "$ref": "#/$defs/textList" },
+        "mustCover": { "$ref": "#/$defs/textList" }
+      },
+      "additionalProperties": false
+    },
+    "draft": {
+      "description": "Points to the draft. The article text itself is not stored in the record.",
+      "type": "object",
+      "required": ["version", "updatedAt", "url"],
+      "properties": {
+        "version": { "type": "integer", "minimum": 1 },
+        "updatedAt": { "$ref": "#/$defs/timestamp" },
+        "url": { "$ref": "#/$defs/url" },
+        "checks": {
+          "type": "object",
+          "required": ["checkedAt", "scores", "riskFlags"],
+          "properties": {
+            "checkedAt": { "$ref": "#/$defs/timestamp" },
+            "scores": {
+              "description": "Named scores from 0 to 100. Names are open until the builder's own list is confirmed.",
+              "type": "object",
+              "additionalProperties": { "type": "number", "minimum": 0, "maximum": 100 }
+            },
+            "riskFlags": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "required": ["text", "reason", "resolved"],
+                "properties": {
+                  "text": { "type": "string" },
+                  "reason": { "type": "string" },
+                  "resolved": { "type": "boolean" }
+                },
+                "additionalProperties": false
+              }
+            }
+          },
+          "additionalProperties": false
+        }
+      },
+      "additionalProperties": false
+    },
+    "signOff": {
+      "description": "Second SLM touch, on the finished draft.",
+      "type": "object",
+      "required": ["decision", "reviewer", "decidedAt", "riskReview"],
+      "properties": {
+        "decision": { "enum": ["approved", "changes_requested"] },
+        "reviewer": { "$ref": "#/$defs/person" },
+        "decidedAt": { "$ref": "#/$defs/timestamp" },
+        "note": { "type": "string", "minLength": 1 },
+        "riskReview": {
+          "type": "object",
+          "required": ["required"],
+          "properties": {
+            "required": { "type": "boolean" },
+            "clearedBy": { "type": "string" },
+            "clearedAt": { "$ref": "#/$defs/timestamp" }
+          },
+          "additionalProperties": false
+        }
+      },
+      "additionalProperties": false
+    },
+    "publication": {
+      "type": "object",
+      "required": ["url", "publishedAt"],
+      "properties": {
+        "url": { "$ref": "#/$defs/url" },
+        "publishedAt": { "$ref": "#/$defs/timestamp" },
+        "schemaTypes": { "$ref": "#/$defs/textList" },
+        "sentToSiteCheckAt": { "$ref": "#/$defs/timestamp" }
+      },
+      "additionalProperties": false
+    },
+    "history": {
+      "description": "One line per status change. Lines are added, never edited.",
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["at", "by", "from", "to"],
+        "properties": {
+          "at": { "$ref": "#/$defs/timestamp" },
+          "by": { "type": "string" },
+          "from": { "oneOf": [{ "$ref": "#/$defs/status" }, { "type": "null" }] },
+          "to": { "$ref": "#/$defs/status" },
+          "note": { "type": "string" }
+        },
+        "additionalProperties": false
+      }
+    }
+  },
+  "allOf": [
+    {
+      "if": { "properties": { "status": { "const": "suggested" } } },
+      "then": { "not": { "required": ["review"] } }
+    },
+    {
+      "if": { "properties": { "status": { "const": "rejected" } } },
+      "then": { "required": ["review"], "properties": { "review": { "properties": { "decision": { "const": "rejected" } } } } }
+    },
+    {
+      "if": { "properties": { "status": { "enum": ["approved", "briefed", "drafted", "ready_for_sign_off", "signed_off", "published"] } } },
+      "then": { "required": ["review"], "properties": { "review": { "properties": { "decision": { "const": "approved" } } } } }
+    },
+    {
+      "if": { "properties": { "status": { "enum": ["briefed", "drafted", "ready_for_sign_off", "signed_off", "published"] } } },
+      "then": { "required": ["brief"] }
+    },
+    {
+      "if": { "properties": { "status": { "enum": ["drafted", "ready_for_sign_off", "signed_off", "published"] } } },
+      "then": { "required": ["draft"] }
+    },
+    {
+      "if": { "properties": { "status": { "enum": ["ready_for_sign_off", "signed_off", "published"] } } },
+      "then": { "properties": { "draft": { "required": ["checks"] } } }
+    },
+    {
+      "if": { "properties": { "status": { "enum": ["signed_off", "published"] } } },
+      "then": { "required": ["signOff"], "properties": { "signOff": { "properties": { "decision": { "const": "approved" } } } } }
+    },
+    {
+      "if": { "properties": { "status": { "const": "published" } } },
+      "then": { "required": ["publication"] }
+    }
+  ],
+  "additionalProperties": false,
+  "$defs": {
+    "status": { "enum": ["suggested", "rejected", "approved", "briefed", "drafted", "ready_for_sign_off", "signed_off", "published"] },
+    "timestamp": { "type": "string", "format": "date-time" },
+    "url": { "type": "string", "format": "uri", "pattern": "^https://" },
+    "textList": { "type": "array", "items": { "type": "string", "minLength": 1 } },
+    "person": {
+      "type": "object",
+      "required": ["id", "name"],
+      "properties": { "id": { "type": "string" }, "name": { "type": "string" } },
+      "additionalProperties": false
+    }
+  }
+}
