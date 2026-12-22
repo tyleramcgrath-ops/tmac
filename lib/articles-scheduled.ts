@@ -21921,6 +21921,315 @@ More reading for dental practices: [how to choose a dental practice website](/bl
     published: '2026-12-21',
     status: 'published',
   },
+  {
+    slug: 'lemon-law-attorney-website',
+    title: 'Lemon Law Attorney Website: Pages That Earn Cases',
+    description: 'What a lemon law attorney website needs: state-by-state eligibility pages, a repair-history intake, honest fee wording and the federal warranty rules behind it.',
+    kind: 'guide',
+    summary: [
+      'Lemon law buyers arrive with a repair history, not a story. The site that wins asks for repair orders, dates, mileage and the VIN, and explains what those numbers mean under the law.',
+      'Eligibility tests differ by state: California’s presumption runs 18 months or 18,000 miles, Texas uses 24 months or 24,000 miles with a $35 state filing fee, and Florida’s rights period is 24 months.',
+      'The federal Magnuson-Moss Warranty Act lets a consumer who prevails recover reasonable attorneys’ fees (15 U.S.C. 2310(d)(2)). That is why "no cost to you" is common, and why it must be worded carefully.',
+      'Bar advertising rules still apply. Texas and Florida both require an ad that mentions contingent fees to say whether the client pays costs if there is no recovery.',
+      'One honest eligibility page per state you actually practice in beats fifty near-identical state pages, which Google’s spam policies treat as doorways.',
+    ],
+    hero: { src: 'https://images.unsplash.com/photo-1625047509248-ec889cbff17f?auto=format&fit=crop&w=1600&h=1000&q=75', alt: 'A mechanic in a gray work shirt leans over the open hood of a car to inspect the engine' },
+    body: `A lemon law attorney website has one job most practice-area sites don’t: it has to sort cases by the numbers before anyone picks up the phone. A driver whose new truck has been in the shop four times for the same transmission fault may have a strong claim. A driver whose used car is past its warranty probably doesn’t, under most state lemon laws. The best lemon law sites explain those tests in plain words, ask for the repair history up front, and are careful about the most tempting promise in this practice: that the client pays nothing.
+
+This guide covers what to put on the site, the federal and state rules that shape the wording, and how to build intake around repair orders. Every rule cited links to its source, checked on the day this was published. It is general information for law firms, not legal advice; your state bar answers questions about your own advertising.
+
+## Who searches for a lemon law attorney, and what do they already know?
+
+The typical visitor has been living with the problem for months. They have a folder of repair orders, a service advisor who keeps saying "could not duplicate," and a car payment that hasn’t stopped. They have usually searched the law already and read their state attorney general’s or consumer agency’s page. So they don’t need to be told that lemon laws exist. They need answers to three narrower questions:
+
+1. **Does my car qualify?** Mileage, months, number of repair attempts, days out of service, new or used.
+2. **What does it cost me to hire you?** And what happens if the claim fails.
+3. **What do I do next?** Which documents to gather, and whether a deadline is close.
+
+A site that answers those three questions on the first screen of a practice page, with links to the official sources, earns more trust than one that opens with a slogan. It is also the kind of page Google describes in its guidance on [helpful, people-first content](${HELPFUL}): written for a specific reader, by someone who clearly knows the subject, answering the question fully.
+
+## What does federal law say, and why does it matter on your website?
+
+Two federal rules sit under every lemon law practice, whatever the state.
+
+**Fee shifting.** The Magnuson-Moss Warranty Act lets a consumer who "finally prevails" recover "a sum equal to the aggregate amount of cost and expenses (including attorneys’ fees based on actual time expended)" that the court finds reasonable ([15 U.S.C. 2310(d)(2)](https://www.law.cornell.edu/uscode/text/15/2310)). The FTC’s [business guide to federal warranty law](https://www.ftc.gov/business-guidance/resources/businesspersons-guide-federal-warranty-law) explains the same point to manufacturers: if they lose a breach of warranty suit, they "may have to pay the customer’s costs for bringing the suit, including lawyer’s fees." Many state lemon laws have their own fee provisions too.
+
+This is the reason lemon law firms so often say the client pays nothing. It is also the reason that claim needs care. A court "may" allow fees; the statute doesn’t guarantee them, and it says nothing about what happens to costs if the consumer loses. Your fees page should explain how your firm is paid in each outcome, in the order a client would ask.
+
+**Informal dispute programs.** Many manufacturers run warranty arbitration programs. Under the FTC’s rule on these programs, the mechanism must decide a dispute "at least within 40 days of notification," and its decisions "shall not be legally binding on any person," though a decision is admissible in evidence later ([16 CFR 703.5](https://www.law.cornell.edu/cfr/text/16/703.5)). Some states require consumers to try a program before suing; others don’t. A short page called "Do I have to go to arbitration first?" answers a real question and gives you a place to explain your state’s actual rule.
+
+![A technician in black work gloves turns a car tire on a raised vehicle inside a repair shop](https://images.unsplash.com/photo-1645445522156-9ac06bc7a767?auto=format&fit=crop&w=1200&q=75)
+
+## How do the state lemon law tests differ?
+
+This is the heart of the site, and the part most firms handle badly by writing one vague paragraph for everyone. The tests are specific, and the official sources state them clearly. A few examples:
+
+| State | Window | Repair attempts | Days out of service | Where consumers file |
+|---|---|---|---|---|
+| California | 18 months or 18,000 miles (presumption) | 4 or more; 2 for a defect that could cause death or serious injury | More than 30 days | Arbitration to use the presumption; courts |
+| Texas | 24 months or 24,000 miles | 4 for the same defect; 2 for a serious safety hazard | 30 days or more | TxDMV, $35 filing fee |
+| New York (new cars) | 18,000 miles or 2 years | 4 or more | 30 or more days | Arbitration or court |
+| Florida | 24 months (Lemon Law Rights Period) | Defined in the statute; see the AG’s guide | 30 or more cumulative days | State arbitration board |
+
+Sources: California Department of Consumer Affairs [lemon law Q&A](https://www.dca.ca.gov/acp/pdf_files/lemonlaw_qa.pdf); Texas Department of Motor Vehicles [lemon law page](https://www.txdmv.gov/motorists/consumer-protection/lemon-law); New York Attorney General [new car lemon law fact sheet](https://ag.ny.gov/resources/individuals/car-auto/new-car-lemon-law-fact-sheet); Florida Attorney General, [how the Florida lemon law works](https://www.myfloridalegal.com/lemon-law/how-the-florida-lemon-law-works).
+
+Details inside those tests matter, and your eligibility page should include the ones your clients trip over:
+
+- **California** changed its procedures. AB 1755 was signed on September 29, 2024, and SB 26 followed on April 2, 2025. Manufacturers can elect into the new rules, and DCA describes that choice as "an irrevocable election for a period of five (5) calendar years" ([DCA’s page on the new lemon law procedures](https://www.dca.ca.gov/acp/new_lemon_law.shtml)). The DCA Q&A also says "You must request arbitration to claim the benefits of the Lemon Law Presumption." If you practice in California, say which procedures apply to which manufacturers, and date the page.
+- **Texas** has a filing deadline: a complaint "must be filed within six (6) months following the earlier of" the end of the express warranty, 24 months after purchase, or 24,000 miles after delivery. TxDMV also notes that warranty performance law "may cover your used vehicle if it is still covered by the manufacturer’s original warranty." Both lines answer questions you will get every week.
+- **New York** has a separate [used car lemon law](https://ag.ny.gov/resources/individuals/car-auto/used-car-lemon-law-fact-sheet) that covers cars sold for at least $1,500 with fewer than 100,000 miles, with a warranty that shrinks as mileage rises (for example, 90 days or 4,000 miles for cars with 18,001 to 36,000 miles). Most states have nothing like it, so a New York firm should give it its own page.
+- **Florida** sets a claim deadline of "no later than 60 days after the expiration of the Lemon Law rights period" ([Florida AG’s lemon law page](https://www.myfloridalegal.com/lemon-law/lemon-law-main-page)). Its [New Motor Vehicle Arbitration Board](https://www.myfloridalegal.com/lemon-law/hearings-before-the-florida-new-motor-vehicle-arbitration-board-) sits inside the Attorney General’s office, and the AG says representation "is not required" but parties may bring attorneys "at their own expense." Be straight about that on your site: explain what a lawyer adds rather than implying one is mandatory.
+
+> **Tip:** Put a "last checked" date under every eligibility table, and recheck the official page each time your state changes its law. California’s 2024 and 2025 changes are a good reminder that a lemon law page can go stale in a single legislative session.
+
+## Should a lemon law firm publish a page for every state?
+
+Only for states where your lawyers are licensed and you take cases. A firm licensed in one state that publishes fifty "lemon law in [state]" pages with the same text and a new name is building what Google’s [spam policies](${SPAM}) call doorway pages: pages made to rank for similar searches that funnel visitors to one place. Google also lists scaled content abuse, many pages made mainly to rank rather than to help.
+
+The honest alternative works better anyway. One strong page per state you actually serve, built around that state’s real test, deadline, filing body and fee rules, gives a reader something they can act on. If you work with co-counsel in other states, say so plainly on one page rather than implying a local office you don’t have.
+
+## How should a lemon law website talk about fees and costs?
+
+Start with your bar’s rules, because lemon law ads are where fee wording most often goes wrong. Two examples:
+
+- The State Bar of Texas’s [Disciplinary Rules of Professional Conduct](https://www.texasbar.com/tdrpc/) say in Rule 7.02(c) that if an advertisement "discloses a willingness to render services on a contingent fee basis, the advertisement must state whether the client will be obligated to pay for other expenses, such as the costs of litigation." Rule 1.04(d) requires contingent fee agreements in writing that state the expenses to be deducted.
+- The Florida Bar’s [advertising checklist](https://www.floridabar.org/ethics/etad/quick-reference-checklist-print-internet-sponsored-social-media-not-targeted-tv-radio-ads/) asks whether an ad that says the lawyer won’t be paid unless there is a recovery fails "to disclose whether or not the client will be responsible for costs or expenses in the absence of a recovery," citing Rule 4-7.14(a)(7), and flags cost disclosures that are "illegible or inaudible or inconspicuous" under Rule 4-7.12(d).
+
+Your state may word it differently, but the pattern is common. On the website, that means:
+
+1. **Explain who pays the fee.** If you seek fees from the manufacturer under a fee-shifting statute, say so, and say what happens if the court awards less than your time.
+2. **Explain costs separately.** Filing fees, expert inspections and arbitration costs are not attorney’s fees. Say who covers them win or lose.
+3. **Keep the disclosure next to the claim.** A "no cost to you" banner with the cost terms buried in the footer is the inconspicuous disclosure bar rules target.
+4. **Avoid outcome promises.** "We win buybacks" is a claim about results. Most bars require past results to be truthful and not create unjustified expectations, and some require disclaimers.
+
+![Two hands work on an engine bay, one gripping a box-end wrench on a bolt beside the intake](https://images.unsplash.com/photo-1619642751034-765dfdf7c58e?auto=format&fit=crop&w=1200&q=75)
+
+## What pages should a lemon law attorney website have?
+
+A practical set, built around how clients decide:
+
+- **Does my car qualify?** One page per state you practice in, with the table, deadlines and links to the official source.
+- **New car vs. used car.** What changes when the car was bought used, and when the original manufacturer warranty still applies.
+- **Fees and costs.** The page described above, in plain words.
+- **What to gather.** Repair orders, purchase or lease contract, warranty booklet, correspondence with the dealer and manufacturer, and a log of days the car was in the shop.
+- **Recalls and your claim.** NHTSA’s [recall lookup](https://www.nhtsa.gov/recalls) tells drivers to find "your 17-character VIN" on the lower left of the windshield, and a clean result reads "0 unrepaired recalls associated with this VIN." Explain how an open recall relates (or doesn’t) to a lemon law claim in your state, and link the tool.
+- **Manufacturer arbitration.** When it’s required, how long it takes, and whether the result binds the consumer.
+- **About the lawyers.** Bar admissions, years handling warranty cases, and the courts and arbitration forums you appear in.
+- **Contact and intake.** Covered next.
+
+> **Note:** Keep vehicle-brand pages honest. A page called "Lemon law claims for [brand] owners" is fine if it explains a real pattern you handle, with the specific recalls or service bulletins linked. A page that swaps brand names into the same text is another doorway.
+
+## How should intake work on a lemon law website?
+
+Lemon law intake is document-driven, so the form should be too. Ask for what you need to screen the case in one call, and not more:
+
+- Year, make and model, and whether the car was bought or leased, new or used
+- Purchase or lease date and current mileage
+- Number of repair visits for the main problem, and roughly how many days it has been in the shop
+- The state where the car was bought and where it is registered
+- Whether the manufacturer has offered arbitration or a buyback
+- A phone number and the best time to call
+
+Make documents optional at this stage, and say why: "You can send repair orders after we talk." People abandon forms that demand uploads before they know you. Add a short line asking visitors not to send Social Security numbers or financial account details through the form.
+
+One point firms miss is the clock. Texas’s six-month filing window and Florida’s 60-day claim deadline mean some visitors are days away from losing a remedy. A form that asks "When did you buy or lease the car?" lets staff spot those cases first.
+
+If your website platform turns requests into a simple list your team works through, set a rule for who calls back and how fast. A strong case that waits three days may sign with whichever firm answered first.
+
+## How do lemon law clients find a lawyer on Google?
+
+Mostly through ordinary searches: "lemon law attorney near me," "[city] lemon law lawyer," "is my car a lemon," and questions about a specific model. A few practical points:
+
+- **Google Business Profile.** List a profile only for a real office where you meet clients, and pick the category that fits your practice. If you work statewide from one office, your website can say so; the profile stays at your real address.
+- **Structured data.** Google’s [local business structured data guide](https://developers.google.com/search/docs/appearance/structured-data/local-business) says to "use the most specific LocalBusiness sub-type possible." For a law firm that usually means LegalService or Attorney, built from the address, phone and hours actually shown on the page.
+- **FAQ pages.** A clear questions section still helps readers and AI answers that quote you. Just don’t expect the old FAQ rich result in Google: since August 2023, Google [shows FAQ rich results](https://developers.google.com/search/blog/2023/08/howto-faq-changes) "only for well-known, authoritative government and health websites."
+- **Pages AI answers can quote.** A table with the state’s window, attempts, days and filing body, linked to the official source, is exactly the kind of passage AI search tools lift into an answer. Vague copy gives them nothing to cite.
+
+## Lemon law attorney website checklist
+
+- [ ] An eligibility page for each state you practice in, with the official source linked and a "last checked" date
+- [ ] New and used car rules explained separately where your state treats them differently
+- [ ] A fees page that explains fee shifting, costs if there is no recovery, and your bar’s required disclosures, placed next to any "no fee" claim
+- [ ] No guarantees of buybacks, refunds or timelines
+- [ ] A "what to gather" page and an intake form that asks for dates, mileage and repair visits
+- [ ] A link to NHTSA’s recall lookup and a plain explanation of how recalls relate to your state’s law
+- [ ] An honest manufacturer arbitration page for your state
+- [ ] No duplicate state or brand pages written only to rank
+- [ ] Bar admissions on every lawyer profile
+- [ ] Structured data that matches what each page shows
+- [ ] Fast pages on a phone, since many visitors arrive from the dealership waiting room
+
+## How SaySites builds a lemon law attorney website
+
+SaySites is a website builder for small businesses with a plan designed for law firms. A lemon law site on SaySites starts with practice area pages, attorney profiles that carry each lawyer’s bar admissions, a fees page and a contact page with a request form. Requests arrive in a Leads list your staff can work from, and the form can ask your own intake questions, such as purchase date, mileage and number of repair visits. Search engines read the firm as a LegalService and each lawyer as a Person through structured data that only describes what the page shows, and no page goes live until it passes a 95+ speed check.
+
+You make changes by asking in plain words: "add a Texas eligibility table with the TxDMV link and today’s date," "put our cost disclosure right under the no-fee line," or "add a question to the form asking how many days the car has been in the shop." Every change is saved as a draft until a lawyer approves it. SaySites doesn’t write results, reviews or credentials you didn’t give it, and it never promises rankings or a number of cases.
+
+The Law Firm Starter plan is $79 a month. See what it includes on [websites for law firms](/websites-for/law-firms) and compare every plan on the [pricing page](/pricing). Already have a site? A [free redesign](/redesign) rebuilds your own pages in a cleaner design so you can compare before you decide. Or [start a 7-day free trial](/signup) and have your state eligibility pages live this week.
+
+Related reading: how a [personal injury lawyer website](/blog/personal-injury-lawyer-website) handles contingency fee wording, what a [law firm website should cost](/blog/law-firm-website-cost), and how to write a [practice area page that earns calls](/blog/practice-area-page-that-earns-calls).`,
+    faq: [
+      { q: 'What should a lemon law attorney website include?', a: 'At minimum: an eligibility page for each state the firm practices in, with the real test and a link to the official source; a fees and costs page that meets bar disclosure rules; a list of documents to gather; an intake form that asks for purchase date, mileage and repair visits; and attorney profiles with bar admissions. Every page should load quickly on a phone.' },
+      { q: 'Can a lemon law firm advertise that clients pay nothing?', a: 'Only with care. Fee-shifting laws such as 15 U.S.C. 2310(d)(2) let a court award reasonable attorneys’ fees to a consumer who prevails, but they do not guarantee an award. Texas Rule 7.02(c) and Florida Rule 4-7.14(a)(7) require ads mentioning contingent or no-recovery fees to say whether the client pays costs if there is no recovery.' },
+      { q: 'How long does a car owner have to file a lemon law claim?', a: 'It depends on the state. Texas requires a complaint within six months after the earliest of warranty expiration, 24 months from purchase or 24,000 miles. Florida requires a claim within 60 days after its 24-month Lemon Law Rights Period ends. A firm website should state its own state’s deadline, link the official source and date the page.' },
+      { q: 'Do lemon laws cover used cars?', a: 'Usually only in limited ways. New York has a separate used car lemon law for cars sold for at least $1,500 with fewer than 100,000 miles. Texas says warranty performance law may cover a used vehicle still under the manufacturer’s original warranty. California’s lemon law applies to disputes over the manufacturer’s new vehicle warranty. Check your state’s official page.' },
+      { q: 'Should a lemon law firm make a page for every state?', a: 'No, not if the pages would share the same text with a different state name. Google’s spam policies treat that as doorway pages. Publish a detailed eligibility page for each state where your lawyers are licensed and take cases, built around that state’s actual test, deadline and filing body, and explain any co-counsel arrangements honestly on one page.' },
+      { q: 'Is manufacturer arbitration binding on the car owner?', a: 'Under the FTC rule for warranty dispute programs, 16 CFR 703.5, decisions must come within 40 days and are not legally binding on anyone, though they can be used as evidence later. Some states run their own programs with different rules, such as Florida’s New Motor Vehicle Arbitration Board, so a firm’s site should explain the forum its clients will actually face.' },
+      { q: 'How much does a SaySites website for a lemon law firm cost?', a: 'The Law Firm Starter plan is $79 a month after a 7-day free trial. It includes practice area pages, attorney profiles, a fees page, a request form with your own intake questions feeding a Leads list, LegalService and Person structured data, and a 95+ speed check on every page. A free redesign preview of your current site is also available.' },
+    ],
+    about: ['Lemon law attorney websites', 'State lemon laws', 'Magnuson-Moss Warranty Act', 'Attorney advertising'],
+    published: '2026-12-22',
+    status: 'published',
+  },
+  {
+    slug: 'seattle-hvac-website-design',
+    title: 'Seattle HVAC Website Design: Permits, Rebates, Heat Pumps',
+    description: 'Build a Seattle HVAC website that shows your registration number, explains SDCI refrigeration permits and noise limits, and keeps heat pump rebates current.',
+    kind: 'guide',
+    summary: [
+      'Washington law says all advertising that shows a contractor’s name or address must show the current L&I registration number (RCW 18.27.100). Your website counts.',
+      'In Seattle, a split-system heat pump or AC needs a city refrigeration permit, and only a business with a City of Seattle refrigeration contractor’s license can pull one.',
+      'Heat pumps at the property line must stay at or under 45 decibels, and equipment in a side yard needs a noise review. Homeowners rarely know this, so a site that explains it stands out.',
+      'Rebates move often. Seattle City Light lists $1,250 to $1,500 for a first heat pump and $2,000 for oil-to-heat-pump conversions; the city’s Clean Heat bonus runs through May 30, 2027.',
+      'Seattle hit 108°F on June 28, 2021. Cooling is now a real Seattle search, and heat pumps answer it.',
+    ],
+    hero: { src: 'https://images.unsplash.com/photo-1762341123870-d706f257a12e?auto=format&fit=crop&w=1600&h=1000&q=75', alt: 'A white ductless mini-split indoor unit mounted high on a wall, its louvers open and a small temperature display lit' },
+    body: `A Seattle HVAC website has more to explain than most. A homeowner shopping for a heat pump wants to know whether it will cool the house in the next heat wave, how loud the outdoor unit will be next to the neighbor’s bedroom, which rebates apply, and whether the company is licensed to do the work in the city at all. Seattle has specific answers to every one of those questions, and they come from Washington’s Department of Labor & Industries, the Seattle Department of Construction and Inspections (SDCI) and Seattle City Light. A site that puts those answers on the page, sourced and dated, earns the call.
+
+This guide walks through what a Seattle heating and cooling website should show and say, with each rule linked to its official source as checked on the day this was published. It is general information, not legal advice; L&I and SDCI are the final word on your own licenses and permits.
+
+## Why is Seattle a different HVAC market?
+
+Three things set it apart.
+
+**Cooling went from optional to expected.** NOAA’s Climate.gov [recorded](https://www.climate.gov/news-features/event-tracker/astounding-heat-obliterates-all-time-records-across-pacific-northwest) that Seattle set back-to-back all-time records in June 2021, "108 on June 28 after reaching 104 the day prior," and that "in the previous 126 years, Seattle had only hit 100 degrees three times." Many Seattle homes were built without air conditioning. Searches like "heat pump that cools" and "AC install Seattle" now matter in a city that used to buy furnaces.
+
+**The city is pushing away from oil and gas.** The Office of Sustainability and Environment’s [Clean Heat program](https://www.seattle.gov/environment/climate-change/buildings-and-energy/seattles-clean-heat-program) estimates "8,000-10,000 homes heating with oil in Seattle (down from approximately 18,000 in 2018)" and says the city "is committed to helping transition all remaining households by 2030." That is a goal, not a law requiring homeowners to convert, so don’t describe it as a mandate. For commercial buildings, SDCI’s [Tip 427](https://www.seattle.gov/DPD/Publications/CAM/Tip427.pdf) says that when you replace a boiler, furnace, water heater or air cooled chiller, "you usually must install an electric heat pump system," and adds that "these rules do not apply to single family homes or townhouses."
+
+**Licensing has a city layer.** State registration and electrical licensing come from L&I, but refrigeration work inside Seattle also needs city licenses and permits from SDCI. Homeowners don’t know the difference; your website can show them you do.
+
+## What license numbers does a Seattle HVAC website need to show?
+
+Start with the state contractor registration. [RCW 18.27.100](https://app.leg.wa.gov/RCW/default.aspx?cite=18.27.100) says "All advertising that shows the contractor’s name or address shall show the contractor’s current registration number," and that "all materials used to directly solicit business from retail customers who are not businesses" must show it too. The same statute bars advertising that the contractor is "bonded and insured because of the bond required" by the registration law, so don’t turn the required bond into a selling point.
+
+On the website, put the registration number in the footer so it appears on every page, and link L&I’s [Verify a Contractor tool](https://secure.lni.wa.gov/verify/) beside it. A customer who can confirm your registration, bond and insurance in one tap has fewer reasons to keep shopping.
+
+Then the electrical side. Most HVAC work touches line voltage. [RCW 19.28.041](https://app.leg.wa.gov/rcw/default.aspx?cite=19.28.041) makes it unlawful to "advertise, offer to do work, submit a bid" for electrical work without an electrical contractor license. HVAC firms commonly hold the HVAC/refrigeration specialty, which [WAC 296-46B-920](https://app.leg.wa.gov/wac/default.aspx?cite=296-46B-920) describes as "not limited by voltage, phase, or amperage" and allowed to "install, repair, replace, and maintain line voltage components within HVAC/refrigeration equipment." The same rule says the 06A specialty may not "install line voltage controllers or disconnect switches external to HVAC/refrigeration equipment," apart from a narrow like-in-kind exception.
+
+That limit matters for your service pages. If your firm holds only the 06A specialty, don’t list "panel upgrades" or "new circuits for your heat pump" as services you perform. L&I’s [penalty schedule](https://lawfilesext.leg.wa.gov/Law/WAC/WAC%20296%20%20TITLE/WAC%20296%20-%2046B%20CHAPTER/WAC%20296%20-%2046B-915.htm) penalizes "offering, bidding, advertising, or performing" electrical work outside the scope of the firm’s specialty license. Say instead that you coordinate the panel work with a licensed electrical contractor, if that is what you do.
+
+> **Note:** We could not find a Washington rule that requires the electrical license number itself in ads. The registration number requirement is clear. Showing both numbers is still good practice, because it answers the question before a careful buyer asks it.
+
+## Which Seattle permits should your website explain?
+
+Most homeowners assume the contractor "handles the permit" and never think about it again. Explaining it on your site does two things: it sets expectations about timelines, and it quietly separates you from installers who skip permits.
+
+SDCI’s [furnace and refrigeration permit guide](https://www.seattle.gov/documents/Departments/SDCI/Permits/FurnacePermitInfographic.pdf) is short and clear:
+
+- "You need a permit for any furnace replacement or alteration."
+- "You need a refrigeration permit for any split system heat pump, air conditioner, or any job that requires refrigeration piping."
+
+And SDCI’s [refrigeration permit page](https://seattle.gov/construction-and-inspections/permits/permits-we-issue-%28a-z%29/refrigeration-permit) adds who may pull it: "You need a City of Seattle refrigeration contractor’s license to obtain a City of Seattle refrigeration permit," and the installer "must have a valid City of Seattle refrigeration mechanic’s license that is appropriate for the refrigerant used in the system." SDCI’s [refrigeration licensing page](https://seattle.gov/construction-and-inspections/codes/licensing-and-registration/refrigeration-licensing) notes the contractor license must be renewed every year and requires an employee with a journeyman refrigeration mechanic license designated to do the work.
+
+Furnace and ventilation work is a separate permit. The [mechanical permit page](https://seattle.gov/construction-and-inspections/permits/permits-we-issue-%28a-z%29/mechanical-permit) says it covers HVAC equipment but not refrigeration, plumbing or gas lines, which "all require a separate permit."
+
+Turn that into a page titled something like "Permits for heat pumps and furnaces in Seattle," with three parts: which permits your typical jobs need, who pulls them (you), and how they affect the schedule. Add your City of Seattle refrigeration contractor license in the footer next to your L&I registration if you hold one.
+
+## How loud can a heat pump be in Seattle?
+
+This is the question that loses jobs if nobody answers it before the install. SDCI’s guide says: "At the property line, heat pumps must be no more than 45 decibels and air conditioners must be no more than 55 decibels during the day (7:00 am - 10:00 pm) and 45 decibels at night." It also says "you need a noise review for any equipment in the side yard."
+
+Seattle lots are narrow, and the side yard is often the only place for an outdoor unit. A website section that explains the noise limit, shows how you choose placement and equipment to meet it, and mentions the side-yard review tells the buyer you have done this many times. It also heads off a neighbor complaint that can sour a review.
+
+Good ways to present it:
+
+1. A short paragraph quoting the SDCI limits, linked to the guide.
+2. A plain description of how you check placement on the estimate visit.
+3. A note that some quiet models cost more, and that you will explain the trade-off rather than default to the cheapest unit.
+
+## Which heat pump rebates should a Seattle HVAC site list?
+
+Rebates are the biggest single reason Seattle homeowners call about heat pumps, and the fastest way a website goes stale. List them in one dated section, link each to its program page, and update it whenever a program changes.
+
+As of the day this was written:
+
+- **Seattle City Light.** The utility’s [heating and cooling page](https://seattle.gov/city-light/residential-services/home-energy-solutions/heating-and-cooling-your-home) lists "$1,500 for a variable speed heat pump" and "$1,250 for a mini-split or standard ducted air-source heat pump" for a home’s first efficient heat pump, plus contractor instant discounts by efficiency tier. It also says "Seattle households heating with oil can receive a $2,000 instant rebate when converting to a qualified heat pump system and using a participating contractor," and lists a "$750 rebate" for heat pump water heaters.
+- **Clean Heat (Office of Sustainability and Environment).** The program page describes a "$2,000 instant rebate" for switching from oil to a qualifying heat pump, and a "$4,000 bonus rebate" for moderate-income households "earning between 81% - 150% of the Area’s Median Income," with bonus rebates "available for installations completed by May 30, 2027." The page names a specific equipment brand, so check which systems qualify before you promise the bonus on a quote.
+- **Puget Sound Energy.** For jobs in PSE electric territory outside Seattle, PSE’s [conversion rebate page](https://www.pse.com/en/rebates/heating/electric-resistance-to-air-source-heat-pump-conversion-rebate) lists "a $1,500 rebate when you replace your electric resistance heating system with a qualifying air-source heat pump" and an income-based "$2,400 Efficiency Boost rebate," for current PSE single-family residential electric customers.
+
+Two practical rules for the rebate section. First, tell people which utility serves which part of your service area, because a Seattle City Light customer and a PSE customer in the suburbs see different offers. Second, say whether you are a participating contractor for each instant rebate, since several require one. If you aren’t, don’t imply the rebate comes through you.
+
+> **Watch out:** Copying a rebate amount from another contractor’s site, or from last year’s flyer, is how HVAC pages end up promising money that no longer exists. Link the program page, add the date you checked, and set a reminder to recheck it.
+
+![Rows of large outdoor condenser units lined up on a commercial rooftop under a gray sky](https://images.unsplash.com/photo-1774290331891-5d759056c68d?auto=format&fit=crop&w=1200&q=75)
+
+## Who searches for HVAC help in Seattle, and in what language?
+
+Seattle homeowners search in plain terms: "heat pump install Seattle," "furnace repair near me," "replace oil furnace," "mini split cost." Landlords and property managers search for multifamily work. And many households search in a language other than English. The city’s [2026 list of commonly spoken languages](https://www.seattle.gov/documents/Departments/OIRA/2026%20Commonly%20Spoken%20Languages%20in%20Seattle-FINAL.pdf), from the Office of Immigrant and Refugee Affairs, ranks Spanish, Chinese, Vietnamese, Somali and Amharic as the top five.
+
+If someone on your team serves customers in one of those languages, say so on the contact page and on your Business Profile description. Don’t machine-translate the whole site and leave it unreviewed; a few accurate sentences from a real speaker do more good than pages of awkward text.
+
+![A two-story brick and white siding house with a covered porch, trimmed shrubs and a freshly mowed lawn](https://images.unsplash.com/photo-1738193830098-2d92352a1856?auto=format&fit=crop&w=1200&q=75)
+
+## How should a Seattle HVAC company set up Google Business Profile?
+
+Most HVAC companies serve customers at the customer’s home, which makes them service-area businesses in Google’s terms. Google’s [service area guidance](https://support.google.com/business/answer/9157481) says "If you don’t serve customers at your business address, remove your address from your Business Profile." It allows "up to 20 service areas," says the overall area "shouldn’t be more than about 2 hours of driving time from where your business is based," and notes "You can’t set your service area as a radius distance around your business."
+
+For a Seattle company, that usually means listing the city and the specific neighborhoods or nearby cities you really serve, such as Shoreline, Burien or Bellevue, rather than all of King, Snohomish and Pierce counties. Then match the website: a service area page that names the same places and says anything genuinely different about them, like which utility’s rebates apply.
+
+Avoid building a page per suburb with the same paragraphs and a new name. Google’s [spam policies](${SPAM}) call those doorway pages. One clear service area page is better than twenty thin ones.
+
+## What pages should a Seattle HVAC website have?
+
+A practical structure:
+
+- **Home.** What you install and repair, the areas you serve, your registration number, and a request form above the fold.
+- **Heat pumps.** Heating and cooling, ducted and ductless, the noise limits, permits and the rebate section.
+- **Oil-to-heat-pump conversions.** Its own page, because it is its own search and has its own rebates. Explain what happens to the old oil tank only if you handle that or partner with someone who does.
+- **Furnace repair and replacement.** Gas and electric, with the mechanical permit explained.
+- **Air conditioning and cooling.** Written for the next heat wave, including what a heat pump can do instead of a separate AC.
+- **Maintenance plans.** What a visit includes and what it costs, if you publish prices.
+- **Commercial and multifamily.** Only if you do it, with a link to SDCI’s Tip 427 for the replacement rules.
+- **Service area.** The real places you go.
+- **About and licenses.** L&I registration, electrical license, City of Seattle refrigeration license, with verify links.
+- **Reviews.** Real reviews, linked to their source. Never write or edit them.
+
+## Seattle HVAC website checklist
+
+- [ ] L&I registration number in the footer of every page, with the Verify a Contractor link
+- [ ] Electrical license and City of Seattle refrigeration contractor license shown if you hold them
+- [ ] No services listed outside the scope of your electrical specialty license
+- [ ] A permits page that explains furnace, refrigeration and mechanical permits, linked to SDCI
+- [ ] The 45-decibel heat pump limit and the side-yard noise review explained
+- [ ] A dated rebate section with links to Seattle City Light, Clean Heat and PSE pages, and your participating-contractor status
+- [ ] Separate pages for heat pumps, oil conversions, furnaces and cooling
+- [ ] Business Profile set up as a service-area business, matched by one honest service area page
+- [ ] Languages your team really speaks, stated on the contact page
+- [ ] Structured data that matches what each page shows
+- [ ] Fast pages on a phone, especially during a heat wave when everyone searches at once
+
+## How SaySites builds a Seattle HVAC website
+
+SaySites is a website builder for small businesses, and heating and cooling companies are one of the trades it is designed for. A SaySites HVAC site has a page for each service you offer, a service area page, a tap-to-call number and a job request form whose submissions land in your Leads list. The form can ask optional questions such as how urgent the job is, the ZIP code and whether the customer owns or rents. Search engines read the business as an HVACBusiness through structured data built from your real address, phone and hours, and every page must pass a 95+ speed check before it goes live.
+
+Keeping it current is a matter of asking in plain words: "put our L&I registration and Seattle refrigeration license in the footer," "add the Clean Heat bonus to the rebates section with today’s date," or "add a paragraph about the side-yard noise review to the heat pump page." Each change waits as a draft until you approve it. License numbers, rebates, prices and reviews come only from you; SaySites never makes them up and never promises rankings or a number of calls.
+
+The Site plan is $15 a month, hosting included. See how heating and air sites are built on [websites for HVAC companies](/websites-for/hvac-companies) and compare plans on the [pricing page](/pricing). If you already have a site, [request a free redesign](/redesign) to see your own content rebuilt with the license line and a dated rebate section. Or [start a 7-day free trial](/signup) and have your heat pump page ready before the next hot summer.
+
+Related reading: how a [Denver HVAC website](/blog/denver-hvac-website-design) handles another city’s licenses and rebates, what [Seattle plumbers](/blog/seattle-plumber-website-design) should show for their own licensing, and how [service-area businesses](/blog/service-area-business-google) show up on Google without a storefront.`,
+    faq: [
+      { q: 'Does a Seattle HVAC company have to show its license number on its website?', a: 'Washington’s RCW 18.27.100 says all advertising that shows a contractor’s name or address must show the current L&I contractor registration number, and that includes a website. Put it in the footer of every page and link L&I’s Verify a Contractor tool. Showing your electrical and Seattle refrigeration licenses as well is good practice.' },
+      { q: 'Do you need a permit to install a heat pump in Seattle?', a: 'Yes. SDCI says you need a refrigeration permit for any split system heat pump, air conditioner or job that requires refrigeration piping, and a permit for any furnace replacement or alteration. Only a business holding a City of Seattle refrigeration contractor’s license can obtain the refrigeration permit, and the installer needs a matching mechanic’s license.' },
+      { q: 'How loud can a heat pump be in Seattle?', a: 'SDCI’s guide says heat pumps must be no more than 45 decibels at the property line. Air conditioners may reach 55 decibels during the day, from 7 a.m. to 10 p.m., and 45 at night. Equipment placed in a side yard needs a noise review, so placement should be checked at the estimate visit.' },
+      { q: 'What heat pump rebates are available in Seattle?', a: 'Seattle City Light lists $1,500 for a variable speed heat pump and $1,250 for a mini-split or standard ducted heat pump, plus a $2,000 instant rebate for oil-to-heat-pump conversions through participating contractors. The city’s Clean Heat program adds a $4,000 bonus for moderate-income households through May 30, 2027. Amounts change, so check each program page.' },
+      { q: 'Does Seattle require homeowners to replace oil furnaces?', a: 'Not as of this writing. The city’s Clean Heat program says Seattle is committed to helping all remaining oil-heated households transition by 2030, which is a goal backed by rebates rather than a requirement. Commercial building rules are stricter: SDCI Tip 427 says replacing a boiler or furnace in those buildings usually means installing a heat pump.' },
+      { q: 'Should a Seattle HVAC company make a page for every suburb?', a: 'Not if the pages would repeat the same text with a new town name, which Google’s spam policies treat as doorway pages. Set up your Google Business Profile as a service-area business with up to 20 real service areas, and build one honest service area page that explains real differences, such as which utility’s rebates apply.' },
+      { q: 'How much does a SaySites website for an HVAC company cost?', a: 'The Site plan is $15 a month with hosting included, after a 7-day free trial. It includes service pages, a service area page, a job request form feeding a Leads list, HVACBusiness structured data and a 95+ speed check on every page. You can also request a free redesign preview of your current website first.' },
+    ],
+    about: ['HVAC contractor websites', 'Seattle heat pump permits', 'Washington contractor registration', 'Heat pump rebates'],
+    published: '2026-12-22',
+    status: 'published',
+  },
   // The pillar guides, one a day after these (lib/articles-pillars).
   ...PILLAR_ARTICLES,
 ]
