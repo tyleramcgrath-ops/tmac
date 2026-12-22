@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Topics for review | Kaufman Rossin</title>
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#1d4c7e">
+<link rel="icon" type="image/svg+xml" href="assets/logos/KR-logo-mark.svg">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body data-view="list">
+
+<div class="strip" role="region" aria-label="Prototype controls">
+  <span>Prototype with made-up data</span>
+  <label>View as <select id="viewer"></select></label>
+  <div class="strip-end">
+    <button class="link-btn" id="reset" type="button">Start over</button>
+    <a href="record.html" id="recordLink">See the record behind this</a>
+  </div>
+</div>
+
+<div class="split">
+  <aside class="queue" aria-label="Topic list">
+    <div class="queue-in">
+      <div class="queue-head">
+        <img src="assets/logos/KR-primary-logo-BlueBck-white.svg" alt="Kaufman Rossin" width="196" height="38">
+        <h2>Topics for review</h2>
+        <p id="lineName"></p>
+        <div class="filters" id="filters" role="group" aria-label="Show topics"></div>
+      </div>
+      <nav class="queue-list" id="list" aria-label="Topics"></nav>
+    </div>
+  </aside>
+  <div class="joy-line" aria-hidden="true"></div>
+  <main class="pane" id="pane"></main>
+</div>
+
+<script src="sample-topics.js"></script>
+<script src="store.js"></script>
+<script src="review.js"></script>
+</body>
+</html>
