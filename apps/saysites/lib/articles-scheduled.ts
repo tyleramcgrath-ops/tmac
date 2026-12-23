@@ -22230,6 +22230,372 @@ Related reading: how a [Denver HVAC website](/blog/denver-hvac-website-design) h
     published: '2026-12-22',
     status: 'published',
   },
+  {
+    slug: 'wrongful-death-lawyer-website',
+    title: 'Wrongful Death Lawyer Website: What Grieving Families Need',
+    description: 'How to build a wrongful death lawyer website: who can bring the claim in each state, deadlines, the federal 45-day rules, gentle intake and honest fee pages.',
+    kind: 'guide',
+    summary: [
+      'People who search for a wrongful death lawyer are usually grieving and unsure whether they are even allowed to call. The best sites answer "who can bring this claim?" first, in plain words, for the states the firm actually practices in.',
+      'The answer differs by state. California lets surviving family members sue directly (CCP 377.60), Texas lets the spouse, children and parents sue (CPRC 71.004), and New York and Florida route the claim through the personal representative.',
+      'Deadlines differ too: two years from death is common (California CCP 335.1, Florida 95.11(5)(e), New York EPTL 5-4.1), but a website should date every deadline it states and link the statute.',
+      'After an air carrier or passenger rail accident, federal law bars unsolicited contact by attorneys before the 45th day (49 U.S.C. 1136(g)(2) and 1139(g)(2)). Your website is not solicitation, but your follow-up can be.',
+      'Gentle design and a short intake form matter more here than in any other practice area. Never write fake results or reviews, and never build one thin page per type of accident.',
+    ],
+    hero: { src: 'https://images.unsplash.com/photo-1505547828843-176834e42154?auto=format&fit=crop&w=1600&h=1000&q=75', alt: 'Tall fluted stone columns rise toward a coffered ceiling and a skylight inside an old public building' },
+    body: `A wrongful death lawyer website has to do something most law firm sites never attempt: speak to someone in the worst week of their life without sounding like an ad. The visitor has lost a parent, a spouse or a child, often suddenly, and is trying to work out whether a lawsuit is even possible, who is allowed to bring it, and how long they have. A site that answers those three questions calmly, with links to the actual law, earns the call. A site that opens with a flashing settlement number usually doesn’t.
+
+This guide covers who searches for a wrongful death lawyer and what they need to read, how the rules on who can sue and when differ from state to state, the federal 45-day contact rules for aviation and rail accidents, and how to design pages, intake and local search for this practice. Every statute below links to its text, checked on the day this was published. It is general information for law firms, not legal advice, and your state bar is the authority on your own advertising.
+
+## Who visits a wrongful death lawyer website, and what are they looking for?
+
+Usually a family member, and often not the one who will end up signing the engagement letter. A brother researches for his grieving sister-in-law. An adult daughter searches at night after the funeral. Sometimes a friend is reading on behalf of a family who doesn’t speak English well. Their questions tend to come in this order:
+
+1. **Do we have a case at all?** Was the death caused by someone else’s carelessness or wrongful act, and is that something the law recognizes?
+2. **Who is allowed to bring it?** The spouse, the children, the parents, the estate? Does someone have to be appointed first?
+3. **How long do we have?** Is there a deadline we may already be close to?
+4. **What will it cost?** Can we afford a lawyer while we are paying for a funeral?
+5. **What happens if we call?** Will someone pressure us, or will they just listen?
+
+Google describes the kind of page that serves this reader in its guidance on [helpful, people-first content](${HELPFUL}): content "created primarily for people, and not to manipulate search engine rankings," judged by who wrote it, how it was made and why. For this practice, "why" is easy to get wrong. A page that exists only to rank for "wrongful death lawyer near me" reads differently from a page written by a lawyer who has explained these questions to families many times.
+
+## Who is allowed to bring a wrongful death claim?
+
+This is the single most useful thing your site can explain, because families genuinely don’t know and the answer changes by state. Here is how four large states put it, in their own words:
+
+| State | Who brings the claim | Source |
+|---|---|---|
+| California | The surviving spouse, domestic partner, children and issue of deceased children (or, if none, those entitled by intestate succession), or the personal representative on their behalf; some dependents also qualify | [CCP 377.60](https://california.public.law/codes/ca_civ_proc_code_section_377.60) |
+| Texas | The surviving spouse, children and parents, one or more of them for the benefit of all; the executor or administrator steps in if none of them sues within three calendar months | [CPRC 71.004](https://texas.public.law/statutes/tex._civ._practice_and_remedies_code_section_71.004) |
+| New York | The personal representative of a decedent who is survived by distributees | [EPTL 5-4.1](https://www.nysenate.gov/legislation/laws/EPT/5-4.1) |
+| Florida | The decedent’s personal representative, who recovers for the survivors and the estate | [Fla. Stat. 768.20](https://www.flsenate.gov/Laws/Statutes/2025/768.20) |
+
+Look at how differently those read to a family. In California, a widow can usually bring the action herself. In New York and Florida, someone has to be the personal representative, which usually means a court appointment, so the family’s first practical step may be in probate court. In Texas, the family has a three-month window to sue before the estate’s executor or administrator "shall bring and prosecute the action unless requested not to by all those individuals."
+
+A wrongful death site that explains its own state’s rule on one clear page, called something like "Who can file a wrongful death claim in Texas?", answers a question every caller has. It also helps you: callers arrive already knowing whether they need to talk about an estate.
+
+California’s statute shows another detail worth a sentence on your page. Besides the spouse and children, CCP 377.60 covers some dependents, including putative spouses, stepchildren and parents who were dependent on the person who died, and a minor who "resided for the previous 180 days in the decedent’s household" and depended on them for at least half their support. Blended families often assume they are shut out. Telling them who may qualify, with the statute linked, is exactly the kind of help that makes a family call you.
+
+> **Note:** Many states treat a wrongful death claim (for the survivors’ own losses) separately from a survival claim (the claim the person who died would have had). If your state does, explain the difference in a short paragraph, because families often hear both terms from insurers.
+
+## How should the site explain deadlines?
+
+Carefully, and with a date on the page. A wrong deadline on a law firm website can mislead a family into waiting too long, and a vague one ("act fast!") reads as pressure.
+
+The general rules in the same four states:
+
+- **California:** an action "for the death of, an individual caused by the wrongful act or neglect of another" must be brought within two years ([CCP 335.1](https://california.public.law/codes/ca_civ_proc_code_section_335.1)).
+- **Florida:** "An action for wrongful death" is listed among the actions that must be brought within two years ([Fla. Stat. 95.11(5)(e)](https://www.flsenate.gov/Laws/Statutes/2025/95.11)). The same statute carves out wrongful death claims against a person for certain intentional killings, which "may be commenced at any time."
+- **New York:** the action "must be commenced within two years after the decedent’s death," and if a criminal action is brought over the same event, the personal representative has "at least one year from the termination of the criminal action" ([EPTL 5-4.1](https://www.nysenate.gov/legislation/laws/EPT/5-4.1)).
+
+Texas sets its own limitation period in a separate statute, and every state has exceptions: claims against government bodies often need a formal notice far sooner, medical cases may have their own rules, and some deadlines pause for minors. Your page doesn’t need to list every exception. It needs to say, honestly, that deadlines can be shorter than two years in some situations, that the firm will check the right one in a free conversation if that’s true of your practice, and when the page was last reviewed.
+
+Florida adds a detail worth stating clearly on any Florida firm’s site because it surprises families. In medical negligence cases, section [768.21(8)](https://www.flsenate.gov/Laws/Statutes/2025/768.21) says certain damages "shall not be recoverable by adult children," and parents of an adult child can’t recover their pain and suffering damages for medical negligence either. A Florida firm that takes these calls should say so plainly rather than let a family find out at the first meeting.
+
+## What do the federal 45-day rules mean for aviation and rail cases?
+
+If your firm handles aviation or rail deaths, there is a federal contact rule that applies on top of your state’s bar rules.
+
+After an accident "involving an air carrier providing interstate or foreign air transportation," no unsolicited communication "concerning a potential action for personal injury or wrongful death" may be made by an attorney, or any potential party to the litigation, to an injured person or a relative "before the 45th day following the date of the accident" ([49 U.S.C. 1136(g)(2)](https://www.law.cornell.edu/uscode/text/49/1136)). Rail passenger accidents have a parallel rule that also covers settlement offers ([49 U.S.C. 1139(g)(2)](https://www.govinfo.gov/link/uscode/49/1139)), with an exception for tourist, historic, scenic and excursion rail carriers.
+
+The website itself isn’t an unsolicited communication; families find it on their own. What the rule touches is everything the site sets in motion:
+
+- **Retargeting ads** that follow visitors around the web after they read your plane crash page.
+- **Email or text follow-ups** sent to someone who downloaded a guide but never asked to hear from you.
+- **Chat or call-back tools** that reach out first, rather than answering when someone writes in.
+
+Most state bars have their own waiting periods for written solicitation after accidents too, and they are not all the same. Check your state’s rule before you set up any automated follow-up, and make sure the person who writes your intake emails knows the difference between replying to an inquiry and reaching out unasked.
+
+![A stack of hardbound books sits on a dark desk beside an open notebook and a fountain pen](https://images.unsplash.com/photo-1423592707957-3b212afa6733?auto=format&fit=crop&w=1200&q=75)
+
+## How should a wrongful death site talk about fees and results?
+
+Plainly, and without big numbers on the home page.
+
+Most wrongful death firms work on contingency, and families want to know that before anything else, because they are already facing funeral costs. Say how your firm is paid in each outcome: what percentage applies, whether it changes if a lawsuit is filed or the case goes to trial, and who pays case costs if there is no recovery. Many state bars have specific rules on how contingent fees are advertised, so read your state’s version of Rule 7.1 and any fee advertising rule before publishing, and keep the wording consistent across the fees page, practice pages and ads.
+
+Results need the same care. A wrongful death verdict is a real number tied to a real family’s loss. If you publish case results:
+
+- Use only results that happened, with the client’s permission where your rules or your conscience require it.
+- Give enough context that a reader can’t take one number as a promise: the type of case, the year, and what drove the outcome.
+- Add the disclaimer your state requires, next to the results, not only in the footer.
+- Never round up, combine cases into one figure, or show a settlement as a verdict.
+
+Reviews follow the same principle. Ask clients for honest reviews where they are comfortable giving them, which in this practice may be rarely and long after the case. Never write them yourself, and never offer anything in exchange.
+
+## What tone and design work for families in grief?
+
+Quiet ones. The design choices that work on a car accident site, like a large phone number, a bright banner and an urgent headline, can feel jarring here. What tends to work better:
+
+- **A calm first screen.** One sentence that says what you do and for whom ("We help families who have lost someone because of another person’s carelessness"), the phone number, and a short line about the free consultation if you offer one.
+- **Real photos of your lawyers and office,** not stock images of gavels or crying people. A family wants to see who will be across the table.
+- **Short paragraphs and plain words.** "Personal representative" needs a one-line explanation. "Pecuniary damages" needs one too, or a different word.
+- **No countdown timers or pop-ups.** A pop-up asking for an email address in the first five seconds tells a grieving reader the site is about you.
+- **An honest "what happens when you call" section.** Who answers, how long a first conversation usually takes, and that there’s no obligation.
+- **Language options only if you can deliver them.** If someone at the firm handles calls in Spanish or another language, give those readers real translated pages. If not, don’t imply that you can.
+
+Speed still matters, because many of these searches happen on phones in hospital hallways and funeral home parking lots. A page that takes several seconds to show its first sentence loses people who are already exhausted.
+
+## Which pages should a wrongful death practice include?
+
+A practical structure for a firm that handles wrongful death as a main practice:
+
+1. **Wrongful death overview.** What the claim is in your state, in plain words, with the statute linked.
+2. **Who can file in [your state].** The table above, cut down to your state, with any dependency or estate rules explained.
+3. **Deadlines.** The general rule, the common exceptions, and the date the page was reviewed.
+4. **The estate and the claim.** How appointment of a personal representative works, if your state requires it, and whether your firm helps with that step or refers it.
+5. **Fees and costs.** How you are paid in every outcome, worded to meet your state’s rules.
+6. **Case types you actually handle.** Vehicle crashes, workplace deaths, medical cases, defective products, aviation, whatever is true. One substantial section or page each, not twenty thin ones.
+7. **Attorney profiles.** Bar admissions, years handling these cases, trial experience and any certification you hold that your state allows you to advertise.
+8. **What to do now.** A short, gentle list: request the death certificate, keep any letters from insurers, don’t give recorded statements before talking to a lawyer, write down what witnesses said.
+9. **Contact.** A short form, the phone number, office hours, and the address if you meet families in person.
+
+## How should intake work when the caller just lost someone?
+
+Ask less than you think you need. A wrongful death intake form should collect enough to call the family back and spot a conflict, and nothing more:
+
+- Name and the best way to reach them
+- Their relationship to the person who died
+- The state where the death happened and roughly when
+- A short, optional description in their own words
+
+Leave out medical records uploads, insurance policy numbers and long questionnaires. Those come later, after a person has spoken to them. Put a line under the form saying not to include private medical details yet, and that sending the form doesn’t create an attorney-client relationship.
+
+Whoever answers the phone matters even more than the form. Train them to say the lawyer’s name, to slow down, and to schedule rather than sell. If you use an answering service after hours, make sure it knows this practice is different from a fender-bender intake script.
+
+If you’re weighing whether your current site handles this well, a quick test is to read your own contact page as if your father had died last Tuesday. If that feels wrong, the families who find you will feel it too. A [free redesign preview](/redesign) can show you your own content in a calmer layout before you commit to anything.
+
+![An empty conference room with rows of office chairs around a long table and tall windows along one wall](https://images.unsplash.com/photo-1431540015161-0bf868a2d407?auto=format&fit=crop&w=1200&q=75)
+
+## Should you build a page for every kind of fatal accident?
+
+Only if each page has something genuinely different to say. A page for wrongful death in trucking cases can explain federal safety records and how they are preserved. A page for medical cases can explain your state’s pre-suit requirements. Those earn their place.
+
+What doesn’t work is the same three paragraphs repeated across "wrongful death motorcycle," "wrongful death pedestrian," "wrongful death bicycle" and fifty city names. Google’s [spam policies](${SPAM}) say "Doorway abuse is when sites or pages are created to rank for specific, similar search queries," and they treat mass-produced near-identical pages as scaled content abuse. Beyond the search risk, a family that lands on an obviously templated page can tell, and it undercuts the trust you need.
+
+If you serve several cities, one honest service area page, plus a page for each office you really staff, is enough.
+
+## How should Google Business Profile be set up for a wrongful death firm?
+
+Set up a profile for each office location where you meet clients, with the firm’s real name. Google’s [Business Profile guidelines](${GBP_GUIDELINES}) say "Including unnecessary information in your business name isn’t permitted," so "Smith Law" is fine and "Smith Wrongful Death Lawyers Best in Texas" isn’t, unless that really is the firm’s legal name.
+
+The same guidelines treat lawyers as individual practitioners: "Doctors, dentists, lawyers, financial planners, and insurance or real estate agents are all individual practitioners." A lawyer may have a profile of their own, but "A practitioner shouldn’t have multiple Business Profiles to cover all of their specializations." So don’t create a separate wrongful death profile for the same lawyer at the same office. Choose accurate categories, keep hours honest, and link the profile to the page on your site that matches it.
+
+For reviews, Google’s guidance on [getting reviews](${REVIEW_TIPS}) applies as it does to any business. In this practice, ask gently, after the case is resolved, and accept that many families will prefer not to write one.
+
+## A wrongful death website checklist
+
+- [ ] A plain-words explanation of who can bring the claim in each state where your lawyers are admitted, with the statute linked
+- [ ] Deadlines stated with their exceptions, linked to the statute, with a "last reviewed" date
+- [ ] An estate or personal representative explanation if your state requires one
+- [ ] A fees page that explains every outcome and meets your state’s fee advertising rule
+- [ ] Case results only if real, with context and the required disclaimer beside them
+- [ ] No pop-ups, countdowns or urgent banners
+- [ ] A short intake form that doesn’t ask for medical details
+- [ ] Follow-up emails, texts and ads checked against your bar’s solicitation rules and the federal 45-day rules if you take aviation or rail cases
+- [ ] Attorney profiles with bar admissions and real photos
+- [ ] Case type pages only where each has its own substance
+- [ ] Google Business Profile per real office, under the firm’s real name
+- [ ] Fast pages on a phone
+
+## How SaySites builds a wrongful death lawyer website
+
+SaySites is a website builder for small businesses with a plan made for law firms. A wrongful death practice on SaySites starts with practice area pages, attorney profiles with room for every bar admission, a fees page and a contact page with a request form. Requests land in a Leads list your staff works from, and you choose the form’s questions, so it can ask only the relationship, the state and a short optional note. Every page carries the attorney advertising and "not legal advice" notice in the footer, search engines read the firm as a LegalService and each lawyer as a Person through structured data that only describes what the page shows, and no page goes live until it passes a 95+ speed check.
+
+Changes happen by asking in plain words: "add a page explaining who can file a wrongful death claim in Texas, with the statute linked," "move the fee explanation above the contact form," or "remove the pop-up and the countdown banner." Each change is saved as a draft until a lawyer approves it. SaySites never writes results, reviews or credentials you didn’t give it, and it never promises rankings or a number of cases.
+
+The Law Firm Starter plan is $79 a month. See what it includes on [websites for law firms](/websites-for/law-firms) and compare every plan on the [pricing page](/pricing). If you already have a site, the [free redesign](/redesign) rebuilds your own pages in a calmer design so you can see the difference first. Or [start a 7-day free trial](/signup) and have your "who can file" page live this week.
+
+Related reading: how a [personal injury lawyer website](/blog/personal-injury-lawyer-website) presents contingency fees, how a [truck accident lawyer website](/blog/truck-accident-lawyer-website) explains federal evidence, and what a [medical malpractice lawyer website](/blog/medical-malpractice-lawyer-website) does to screen cases with care.`,
+    faq: [
+      { q: 'What should a wrongful death lawyer website include?', a: 'A plain explanation of who can bring the claim in your state, the deadlines with a review date, how the estate fits in, a fees page covering every outcome, attorney profiles with bar admissions, a gentle list of what to do now, and a short contact form. Link each statute you mention, and keep the design calm, with no pop-ups or countdowns.' },
+      { q: 'Who can file a wrongful death lawsuit?', a: 'It depends on the state. California CCP 377.60 lets the surviving spouse, domestic partner, children and some dependents sue. Texas CPRC 71.004 names the spouse, children and parents. In New York (EPTL 5-4.1) and Florida (Fla. Stat. 768.20), the personal representative brings the action for the family. A firm website should explain its own state’s rule.' },
+      { q: 'How long do families have to file a wrongful death claim?', a: 'Two years is a common rule: California CCP 335.1, Florida 95.11(5)(e) and New York EPTL 5-4.1 all use it. Exceptions can make the deadline shorter, such as notice rules for claims against government bodies, or longer in special cases. A firm website should date its deadline page and encourage families to confirm the deadline that applies.' },
+      { q: 'Can a lawyer contact a family after a plane crash?', a: 'Not right away. Federal law, 49 U.S.C. 1136(g)(2), bars unsolicited communications by attorneys about a potential personal injury or wrongful death action before the 45th day after an air carrier accident. Rail passenger accidents have a similar rule in 49 U.S.C. 1139(g)(2). Families may still contact a lawyer themselves at any time.' },
+      { q: 'Should a wrongful death law firm show settlement amounts on its website?', a: 'Only real results, shown with context and the disclaimer your state requires next to them. A large number on the home page can read as a promise to a grieving family and may break advertising rules if it is misleading. Give the case type, year and what drove the outcome, and never combine or round figures.' },
+      { q: 'What should a wrongful death intake form ask?', a: 'Very little at first: the person’s name and how to reach them, their relationship to the person who died, the state and roughly when it happened, and an optional short note. Leave out medical records and long questionnaires until after a conversation, and say that sending the form does not create an attorney-client relationship.' },
+      { q: 'How much does a SaySites website for a wrongful death firm cost?', a: 'The Law Firm Starter plan is $79 a month after a 7-day free trial. It includes practice area pages, attorney profiles, a fees page, a request form with your own questions feeding a Leads list, LegalService and Person structured data, an attorney advertising notice in the footer and a 95+ speed check on every page. A free redesign preview is available too.' },
+    ],
+    about: ['Wrongful death attorney websites', 'Wrongful death statutes', 'Attorney solicitation rules', 'Law firm intake'],
+    published: '2026-12-23',
+    status: 'published',
+  },
+  {
+    slug: 'salt-lake-city-med-spa-website-design',
+    title: 'Salt Lake City Med Spa Websites: Utah Supervision Rules',
+    description: 'Build a Salt Lake City med spa website around Utah’s supervision law: provider titles, the hair removal review, posted notices and the 2027 HB 23 proposal.',
+    kind: 'guide',
+    summary: [
+      'Utah regulates who performs nonablative cosmetic procedures and how they are supervised in Utah Code 58-1-506. A Salt Lake City med spa website should describe providers and supervision in the same terms.',
+      'The supervisor must hold an unrestricted Utah license to practice medicine or advanced practice registered nursing. "General" supervision means the supervisor is within 60 minutes or 60 miles of the facility and can come in person for a complication.',
+      'The law already requires the supervisor’s name to be posted at the facility, a copy of their license on the wall, written provider information for each patient and a follow-up phone number answered within 24 hours. A website can echo all four.',
+      'Before laser hair removal, the statute requires a hair removal review based on a medical history the supervisor prepared. Treatment pages should say so honestly.',
+      'HB 23, a 2027 bill recommended by the Business and Labor Interim Committee, would replace section 58-1-506 and limit who can advertise as a "med spa." It is a proposal, not law, so plan a site that is easy to update.',
+    ],
+    hero: { src: 'https://images.unsplash.com/photo-1785861137373-d06d18bdf961?auto=format&fit=crop&w=1600&h=1000&q=75', alt: 'A provider in black scrubs and gloves treats a man’s face as he rests with his eyes closed in a treatment chair' },
+    body: `A Salt Lake City med spa website has to answer a question Utah law makes unusually specific: who is doing the treatment, and who is supervising them? Utah spells out which licensed professionals may perform nonablative cosmetic procedures, what level of supervision each needs, what must be posted on the wall and what each patient must be handed. The best med spa sites in the city say the same things online, in plain words, before the client books. That builds trust with careful clients and keeps the website consistent with what happens in the treatment room.
+
+This guide walks through Utah’s supervision statute and what it means for provider pages, treatment pages and booking, the 2027 bill that could change the rules, and the local search and content choices that matter for a Salt Lake City spa. Each rule links to its source, checked on the day this was published. It is general information, not legal advice; your medical director and a Utah health care lawyer are the people to confirm how the rules apply to your practice.
+
+## What does Utah law say about who performs cosmetic procedures?
+
+Utah Code [58-1-506](https://le.utah.gov/xcode/Title58/Chapter1/C58-1-S506_2026010120250507.html) governs supervision of nonablative cosmetic medical procedures. The version in effect from January 1, 2026 sorts the people who may perform them under supervision into two groups:
+
+| Group | Who is in it |
+|---|---|
+| Delegation group A | Physician assistants, registered nurses, master estheticians, and electrologists for laser hair removal or its evaluation |
+| Delegation group B | Practical nurses, estheticians and medical assistants |
+
+The supervisor, for hair removal and for other nonablative procedures alike, must have "an unrestricted license to practice medicine or advanced practice registered nursing" in Utah. In practice that means a physician or an APRN, such as a nurse practitioner, oversees the work.
+
+Why does this matter for a website? Because clients increasingly read provider pages before they book, and they notice when titles are vague. "Our expert team" tells them nothing. "Treatments are performed by our registered nurses and master esthetician under the supervision of Dr. Lee, a Utah-licensed physician" tells them exactly what Utah’s law is about, and it is something your medical director can check line by line.
+
+> **Tip:** Put each person’s license type next to their name everywhere it appears: the team page, treatment pages, photo captions and the booking screen. Clients shouldn’t have to guess whether "Sam" is a nurse or an esthetician.
+
+## What do Utah’s supervision levels mean for your provider pages?
+
+The statute defines three levels of supervision, and they are worth understanding before you write a single sentence about "medical oversight."
+
+- **Direct supervision** means the supervisor "is present and available for a face-to-face communication with the supervisee."
+- **General supervision** means the supervisor has authorized the procedure for the patient, "is available in a timely and appropriate manner in person to evaluate and initiate care for a patient with a suspected adverse reaction or complication," and "is located within 60 minutes or 60 miles of the cosmetic medical facility."
+- **Indirect supervision** means the supervisor "has given written instructions" and "is present within the cosmetic medical facility."
+
+Which level applies depends on who is performing the procedure and what it is, and that is a clinical and legal question for your medical director. The website’s job is simpler: don’t claim more than is true. If your supervising physician is usually at another clinic across the valley, a page saying "a doctor is on site for every treatment" would mislead clients. If your nurse practitioner is in the building whenever injections are done, saying so is a real point of difference worth putting on the injectables page.
+
+A useful habit is to write one short "Who supervises your care" paragraph, have the medical director approve it, and reuse it word for word on each treatment page. Consistency matters more than clever wording here.
+
+## What must a Utah med spa post and hand to patients?
+
+Subsection (4) of 58-1-506 sets out notice requirements that apply at the facility, and the website can support every one of them:
+
+1. "the supervisor’s name is prominently posted at the cosmetic medical facility identifying the supervisor"
+2. "a copy of the supervisor’s license is displayed on the wall of the cosmetic medical facility"
+3. the patient receives written information with the name and licensing information of the supervisor and of the person performing the procedure
+4. "the patient is provided with a telephone number that is answered within 24 hours for follow-up communication"
+
+The statute adds that "Failure to comply with the provisions of this section is unprofessional conduct."
+
+The law asks for these things at the facility and on paper, not on a website. But a site that mirrors them is more trustworthy and less work to keep straight. Name the supervising physician or APRN on the team page, with their license type and a link to Utah’s license lookup through the Division of Professional Licensing. Publish the after-care phone number on every treatment page and in the booking confirmation, and make sure it really is answered within a day. If the written provider information you hand out says "Jordan Miles, RN," the website should say the same.
+
+![A provider wearing tinted laser safety glasses treats a client’s forearm with a handheld laser device in a clinic room](https://images.unsplash.com/photo-1785861433534-8cd4c7b994fa?auto=format&fit=crop&w=1200&q=75)
+
+## How should laser hair removal pages describe the hair removal review?
+
+Laser hair removal is often a med spa’s most searched treatment, and Utah adds a step before it. For a nonablative hair removal procedure, the supervisor must "conduct a hair removal review, or delegate the hair removal review to a member of delegation group A, of the patient prior to initiating treatment or a series of treatments."
+
+The statute defines that review as "conducting an in-person, face-to-face interview of a patient based on the responses provided by the patient to a detailed medical history assessment that was prepared by the supervisor," evaluating for contraindications, and getting clearance from the supervisor before starting if the patient’s history raises a concern.
+
+That is good material for a treatment page, because it answers a question clients have anyway: "What happens at my first appointment?" A clear laser hair removal page might say:
+
+- what the first visit involves, including a medical history form and a face-to-face review before any treatment
+- who does the review and who supervises it, by title
+- why some people may need clearance first, such as certain medications or skin conditions, in general terms your provider approves
+- how many sessions are typical, phrased as a range your provider stands behind, with a note that results vary
+- the after-care number and what to expect afterward
+
+Don’t promise that anyone can book and be treated the same day if your process doesn’t allow it. A page that sets the right expectation prevents the frustrated client who arrives expecting treatment and leaves with a form.
+
+Utah’s rule [R156-1-506](https://www.law.cornell.edu/regulations/utah/Utah-Admin-Code-R156-1-506) sets out what the 80 hours of documented education and experience required under the statute must cover, from skin physiology and laser physics to recognizing complications, plus current CPR certification from listed providers. You don’t need to publish anyone’s training hours, but if your team page mentions training, keep it specific and true.
+
+## What could change for Utah med spas in 2027?
+
+Watch HB 23, "Professional Licensing Modifications," sponsored by Rep. Katy Hall for the 2027 General Session ([bill page](https://le.utah.gov/~2027/bills/static/HB0023.html)). The introduced text notes that the Business and Labor Interim Committee recommended it. As introduced, it would:
+
+- repeal section 58-1-506 and replace it with a new framework, with sections marked effective May 5, 2027
+- define a "medical spa" as "a facility that offers a minor cosmetic medical procedure, a cosmetic injection, or a wellness injection"
+- create "responsible cosmetic medical practitioners" (physicians, APRNs and qualifying PAs) and "qualified cosmetic practitioners," and limit cosmetic injections and wellness injections to registered nurses among the delegated group
+- define "wellness injection" broadly, covering fluids, nutrients, vitamins, hormones and peptides by intravenous and other routes
+- say that a facility "may not advertise itself as a "medical spa," "med spa," "medical wellness clinic," or other related term" unless it meets the definition
+
+You can read the full introduced text in the [HB 23 PDF](https://le.utah.gov/Session/2027/bills/introduced/HB0023.pdf). It is a proposal. It may change in committee, pass in a different form or not pass at all, so don’t rewrite your site around it yet. What you can do now:
+
+1. **Keep supervision wording in one place** so you can update every page at once if the law changes.
+2. **Make sure your use of "med spa" is defensible** under today’s law and would be under the bill as written, if you offer the services it describes.
+3. **List IV and vitamin injection services accurately,** with who administers them, because that is the area the bill would tighten most.
+4. **Date your provider and supervision section,** so returning clients and your own team can see when it was last reviewed.
+
+## How do Salt Lake City clients choose a med spa online?
+
+They compare, carefully. A client deciding between three spas reads treatment pages, looks at provider credentials, checks prices if they are published and reads reviews. What helps a Salt Lake City spa stand out is usually the boring, honest detail:
+
+- **Prices or starting prices** for common treatments, if you are willing to publish them, with what is included.
+- **Real photos of your rooms and team,** not stock spa images.
+- **Treatment pages that answer the first-visit question** for each service.
+- **Parking and access.** If you are downtown, say where to park. If you are in a strip center, say which entrance.
+- **Hours that fit working clients,** stated plainly, with evening or weekend appointments only if you really offer them.
+- **A booking path that works on a phone** in two or three taps, with a consultation option for people who aren’t sure what they want.
+
+If your team includes people who consult in Spanish or another language, say so on the contact page and translate the key pages properly, connected the way Google’s [localized versions guidance](${HREFLANG}) describes. Only offer it if the person is actually available when clients book.
+
+Thinking about whether your current site does this? A [free redesign](/redesign) shows your own treatments and photos rebuilt with provider titles and a clear supervision section, so you can compare before deciding.
+
+## How should a Salt Lake City med spa set up Google Business Profile?
+
+A med spa usually serves clients at its own address, so it should show that address on its profile. Use the spa’s real name. Google’s [Business Profile guidelines](${GBP_GUIDELINES}) say "Including unnecessary information in your business name isn’t permitted," so leave treatment keywords and taglines out of the name.
+
+The guidelines treat doctors as individual practitioners who may have their own profiles, but "A practitioner shouldn’t have multiple Business Profiles to cover all of their specializations," and "Support staff should not create their own Business Profiles." If your supervising physician has a separate practice, their profile belongs to that practice, not to a second listing at your spa.
+
+Google says local results are based mainly on [relevance, distance and prominence](${LOCAL_RANKING}). You can’t change distance, but you can make the profile relevant with accurate categories and services, and help prominence with complete information, photos of your real space and reviews earned honestly. Link the profile to your home page or a location page whose address, phone and hours match exactly.
+
+![A bright white treatment room with a padded bed, a vanity mirror, shelves of skincare products and a device cart](https://images.unsplash.com/photo-1595871151608-bc7abd1caca3?auto=format&fit=crop&w=1200&q=75)
+
+## How should you handle reviews and before-and-after photos?
+
+With the same honesty the statute asks for elsewhere. The FTC’s [rule on consumer reviews and testimonials](https://www.ecfr.gov/current/title-16/chapter-I/subchapter-D/part-465) bars businesses from creating or buying fake reviews, among other practices. Ask real clients for reviews, never write or edit them, and never offer a discount for a positive one.
+
+Before-and-after photos need the client’s written permission and should be real, unretouched results of the treatment named, by your own team. Say which treatment, how many sessions, and how long after the last one the photo was taken. A caption like "Results vary from person to person" beside the photos, not only in the footer, keeps expectations honest. If a photo shows a combination of treatments, say so.
+
+Keep medical details out of web forms. A consultation form should ask what the client is interested in and how to reach them, and leave health history for the secure intake you do in person.
+
+## What pages should a Salt Lake City med spa website have?
+
+- **Home.** What you offer, where you are, who supervises care, and a booking button above the fold.
+- **One page per main treatment.** Injectables, laser hair removal, skin treatments, IV services if you offer them. Each with the first-visit process, who performs it, a results-vary note and after-care.
+- **Team and supervision.** Every provider with their license type, and the supervising physician or APRN named, matching what is posted in the clinic.
+- **Prices or starting prices,** if you publish them.
+- **Results gallery** with captions and permissions.
+- **Location and parking.**
+- **Booking and consultation.**
+- **After-care,** with the follow-up phone number.
+
+A single location page is enough for a single location. Don’t build pages for every Wasatch Front suburb with the same text and a new name; Google’s [spam policies](${SPAM}) treat that as doorway abuse.
+
+## Salt Lake City med spa website checklist
+
+- [ ] License type beside every provider’s name, everywhere it appears
+- [ ] The supervising physician or APRN named, matching the name posted in the clinic
+- [ ] Supervision described accurately, with no claim of an on-site doctor unless true
+- [ ] The follow-up phone number on every treatment page, answered within 24 hours
+- [ ] A laser hair removal page that explains the hair removal review before treatment
+- [ ] IV and vitamin injection services listed with who administers them
+- [ ] Supervision wording kept in one reusable block, dated, ready for HB 23 if it passes
+- [ ] Real before-and-after photos with permission, captions and a results-vary note
+- [ ] No medical details collected in the website form
+- [ ] Google Business Profile under the spa’s real name, matching the site’s address, phone and hours
+- [ ] Fast pages on a phone
+
+## How SaySites builds a Salt Lake City med spa website
+
+SaySites is a website builder for small businesses, and med spas are one of the businesses it is designed for. A SaySites med spa site gives each treatment its own page, a team page with room for every provider’s title and license, a results gallery with captions, a location page and a consultation form that asks which treatment the client is interested in, whether they have had it before and the best time to talk. The form tells clients not to include medical details, every page carries a results-vary and not-medical-advice note in the footer, and each request lands in your Leads list. Every page has to pass a 95+ speed check before it goes live.
+
+You make changes by saying them: "add 'Registered Nurse' after Jordan’s name on every page," "add a paragraph to the laser page about the hair removal review," or "put our after-care number on every treatment page." Each change waits as a draft until you approve it, so your medical director can read every word first. Credentials, prices, photos and reviews come only from you; SaySites never invents them and never promises rankings or a number of bookings.
+
+The Site plan is $15 a month, hosting included. See how med spa sites are built on [websites for med spas](/websites-for/med-spas) and compare plans on the [pricing page](/pricing). [Start a 7-day free trial](/signup) and have your supervision section written this week, or [get a free redesign](/redesign) of your current site first.
+
+Related reading: how an [Atlanta med spa website](/blog/atlanta-med-spa-website-design) handles Georgia’s laser rules, what a [Scottsdale med spa website](/blog/scottsdale-med-spa-website-design) must show under Arizona law, and the full [med spa website checklist](/blog/med-spa-website-checklist).`,
+    faq: [
+      { q: 'Who can perform cosmetic laser treatments at a Utah med spa?', a: 'Under Utah Code 58-1-506, delegation group A (physician assistants, registered nurses, master estheticians and, for laser hair removal, electrologists) and delegation group B (practical nurses, estheticians and medical assistants) may perform nonablative procedures under supervision. The supervisor must hold an unrestricted Utah license to practice medicine or advanced practice registered nursing. Which level of supervision applies is a question for your medical director.' },
+      { q: 'Does a Utah med spa have to name its supervising doctor?', a: 'At the facility, yes. Section 58-1-506(4) requires the supervisor’s name to be prominently posted, a copy of their license displayed on the wall, and written information given to each patient naming the supervisor and the person doing the procedure. The website isn’t named in the statute, but naming the same supervisor online keeps everything consistent.' },
+      { q: 'What is a hair removal review in Utah?', a: 'Before nonablative laser hair removal, Utah law requires an in-person, face-to-face interview of the patient based on a detailed medical history assessment the supervisor prepared, an evaluation for contraindications, and clearance from the supervisor if the history raises concerns. The supervisor may delegate the review to a member of delegation group A. Treatment pages should explain this first-visit step.' },
+      { q: 'What does general supervision mean for a Utah med spa?', a: 'Utah Code 58-1-506 defines general supervision as the supervisor having authorized the procedure for the patient, being available in a timely way in person to evaluate and start care for a suspected complication, and being located within 60 minutes or 60 miles of the facility. A website should not suggest a doctor is on site unless that is true.' },
+      { q: 'Is Utah changing its med spa laws in 2027?', a: 'Possibly. HB 23, introduced for the 2027 General Session and recommended by the Business and Labor Interim Committee, would repeal section 58-1-506, define a medical spa, limit cosmetic and wellness injections to registered nurses among delegated providers, and restrict who may advertise as a med spa. It is a proposal, so check its status before changing your site.' },
+      { q: 'Should a Salt Lake City med spa publish prices on its website?', a: 'It helps clients compare, and many spas publish starting prices for common treatments with a note on what is included. No Utah rule cited here requires it. If you publish prices, keep them current, explain what affects the final cost and make sure any discount or package terms on the page match what staff will honor.' },
+      { q: 'How much does a SaySites website for a med spa cost?', a: 'The Site plan is $15 a month with hosting included, after a 7-day free trial. It includes a page per treatment, a team page with provider titles, a results gallery with captions, a consultation form that keeps medical details out and feeds a Leads list, and a 95+ speed check on every page. You can request a free redesign preview first.' },
+    ],
+    about: ['Utah cosmetic medical procedure supervision', 'Med spa websites', 'Utah HB 23 (2027)', 'Salt Lake City, Utah'],
+    published: '2026-12-23',
+    status: 'published',
+  },
   // The pillar guides, one a day after these (lib/articles-pillars).
   ...PILLAR_ARTICLES,
 ]
