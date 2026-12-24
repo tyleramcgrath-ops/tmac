@@ -22596,6 +22596,337 @@ Related reading: how an [Atlanta med spa website](/blog/atlanta-med-spa-website-
     published: '2026-12-23',
     status: 'published',
   },
+  {
+    slug: 'whistleblower-lawyer-website',
+    title: 'Whistleblower Lawyer Website: Earn Trust Before the Tip',
+    description: 'How to build a whistleblower lawyer website: qui tam seal rules, SEC and IRS award programs, retaliation deadlines, confidential intake and honest result pages.',
+    kind: 'guide',
+    summary: [
+      'A whistleblower lawyer website is read by someone taking a career risk. It should explain confidentiality first, then the programs, then what happens after the first call.',
+      'Each program works differently: False Claims Act cases are filed under seal for at least 60 days (31 U.S.C. 3730(b)(2)), the SEC pays 10% to 30% when sanctions top $1 million, and the IRS generally pays 15% to 30% of proceeds collected.',
+      'Retaliation deadlines can be very short. Some OSHA-handled statutes give a worker 30 days to file, so a retaliation page should say so plainly and be dated.',
+      'Intake should collect as little as possible. Ask for a way to reach the person safely, never ask for documents through a web form, and explain that the site itself is not confidential advice.',
+      'Never publish case names, award amounts or client stories you cannot support. Sealed cases cannot be talked about, and Rule 7.1 bars misleading communications.',
+    ],
+    hero: { src: 'https://images.unsplash.com/photo-1636652968964-22026624a69a?auto=format&fit=crop&w=1600&h=1000&q=75', alt: 'Tall fluted stone columns and wide steps of a government building, framed by orange autumn leaves' },
+    body: `A whistleblower lawyer website has one job before any other: convince a nervous person that it is safe to make contact. The reader may be a compliance analyst who has seen billing records that don’t add up, a nurse who was told to code visits a certain way, or an accountant who thinks the numbers sent to investors are wrong. They are usually still employed, often searching on a personal phone late at night, and worried that the act of calling a lawyer could cost them their job. A site that answers "is this confidential, which program fits my situation, and what happens next?" in calm, specific language is the one that gets the call.
+
+This guide covers what whistleblower clients need to read, how to explain the False Claims Act, SEC and IRS programs accurately, how to write about retaliation deadlines, and how to build intake, result pages and local search for a practice that often works nationally. Every rule below links to its source, checked on the day this was published. It is general information for law firms, not legal advice, and your own bar is the authority on your advertising.
+
+## Who reads a whistleblower lawyer website?
+
+Almost always an insider. The person has information about fraud at their own employer, a contractor, a hospital or a public company, and they are deciding whether to do anything about it. Their questions tend to come in this order:
+
+1. **Can anyone find out I contacted a lawyer?** This comes before everything else, including money.
+2. **Do I even have something?** Is what I saw fraud on the government, a securities violation, tax fraud, or just bad management?
+3. **Which program applies?** False Claims Act, SEC, IRS, or a retaliation complaint?
+4. **What could happen to me?** Firing, being frozen out, being sued by the company.
+5. **What does it cost and how long does it take?**
+
+Google’s guidance on [helpful, people-first content](${HELPFUL}) asks whether a page was "created primarily for people," and it is a useful test here. A whistleblower page written to rank for "qui tam lawyer near me" usually repeats the same three sentences about large awards. A page written by a lawyer who has walked insiders through these decisions answers the questions above in that order, with the statutes linked, and it reads completely differently.
+
+## How should the site talk about confidentiality?
+
+First, and precisely. Vague promises ("your secret is safe with us") are worse than useless, because the honest answer depends on the program. A good confidentiality page separates three things:
+
+- **The firm’s duty.** Conversations with a prospective client carry duties even if the firm is never hired. The ABA Model Rules cover this in Rule 1.18, Duties to Prospective Client (listed in the [ABA Model Rules table of contents](https://americanbar.org/groups/professional_responsibility/publications/model_rules_of_professional_conduct/model_rules_of_professional_conduct_table_of_contents)); your state’s version is the one that applies. Say what that means in plain words.
+- **What each agency promises.** The SEC says it "treats all tips, complaints and referrals as confidential and nonpublic" ([SEC, submitting a whistleblower tip](https://www.sec.gov/whistleblower/submit-a-tip)). Its rule also says the Commission will not disclose information that could reveal a whistleblower’s identity, subject to listed exceptions ([17 CFR 240.21F-7](https://www.law.cornell.edu/cfr/text/17/240.21F-7)).
+- **What isn’t confidential.** OSHA states that "a whistleblower complaint filed with OSHA cannot be filed anonymously" ([whistleblowers.gov](https://www.whistleblowers.gov/complaint_page)). A retaliation claim, by its nature, names the employer and the worker. Saying this up front builds more trust than pretending every route is anonymous.
+
+![A woman in glasses reviews a document at a desk with a laptop and potted plant beside her](https://images.unsplash.com/photo-1758876201660-103984519266?auto=format&fit=crop&w=1400&h=900&q=75)
+
+> **Tip:** Put a short line above every contact form: "Use a personal device and personal email, not your employer’s." It is practical advice your intake team will give anyway, and seeing it on the page tells the reader the firm has thought about their situation.
+
+## How do you explain the False Claims Act and qui tam cases?
+
+Most whistleblower firms handle False Claims Act cases, where a private person (the relator) files suit on behalf of the United States against someone who defrauded a federal program. The statute is [31 U.S.C. 3730](https://uscode.house.gov/us/usc/t31/s3730/), and a few of its rules shape what your website can and should say.
+
+**The seal.** The complaint is filed in camera and "shall remain under seal for at least 60 days," and it "shall not be served on the defendant until the court so orders" (3730(b)(2)). The government can ask the court for more time for good cause, and the Justice Department’s own manual notes that extensions should not be granted automatically ([DOJ Criminal Resource Manual 932](https://www.justice.gov/jm/criminal-resource-manual-932-provisions-handling-qui-tam-suits-filed-under-false-claims-act)). For the website, this explains two things a client needs to hear: why the case may be quiet for a long time, and why the firm will not talk about it publicly.
+
+**The relator’s share.** If the government proceeds with the case, the relator receives "at least 15 percent but not more than 25 percent" of the proceeds; if it does not, the range is "not less than 25 percent and not more than 30 percent" (3730(d)). Cases built mainly on information that was already public can be capped at 10%. State the ranges with the statute linked, and say plainly that there is no award unless money is recovered.
+
+**The public disclosure bar.** Courts must dismiss certain cases based on allegations already publicly disclosed, unless the relator is an "original source" (3730(e)(4)). This is the reason many firms ask, early, whether the information has appeared in the news or in a government report. A short paragraph explaining why you ask that question makes the intake call smoother.
+
+**Retaliation.** Section 3730(h) protects employees, contractors and agents who are fired or harassed for lawful acts in furtherance of a False Claims Act case, with relief that includes "2 times the amount of back pay," and the action "may not be brought more than 3 years after the date when the retaliation occurred."
+
+A practical layout for this content is one main qui tam page that covers the seal, the share and the public disclosure question, plus separate pages only where your practice really differs, such as health care billing fraud or government contracting fraud. Don’t publish a page for every type of fraud you can name. Google’s [spam policies](${SPAM}) describe scaled, near-duplicate pages made to catch searches as a problem, and readers notice them too.
+
+## How should the site describe the SEC and IRS programs?
+
+Briefly, accurately and with the agency’s own page linked, because these programs change and clients will compare your summary against the official one.
+
+| Program | What it pays | Key condition | Source |
+|---|---|---|---|
+| SEC Whistleblower Program | Between 10% and 30% of the money collected | An enforcement action in which over $1 million in sanctions is ordered | [SEC whistleblower program](https://www.sec.gov/whistleblower) |
+| IRS Whistleblower Office | Generally 15% to 30% of proceeds collected and attributable to the information | Section 7623(b) awards apply where disputed proceeds exceed $2,000,000 | [IRS Whistleblower Office](https://www.irs.gov/compliance/whistleblower-office) |
+| False Claims Act (qui tam) | 15% to 25% if the government proceeds, 25% to 30% if not | The case recovers money for the United States | [31 U.S.C. 3730(d)](https://uscode.house.gov/us/usc/t31/s3730/) |
+
+Two SEC details are worth their own short sections because they are exactly what a nervous tipster wants to know.
+
+**Anonymous tips need a lawyer.** The SEC rule says "You may submit information to the Commission anonymously," but to be eligible for an award as an anonymous whistleblower you must have an attorney represent you, and that attorney’s contact information goes in with the submission. Before any award is paid, you must disclose your identity ([17 CFR 240.21F-7(b)](https://www.law.cornell.edu/cfr/text/17/240.21F-7)). For a securities whistleblower firm, this is the clearest possible reason to call a lawyer before filing, and the website should say it in those terms.
+
+**There is an award deadline.** The SEC says that once a Notice of Covered Action is posted, whistleblowers have 90 calendar days to apply for an award ([SEC whistleblower program](https://www.sec.gov/whistleblower)). A former client who tipped years ago may not know this, so a sentence on your SEC page can matter.
+
+The SEC also explains the mechanics: tips go through its online TCR portal or on a Form TCR by mail or fax, and the online route gives a submission number ([SEC, submitting a tip](https://www.sec.gov/whistleblower/submit-a-tip)). Your page doesn’t need to repeat every step. It should explain what the firm does differently, such as organizing the evidence and drafting the submission, and link the official page for the rest.
+
+## What should a retaliation page say about deadlines?
+
+The truth, which is that some deadlines are startlingly short. OSHA says it administers "more than 20 whistleblower statutes," and the filing windows vary. Complaints under section 11(c) of the OSH Act and several environmental laws must be filed within 30 days of the adverse action; others allow 60, 90 or 180 days, including 180 days under the Sarbanes-Oxley Act ([whistleblowers.gov, how to file](https://www.whistleblowers.gov/complaint_page)). OSHA lists online filing as the preferred method, along with phone, mail, fax, email or a visit to an office.
+
+A good retaliation page does four things:
+
+1. **Leads with the warning.** "Some retaliation complaints must be filed within 30 days" belongs near the top, not in the fourth paragraph.
+2. **Shows the ranges, with the source.** A small table of the statutes your firm handles and their deadlines, linked to OSHA’s page and dated, is more useful than a long essay.
+3. **Separates retaliation from the underlying fraud.** A worker can have a retaliation claim, a qui tam case, an SEC tip, or several at once. Say which ones the firm handles together.
+4. **Gives a fast path.** If the person was fired this week, the page should make calling or requesting a call the obvious next step.
+
+> **Watch out:** Deadlines change when laws change. Put "Reviewed on [date]" under any deadline table and review it on a schedule. A wrong date on a retaliation page can do real harm.
+
+## How do you build intake for people who can’t afford to be found out?
+
+Intake is where most whistleblower sites fail. A long form that asks for the company name, the scheme and a document upload is exactly what a cautious insider will not fill in. Better intake looks like this:
+
+- **Ask for less.** A name or initials, a safe phone number or personal email, the best time to call, and one optional line: "Which program are you asking about, if you know?" Leave the company name out of the first contact entirely unless your conflicts process needs it, and if it does, explain why.
+- **Never ask for documents online.** Say plainly that the firm will explain how to share evidence safely after the first conversation, and that the person should not take materials they are not allowed to have. Your lawyers can say this better than any form can.
+- **Explain what happens next.** "A lawyer, not a call center, will call you within one business day. We will ask about your role, what you saw and whether it has been made public. Nothing is filed without your approval." Only write what is true of your firm.
+- **Keep the disclaimer human.** A short note that the website is general information and that contacting the firm does not by itself create an attorney-client relationship is standard. Write it in plain words, not as a wall of legal text.
+
+![Hands typing on a dark laptop at a round wooden table, with a phone and reading glasses nearby](https://images.unsplash.com/photo-1701760171744-76341b6a76b4?auto=format&fit=crop&w=1400&h=900&q=75)
+
+Also think about the person’s browsing. A plain, fast site with no pop-ups, no chat bubble that opens on its own and no third-party tracking scripts is better for this reader in every way. If you use analytics, say so in a privacy notice written for a human.
+
+## What can you say about results and awards?
+
+Less than in most practice areas, and the reasons should be on your site. Rule 7.1 in every jurisdiction’s version of the ethics rules says, as the [D.C. Bar’s Rule 7.1](https://dcbar.org/for-lawyers/legal-ethics/rules-of-professional-conduct/information-about-legal-services/communications-concerning-a-lawyer%E2%80%99s-services) puts it, "A lawyer shall not make a false or misleading communication about the lawyer or the lawyer’s services." Check your own state bar’s rules on past results, disclaimers and client testimonials, because they differ.
+
+Whistleblower work adds two complications:
+
+- **Sealed and confidential matters can’t be described.** A qui tam case under seal cannot be announced, and many clients never want their name connected to a case even after it is unsealed. Don’t publish anything about a matter without the client’s written consent and a check that nothing is still sealed.
+- **Big public numbers invite misleading impressions.** Agency press releases about record awards are public, but repeating them on your homepage can suggest a typical outcome. If you mention a past result, give the context your rules require and avoid implying it predicts anyone else’s case.
+
+What you can show freely is how the firm works: who handles the case, how long the seal period can last, how the firm communicates while nothing seems to be happening, and how fees work. Write the fee page clearly. If your fee is contingent on an award, say what percentage of what, who pays costs and what happens if there is no recovery. Clients who understand the fee before the first call are calmer clients.
+
+If your current site leads with award headlines and a long form, SaySites can show you a calmer version built from your own content. [Request a free redesign preview](/redesign) and compare the two side by side.
+
+## Should a whistleblower firm worry about local search?
+
+Yes, even if the practice is national. Many whistleblower clients still search with a place in mind, especially for retaliation, because they want someone who knows their state’s employment law and local courts. Google says local results are based mainly on relevance, distance and prominence ([how Google ranks local results](${LOCAL_RANKING})).
+
+Practical steps:
+
+- **List real offices only.** A Google Business Profile needs a real location staffed during business hours. Google’s [guidelines](${GBP_GUIDELINES}) don’t allow virtual offices or mailboxes as storefronts. If you meet clients in two cities, those can be two profiles; a conference room you rent once a year is not.
+- **Make one page per real office.** Each office page should say which courts and agencies the lawyers there actually work with, and who the lawyers are. Don’t generate a page for every state you have ever filed in.
+- **Ask for reviews the right way.** Google’s [review guidance](${REVIEW_TIPS}) allows asking every client for a review, but whistleblower clients often can’t leave one without revealing themselves. Never pressure them, and never post reviews that didn’t come from real clients.
+- **Use structured data that matches the page.** Mark the firm as a LegalService and each lawyer as a Person, using only facts visible on the page, as Google’s [local business structured data guide](${LOCAL_SD}) describes.
+
+## What pages should a whistleblower lawyer website have?
+
+A focused site usually needs fewer pages than a general practice, but each one has to be thorough.
+
+- **Home page:** who you represent, the programs you handle, a confidentiality statement and one clear way to make contact.
+- **Confidentiality and first steps:** what the firm keeps private, what each agency promises, what isn’t anonymous, and how to contact you safely.
+- **False Claims Act / qui tam:** the seal, the relator share, original source questions and retaliation protection under 3730(h).
+- **SEC whistleblower:** the award range, the $1 million sanctions threshold, anonymous filing through counsel and the 90-day award application window.
+- **IRS whistleblower:** the 15% to 30% range and the $2 million threshold for section 7623(b) awards.
+- **Retaliation:** a dated deadline table and a fast path to a call.
+- **Fees:** exactly how you are paid.
+- **Attorneys:** real bios with bar admissions, prior government or compliance experience if true, and nothing you can’t back up.
+- **Contact:** the short intake form, the phone number and office addresses.
+
+## Whistleblower website checklist
+
+- [ ] Confidentiality is explained before awards, with each agency’s rule linked
+- [ ] The site tells people what is not anonymous, including OSHA complaints
+- [ ] The qui tam page explains the 60-day minimum seal and why the firm can’t discuss sealed cases
+- [ ] Award ranges for the FCA, SEC and IRS programs are stated with the official source linked
+- [ ] The SEC page explains that anonymous award claims require an attorney
+- [ ] Retaliation deadlines are in a dated table, with the 30-day statutes called out
+- [ ] Intake asks for the minimum and never asks for documents
+- [ ] A note suggests using a personal device and personal email
+- [ ] No pop-ups, auto-opening chat or unnecessary third-party scripts
+- [ ] Results are described only with client consent, only when unsealed and only with required disclaimers
+- [ ] Fees are explained in plain words
+- [ ] Business Profiles exist only for real, staffed offices
+- [ ] Structured data describes only what the page shows
+
+## How SaySites builds a whistleblower lawyer website
+
+SaySites is a website builder for small businesses with a plan made for law firms. A whistleblower practice on SaySites starts with practice area pages, attorney profiles with room for every bar admission, a fees page and a contact page with a request form. You choose the form’s questions, so it can ask for only a name, a safe phone number or email and an optional program, and requests land in a Leads list your staff works from. Every page carries the attorney advertising and "not legal advice" notice in the footer, search engines read the firm as a LegalService and each lawyer as a Person through structured data that only describes what the page shows, and no page goes live until it passes a 95+ speed check.
+
+Changes happen by asking in plain words: "add a dated table of OSHA retaliation deadlines to the retaliation page," "add a line above the form telling people to use a personal device," or "move the confidentiality section above the award ranges." Each change waits as a draft until a lawyer approves it. SaySites never writes results, reviews or credentials you didn’t give it, and it never promises rankings or a number of cases.
+
+The Law Firm Starter plan is $79 a month, hosting included. See how firm sites are put together on [websites for law firms](/websites-for/law-firms) and compare plans on the [pricing page](/pricing). If you already have a site, [request a free redesign](/redesign) to see your own content rebuilt with confidentiality first. Or [start a 7-day free trial](/signup) and have your qui tam and retaliation pages drafted this week.
+
+Related reading: what an [employment lawyer website](/blog/employment-lawyer-website) needs for workplace claims, how a [tax attorney website](/blog/tax-attorney-website) explains IRS matters, and the full [law firm website checklist](/blog/law-firm-website-checklist).`,
+    faq: [
+      { q: 'What should a whistleblower lawyer website explain first?', a: 'Confidentiality. Visitors are usually still employed and worried about being found out, so the site should explain what the firm keeps private, what each agency promises, and which routes are not anonymous, such as OSHA retaliation complaints, before it talks about awards. Then explain the programs the firm handles and exactly what happens after someone makes contact.' },
+      { q: 'How long does a qui tam complaint stay under seal?', a: 'Under 31 U.S.C. 3730(b)(2), a False Claims Act complaint is filed in camera and stays under seal for at least 60 days, and it is not served on the defendant until the court orders it. The government can ask for extensions for good cause, so seal periods are often longer. A website should explain this so clients expect a quiet stretch.' },
+      { q: 'How much can a False Claims Act whistleblower receive?', a: 'Under 31 U.S.C. 3730(d), the relator receives at least 15% and no more than 25% of the proceeds if the government proceeds with the case, and at least 25% and no more than 30% if it does not. Cases based mainly on publicly disclosed information can be capped at 10%. There is no award unless money is actually recovered.' },
+      { q: 'Can someone report to the SEC anonymously?', a: 'Yes. SEC Rule 21F-7 allows anonymous submissions, but a whistleblower who wants to be eligible for an award while anonymous must be represented by an attorney, whose contact details go in with the tip. Before any award is paid, the whistleblower must disclose their identity to the SEC. That is a strong reason to explain the rule on your website.' },
+      { q: 'How short are whistleblower retaliation deadlines?', a: 'Some are very short. OSHA says complaints under section 11(c) of the OSH Act and several environmental laws must be filed within 30 days of the adverse action. Other statutes it handles allow 60, 90 or 180 days, including 180 days under Sarbanes-Oxley. A retaliation page should show the deadlines in a dated table and link OSHA’s filing page.' },
+      { q: 'Should a whistleblower intake form ask for documents?', a: 'No. Keep the first contact to a name or initials, a safe phone number or personal email, a good time to call and an optional program. Explain that a lawyer will discuss how to share evidence safely after the first conversation. Asking for uploads or company details online discourages cautious insiders and can create problems the lawyer would rather avoid.' },
+      { q: 'How much does a SaySites website for a whistleblower firm cost?', a: 'The Law Firm Starter plan is $79 a month after a 7-day free trial. It includes practice area pages, attorney profiles, a fees page, a request form with your own questions feeding a Leads list, LegalService and Person structured data, an attorney advertising notice in the footer and a 95+ speed check on every page. A free redesign preview is available too.' },
+    ],
+    about: ['Whistleblower law firm websites', 'False Claims Act qui tam cases', 'SEC Whistleblower Program', 'Whistleblower retaliation'],
+    published: '2026-12-24',
+    status: 'published',
+  },
+  {
+    slug: 'louisville-hvac-website-design',
+    title: 'Louisville HVAC Websites: Kentucky License and Permit Rules',
+    description: 'How to build a Louisville HVAC website: Kentucky’s license number rule for ads, who pulls permits, Louisville Metro and Jeffersontown inspections, local search.',
+    kind: 'guide',
+    summary: [
+      'Kentucky law says a master HVAC contractor’s license number must appear in all advertising and on every work vehicle (KRS 198B.670). Put it in your website footer and on every service page.',
+      'Vehicles need the number in letters at least 3 inches high (815 KAR 2:030), so your truck photos and your website should show the same number.',
+      'Under 815 KAR 8:070, HVAC installation permits go only to licensed master HVAC contractors, before installation. Explaining who pulls the permit answers a question every homeowner has.',
+      'Louisville Metro runs its own HVAC inspections, but the City of Jeffersontown has its own HVAC staff, so a service area page should not assume one office covers all of Jefferson County.',
+      'About 12% of Jefferson County residents speak a language other than English at home, so a Spanish or other language page is worth considering if your team can serve those customers.',
+    ],
+    hero: { src: 'https://images.unsplash.com/photo-1746895396781-fa22a20f4f63?auto=format&fit=crop&w=1600&h=1000&q=75', alt: 'The Louisville skyline seen across the calm Ohio River, with two geese swimming in the foreground' },
+    body: `A Louisville HVAC website has to do something that sites in many other states don’t: show a Kentucky master HVAC contractor license number wherever the business advertises. Kentucky writes that into its statute, and it ties directly into who can pull an installation permit and who inspects the work. Get those details right on your site and a homeowner comparing three companies can see, in a few seconds, that you are licensed, that you handle the permit, and that you know how inspections work in their part of the county.
+
+This guide covers Kentucky’s license number rules for advertising and vehicles, the state permit rules, how inspections split between Louisville Metro and Jeffersontown, how people in Louisville search for heating and cooling help, and what pages a Louisville HVAC site should have. Every rule below links to its source, checked on the day this was published. It is general information, not legal advice; the Kentucky Department of Housing, Buildings and Construction and your own advisers have the final word.
+
+## Does a Louisville HVAC website have to show a license number?
+
+Yes, and it is one of the clearest rules of its kind. [KRS 198B.670](https://codes.findlaw.com/ky/title-xvii-economic-security-and-public-welfare/ky-rev-st-sect-198b-670/) says "No person shall advertise as or claim to be a master heating, ventilation, and air conditioning contractor, unless that person is licensed" by the department, and it requires the license number to appear in all advertising and on all vehicles used for HVAC contracting work.
+
+The statute doesn’t list websites by name, but a website that offers your HVAC services is advertising by any ordinary reading, and putting the number there costs nothing. The safe, simple approach:
+
+- **Footer on every page.** "Kentucky Master HVAC Contractor License #[number]" next to your business name, address and phone.
+- **Service pages.** Repeat it near the request button on installation and replacement pages, where buyers are comparing companies.
+- **A link to verify it.** The department’s eServices menu includes a [License Search and Verification](https://dhbc.ky.gov/newstatic_Info.aspx?static_ID=573) tool. Linking it says, without any boasting, "check us."
+- **Every other ad.** Google Business Profile description, social profiles, yard signs and printed estimates should all carry the same number.
+
+If a master contractor holds the license on behalf of the company, say so in the same words the license uses. Kentucky’s licensing regulation says the master HVAC contractor "shall supervise and be primarily responsible for all HVAC work" ([815 KAR 8:010](https://apps.legislature.ky.gov/law/kar/titles/815/008/010/)), and it describes the license as covering the company when the master represents one. An "About us" page that names the master contractor and explains that role is honest and reassuring.
+
+## What has to be on the trucks, and why does that matter online?
+
+Kentucky’s vehicle rule says each vehicle used by an HVAC business "shall bear the master HVAC contractor’s Kentucky license number," in letters and numbers "not smaller than three (3) inches high," legible and visible on the outside ([815 KAR 2:030](https://www.law.cornell.edu/regulations/kentucky/815-KAR-2-030)). The same regulation sets parallel rules for electrical and plumbing vehicles.
+
+This matters for the website in two ways. First, photos: if your homepage shows a branded van, the license number on it should be readable and should match the one in your footer. A photo of a truck with no number, or an old number, invites exactly the wrong question. Second, consistency: customers in Louisville often see your trucks before they see your site. When the van, the yard sign, the Business Profile and the footer all show the same name and number, the business looks like one well-run company.
+
+![Three gray outdoor air conditioning units mounted high on the white wall of a low commercial building](https://images.unsplash.com/photo-1776860150250-757406c52438?auto=format&fit=crop&w=1400&h=900&q=75)
+
+> **Tip:** Keep your license number in one place in your website settings and pull it into every page from there. When you renew or a new master contractor takes over, one change updates the whole site.
+
+## Who pulls the HVAC permit in Kentucky?
+
+Under the state’s installation permit regulation, [815 KAR 8:070](https://apps.legislature.ky.gov/law/kar/titles/815/008/070/), a permit is required for all new construction installations, for additions that install an additional system, and for existing buildings getting their first system. Application is made "prior to installation," and permits "shall only be issued to a licensed master heating, ventilation, and air conditioning contractor," with a narrow exception for homeowners.
+
+That homeowner exception is narrow indeed: it covers a system in the homeowner’s own legal residence or a home they built for personal use, requires an affidavit, sizing information and a design plan, and says "All the work shall be personally performed by the owner." The regulation also limits a homeowner to one such permit every five years, and says a permit expires six months after it is issued unless the permitted work has begun.
+
+On a website, this turns into three short, useful sentences on your installation page:
+
+1. "We pull the HVAC permit for every installation that needs one, before work starts."
+2. "Kentucky issues installation permits only to licensed master HVAC contractors, so a company that tells you no permit is needed should explain why."
+3. "We schedule the inspection and are there when the inspector comes," if that is true of how you work.
+
+> **Note:** At the time of writing, the department is amending 815 KAR 8:070, so check the current text before you quote fees or deadlines on your site, and put a "Reviewed on" date under anything you quote.
+
+## Who inspects HVAC work in Louisville?
+
+This is where Louisville is more complicated than a company’s service area map suggests. Kentucky lets local governments run their own HVAC programs once the state approves them, with a qualified inspector who is licensed or certified under state law, under three-year agreements ([815 KAR 8:100](https://apps.legislature.ky.gov/law/kar/titles/815/008/100/)). The state keeps jurisdiction over institutional buildings and licensed facilities such as hospitals, nursing homes and day care centers.
+
+In Jefferson County, the department’s own contact sheet lists a Louisville Metro HVAC inspector at 444 South Fifth Street, with a note that it "Excludes the City of Jeffersontown," which has its own HVAC staff ([DHBC, Jefferson County contacts](https://dhbc.ky.gov/Documents/Jefferson%20County.pdf)).
+
+What that means for your website:
+
+- **Don’t promise one process for the whole county.** A homeowner in Jeffersontown and a homeowner in the Highlands may deal with different inspection offices. Your installation page can say "We handle the permit and inspection with Louisville Metro or the City of Jeffersontown, depending on where you live."
+- **Mention commercial and institutional jobs separately.** If you work on medical offices, schools or care facilities, say that state inspection rules can apply and that you plan for them.
+- **Give homeowners a way to check.** The department also offers a [Permit Search and Verification](https://ky.joportal.com/Permit/Search) tool. A line on your FAQ page pointing to it is a small, generous detail.
+
+## How do people in Louisville search for HVAC help?
+
+Mostly the way people search everywhere: by the problem, with the place attached. "AC not cooling," "furnace repair near me," "heat pump replacement Louisville," "HVAC company Jeffersontown." The pages that do well for those searches tend to be specific: one page per service, written around the actual problem, with a clear way to request help.
+
+Two Louisville details are worth building into the site.
+
+**Neighborhoods and nearby cities.** Jefferson County had an estimated 793,881 residents on July 1, 2024 ([Census QuickFacts](https://www.census.gov/quickfacts/jeffersoncountykentucky)), spread across Louisville Metro and small cities inside the county. A service area page that names the areas you actually serve, such as specific neighborhoods and nearby cities, helps customers confirm you come to them. Keep it to places you really go, and don’t create a separate thin page for each one. Google’s [spam policies](${SPAM}) single out doorway pages made to catch local searches without offering anything different.
+
+**Language.** The same Census page shows that 12.0% of Jefferson County residents age 5 and over spoke a language other than English at home in 2019 to 2023, and 9.5% were born outside the United States. If someone on your team can take calls and do estimates in Spanish or another language your customers use, a translated page for your main services, linked from the homepage, tells those customers they will be understood. Google explains how to connect language versions of a page in its [localized versions guide](${HREFLANG}). Don’t add a language page you can’t back up with real service in that language.
+
+## What about customers across the river in Indiana?
+
+Many Louisville HVAC companies also work in Southern Indiana. If you do, say so on your service area page, but don’t assume Kentucky’s licensing and permit rules carry over. Each state and local government sets its own requirements, so check Indiana’s rules and the local building departments where you work, and list any separate license or registration you hold there next to your Kentucky number. A footer that reads "Kentucky Master HVAC License #[number] · [Indiana credential, if any]" is clearer than a vague "licensed and insured."
+
+## How should a Louisville HVAC company set up Google Business Profile?
+
+Most HVAC companies serve customers at their homes rather than at a storefront, which makes them service-area businesses in Google’s terms. Google’s guidance on [service areas](${SERVICE_AREAS}) says such businesses can list the areas they serve and hide their address if they don’t serve customers there. Its [Business Profile guidelines](${GBP_GUIDELINES}) say the business name should match the real-world name, with no added keywords such as "Best Louisville AC Repair" if that isn’t your name.
+
+A few Louisville-specific habits help:
+
+- **Match the license name.** Use the business name the way it appears on your license, your trucks and your website.
+- **Choose service areas you really cover.** If you go to Jeffersontown, St. Matthews and parts of Southern Indiana, list those. Google says local results depend on relevance, distance and prominence ([how Google ranks local results](${LOCAL_RANKING})), and listing far-away areas doesn’t change distance.
+- **Ask every customer for a review.** Google’s [review tips](${REVIEW_TIPS}) encourage asking customers for reviews. Ask every customer, not only the happy ones, and never offer anything in return. A short text after each finished job is enough.
+- **Add the license number to the description.** It reinforces the same fact your footer and trucks show.
+
+![Large metal ductwork running along a ceiling and wall beside rows of tall windows](https://images.unsplash.com/photo-1615309662243-70f6df917b59?auto=format&fit=crop&w=1400&h=900&q=75)
+
+## What pages should a Louisville HVAC website have?
+
+A strong site for a Louisville heating and cooling company usually needs these pages, each written for its own job:
+
+| Page | What it should answer |
+|---|---|
+| Home | Who you are, what you fix and install, where you go, your license number and how to request service |
+| AC repair | Common causes of an AC not cooling, what a visit costs or how you price it, how fast you can come |
+| Furnace and heat pump repair | Heating problems, emergency availability if you offer it, what to check before calling |
+| Installation and replacement | How you size systems, who pulls the permit, how inspection works, financing if you offer it |
+| Maintenance plans | What a plan includes, how often you visit, what it costs |
+| Service area | The neighborhoods, cities and counties you actually serve, including any in Indiana |
+| About | The master contractor by name, the team, how long you have worked in Louisville |
+| Reviews | Real reviews, linked to their source, never edited or invented |
+| Contact | Phone, request form, hours and license number |
+
+Two extras are often worth it in Louisville: a page explaining permits and inspections (using the points above), and an FAQ page with the questions your office answers every week.
+
+Your structured data should describe the business as an HVACBusiness, with your real name, phone, hours and service area, as Google’s [local business structured data guide](${LOCAL_SD}) explains. Only mark up what the page actually shows.
+
+## How fast does an HVAC website need to be?
+
+Fast enough to work on a phone in a hot attic or a cold basement, which is where many repair searches start. Google’s [Core Web Vitals](${WEB_VITALS}) describe the targets, including showing the main content within 2.5 seconds. You can test any page in [PageSpeed Insights](${PAGESPEED}) on a mobile setting. The usual culprits on contractor sites are large unoptimized photos, chat widgets that load before anything else, and stacks of tracking scripts. Cut what you don’t use.
+
+## Louisville HVAC website checklist
+
+- [ ] Kentucky master HVAC contractor license number in the footer of every page
+- [ ] License number near the request button on installation and replacement pages
+- [ ] A link to the department’s License Search and Verification tool
+- [ ] Truck photos show a readable license number that matches the site
+- [ ] The master contractor is named on the About page, with their role explained
+- [ ] The installation page says who pulls the permit and when
+- [ ] Inspection wording covers both Louisville Metro and Jeffersontown
+- [ ] Commercial or institutional work mentions state inspection where it applies
+- [ ] Service area page lists only places you actually serve
+- [ ] Any Indiana work lists the right Indiana credentials separately
+- [ ] A translated services page, if your team can serve those customers
+- [ ] Business Profile name matches the license, with service areas set correctly
+- [ ] HVACBusiness structured data matches what the page shows
+- [ ] Every page passes a mobile speed test
+
+## How SaySites builds a Louisville HVAC website
+
+SaySites is a website builder for small businesses, and heating and cooling companies are one of the trades it is designed for. A SaySites HVAC site has a page for each service you offer, a service area page, a tap-to-call number and a job request form whose submissions land in your Leads list. The form can ask optional questions such as how urgent the job is, the ZIP code and whether the customer owns or rents. Search engines read the business as an HVACBusiness through structured data built from your real address, phone and hours, and every page must pass a 95+ speed check before it goes live.
+
+Keeping it current is a matter of asking in plain words: "put our Kentucky master HVAC license number in the footer and link the state’s license search," "add a paragraph to the installation page explaining that we pull the permit with Louisville Metro or Jeffersontown," or "add Spanish versions of the AC repair and furnace pages." Each change waits as a draft until you approve it. License numbers, prices and reviews come only from you; SaySites never makes them up and never promises rankings or a number of calls.
+
+The Site plan is $15 a month, hosting included. See how heating and air sites are built on [websites for HVAC companies](/websites-for/hvac-companies) and compare plans on the [pricing page](/pricing). If you already have a site, [request a free redesign](/redesign) to see your own content rebuilt with the license line and a clear permit section. Or [start a 7-day free trial](/signup) and have your site ready before the next cold snap.
+
+Related reading: what [Louisville law firms](/blog/louisville-law-firm-website-design) need on their own sites, how an [Atlanta HVAC website](/blog/atlanta-hvac-website-design) handles another state’s licensing, and how [service-area businesses](/blog/service-area-business-google) show up on Google without a storefront.`,
+    faq: [
+      { q: 'Does a Louisville HVAC company have to show its license number on its website?', a: 'Kentucky’s KRS 198B.670 says the master HVAC contractor’s license number must appear in all advertising and on all vehicles used for HVAC contracting work. A website that advertises your services is the safest place to show it, so put the number in the footer of every page and near the request button on installation pages, with a link to the state’s license search.' },
+      { q: 'How big does the license number on an HVAC truck need to be in Kentucky?', a: 'Kentucky regulation 815 KAR 2:030 says each vehicle used by an HVAC business must bear the master HVAC contractor’s Kentucky license number in letters and numbers at least 3 inches high, legible and visible on the outside of the vehicle. Photos of your trucks on your website should show the same number your footer does.' },
+      { q: 'Who can get an HVAC permit in Kentucky?', a: 'Under 815 KAR 8:070, installation permits are issued only to licensed master HVAC contractors, with a narrow exception for homeowners doing all the work themselves on their own residence, limited to one homeowner permit every five years. The permit must be applied for before installation. The regulation is being amended, so check the current text before quoting it.' },
+      { q: 'Who inspects HVAC installations in Louisville?', a: 'The Kentucky Department of Housing, Buildings and Construction lists a Louisville Metro HVAC inspector at 444 South Fifth Street, but notes that the City of Jeffersontown is excluded and has its own HVAC staff. The state also keeps jurisdiction over institutional buildings such as hospitals, nursing homes and day care centers. Your website should reflect which office applies.' },
+      { q: 'Should a Louisville HVAC website have a Spanish page?', a: 'Consider it if your team can serve those customers. Census QuickFacts shows 12.0% of Jefferson County residents age 5 and over spoke a language other than English at home in 2019 to 2023. A translated page for your main services, linked from the homepage, helps, but only if someone can take the call and do the estimate in that language.' },
+      { q: 'Can a Louisville HVAC company list Southern Indiana in its service area?', a: 'Yes, if you really work there. List the Indiana cities you serve on your service area page and in your Business Profile, but don’t assume Kentucky rules carry over. Check Indiana’s state and local requirements for the work you do, and show any separate Indiana credential next to your Kentucky license number so customers on both sides of the river can see it.' },
+      { q: 'How much does a SaySites website for an HVAC company cost?', a: 'The Site plan is $15 a month with hosting included, after a 7-day free trial. It includes service pages, a service area page, a job request form feeding a Leads list, HVACBusiness structured data and a 95+ speed check on every page. You can also request a free redesign preview of your current website before you decide anything.' },
+    ],
+    about: ['Kentucky HVAC contractor licensing', 'HVAC company websites', 'HVAC permits in Kentucky', 'Louisville, Kentucky'],
+    published: '2026-12-24',
+    status: 'published',
+  },
   // The pillar guides, one a day after these (lib/articles-pillars).
   ...PILLAR_ARTICLES,
 ]
