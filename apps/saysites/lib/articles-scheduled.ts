@@ -22927,6 +22927,370 @@ Related reading: what [Louisville law firms](/blog/louisville-law-firm-website-d
     published: '2026-12-24',
     status: 'published',
   },
+  {
+    slug: 'hiring-a-law-firm-web-designer',
+    title: 'Hiring a Law Firm Web Designer: 14 Questions to Ask',
+    description: 'What to ask a law firm web designer before you sign: ownership, bar rules, intake data, accessibility, city pages, reviews and launch, plus red flags.',
+    kind: 'guide',
+    summary: [
+      'Interview a law firm web designer the way you would vet any vendor who touches client information: ask about ownership, data, rules and what happens after launch, not only about looks.',
+      'Your state’s version of Rule 5.3 makes you responsible for reasonable supervision of nonlawyers you retain, which includes the people who build and run your website and intake forms.',
+      'Get copyright in writing. The U.S. Copyright Office explains that commissioned work is only “made for hire” in narrow cases with a signed written agreement, so ask for an assignment of the site’s design and code or a clear license.',
+      'Treat 40 near-identical city pages, invented reviews and ranking guarantees as red flags. Google’s spam policies name city doorway pages, and the FTC bans fake reviews.',
+      'A good designer answers in specifics and puts it in the contract. Use the checklist at the end to compare candidates side by side.',
+    ],
+    hero: { src: 'https://images.unsplash.com/photo-1522542550221-31fd19575a2d?auto=format&fit=crop&w=1600&h=1000&q=75', alt: 'Hand-painted watercolor wireframe sketches of three website page layouts laid out on white paper' },
+    body: `The best way to hire a law firm web designer is to ask questions whose answers you can check, then make the good answers part of the contract. Looks matter, but a firm website is also an advertisement governed by bar rules, an intake channel for confidential information and a business asset you need to own. A designer who is good at all three will answer the questions below easily and in writing. One who is only good at the first will hesitate.
+
+This guide gives you 14 questions in four groups (ownership, rules, intake and data, search and launch), what a strong answer sounds like, the red flags that should end a conversation, and a checklist you can use to compare candidates. It is written for managing partners and solo lawyers who are about to choose who builds their next site. It is general information, not legal advice, and your own state’s rules control.
+
+If you are still deciding on a budget, start with our guide to [what a law firm website costs](/blog/law-firm-website-cost), which shows how to compare quotes over three years. This guide is about the people behind the quote.
+
+## Why does hiring a web designer matter more for a law firm?
+
+Because the website is covered by your professional obligations, and the designer’s work becomes your conduct. Three things make a firm site different from a bakery’s:
+
+- **It is attorney advertising.** Everything on it, from the home page headline to the "results" section, is a communication about your services under your state’s advertising rules.
+- **It collects confidential information.** A contact form on a family law, criminal or injury site often receives facts a prospective client has told no one else.
+- **It is something you rely on for years.** If the designer disappears, owns the domain or keeps the code, you can lose the asset you paid for.
+
+Most states built their rules on the ABA Model Rules, and most have a version of Rule 5.3 on nonlawyer assistance. California’s [Rule 5.3](https://www.calbar.ca.gov/legal-professionals/rules/rules-professional-conduct/current-rules-professional-conduct/chapter-5-law-firms-and-associations) is a clear example: it covers any nonlawyer "employed or retained by or associated with a lawyer," and it requires a lawyer with direct supervisory authority to "make reasonable efforts to ensure that the person’s conduct is compatible with the professional obligations of the lawyer." A web designer who writes your copy and routes your inquiries is a person you retained. You don’t need to become a developer, but you do need to ask enough to supervise reasonably.
+
+![Two men in suits talk across a meeting table with a laptop, coffee cups and printed charts between them](https://images.unsplash.com/photo-1714974528232-f62051870736?auto=format&fit=crop&w=1400&h=900&q=75)
+
+## Ownership: who will own the site, the domain and the accounts?
+
+Ask these first. A designer who fumbles them is telling you how a breakup would go.
+
+### 1. Will the domain be registered in the firm’s name, on an account we control?
+
+The person or business listed as registrant is the one with the rights. ICANN’s summary of [registrants’ benefits and responsibilities](https://www.icann.org/resources/pages/benefits-2013-09-16-en) says a registrant must "provide accurate information for publication in directories such as WHOIS" and "will assume sole responsibility for the registration and use of your domain name." You want that registrant to be your firm, not the designer’s agency.
+
+**A strong answer:** "You register it, or we register it in your name and hand you the login on day one. We only need DNS access."
+
+**A red flag:** "We handle all of that, don’t worry about it."
+
+### 2. Who owns the design, the code, the text and the photos?
+
+Many lawyers assume that paying for a website means owning it. Copyright law is narrower than that. The U.S. Copyright Office’s [Circular 30 on works made for hire](https://www.copyright.gov/circs/circ30.pdf) explains that a work is made for hire in two situations: when an employee creates it as part of regular duties, or when "a certain type of work is created as a result of an express written agreement" between the creator and the party commissioning it. Commissioned work only qualifies if it falls within the listed categories and the written agreement meets the circular’s criteria. An outside agency is not your employee.
+
+So ask for one of two things in writing: an assignment of copyright in the custom design, code and text once you pay, or a clear, permanent license to use and modify them, with the designer keeping only reusable tools. Photos are separate. Stock images come with their own license terms, and photos of your lawyers should belong to you or be licensed to you without an end date.
+
+### 3. If we leave, what do we get, and in what format?
+
+You want your pages, your text, your images, your form submissions and your redirects, in a format another provider can use. Ask how long it takes and whether there is a fee. A designer who builds on a proprietary system can still give a good answer here; what matters is that the answer is specific.
+
+### 4. Who will own the Google accounts?
+
+Search Console, Google Business Profile and analytics should be in the firm’s name. Search Console’s help page on [owners, users and permissions](https://support.google.com/webmasters/answer/7687615) explains that an owner "has full control over properties," including adding and removing other users. Google’s own advice when hiring outside help, in [Do you need an SEO?](https://developers.google.com/search/docs/fundamentals/do-i-need-seo), is to "only grant read access to Search Console" at the early stage. Make the firm the owner and give the designer the access they need, nothing more.
+
+## Rules: does the designer understand lawyer advertising?
+
+You will review the words yourself, but a designer who already knows the shape of the rules saves you hours and prevents expensive habits.
+
+### 5. Which state’s advertising rules have you built sites under, and what changed recently?
+
+Ask them to name your state’s rule numbers and one or two specifics, such as a filing requirement, a required disclaimer or a rule on testimonials. Rules do change: New York, for example, amended its advertising rules in 2026, as our [New York guide](/blog/new-york-law-firm-website-rules) explains. A good designer will say what they know and tell you what you need to confirm with the bar.
+
+### 6. How will you handle results, testimonials and "expert" or "specialist" language?
+
+These are the three areas where marketing instincts and bar rules collide most often. Listen for caution: past results shown with context and any required disclaimer, testimonials only from real clients who agreed in writing, and "specialist" or "certified" only where your state allows it and the certifying body is named.
+
+### 7. Who writes the copy, and how do we approve it?
+
+If the designer writes, ask whether a lawyer at the firm approves every page before it goes live, and whether old versions are kept. Some states require firms to keep copies of advertisements for a set period, so a saved history of each version is useful as well as convenient.
+
+> **Tip:** Ask for one sample practice area page before you sign. You will learn more about how a designer writes for lawyers from 600 words than from any portfolio. Our guide to a [practice area page that earns calls](/blog/practice-area-page-that-earns-calls) shows what a good one includes.
+
+## Intake and data: what happens to what clients type into the site?
+
+This is the part most website conversations skip, and it is the part most likely to matter in a bar complaint.
+
+### 8. Where do form submissions go, who can see them, and how long are they kept?
+
+You should get a clear map: the form, the email or system it lands in, who at the agency can read it, and when it is deleted. If submissions are copied into the designer’s marketing tools, ask why. Your duty of confidentiality reaches information from prospective clients, and many states’ versions of Rule 1.18 give prospective clients protection even if the firm is never hired.
+
+### 9. What will the form ask, and what will it tell people not to send?
+
+A good intake form asks for enough to call someone back and spot a conflict: a name, a way to reach them, the type of matter and the other party’s name if relevant. It should not invite a full narrative of the facts. A short note above the form ("please don’t include confidential details; we’ll ask when we speak") protects both the visitor and the firm.
+
+### 10. What third-party scripts will be on the site?
+
+Chat widgets, call tracking, advertising pixels and session recording tools all collect data about visitors, and some collect what people type. Ask for the list, why each is there and what it sends where. Fewer is usually better: every extra script slows the page as well as widening the data trail.
+
+### 11. Will the site be accessible to people with disabilities?
+
+The Justice Department’s [guidance on web accessibility](https://www.ada.gov/resources/web-guidance/) explains how the ADA applies to businesses open to the public, and law firms serve the public. Ask how the designer tests: keyboard-only navigation, color contrast, alt text on images, labels on every form field and captions on video. "We use an accessibility plugin" is not a testing process.
+
+![A person works on a web page layout on a laptop at a shared wooden table, with another laptop and notes nearby](https://images.unsplash.com/photo-1610569171388-dd6e3d27e340?auto=format&fit=crop&w=1400&h=900&q=75)
+
+## Search and launch: how will people find the site, and what could go wrong?
+
+### 12. How do you plan pages for the cities and areas we serve?
+
+This question separates careful designers from risky ones. Google’s [spam policies](https://developers.google.com/search/docs/essentials/spam-policies) describe doorway abuse, and one of its listed examples is "having multiple domain names or pages targeted at specific regions or cities that funnel users to one page." A designer who proposes 40 city pages with the same text and a swapped town name is proposing exactly that.
+
+**A strong answer:** a page for each real office, a service area page that lists where you actually practice, and practice area pages written around the courts, deadlines and questions that apply where you work. If a separate page for a nearby city exists, it should hold genuinely different information, such as that county’s court and filing details.
+
+### 13. What will you do about reviews and testimonials on the site?
+
+The answer should be "show only real ones." The FTC’s [final rule on consumer reviews and testimonials](https://www.ftc.gov/news-events/news/press-releases/2024/08/federal-trade-commission-announces-final-rule-banning-fake-reviews-testimonials), announced in August 2024, bans fake or false reviews and testimonials, including AI-generated ones, and bans buying reviews that express a particular sentiment. Any designer who offers to "fill in a few reviews to start" or write sample testimonials for launch has given you your answer. Placeholder text in a live site is not a gray area for a law firm.
+
+For Google reviews, see our guide on [how to ask for Google reviews without breaking the rules](/blog/ask-for-google-reviews-the-right-way).
+
+### 14. If we already have a site, how will you protect what it has earned?
+
+A redesign that changes page addresses without redirects can throw away years of links and search visibility overnight. Ask for a list of every old address mapped to its new one, a plan to check Search Console after launch, and a date by which any broken pages will be fixed. Our [law firm website redesign guide](/blog/law-firm-website-redesign) walks through the steps.
+
+Ask, too, how they measure speed. Google’s [Core Web Vitals](https://web.dev/articles/vitals) set the targets, and anyone can test a page in [PageSpeed Insights](https://pagespeed.web.dev/). A designer should be willing to show you mobile scores for sites they have launched, not just desktop ones.
+
+## What are the red flags when hiring a law firm web designer?
+
+You can stop a conversation early if you hear any of these:
+
+1. **A ranking or lead guarantee.** Nobody controls Google’s results, and a promise of "page one" or a set number of cases tells you how the designer plans to get there.
+2. **Unsolicited outreach that opens with an alarming audit.** Google’s hiring advice says to "be wary of SEO firms and web consultants or agencies that email you out of the blue." Listen, but verify anything they claim with your own tools.
+3. **They keep the domain or the Google accounts.** Ownership should never be part of the leverage.
+4. **Bulk city or "near me" pages.** Ask to see a city page they built for another firm. If it reads like a template, it is one.
+5. **Invented content.** Fake reviews, stock "attorney" photos presented as your team, results without context, or badges for awards you didn’t receive.
+6. **No answer on data.** If they can’t say where form submissions go, assume they don’t know.
+7. **Long lock-in with no exit plan.** A multi-year contract can be reasonable, but only if it says what you get when it ends.
+
+## How do you compare law firm web designers side by side?
+
+Score each candidate on the same sheet. A simple 0 to 2 scale (no answer, vague answer, specific answer in writing) is enough to show who is careful.
+
+| Area | What to look for | Where it should be written |
+|---|---|---|
+| Domain and accounts | Firm is registrant and owner of Search Console and Business Profile | Proposal and onboarding checklist |
+| Copyright | Assignment or permanent license to design, code and text | Contract |
+| Exit | What you get, in what format, how fast, at what cost | Contract |
+| Advertising rules | Names your state’s rules; lawyer approves every page; versions saved | Proposal and process document |
+| Intake data | Map of where submissions go, who sees them, retention | Proposal or data summary |
+| Scripts | Listed, justified, minimal | Launch checklist |
+| Accessibility | Named tests, not just a plugin | Launch checklist |
+| Local pages | Real offices and real service areas, no city doorways | Site plan |
+| Reviews | Real ones only, linked to their source | Contract or content policy |
+| Launch | Redirect map, Search Console check, speed results on mobile | Launch checklist |
+
+## Law firm web designer checklist
+
+- [ ] Domain registered to the firm, with login held by the firm
+- [ ] Search Console, Business Profile and analytics owned by the firm, designer added as a user
+- [ ] Written copyright assignment or permanent license for design, code and text
+- [ ] A written exit: content, images, form history and redirects handed over on request
+- [ ] Designer can name your state’s advertising rules and a recent change
+- [ ] Every page approved by a lawyer before launch, with saved versions
+- [ ] Results, testimonials and specialist claims handled under your state’s rules
+- [ ] Intake form asks only what you need and warns against sending confidential details
+- [ ] A written map of where submissions go and who can read them
+- [ ] A list of every third-party script and why it is there
+- [ ] Accessibility tested with keyboard, contrast, labels and alt text
+- [ ] No duplicated city pages; real offices and service areas only
+- [ ] No invented reviews, photos, awards or results
+- [ ] For redesigns, a full redirect map and a post-launch check
+
+## How SaySites answers these questions
+
+SaySites is a website builder for small businesses with a plan made for law firms, so here are its answers to the same questions. The site runs on your own domain. You write or approve every word: changes are made by asking in plain words, such as "add the attorney advertising notice to the contact page" or "remove the results section until we have disclaimers ready," and each one waits as a draft until a lawyer at the firm approves it. Every version is saved.
+
+Every page carries an attorney advertising and "not legal advice" notice in the footer. Search engines read the firm as a LegalService and each lawyer as a Person through structured data that describes only what the page shows, as Google’s [structured data guidelines](https://developers.google.com/search/docs/appearance/structured-data/sd-policies) require. Request forms ask the questions you choose and land in a Leads list your staff works from. No page goes live until it passes a 95+ speed check. SaySites never writes reviews, results, awards or credentials you didn’t give it, and it never promises rankings or a number of cases.
+
+The Law Firm Starter plan is $79 a month, hosting included, with no setup fee and no contract, so you can cancel anytime. See how firm sites are built on [websites for law firms](/websites-for/law-firms) and compare plans on the [pricing page](/pricing). If you already have a site, [request a free redesign](/redesign) and see your own content rebuilt before you commit to anyone, including us. Or [start a 7-day free trial](/signup) and put these questions to the test yourself.
+
+Related reading: the full [law firm website checklist](/blog/law-firm-website-checklist), what a [solo attorney website](/blog/solo-attorney-website) needs when one lawyer does everything, and how [Google AI Overviews affect law firms](/blog/google-ai-overviews-for-law-firms).`,
+    faq: [
+      { q: "What should I ask a law firm web designer before hiring them?", a: "Ask who will own the domain, the code and the Google accounts; how they handle your state’s advertising rules; where intake form submissions go and who can read them; how they test accessibility; how they plan pages for the areas you serve; and what you receive if you leave. Ask for each answer in writing, then compare candidates on the same sheet." },
+      { q: "Does a law firm own its website if it paid a designer to build it?", a: "Not automatically. The U.S. Copyright Office explains that commissioned work counts as made for hire only in limited categories and with a signed written agreement. Unless the contract assigns copyright or grants a clear permanent license, the designer may keep rights in the design and code. Get an assignment or license in writing, and register the domain to the firm." },
+      { q: "Is a law firm responsible for what its web designer does?", a: "Largely, yes. Most states have a version of Rule 5.3, which requires lawyers with supervisory authority over nonlawyers they retain to make reasonable efforts to ensure that conduct is compatible with the lawyer’s professional obligations. The site is your advertising, so review its content, approve every page and know how intake data is handled." },
+      { q: "Are city landing pages a good idea for a law firm website?", a: "Only when each page holds genuinely different, useful information, such as a real office or that county’s courts and procedures. Google’s spam policies list pages targeted at specific regions or cities that funnel users to one page as doorway abuse. A designer selling dozens of near-identical city pages is putting your site at risk." },
+      { q: "Can a web designer add reviews or testimonials to get a new site started?", a: "No. The FTC’s 2024 rule bans fake or false consumer reviews and testimonials, including AI-generated ones, and bans paying for reviews that express a particular sentiment. Your state’s advertising rules add their own limits on testimonials. Show only real reviews from real clients, link them to their source where possible, and leave the section out until you have them." },
+      { q: "Should a law firm web designer guarantee rankings or leads?", a: "No, and a guarantee is a warning sign. Nobody controls Google’s results, and promises of page one or a fixed number of cases often go with tactics that break search policies. Ask instead how they plan pages, how they measure speed, how they handle redirects in a redesign and what results they can show from sites they built." },
+      { q: "How much does SaySites cost for a law firm?", a: "The Law Firm Starter plan is $79 a month with hosting included, no setup fee and no contract, after a 7-day free trial. It includes practice area pages, attorney profiles, request forms feeding a Leads list, LegalService and Person structured data, an attorney advertising notice and a 95+ speed check on every page. A free redesign preview is also available." },
+    ],
+    about: ['Law firm web designers', 'Law firm websites', 'Lawyer advertising rules', 'Website ownership and copyright'],
+    published: '2026-12-25',
+    status: 'published',
+  },
+  {
+    slug: 'boston-medical-practice-website-design',
+    title: 'Boston Medical Practice Websites: Massachusetts Rules',
+    description: 'How to build a Boston medical practice website: 243 CMR 2.07 ad rules, the network status disclosure law, physician profiles, languages and local search.',
+    kind: 'guide',
+    summary: [
+      'Massachusetts lets physicians advertise online, but 243 CMR 2.07(11) rules out ads that are false or misleading, guarantee a cure or claim superiority the physician can’t substantiate.',
+      'Any ad must include the physician’s name, business address and degree (M.D. or D.O.), and a complete, reproducible copy must be kept for three years, so save every version of your site.',
+      'Prices for routine services are allowed if the ad clearly states whether additional charges may be incurred.',
+      'G.L. c. 111, section 228 requires practices to tell patients whether they are in network when scheduling non-emergency care. Your insurance page and booking flow should support that conversation, not replace it.',
+      'About 35.6% of Boston residents age 5 and older speak a language other than English at home, so plan language pages around the languages your staff can actually serve.',
+    ],
+    hero: { src: 'https://images.unsplash.com/photo-1611839234426-21de3ee58176?auto=format&fit=crop&w=1600&h=1000&q=75', alt: 'Boston Common in spring, with a lawn and trees in the foreground and the Back Bay towers rising behind them' },
+    body: `A Boston medical practice website has to meet two sets of Massachusetts rules that most national web advice ignores: the Board of Registration in Medicine’s advertising regulation, and a state law on telling patients whether you are in their insurance network before non-emergency care. Get both right and the site does what patients in a city full of hospitals and specialists want most: it tells them clearly who you are, whether you take their plan and how to get an appointment.
+
+This guide covers what 243 CMR 2.07 allows physicians to advertise, what must appear on every page, how to show prices, how the network status law affects your insurance page and booking forms, how patients check physicians in Massachusetts, and how Boston patients search. Every rule links to its source, checked on the day this was published. It is general information, not legal advice; confirm details with your own counsel or the Board.
+
+## What does Massachusetts allow a physician to advertise online?
+
+Almost anything true and useful. The Board of Registration in Medicine’s general provisions, [243 CMR 2.07](https://www.law.cornell.edu/regulations/massachusetts/243-CMR-2-07), say in subsection (11) that a licensee "may advertise for patients by means which are in the public interest," and that advertising in print or electronic media, including the internet, is allowed. The regulation then lists what is not in the public interest:
+
+1. "Advertising that is false, deceptive, or misleading."
+2. Advertising that has the effect of intimidating or exerting undue pressure.
+3. "Advertising that guarantees a cure."
+4. "Advertising that makes claims of professional superiority which a licensee cannot substantiate."
+
+For a website, those four lines translate into everyday editing choices:
+
+- **No cure language.** "Relief from chronic back pain" can be fine; "we’ll cure your back pain" is a guarantee. Describe what a treatment is for and what to expect, not what it will certainly achieve.
+- **No unprovable superlatives.** "Boston’s best cardiologist" or "the most experienced dermatology team in New England" are claims of superiority. Unless you can substantiate them, describe your training, experience and services instead.
+- **No pressure tactics.** Countdown timers on a consultation offer, or copy that plays up fear of what happens if a patient waits, sit badly with the undue pressure line.
+- **No misleading photos or numbers.** Stock photos presented as your team, or a patient count you can’t back up, are the most common way a site drifts into "misleading."
+
+Board certification, testimonials and reviews are not singled out in 2.07, but the false, deceptive or misleading test still applies to them. Name the certifying board exactly as it appears on the certificate, and only show reviews that real patients wrote.
+
+## What must every Boston practice page show?
+
+Subsection (11)(d) says an advertisement or professional notice "shall include" the licensee’s name, business address and degree (M.D. or D.O.). On a website, the simplest way to meet that everywhere is to put it in the footer of every page and on each provider profile:
+
+- **Footer:** practice name, street address, phone, and the physicians’ names with their degrees, or a link to a providers page that lists them.
+- **Provider profiles:** full name with M.D. or D.O., the medical school the Board verified, residency and fellowship, board certifications and the locations where the physician sees patients.
+
+Subsection (11)(e) adds that a licensee may not claim a medical school degree other than the one verified for registration, so copy degrees from the license record, not from memory or an old brochure.
+
+### Keep a copy of every version
+
+Subsection (11)(c) requires a licensee to keep "a complete, accurate, and reproducible version" of an advertisement for three years and to furnish it to the Board on request. A website changes constantly, so the practical answer is a site that saves every version automatically, with dates. If your current setup overwrites pages when someone edits them, ask your web provider how you would produce what the site said 18 months ago.
+
+![Doctor and patient talk across a desk in a clinic office, with a blood pressure monitor and paperwork on the table between them](https://images.unsplash.com/photo-1739285388427-d6f85d12a8fc?auto=format&fit=crop&w=1400&h=900&q=75)
+
+## Can a Boston practice list prices on its website?
+
+Yes, for routine services. Subsection (11)(b) allows advertising fixed prices, or a stated range of prices, for routine professional services, as long as the advertisement "clearly states whether additional charges may be incurred." Self-pay patients, people with high deductibles and anyone shopping for a physical, a sports physical or a routine visit find price lists genuinely useful.
+
+A good price section:
+
+- Lists each routine service with its self-pay price or range.
+- Sits right next to a plain sentence such as: "Additional charges may apply for labs, imaging, injections or care beyond the routine visit."
+- Shows the date it was last updated, and is updated when prices change.
+- Avoids comparing your fees with other practices, which invites a misleading claim.
+
+## How does the network status law change your insurance page?
+
+Massachusetts law puts a disclosure duty on providers before non-emergency care. Under [G.L. c. 111, section 228](https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXVI/Chapter111/Section228), "upon scheduling an admission, procedure or service" for a non-emergency condition, or upon request, a provider "shall disclose whether the health care provider is participating in the patient's health benefit plan." What comes next depends on the answer:
+
+- **In network:** the provider must tell the patient they can ask for the allowed amount and any facility fees, and must answer that request within 2 days.
+- **Out of network:** the provider must give the charge and any facility fees, and tell the patient they "will be responsible for the amount of the charge" not covered by their plan, and that they may be able to get the service at lower cost from a participating provider.
+- **Referrals:** a referring provider must disclose the possibility that the provider they refer to may not be participating, with enough information for the patient to check.
+
+The statute also sets timing for written notice when a non-participating provider schedules care in advance, bars billing beyond normal cost-sharing when notice isn’t given, and allows penalties of up to $2,500 per instance.
+
+The law is about what happens when a patient schedules, so a web page can’t satisfy it on its own. But your website is where many patients start, and it can make the required conversation easier:
+
+1. **Publish an accurate insurance page.** List the plans you participate in, by plan name, not just by carrier, and date the list. Say plainly that participation can change and that staff will confirm network status when the patient books.
+2. **Ask for the plan on the request form.** A field for insurance carrier and plan name lets staff check participation before calling back.
+3. **Add a short note near the booking button.** For example: "We’ll confirm whether we’re in your plan’s network when we schedule, and you can ask us for the allowed amount and any facility fees."
+4. **Explain referrals.** If you refer patients out for imaging, labs or specialists, a line on your referrals page that network status can differ by provider sets the right expectation.
+
+> **Note:** Don’t let the website contradict what your front desk says. If a plan drops off your list, update the page the same day.
+
+## How do Boston patients check a physician before they book?
+
+Massachusetts publishes physician profiles. The Board’s [FindMyDoctor.mass.gov](https://www.mass.gov/check-a-licensees-profile-findmydoctormassgov-and-findmyacupuncturistmassgov) profiles can include a physician’s specialty, medical school, residency training, insurance plans accepted, honors and awards, publications, and any Board discipline, criminal convictions, hospital discipline and malpractice payments reported to the Board. The Board’s [profile terms and definitions](https://www.mass.gov/info-details/borim-profiles-terms-and-definitions) also describe a section for practice specialties and board certifications as reported by the physician.
+
+That has two consequences for your website:
+
+- **Your bios must match the state profile.** A patient who reads "board certified in internal medicine" on your site and sees something different on the state profile loses trust in both. Check each bio against the profile and update whichever is out of date.
+- **Linking to the profile is a trust signal.** A short "Verify Dr. Chen’s license on FindMyDoctor.mass.gov" line on each provider page shows you have nothing to hide, and patients who would have looked anyway get there in one tap.
+
+The profiles also list insurance plans accepted, which is one more reason to keep the plan list on your site, on the state profile and at the front desk consistent.
+
+## How do patients in Boston search for a doctor?
+
+Mostly on phones, with plain questions: "primary care doctor accepting new patients," "pediatrician near Jamaica Plain," "dermatologist that takes Tufts," "urgent care open now." A few local realities shape the pages that answer them.
+
+**Neighborhoods matter more than "Boston."** Patients search by Dorchester, Roxbury, the South End, Brighton, East Boston or by the next town over. Your location page should say which neighborhood you are in, the nearest MBTA stop, parking options and accessibility details such as an elevator or step-free entrance. Those are facts, not keywords.
+
+**Language matters.** The Census Bureau’s [QuickFacts for Boston](https://www.census.gov/quickfacts/fact/table/bostoncitymassachusetts,suffolkcountymassachusetts/PST045225) reports that 35.6% of residents age 5 and older speak a language other than English at home (2020 to 2024). If your clinicians or staff speak Spanish, Haitian Creole, Portuguese, Chinese, Vietnamese or another language, say so on each provider profile and consider translated versions of your most-used pages. Only offer a language if someone can actually answer the phone and see the patient in it.
+
+**"Accepting new patients" is a search term.** In a city where many practices are full, say clearly whether each physician is accepting new patients, and update it when that changes.
+
+![A physician in a white coat with a stethoscope listens to an older patient across a desk in a bright consulting room](https://images.unsplash.com/photo-1758691462858-f1286e5daf40?auto=format&fit=crop&w=1400&h=900&q=75)
+
+## What should a Boston practice do with its Google Business Profile?
+
+Google’s guidelines for [representing your business](https://support.google.com/business/answer/3038177) include rules for individual practitioners. The practice location gets its own profile, and public-facing practitioners such as physicians may have separate profiles if they can be reached at the verified location during stated hours. In practice:
+
+- Use your real practice name, exactly as it appears on your signage. Don’t add "best" or a list of specialties to the name.
+- Choose the most specific primary category, such as "Family practice physician" or "Dermatologist."
+- Set hours for each location, including different hours for walk-ins or telehealth if they apply.
+- Use the same address, phone number and hours on your website, your Business Profile and the state profile.
+- Ask every patient for a review in the same way, never offer anything in return, and never ask only the patients you expect to be happy. Our guide on [asking for Google reviews the right way](/blog/ask-for-google-reviews-the-right-way) explains Google’s rules.
+
+## What else must a Boston practice website get right?
+
+**Privacy on forms.** Appointment request forms should ask for what scheduling needs (name, phone, preferred time, plan) and tell patients not to send symptoms or test results through the form. HHS guidance on [online tracking technologies](https://www.hhs.gov/hipaa/for-professionals/privacy/guidance/hipaa-online-tracking/index.html) explains when tracking code on a covered entity’s site can expose protected health information; part of it was vacated by a federal court in 2024, and HHS lists what remains on that page. Keep advertising pixels off appointment and portal pages.
+
+**Accessibility.** If your practice receives HHS financial assistance, including Medicaid payments through MassHealth, the HHS Section 504 rule requires accessible websites under [45 CFR 84.84](https://www.law.cornell.edu/cfr/text/45/84.84). HHS pushed the compliance dates back a year in May 2026, to May 2027 for recipients with 15 or more employees and May 2028 for smaller ones ([Federal Register notice](https://www.federalregister.gov/documents/2026/05/11/2026-09266/extension-of-compliance-dates-for-nondiscrimination-on-the-basis-of-disability-accessibility-of-web)). Starting now is cheaper than retrofitting later.
+
+**Structured data.** Mark up each location as a [MedicalClinic](https://schema.org/MedicalClinic) and each physician as a [Physician](https://schema.org/Physician), using the same facts the page shows. Google’s [structured data guidelines](https://developers.google.com/search/docs/appearance/structured-data/sd-policies) say markup must describe content that is visible to users, so never add ratings, prices or specialties to the code that aren’t on the page.
+
+**Speed.** Patients often search from a waiting room or a bus. Google’s [Core Web Vitals](https://web.dev/articles/vitals) set the targets, including showing the main content within 2.5 seconds, and you can test any page in [PageSpeed Insights](https://pagespeed.web.dev/).
+
+## What pages should a Boston medical practice website have?
+
+| Page | What it should answer |
+|---|---|
+| Home | What kind of practice you are, which neighborhoods you serve, whether you’re accepting new patients and how to book |
+| Services | One page per main service: who it’s for, what a visit involves, how to prepare |
+| Providers | One profile per clinician: name with M.D. or D.O., training, board certifications, languages, locations, a link to the state profile |
+| Insurance and billing | Plans you participate in by name, dated; how network status is confirmed at booking; self-pay prices with the additional-charges note |
+| New patients | Forms, what to bring, how records transfer, portal sign-up |
+| Locations | Address, neighborhood, nearest T stop, parking, accessibility, hours for each site |
+| Referrals | How referrals work and a reminder that network status can differ by provider |
+| Contact and requests | Phone, request form with a privacy note, emergency notice |
+
+Two extras earn their place in Boston: a page in each language your team serves, and an FAQ page built from the questions your front desk answers every week.
+
+## Boston medical practice website checklist
+
+- [ ] Physician names with M.D. or D.O. and the business address in every page footer
+- [ ] Degrees and schools copied from the license record
+- [ ] No cure guarantees, unprovable superlatives or pressure tactics
+- [ ] Board certifications named exactly, matching FindMyDoctor.mass.gov
+- [ ] Each provider page links to the state physician profile
+- [ ] Every version of the site saved and dated for at least three years
+- [ ] Self-pay prices with a clear additional-charges statement and a date
+- [ ] Insurance page lists plans by name, dated, with a note that staff confirm network status at booking
+- [ ] Request form asks for carrier and plan, and warns against sending medical details
+- [ ] Referrals page explains that network status can differ by provider
+- [ ] "Accepting new patients" shown and kept current for each physician
+- [ ] Languages listed per provider, with translated pages only where staff can serve them
+- [ ] Neighborhood, nearest T stop, parking and accessibility on each location page
+- [ ] No advertising pixels on appointment or portal pages
+- [ ] Accessibility work under way ahead of the Section 504 dates if you take MassHealth
+- [ ] MedicalClinic and Physician structured data matching what each page shows
+
+## How SaySites builds a Boston medical practice website
+
+SaySites is a website builder for small businesses, and medical practices are one of the industries it is built for. A SaySites practice site starts with the pages patients use: a home page, a page per service, provider profiles, new patients and insurance, a page per location and an appointment request form whose submissions land in your Leads list. The request form asks patients not to send medical details through it, every page carries a plain emergency note, the practice is described to search engines as a MedicalClinic, and every page has to pass a 95+ speed check before it goes live. Sites can be written in English and Spanish.
+
+You change the site by saying what you want in plain words: "add M.D. after Dr. Patel’s name in the footer," "add a line under the self-pay list saying additional charges may apply," or "add Tufts Health Plan to the insurance page and change the date." Each change waits as a draft until you approve it, and every version is saved, which makes the three-year advertising record simple. SaySites never invents reviews, credentials or results; provider details come only from you, and it never promises rankings or a number of patients.
+
+Plans start at $15 a month, hosting included. See how practice sites are built on [websites for medical practices](/websites-for/medical-practices) and compare plans on the [pricing page](/pricing). If you already have a site, [request a free redesign](/redesign) to see your own content rebuilt with the footer details, insurance page and provider links in place. Or [start a 7-day free trial](/signup) and build your Boston site yourself.
+
+Related reading: the full [medical practice website checklist](/blog/medical-practice-website-checklist), what [Boston dental practices](/blog/boston-dental-practice-website-design) need on their own sites, and how a [Chicago medical practice website](/blog/chicago-medical-practice-website-design) handles Illinois’s rules.`,
+    faq: [
+      { q: "What does Massachusetts allow doctors to say in online advertising?", a: "243 CMR 2.07(11) lets physicians advertise by means in the public interest, including on the internet. It rules out advertising that is false, deceptive or misleading, that intimidates or exerts undue pressure, that guarantees a cure, or that claims professional superiority the physician can’t substantiate. Describe services, training and logistics plainly, and avoid superlatives you can’t prove." },
+      { q: "What information must a Massachusetts physician’s website include?", a: "Under 243 CMR 2.07(11)(d), an advertisement must include the physician’s name, business address and degree, M.D. or D.O. Putting those details in the footer of every page and on each provider profile is the simplest way to meet the rule. The degree claimed must be the one the Board verified for registration." },
+      { q: "How long must a Massachusetts practice keep copies of its website?", a: "243 CMR 2.07(11)(c) requires a licensee to keep a complete, accurate and reproducible version of an advertisement for three years and to give it to the Board on request. Because websites change often, use a site that saves every version with a date, so you can show exactly what any page said on any day." },
+      { q: "Can a Boston medical practice post its prices online?", a: "Yes, for routine professional services. 243 CMR 2.07(11)(b) allows fixed prices or a stated range, as long as the advertisement clearly states whether additional charges may be incurred. Put that statement right beside the price list, date the list, update it when prices change and avoid comparing your fees with other practices." },
+      { q: "Do Massachusetts doctors have to tell patients if they are out of network?", a: "Yes. G.L. c. 111, section 228 requires providers to disclose network status when scheduling non-emergency care or on request. Out-of-network providers must give the charge and facility fees and explain the patient’s responsibility. A website can’t replace that disclosure, but an accurate, dated insurance page and a plan field on the request form make it easier." },
+      { q: "Should a Boston practice link to the state physician profile?", a: "It’s a good idea. Massachusetts publishes physician profiles on FindMyDoctor.mass.gov, covering training, specialties, insurance accepted and any reported discipline or malpractice payments. Patients may check them anyway, so make sure your bios match the profile and add a verify link on each provider page to show you have nothing to hide." },
+      { q: "How much does a SaySites website for a Boston medical practice cost?", a: "Plans start at $15 a month with hosting included, after a 7-day free trial. A practice site includes service pages, provider profiles, insurance and location pages, a request form that warns patients not to send medical details, MedicalClinic structured data, saved versions of every change and a 95+ speed check on every page." },
+    ],
+    about: ['Medical practice websites', 'Massachusetts physician advertising rules', 'Network status disclosure in Massachusetts', 'Boston, Massachusetts'],
+    published: '2026-12-25',
+    status: 'published',
+  },
   // The pillar guides, one a day after these (lib/articles-pillars).
   ...PILLAR_ARTICLES,
 ]
