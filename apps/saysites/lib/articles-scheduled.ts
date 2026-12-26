@@ -23291,6 +23291,372 @@ Related reading: the full [medical practice website checklist](/blog/medical-pra
     published: '2026-12-25',
     status: 'published',
   },
+  {
+    slug: 'nursing-home-abuse-lawyer-website',
+    title: 'Nursing Home Abuse Lawyer Website: Records, Rules, Trust',
+    description: 'What a nursing home abuse lawyer website needs: pages on federal resident rights, reporting deadlines, arbitration, records access and family-first intake.',
+    kind: 'guide',
+    summary: [
+      'Families searching for a nursing home abuse lawyer are usually worried about someone who is still living in the facility, so the site has to explain what to do today, not only what a lawsuit looks like.',
+      'Federal rules give you solid ground to write on: 42 CFR 483.12 says residents have the right to be free from abuse and neglect, and facilities must report allegations within 2 hours (abuse or serious injury) or 24 hours.',
+      'A page on arbitration agreements earns its place, because CMS bars facilities from making a binding arbitration agreement a condition of admission, and families often signed papers they never read.',
+      'Records pages should explain who can ask for a resident’s records: HHS says a deceased person’s personal representative is the executor, administrator or someone else with authority under state law.',
+      'Intake should be built for the adult child or spouse who calls first, while respecting the resident as the person whose rights are at stake.',
+    ],
+    hero: { src: 'https://images.unsplash.com/photo-1765896387387-0538bc9f997e?auto=format&fit=crop&w=1600&h=1000&q=75', alt: 'A smiling caregiver in blue scrubs leaning toward an older woman with white hair who is laughing in a bright room' },
+    body: `A nursing home abuse lawyer website is read by people in the middle of a crisis that hasn't finished yet. Most visitors are an adult son or daughter, a spouse or a grandchild who noticed a bruise, a sudden weight loss, a bedsore or a change in a parent's mood, and who is trying to decide, often late at night, whether something is really wrong and what to do about it. The short answer for a firm planning its site: open with what a family should do now, explain the federal rights every resident has in plain words, give arbitration agreements and records their own pages, build intake for the relative who calls first, and keep every claim about results inside your state's advertising rules.
+
+This guide is general information for attorneys planning a website, not legal or ethics advice. Federal nursing home rules apply nationwide to facilities in Medicare and Medicaid, but your state's rules of professional conduct and its own elder abuse laws govern what your site may say and promise. Read your state's text before you publish.
+
+## Who visits a nursing home abuse lawyer's website?
+
+Picture the people who actually type "nursing home neglect lawyer" into a phone:
+
+- **An adult child** who visited on Sunday and found their mother in soiled sheets, or with a bruise nobody could explain.
+- **A spouse** whose husband fell twice in a month and was sent to the hospital with a broken hip.
+- **A family after a death** that the facility called sudden, but that followed weeks of weight loss or an infected pressure wound.
+- **A resident who is still sharp** and wants someone outside the building to listen.
+- **Social workers, hospice staff and ombudsman volunteers** who want to know whether your firm is a safe place to send a family.
+
+Two things set this audience apart from a typical injury client. First, the person who was harmed often can't do the searching. Second, that person usually still lives in the facility, so the family is afraid that complaining will make things worse. A site that ignores that fear and leads with verdicts and big numbers reads as if it was written for someone else.
+
+## What should the first screen of the site say?
+
+Lead with help, not with the firm. A family that landed on your home page from a search wants three answers within seconds: is this the kind of problem you handle, what should I do right now, and how do I reach a person.
+
+A first screen that works might say: "Worried about how a parent is being treated in a nursing home? Here's what to do today, and how we can help." Then link to a short "What to do now" page with steps such as:
+
+1. **Make sure your loved one is safe.** If there's immediate danger or a serious injury, call 911 and ask for medical care.
+2. **Write down what you saw,** with the date and time, and take photos of injuries or conditions if you can do so without upsetting the resident.
+3. **Ask the facility for an explanation in writing,** and note the names of staff you spoke with.
+4. **Report it.** Families can contact the state agency that inspects nursing homes and the local long-term care ombudsman.
+5. **Call a lawyer** before signing anything new the facility puts in front of you.
+
+That page will often be the most read page on the site. It also shows the experience Google's guidance on [helpful, reliable, people-first content](https://developers.google.com/search/docs/fundamentals/creating-helpful-content) asks about, because it answers the reader's real problem instead of steering them straight to a form.
+
+## How should the site explain residents' federal rights?
+
+Families trust a site that shows them the actual rule. For facilities that take Medicare or Medicaid, [42 CFR 483.12](https://www.ecfr.gov/current/title-42/chapter-IV/subchapter-G/part-483/subpart-B/section-483.12) opens with a sentence worth quoting on your site: "The resident has the right to be free from abuse, neglect, misappropriation of resident property, and exploitation."
+
+The same section tells families what the facility itself must do when someone raises an allegation, and those duties make strong, quotable content:
+
+- **Report fast.** Under 483.12(c)(1), allegations must be "reported immediately, but not later than 2 hours after the allegation is made" if they involve abuse or result in serious bodily injury, and "not later than 24 hours" otherwise. Reports go to the administrator and to other officials under state law, including the State Survey Agency and adult protective services where they have jurisdiction.
+- **Investigate.** Under (c)(2), the facility must "have evidence that all alleged violations are thoroughly investigated."
+- **Protect the resident meanwhile.** Under (c)(3), it must "prevent further potential abuse, neglect, exploitation, or mistreatment while the investigation is in progress."
+- **Report results.** Under (c)(4), results go to the administrator and state officials "within 5 working days of the incident."
+
+A page built around those four duties does two jobs. It tells a worried daughter that she's entitled to ask what the facility reported and when, and it signals to a reader who knows the field that your firm works from the regulations, not from slogans.
+
+There's a separate federal reporting duty for individuals, too. HHS describes Section 1150B of the Social Security Act, added by the Elder Justice Act, as a law that "requires specific individuals in applicable long-term care facilities to report any reasonable suspicion of crimes" ([HHS guidance portal](https://www.hhs.gov/guidance/document/reporting-reasonable-suspicion-crime-long-term-care-facility-ltc-section-1150b-social)). A short paragraph and a link are enough; families mainly need to know that staff aren't supposed to stay quiet.
+
+![An older person's wrinkled hand held between two younger hands, photographed in black and white](https://images.unsplash.com/photo-1773234005378-ceebf3c877b9?auto=format&fit=crop&w=1400&q=75)
+
+## Which pages should a nursing home abuse practice have?
+
+Build pages around what families are seeing, in the words they use. A typical practice might include:
+
+1. **Home page:** who you help, the kinds of harm you handle, the area you serve, your attorneys and how to reach someone today.
+2. **What to do now:** the step-by-step page described above.
+3. **Neglect and abuse pages by problem:** pressure injuries (bedsores), falls and fractures, malnutrition and dehydration, medication errors, wandering and elopement, physical or sexual abuse, and financial exploitation. Only write the pages for harms you actually handle.
+4. **Residents' rights:** the federal rules in plain words, with links to the regulation.
+5. **Arbitration agreements:** what they are and what the federal rule says about them.
+6. **Getting records:** what families can request and who can ask.
+7. **Deaths in a facility:** a page that connects to your wrongful death practice, written with care.
+8. **Assisted living and memory care:** if you handle these cases, explain plainly that the rules differ from Medicare and Medicaid nursing homes and depend on your state.
+9. **Attorney profiles,** fees, and contact.
+
+Each problem page should open with a direct answer ("A stage 3 or 4 pressure injury that develops in a nursing home can be a sign of neglect, because...") and then explain warning signs, what the facility is supposed to do, what evidence matters, and what a family can do next. Our guide to [practice area pages that earn calls](/blog/practice-area-page-that-earns-calls) walks through that structure section by section.
+
+> **Tip:** Don't describe a medical condition with more certainty than the evidence allows. "Bedsores can develop from neglect" is accurate. "Bedsores always mean neglect" isn't, and a careful reader, or a defense lawyer, will notice.
+
+## Should the site tell families to check inspection reports and star ratings?
+
+Yes, and it's one of the most useful things you can link to. CMS says it "created the Five-Star Quality Rating System to help consumers, their families, and caregivers compare nursing homes," and that there is "one Overall 5-star rating for each nursing home, and separate ratings for health inspections, staffing and quality measures" ([CMS Five-Star Quality Rating System](https://www.cms.gov/Medicare/Provider-Enrollment-and-Certification/CertificationandComplianc/FSQRS)). The ratings are published on Medicare's Care Compare site, where families can also read inspection findings.
+
+A short "How to look up a nursing home" section can walk a family through finding the facility, reading its health inspection history and noticing citations related to abuse, neglect or staffing. Keep it neutral: a low rating isn't proof of what happened to one resident, and a high rating doesn't rule it out. Never name a facility on your site in a way that implies wrongdoing unless a public record supports it and your state's rules allow it.
+
+## How should the site explain arbitration agreements?
+
+Admission paperwork is long, and many families signed it in a hospital discharge lounge. An arbitration agreement buried in that stack can change where and how a claim is decided, so it deserves its own page.
+
+CMS summarized its 2019 final rule in a [fact sheet](https://www.cms.gov/newsroom/fact-sheets/medicare-medicaid-programs-revision-requirements-long-term-care-facilities-arbitration-agreements). The rule kept the ban on "requiring residents to sign binding arbitration agreements as a condition of admission," and it requires that this "must be explicitly stated in the agreement." The fact sheet also lists other requirements: the agreement has to be explained in a form and language the resident understands, the arbitrator must be neutral and agreed on by both sides, the venue must be convenient, the agreement can't discourage residents from talking to officials or the ombudsman, and the facility has to keep the signed agreement and the arbitrator's final decision for 5 years.
+
+What a good arbitration page does:
+
+- **Explains in plain words** what arbitration is and how it differs from a court case.
+- **Tells families what to look for** in the admission packet, without telling them it's invalid. Whether a particular agreement can be enforced depends on its terms, how it was signed and state law.
+- **Invites them to send it** once your firm has cleared conflicts, rather than through the website form.
+
+## How do families get a resident's records?
+
+Almost every case turns on records: the care plan, nursing notes, medication administration records, incident reports and hospital records. Families often ask on day one how to get them, and a clear page saves your staff the same phone call over and over.
+
+Two HHS pages give you reliable ground. For a living adult, HHS's page on [personal representatives](https://www.hhs.gov/hipaa/for-individuals/personal-representatives/index.html) says that if someone "can make health care decisions for you using a health care power of attorney, the person is your personal representative," and adds that "state law may affect this process." For a resident who has died, HHS explains that "a decedent's personal representative is an executor, administrator, or other person who has authority under applicable State or other law to act on behalf of the decedent or the decedent's estate," and that the Privacy Rule protects a decedent's health information "for 50 years following the date of death" ([HHS: Health Information of Deceased Individuals](https://www.hhs.gov/hipaa/for-professionals/privacy/guidance/health-information-of-deceased-individuals/index.html)).
+
+On your site, that becomes a few practical points: who can ask, what to ask for, that the facility may charge a fee allowed by law, and that your firm can request records once you represent the family. Avoid telling a grieving son he's automatically entitled to everything. Who counts as the personal representative depends on state law and on whether an estate has been opened.
+
+## Who is the client when a family member calls?
+
+This is where nursing home cases differ from most injury work. The adult daughter may find you, pay for the parking and attend every meeting, but the resident is the one whose rights were violated, and if the resident is living, the claim is usually theirs.
+
+ABA Model Rule 1.14 speaks to clients who may struggle to direct a lawyer. The ABA changed the Model Rule on February 9, 2026, and now titles it "Client with Decision-Making Limitations"; its first paragraph says a lawyer "shall, as far as reasonably possible, maintain an ordinary client-lawyer relationship" with such a client ([ABA chart of state variations, as of August 31, 2026](https://www.americanbar.org/content/dam/aba/administrative/professional_responsibility/cpr-rule-1-14-updated-9-2026.pdf)). That same chart shows many states still use older or different wording, so check your own state's version.
+
+For the website, that means a short, kind explanation rather than a lecture. Something like:
+
+> **Note:** If your loved one is living, we'll want to speak with them, in person if possible. Their wishes matter, even when family members are helping. If they can't make decisions, we'll talk about who has legal authority to act for them.
+
+## What should a nursing home abuse intake form ask?
+
+Keep it short and built for the person who will fill it in, usually a relative on a phone. Useful fields:
+
+1. Your name, phone, email and the best time to call.
+2. **Your relationship to the resident:** son or daughter, spouse, other family, the resident themselves, or a professional.
+3. **The name of the facility and its city,** so the firm can check conflicts before calling back.
+4. **What you've noticed:** fall or fracture, bedsore, weight loss or dehydration, medication problem, signs of abuse, missing money or property, or something else.
+5. **Is your loved one still living at the facility?**
+6. **Approximate date** you first noticed the problem.
+
+Then add one line near the button asking families not to send medical records or photos through the form until the firm confirms it can help, and say that submitting the form doesn't create an attorney-client relationship, worded the way your state bar expects. On the thank-you page, say when someone will call and what to keep (photos, discharge papers, the admission packet).
+
+![A person walking beside an older woman in a wheelchair across a sunlit field at the edge of a park](https://images.unsplash.com/photo-1543333995-a78aea2eee50?auto=format&fit=crop&w=1400&q=75)
+
+## How should the site talk about results, fees and reviews?
+
+Families compare firms partly on track record. Rule 7.1 in every state prohibits false or misleading communications, and many states' comments warn that even a truthful result can mislead if it suggests the same outcome is likely for someone else. For a nursing home practice:
+
+- **Give context with any result you publish:** what happened, what the firm proved, and that every case is different. Put any required disclaimer next to the results, not in the footer.
+- **Protect privacy.** Don't use a resident's name, photo or facility details without written permission from the person with authority to give it.
+- **Explain fees plainly.** If you work on a contingency fee, say what it means, that there's no fee unless there's a recovery, and who pays case costs, in words that match your fee agreement and your state's rules.
+- **Use real reviews only,** and don't add review star markup for your own testimonials. Google's [review snippet documentation](https://developers.google.com/search/docs/appearance/structured-data/review-snippet) doesn't support self-serving reviews of a local business on its own site.
+
+Solicitation rules matter more here than in most practices, because residents are in a facility and families are vulnerable. Your site and ads should invite families to contact you; staff should never approach residents or relatives in person or by phone in ways your state's version of Rule 7.3 forbids. A note on your "About" page that the firm doesn't solicit at facilities reassures referral sources.
+
+## What resources page earns trust with families and referral sources?
+
+A resources page helps families who aren't ready to call and shows ombudsman programs and social workers that your firm puts residents first. Include:
+
+- **The long-term care ombudsman program.** The Administration for Community Living says ombudsman programs "promote policies and consumer protections to improve long-term services and supports," and their duties include helping to "identify, investigate, and resolve complaints made by or on behalf of residents" ([ACL Long-Term Care Ombudsman Program](https://acl.gov/programs/Protecting-Rights-and-Preventing-Abuse/Long-term-Care-Ombudsman-Program)). Link to your state's program.
+- **Your state survey agency's complaint line,** the agency that inspects nursing homes.
+- **Adult protective services** for your state or county.
+- **Care Compare** for looking up a facility's inspections and ratings.
+- **Your elder law and estate planning colleagues** if you refer guardianship or Medicaid questions out. Our [elder law attorney website guide](/blog/elder-law-attorney-website) covers those practices.
+
+Date the page and check every number and link at least twice a year. A dead state hotline link on a page meant for frightened families undoes a lot of good work.
+
+## How should a nursing home abuse firm handle local search and AI answers?
+
+Families usually want a lawyer near the facility, so local search matters. Set up your Google Business Profile with the firm's real name and office address. Google's [Business Profile guidelines](https://support.google.com/business/answer/3038177?hl=en) say "including unnecessary information in your business name isn't permitted," so "Garcia Law" is fine and "Garcia Nursing Home Abuse Lawyers Best Elder Neglect Attorneys" isn't. If you serve several counties, a service area page that describes the facilities and courts you actually work in beats a stack of near-identical city pages, which Google's spam policies treat as doorway pages.
+
+On the site, describe the firm with LegalService structured data. Google's [local business structured data documentation](https://developers.google.com/search/docs/appearance/structured-data/local-business) says to "use the most specific LocalBusiness sub-type possible." Mark up only what the page shows.
+
+AI answer tools quote pages that state a fact and then explain it. "Federal rules require a nursing home to report an abuse allegation within 2 hours; here's what to ask the facility" is easy to quote correctly. "Fighting for the dignity your loved one deserves" isn't. Our guide to [pages AI answers can quote](/blog/write-pages-ai-answers-can-quote) shows the pattern, and the [law firm website checklist](/blog/law-firm-website-checklist) covers what every firm site needs.
+
+## Nursing home abuse lawyer website checklist
+
+- [ ] A first screen that tells families what to do today and how to reach a person
+- [ ] A "What to do now" page with safety, documentation and reporting steps
+- [ ] A residents' rights page quoting 42 CFR 483.12 and its reporting deadlines
+- [ ] Problem pages only for harms you handle, each opening with a direct answer
+- [ ] An arbitration agreement page based on the CMS rule
+- [ ] A records page explaining personal representatives, living and deceased
+- [ ] A short, kind note that the resident's wishes matter
+- [ ] An intake form that asks the caller's relationship and the facility name
+- [ ] A warning not to send records or photos through the form
+- [ ] Results with context and disclaimers, no names without written permission
+- [ ] No review star markup for your own testimonials
+- [ ] A resources page with the ombudsman, survey agency and adult protective services
+- [ ] A Google Business Profile with the firm's real name
+- [ ] LegalService structured data that matches what's on the page
+
+## How SaySites builds a nursing home abuse lawyer website
+
+SaySites is a website builder for small businesses with plans made for law firms. For a nursing home practice, the Law Firm Starter plan gives you the structure this guide describes: a page for each practice area you list, a profile for each attorney, office pages and a consultation form on every page. You choose the form's questions, so you can start from the personal injury set and ask what happened, when it happened and the name of the other person or company involved, which is where the facility's name goes for your conflict check. Requests land in a leads list where you and your staff can call back, add notes and set follow-up dates. Search engines read the firm as a LegalService and each attorney as a Person through structured data built only from what the page shows, and every page has to pass a 95+ speed check before it goes live.
+
+You change the site by saying what you want in plain words, for example "add a residents' rights page that quotes 42 CFR 483.12 and links the eCFR," "put a line above the form asking families not to send medical records yet," or "add our state's ombudsman program to the resources page." Each change waits as a draft until a lawyer approves it. Results, reviews and credentials come only from you; SaySites never invents them and never promises rankings or a number of cases.
+
+The Law Firm Starter plan is $79 a month. See what it includes on the [pricing page](/pricing) and how firm sites are built on our [websites for law firms](/websites-for/law-firms) page. If you already have a site, [request a free redesign](/redesign) to see it rebuilt with your own attorneys and practice areas, or [start a 7-day free trial](/signup) and build it yourself.`,
+    faq: [
+      { q: 'What pages should a nursing home abuse lawyer website have?', a: 'Start with a home page, a "What to do now" page, a residents\u2019 rights page, one page for each kind of harm you handle (falls, bedsores, malnutrition, medication errors, abuse, financial exploitation), an arbitration agreement page, a records page, attorney profiles, fees and contact. Add assisted living or wrongful death pages only if you take those cases.' },
+      { q: 'How quickly must a nursing home report an abuse allegation?', a: 'Under 42 CFR 483.12(c)(1), a facility in Medicare or Medicaid must report an allegation immediately, and no later than 2 hours after it is made if it involves abuse or serious bodily injury, or within 24 hours otherwise. Reports go to the administrator and state officials, and investigation results are due within 5 working days.' },
+      { q: 'Can a nursing home require an arbitration agreement for admission?', a: 'Not under the federal rule for facilities in Medicare and Medicaid. CMS\u2019s 2019 rule bars facilities from requiring residents to sign a binding arbitration agreement as a condition of admission and says this must be stated in the agreement. Whether a signed agreement can be enforced depends on its terms, how it was signed and state law.' },
+      { q: 'Who can get a nursing home resident\u2019s records after death?', a: 'HHS explains that a deceased person\u2019s personal representative under HIPAA is an executor, administrator or other person with authority under state law to act for the decedent or the estate. That person can generally request the records. A firm website should explain this plainly and note that state law decides who qualifies.' },
+      { q: 'Should a nursing home abuse firm show case results on its website?', a: 'Many firms do, but every state\u2019s Rule 7.1 bars misleading communications, and results can mislead without context. Explain what happened in each case, say that outcomes depend on the facts, put any required disclaimer next to the results and never name a resident or show photos without written permission from someone with authority.' },
+      { q: 'Who is the client when a family member contacts the firm?', a: 'If the resident is living, the claim usually belongs to the resident, even when an adult child makes the first call and attends every meeting. Model Rule 1.14, retitled by the ABA in February 2026, asks lawyers to keep as ordinary a relationship as possible with a client who has decision-making limitations. Check your state\u2019s version.' },
+      { q: 'How much does a SaySites website for a nursing home abuse firm cost?', a: 'The Law Firm Starter plan is $79 a month after a 7-day free trial. It includes practice area pages, attorney profiles, office pages, a consultation form with questions you choose, a leads list for follow-up, LegalService structured data and a 95+ speed check on every page. You can also request a free redesign of an existing site first.' },
+    ],
+    about: ['Law firm websites', 'Nursing home abuse and neglect', 'Federal nursing home resident rights', 'Attorney advertising rules'],
+    published: '2026-12-26',
+    status: 'published',
+  },
+  {
+    slug: 'milwaukee-plumber-website-design',
+    title: 'Milwaukee Plumber Websites: License Ads and Lead Pipes',
+    description: 'Building a Milwaukee plumber website: Wisconsin’s license-number ad rule, city permits, the lead service line program, Spanish pages and local search.',
+    kind: 'guide',
+    summary: [
+      'Wisconsin Statute 145.11 says only a licensed master plumber may advertise as a plumbing contractor, master plumber or plumber, and a master plumber must put the license number in the advertisement. Treat your website and Google profile as advertisements.',
+      'In the City of Milwaukee, all plumbing work needs a permit, and the person pulling it must hold a qualifying credential, so a page explaining who pulls the permit answers a question customers really ask.',
+      'Milwaukee Water Works plans to replace all 65,000 remaining lead service lines by 2037; owners pay for the private side, and the Owner Request Program lists a five-year average private-side cost of $3,454.',
+      'About one in five Milwaukee residents is Hispanic or Latino (20.1% in the 2020 Census), so Spanish pages make sense for shops with staff who can take those calls.',
+      'Local search rewards a real address or a clearly set service area, honest reviews and pages that describe the work you actually do in Milwaukee County.',
+    ],
+    hero: { src: 'https://images.unsplash.com/photo-1786631586832-45bed9dd0c9e?auto=format&fit=crop&w=1600&h=1000&q=75', alt: 'Aerial view of downtown Milwaukee and its lakefront park along the blue water of Lake Michigan on a summer day' },
+    body: `A Milwaukee plumber website has to do more than list drain cleaning and water heaters. Wisconsin has an advertising rule written specifically for plumbers, the City of Milwaukee requires a permit for all plumbing work, and the city is in the middle of a multi-year push to replace its lead service lines, which puts plumbers in front of homeowners with real questions about cost and timing. The short answer for a plumbing company planning its site: show your master plumber license number wherever you advertise, explain permits and who pulls them, give lead service lines a clear and accurate page, add Spanish pages if your team can serve those customers, and set up local search honestly.
+
+This guide covers each of those in order, with links to the state statute, city pages and Google documentation behind every rule. It's general information, not legal advice; check current rules with the Wisconsin Department of Safety and Professional Services (DSPS) and the city before you publish.
+
+## What does Wisconsin law say about how plumbers advertise?
+
+Wisconsin is unusually direct about this. [Wisconsin Statute 145.11](https://docs.legis.wisconsin.gov/document/statutes/145.11), titled "Advertising restrictions," says that "no person offering plumbing services may do any of the following, unless the person is a licensed master plumber," and the first item on that list is to "advertise as a plumbing contractor, master plumber or plumber." It goes on:
+
+- **The title is protected.** "No person other than a licensed master plumber shall use or display the title 'Master Plumber.'"
+- **The license number goes in the ad.** A licensed master plumber who advertises "shall include in the advertisement the number of his or her license as a master plumber."
+
+A website is advertising, and so is a Google Business Profile, a Facebook page, a van wrap and a yard sign. The simple way to comply everywhere online is to put the license number in the site footer so it appears on every page, repeat it on the About page next to the master plumber's name, and add it to your Business Profile description.
+
+Restricted licenses add a wrinkle. Section 145.14 says restricted licenses "shall be restricted to the type of work for which they have been classified," and names classifications such as sewer services. DSPS lists credentials like the [Master Plumber Restricted Service](https://dsps.wi.gov/Pages/Professions/MasterPlumberRestrictedService/Default.aspx) license on its own pages. If your business holds a restricted credential rather than a full master plumber license, describe the work you're licensed for in plain words and confirm with DSPS how the advertising section applies before you use the word "plumber" in your business name or headings.
+
+> **Tip:** Make the license number a link to the state's credential lookup or tell people where to check it. A customer comparing three plumbers at night is more likely to call the one who makes verification easy.
+
+## Who has to pull the permit for plumbing work in Milwaukee?
+
+Customers ask this constantly, especially homeowners who've been told by a handyman that a permit is "optional." The city's [plumbing inspection page](https://city.milwaukee.gov/plumbing) answers it: "All plumbing work in the City of Milwaukee must be done with a permit obtained from the Development Center," and "the person applying for the permit has to hold one or more of the following credentials," a list that includes licensed plumbers and certain restricted and utility credentials. The page notes one exception, "for an owner of a one-family building owned and occupied by him/her." It also says the city "adopts the State of Wisconsin Plumbing Code," and that once a permit is issued, work "will be inspected as the job progresses."
+
+The Department of Neighborhood Services repeats the licensing point on its [licensed contractors page](https://city.milwaukee.gov/DNS/permits/LicensedContractors): "Electrical, plumbing and home improvement contractors must be licensed in order to take out permits." Its [permit checklist](https://city.milwaukee.gov/DNS/permits/PermitChecklist) answers "Yes" for plumbing in single-family owner-occupied homes and multi-family homes, and "Probably" for a bathroom remodel.
+
+That gives you an honest, useful page to write. A "Permits and inspections" section might say:
+
+1. **We pull the permit** for every job that needs one, in our master plumber's name.
+2. **The city inspects the work** as it progresses, and we schedule those inspections.
+3. **The permit cost is listed separately** on your estimate, so you can see it.
+4. **Suburbs have their own rules.** If you work in Wauwatosa, West Allis or other communities, say that each issues its own permits, and only name towns you actually serve.
+
+A page like that explains why a licensed plumber's quote may be higher than an unlicensed one, without attacking anyone.
+
+## How should a Milwaukee plumber write about lead service lines?
+
+This is the most Milwaukee-specific page you can build, and the one where accuracy matters most. The city's [lead service line program overview](https://city.milwaukee.gov/water/LeadPipes/Overview) says "Milwaukee Water Works is committed to replacing all 65,000 remaining lead service lines by 2037," and that "Milwaukee Code of Ordinances § 225-22.5 requires a full replacement of the lead service line" in the situations it covers. It also explains that property owners "must agree to pay for the full cost of replacing the private portion of the line." The city pays for the public side.
+
+The [Owner Request Program](https://city.milwaukee.gov/water/WaterQuality/LeadandWater/LSLR-Owner-Request) adds the details homeowners ask plumbers about:
+
+- **Who qualifies:** "Only owners of 1–4-unit residential properties with no commercial use are eligible."
+- **How many:** "Beginning in 2026, 200 properties will be selected each year for lead service line replacement."
+- **Cost:** "The five-year average cost of replacing the private-side lead service line is $3,454," and the owner pays the actual cost of the private portion or the current average cost, whichever is less.
+- **Paying for it:** the bill can be "paid in full within 45 days of receiving the invoice or over a period of 15 years," with the longer option added to the tax bill as a special assessment.
+- **The public side:** "Milwaukee Water Works will pay the cost to replace the publicly owned section."
+
+In an April 2026 [update](https://city.milwaukee.gov/water/News-and-Events/2026-News-Releases/April-2026/MPP-LSLR-Construction-2026), the city said "MWW has replaced more than 13,000 lead service lines" and that its prioritization program serves 23 neighborhood zones. And in 2024 the city reported an IRS ruling that "the replacement of lead service lines...does not result in income to the residential property owners," so subsidies don't count as taxable income ([city news release](https://city.milwaukee.gov/water/News-and-Events/2024-News-Releases/February-2024/IRS-Rules-that-Homeowners-Wont-Have-to-Pay-Additional-Taxes-for-Subsidized-Replacement-of-Lead-Pipes)).
+
+![A water hose draining onto a wet street beside orange traffic cones at a work site](https://images.unsplash.com/photo-1526898943670-92bfa9f94c12?auto=format&fit=crop&w=1400&q=75)
+
+What your lead page should do with all that:
+
+- **Send owners to the city first.** Link the overview and the Owner Request page, and say plainly that the city runs the program and decides who's selected.
+- **Explain what you do.** If you're hired for private-side work, or for interior plumbing after a replacement, describe that work and how you coordinate with the city's schedule.
+- **Date every number.** Programs and costs change. Put "checked December 2026" beside the figures and update them when the city does.
+- **Never overstate the risk or promise savings.** Don't tell people their water is unsafe or that you can get them into the program. Point them to the city's testing and program information instead.
+
+Written that way, the page helps a homeowner understand a confusing program, and it's the kind of first-hand, sourced content Google's guidance on [helpful, people-first content](https://developers.google.com/search/docs/fundamentals/creating-helpful-content) describes.
+
+## Which pages should a Milwaukee plumbing website have?
+
+Build one page for each service you want calls for, written for the problems Milwaukee homeowners actually have:
+
+1. **Home page:** what you do, where you work, your license number, hours, and a tap-to-call button at the top.
+2. **Emergency plumbing:** burst pipes, sewer backups, no water. Say honestly when you answer calls and how fast you usually arrive.
+3. **Frozen and burst pipes:** a winter page explaining how to shut off the water, what not to do, and when to call.
+4. **Sewer and drain:** clogs, camera inspections, lateral repair. If you hold a sewer credential, say so.
+5. **Water heaters:** repair and replacement, tank and tankless, and permits for replacements if they apply.
+6. **Lead service lines:** the page described above.
+7. **Bathroom and kitchen plumbing:** remodel rough-ins and fixtures, with a note on permits.
+8. **Service area:** the city and suburbs you really serve.
+9. **About:** your master plumber, the license number and how long you've worked in the area.
+10. **Contact:** phone, a short request form and hours.
+
+Each page should open with a direct answer, then explain signs of the problem, what the work involves, what drives the price and what a customer should do before you arrive. Our [home service website checklist](/blog/home-service-website-checklist) covers the basics every trade site needs.
+
+## Should a Milwaukee plumber publish prices?
+
+Customers want a sense of cost before they call, and pages that give ranges tend to answer the questions that would otherwise eat up your phone time. You don't need a full price list. What works:
+
+- **A trip or diagnostic fee,** if you charge one, and whether it's credited toward the repair.
+- **Ranges for common jobs,** with what pushes a job to the high end (access, old galvanized pipe, permits, after-hours work).
+- **Permit costs shown separately** so customers can see what goes to the city.
+- **The city's own figures** for lead lines, quoted with a link and a date, rather than your own guess at what the program costs.
+
+Every number on the site has to match what your techs actually quote. If prices change in spring, change the page.
+
+## Do Milwaukee plumbers need Spanish pages?
+
+For many shops, yes. The 2020 Census counted 577,222 people in the City of Milwaukee, and 116,306 of them, or 20.1%, were Hispanic or Latino, according to the regional planning commission's [2020 profile](https://sewrpc.org/Files/Info-Data/Demographics/2020-Profiles/MilwaukeeCity.pdf) of Census data. Not everyone in that group prefers Spanish, but many households do.
+
+A Spanish page only helps if someone can answer the phone in Spanish. If they can:
+
+- **Translate your most-called pages first,** usually emergency plumbing, drains and water heaters, and write them naturally rather than through a word-for-word tool.
+- **Say who speaks Spanish** and when: "Llámenos. Hablamos español de lunes a viernes."
+- **Link between versions** so readers can switch languages from any page.
+
+If nobody on your team speaks Spanish, don't add the pages. A customer who calls a Spanish page and reaches only English is worse off than one who never saw it.
+
+![A black pipe with a brass valve and a red handle mounted under a steel beam inside a building](https://images.unsplash.com/photo-1639600993675-2281b2c939f0?auto=format&fit=crop&w=1400&q=75)
+
+## How should a Milwaukee plumber set up Google Business Profile?
+
+Most plumbers drive to the customer, so Google treats them as service-area businesses. Google's [Business Profile guidelines](https://support.google.com/business/answer/3038177?hl=en) say "including unnecessary information in your business name isn't permitted," so use your real business name, not "Best Milwaukee Plumber 24/7 Drain Cleaning." If customers don't visit your shop, hide the address and set a service area instead; our guide to [service-area businesses on Google](/blog/service-area-business-google) walks through it.
+
+Then fill in what matters to a Milwaukee customer:
+
+- **Hours that match how you really answer the phone,** including emergency hours if you have them.
+- **Services** matching your website pages.
+- **Your master plumber license number** in the description, consistent with Statute 145.11.
+- **Photos of your own work and trucks,** not stock images.
+- **Reviews from real customers.** Ask every customer after a finished job, the same way for all of them; our guide to [asking for Google reviews the right way](/blog/ask-for-google-reviews-the-right-way) covers what's allowed.
+
+Avoid building a separate page for every suburb with the same text and the town name swapped. Google's spam policies call those doorway pages. One service area page that names the communities you serve and describes real differences (separate suburban permits, older housing in some neighborhoods) does the job better.
+
+## What structured data should a plumbing website use?
+
+Describe the business to search engines with the Plumber type from schema.org, one of the more specific kinds of [LocalBusiness](https://schema.org/LocalBusiness). Google's [local business structured data documentation](https://developers.google.com/search/docs/appearance/structured-data/local-business) says to "use the most specific LocalBusiness sub-type possible," and to include your name, address (if customers visit), phone and hours. Mark up only what the page shows. Don't add review stars for testimonials you collected yourself, and don't claim a service area you don't serve.
+
+## How do AI answers pick plumbers to mention?
+
+AI answer tools in search pull from pages that state facts clearly. "In the City of Milwaukee, all plumbing work needs a permit pulled by a licensed plumber; we pull it for you and schedule the inspections" is easy to quote accurately. "Milwaukee's premier plumbing professionals" says nothing. Write short, factual answers to the questions customers ask, back them with the city's or state's own pages, and keep your business details identical on your site, your Business Profile and every directory.
+
+## Milwaukee plumber website checklist
+
+- [ ] Master plumber license number in the footer of every page and in your Google profile
+- [ ] "Plumber" and "Master Plumber" used only as Statute 145.11 allows
+- [ ] A permits page: who pulls the permit, inspections, and suburban differences
+- [ ] A lead service line page that links the city's program and dates every figure
+- [ ] One page per service, each opening with a direct answer
+- [ ] A winter frozen-pipe page with shutoff steps
+- [ ] Price ranges or a trip fee that match what techs quote
+- [ ] Spanish pages only if someone can answer in Spanish
+- [ ] A Business Profile with your real name, real hours and a set service area
+- [ ] Real reviews, requested the same way from every customer
+- [ ] Plumber structured data that matches what's on the page
+- [ ] A tap-to-call button at the top of every page on phones
+
+## How SaySites builds a Milwaukee plumber website
+
+SaySites is a website builder for small businesses, and plumbers are one of the trades it's designed for. A SaySites plumbing site has a page for each service you offer, a service area page, a tap-to-call number and a job request form that can ask how soon the customer needs you, the ZIP code of the job and whether they own or rent. Requests land in your leads list so nothing gets lost. Search engines read the business as a Plumber through structured data built from your real name, phone and hours, and every page has to pass a 95+ speed check before it goes live.
+
+You build and change the site by saying what you want in plain words: "put our Wisconsin master plumber license number in the footer," "add a lead service line page that links Milwaukee Water Works and says the city's figures were checked in December 2026," or "add a page in Spanish for emergency plumbing and say we speak Spanish on weekdays." Each change waits as a draft until you approve it. License numbers, prices and reviews come only from you; SaySites never makes them up and never promises rankings or a number of calls.
+
+Plans start at $15 a month with hosting included. See every plan on the [pricing page](/pricing) and what a plumbing site includes on our [websites for plumbers](/websites-for/plumbers) page. Already have a site? [Request a free redesign](/redesign) to see it rebuilt with your own services and service area, or [start a 7-day free trial](/signup) and build it yourself.`,
+    faq: [
+      { q: 'Does a Wisconsin plumber have to show a license number in ads?', a: 'Yes. Wisconsin Statute 145.11 says a licensed master plumber who advertises must include the master plumber license number in the advertisement. A website, a Google Business Profile and social media pages are all advertising, so the simplest approach is to put the number in your site footer and repeat it in your profile description.' },
+      { q: 'Who can call themselves a plumber in Wisconsin advertising?', a: 'Under Statute 145.11, no one offering plumbing services may advertise as a plumbing contractor, master plumber or plumber unless they are a licensed master plumber, and only a licensed master plumber may use the title "Master Plumber." Businesses holding restricted credentials should describe their licensed work plainly and confirm with DSPS how the rule applies.' },
+      { q: 'Do I need a permit for plumbing work in Milwaukee?', a: 'The city says all plumbing work in Milwaukee must be done with a permit from the Development Center, pulled by someone holding a qualifying credential. The one exception it lists is an owner doing work on a one-family home they own and live in. The city inspects the work as it progresses, so a plumber\u2019s website should explain who handles that.' },
+      { q: 'How much does lead service line replacement cost a Milwaukee homeowner?', a: 'Milwaukee Water Works pays for the public side, and owners pay for the private side. Its Owner Request Program lists a five-year average private-side cost of $3,454, and owners pay the actual cost or the average, whichever is less. The bill can be paid within 45 days or over 15 years on the tax bill. Check the city\u2019s page for current figures.' },
+      { q: 'Should a Milwaukee plumbing company have Spanish pages?', a: 'Often, yes. The 2020 Census counted 116,306 Hispanic or Latino residents in Milwaukee, about 20.1% of the city. Spanish pages help only if someone at your company can answer calls in Spanish, so start with your most-called services, say when Spanish speakers are available and link the English and Spanish versions to each other.' },
+      { q: 'Should a Milwaukee plumber make a page for every suburb?', a: 'No. Pages that repeat the same text with only the town name changed are doorway pages under Google\u2019s spam policies. Build one service area page that names the communities you really serve and explains real differences, such as each suburb issuing its own permits, and set the same service area in your Google Business Profile.' },
+      { q: 'How much does a SaySites website for a plumber cost?', a: 'Plans start at $15 a month with hosting included, after a 7-day free trial. A plumbing site includes service pages, a service area page, tap-to-call, a job request form with questions you choose, a leads list, Plumber structured data and a 95+ speed check on every page. You can also request a free redesign of your current site.' },
+    ],
+    about: ['Plumber websites', 'Wisconsin plumbing license advertising rules', 'Milwaukee lead service line replacement', 'Milwaukee, Wisconsin'],
+    published: '2026-12-26',
+    status: 'published',
+  },
   // The pillar guides, one a day after these (lib/articles-pillars).
   ...PILLAR_ARTICLES,
 ]
