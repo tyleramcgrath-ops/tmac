@@ -1,5 +1,6 @@
 import type { NextConfig } from 'next'
 import path from 'node:path'
+import { OLD_URLS } from './lib/old-urls'
 
 // Old URLs from the previous site point at their closest new page, so links
 // and rankings they earned carry over.
@@ -36,7 +37,7 @@ const nextConfig: NextConfig = {
     return [
       // One canonical host: send www to the bare domain so rankings aren't split.
       { source: '/:path*', has: [{ type: 'host' as const, value: 'www.lawmatchnow.com' }], destination: 'https://lawmatchnow.com/:path*', permanent: true },
-      ...MOVED.map(([source, destination]) => ({ source, destination, permanent: true })),
+      ...[...MOVED, ...OLD_URLS].map(([source, destination]) => ({ source, destination, permanent: true })),
     ]
   },
   async headers() {
