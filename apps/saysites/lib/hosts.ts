@@ -51,3 +51,14 @@ export function classifyHost(raw: string | null): HostKind {
   // Anything else is a customer's own domain; www is the same site.
   return { kind: 'customer', subdomain: null, host: host.replace(/^www\./, '') }
 }
+
+// www.saysites.com used to serve a full second copy of the site, which Google
+// reported as duplicate pages. Page views on www go to the bare domain; other
+// methods pass through so posts and webhooks aren't broken. Returns null when
+// no redirect is needed. Built from ROOT_DOMAIN because behind the host's
+// proxy the request URL can carry an internal host.
+export function wwwRedirect(rawHost: string | null, method: string, pathname: string, search: string): string | null {
+  if (normalizeHost(rawHost) !== `www.${ROOT_DOMAIN}`) return null
+  if (method !== 'GET' && method !== 'HEAD') return null
+  return `https://${ROOT_DOMAIN}${pathname.replace(/^\/{2,}/, '/')}${search}`
+}
