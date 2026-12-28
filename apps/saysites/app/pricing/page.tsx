@@ -23,8 +23,10 @@ export default function PricingPage() {
           '@type': 'Product',
           name: 'SaySites website plans',
           description: 'Websites and online stores for small businesses and law firms, with hosting, SEO and Sofie included. No setup fee.',
+          // Search Console marks the listing invalid without an image.
+          image: 'https://saysites.com/og-home.jpg',
           brand: { '@type': 'Brand', name: 'SaySites' },
-          offers: PLANS.map((p) => ({ '@type': 'Offer', name: PLAN_NAMES[p], price: String(PRICES[p].month), priceCurrency: 'USD', priceSpecification: { '@type': 'UnitPriceSpecification', price: String(PRICES[p].month), priceCurrency: 'USD', unitText: 'MONTH' }, url: 'https://saysites.com/pricing', seller: { '@id': ORG['@id'] } })),
+          offers: PLANS.map((p) => ({ '@type': 'Offer', name: PLAN_NAMES[p], price: String(PRICES[p].month), priceCurrency: 'USD', availability: 'https://schema.org/InStock', priceSpecification: { '@type': 'UnitPriceSpecification', price: String(PRICES[p].month), priceCurrency: 'USD', unitText: 'MONTH' }, url: 'https://saysites.com/pricing', seller: { '@id': ORG['@id'] } })),
         },
         breadcrumbs([['Home', '/'], ['Pricing', '/pricing']]),
       ]} />
