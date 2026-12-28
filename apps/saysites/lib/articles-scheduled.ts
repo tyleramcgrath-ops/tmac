@@ -23657,6 +23657,322 @@ Plans start at $15 a month with hosting included. See every plan on the [pricing
     published: '2026-12-26',
     status: 'published',
   },
+  {
+    slug: 'mass-tort-lawyer-website',
+    title: 'Mass Tort Lawyer Website: MDL Pages, Ads and Intake',
+    description: 'How to build a mass tort lawyer website: honest litigation pages, plain MDL explanations, drug ad rules, screening intake, co-counsel and settlement answers.',
+    kind: 'guide',
+    summary: [
+      'People find mass tort firms by searching a product name plus "lawsuit." Each litigation page has to say plainly what the case is about, who may qualify and where it stands, with dates and sources.',
+      'Most federal product cases are grouped in a multidistrict litigation under 28 U.S.C. 1407, which covers coordinated pretrial proceedings, not one big trial. Explain that each client keeps an individual claim.',
+      'Drug and device advertising draws extra rules. Texas, for example, bars TV legal ads styled as a "medical alert" and requires a warning not to stop prescribed medication without a physician.',
+      'If you share cases with co-counsel, state versions of Rule 1.5(e) require the client’s written consent. Aggregate settlements need each client’s informed consent under Rule 1.8(g).',
+      'Build pages only for litigation your firm actually handles, update them with dates, and never call something a recall unless a government agency or manufacturer recalled it.',
+    ],
+    hero: { src: 'https://images.unsplash.com/photo-1543709533-c032159da7b0?auto=format&fit=crop&w=1600&h=1000&q=75', alt: 'Several orange prescription pill bottles grouped together on a white surface' },
+    body: `A mass tort lawyer website works differently from almost any other law firm site. Visitors rarely search for "a lawyer." They search for a product: a drug name, a medical device, a chemical, followed by "lawsuit" or "settlement." They want to know whether there really is a case, whether they might qualify, what it costs and how long it will take. The short answer for a firm planning its site: build one accurate, dated page for each litigation you actually handle, explain multidistrict litigation in plain words, follow the special rules for drug and device advertising, screen people kindly and quickly, and be open about co-counsel and how settlements work.
+
+This guide covers each of those with links to the statutes and rules behind them. It's general information for firms planning a website, not legal or ethics advice. Your state's advertising and solicitation rules control, and they differ, so check them before you publish.
+
+## What makes a mass tort website different from a regular injury site?
+
+A personal injury site serves people hurt in one-off events: a crash, a fall. A mass tort site serves many people harmed the same way by the same product or exposure. That changes nearly everything about the site:
+
+- **The search starts with the product.** People type what they took or used, not what kind of lawyer they need.
+- **The audience is national.** Many mass tort firms take clients across the country, often with co-counsel, so the site has to work for someone three states away.
+- **Qualifying is specific.** A case usually depends on which product, roughly when it was used, and which diagnosis followed. The site has to explain criteria without promising anything.
+- **Timelines are long.** Cases can run for years, so clients come back to the site for updates.
+- **Volume is high.** One news story can bring a wave of inquiries, and slow follow-up loses people.
+
+If your firm also takes general injury cases, keep those pages separate. Our guide to a [personal injury lawyer website](/blog/personal-injury-lawyer-website) covers that side.
+
+## How does multidistrict litigation work, and how should your site explain it?
+
+Most visitors have never heard the term "MDL," but they'll see it in news coverage. A short, plain explanation builds trust.
+
+The law is [28 U.S.C. 1407](https://www.law.cornell.edu/uscode/text/28/1407). It says that "when civil actions involving one or more common questions of fact are pending in different districts, such actions may be transferred to any district for coordinated or consolidated pretrial proceedings." The transfers are made by the Judicial Panel on Multidistrict Litigation when it decides they "will be for the convenience of parties and witnesses and will promote the just and efficient conduct of such actions." The statute also says each transferred action "shall be remanded by the panel at or before the conclusion of such pretrial proceedings to the district from which it was transferred unless it shall have been previously terminated." The panel itself is seven federal judges, "no two of whom shall be from the same circuit."
+
+On your site, that becomes something like:
+
+1. **Many similar federal cases are grouped before one judge** for the pretrial stage: evidence, document exchange, depositions and expert rulings.
+2. **It isn't a class action.** Each person keeps an individual case and an individual claim for their own injuries.
+3. **Cases can go back to their home courts** for trial if they don't resolve during the grouped stage.
+4. **Some cases are in state court instead,** depending on where they were filed.
+
+Link to the [Judicial Panel on Multidistrict Litigation](https://www.jpml.uscourts.gov/) so readers can see the panel's own orders and hearing schedule. When you describe a specific MDL, name the court and the MDL number, and say when you last checked its status.
+
+![A white federal courthouse building with an American flag flying on its roof](https://images.unsplash.com/photo-1634508943475-541d357f8a96?auto=format&fit=crop&w=1200&h=800&q=75)
+
+## Which pages should a mass tort law firm website have?
+
+- **One page per litigation you actually handle.** Not a page for every product in the news. If you're not taking a case type, don't publish a page that implies you are.
+- **A "How mass torts work" page** with the MDL explanation above, what a bellwether trial is, and what clients should expect over the years.
+- **A "Do I qualify?" explanation** for each litigation, written as general criteria, with a clear note that the firm reviews each case individually.
+- **A fees page** that explains the contingency arrangement and case costs in the same terms as your written agreement.
+- **A co-counsel page or section**, if you work with other firms, explaining who will handle what.
+- **A settlement and Medicare page** explaining how settlements are offered and how medical repayment works.
+- **A client updates page** where you post dated status notes for each litigation, so existing clients don't have to call to ask.
+- **Attorney pages** with real bar admissions and the courts where each lawyer practices.
+
+## How should each litigation page be written?
+
+Each page is a factual briefing, not a sales pitch. A strong structure:
+
+1. **What the litigation is about,** in two or three sentences: the product, the injury alleged, and who the defendants are.
+2. **Where it stands,** with the court, the case or MDL number, and a "last updated" date you change only when something actually changed.
+3. **Who may qualify,** as general criteria: product used, rough time frame, diagnosis.
+4. **What you'll need,** such as pharmacy records, medical records or proof of purchase, and whether the firm can help gather them.
+5. **What it costs,** with a link to the fees page.
+6. **How to start,** with a short screening form and a phone number.
+
+Source the product facts carefully. If the FDA issued a safety communication or the product was recalled, link the agency's own page. If not, say what is alleged, using words like "lawsuits claim" rather than stating the allegation as fact. Never tell readers to stop taking a medication; tell them to talk to their doctor.
+
+> **Watch out:** Don't call a product "recalled" unless a government agency or the manufacturer actually recalled it. Some states write that into law, and in every state it's the kind of overstatement that misleads readers.
+
+## What do drug and device advertising rules mean for your website?
+
+Several states have rules aimed at legal ads about drugs and medical devices, and Texas is the clearest example. [Senate Bill 1189](https://capitol.texas.gov/tlodocs/86R/billtext/html/SB01189F.HTM), effective September 1, 2019, added Sections 81.151 to 81.156 to the Texas Government Code. It applies to television advertisements for legal services and says such an ad may not:
+
+- Present itself as a "medical alert," "health alert," "drug alert," "public service announcement," or a substantially similar phrase.
+- Display a government agency's logo in a way that suggests government sponsorship.
+- Use the word "recall" for a product that hasn't been recalled by a government agency or through an agreement between a manufacturer and an agency.
+
+It requires the ad to say, verbally and visually, "This is a paid advertisement for legal services" at the start, along with the sponsor's identity. An ad seeking people who may have been hurt by an FDA-approved prescription drug must also include the statement "Do not stop taking a prescribed medication without first consulting a physician." The law says visual statements must appear "clearly, conspicuously, and for a sufficient length of time," and it's enforced by the Texas Attorney General and local prosecutors under the state's consumer protection law.
+
+Even though the statute is written for television, mass tort firms usually reuse the same videos on their websites, landing pages and social media. The practical approach is to build the required statements into the video itself, use the same plain warnings on your drug litigation pages, and avoid any design that makes a page look like a government or medical notice. If you advertise in several states, check each one's rules.
+
+## How should mass tort intake and screening work?
+
+A good screening flow respects people's time and privacy while giving your team what it needs to call back.
+
+1. **Ask the basics first:** which product, roughly when it was used, the injury or diagnosis, and the best way to reach them.
+2. **Keep the form short.** Detailed medical histories belong in a phone call and a signed records authorization, not a web form.
+3. **Ask people not to send records or sensitive details** through the form.
+4. **State a response time and meet it.** After a news story, inquiries can spike; plan staffing before you launch an ad campaign.
+5. **Be honest when someone doesn't qualify,** and tell them so promptly rather than leaving them waiting.
+
+Your website and ads are generally not "solicitation." A typical example is North Dakota's [Rule 7.3](https://www.ndcourts.gov/legal-resources/rules/ndrprofconduct/7-3), whose comment says a lawyer's communication typically isn't a solicitation if it's directed to the general public, "such as through a billboard, an Internet banner advertisement, a website or a television commercial," or if it responds to a request for information. Follow-up is where firms get into trouble: the rule bars real-time solicitation of people known to need legal services in most cases, and its comment warns that "multiple uninvited e-mail messages" could amount to harassment. Call or write back to people who asked to be contacted, and stop when they say stop.
+
+![Stacks of paper documents and file folders piled on a desk](https://images.unsplash.com/photo-1583521214690-73421a1829a9?auto=format&fit=crop&w=1200&h=800&q=75)
+
+## What should the site say about co-counsel, referrals and fees?
+
+Many mass tort cases involve more than one firm: one firm advertises and screens, another litigates in the MDL. Clients deserve to know that before they sign.
+
+North Dakota's [Rule 1.5](https://www.ndcourts.gov/legal-resources/rules/ndrprofconduct/1-5), which follows the common model, allows a division of fees between lawyers in different firms only if the division is proportional to the work or each lawyer assumes joint responsibility "by written agreement," "the client consents in writing to the participation of all the lawyers involved," and "the total fee is reasonable." The same rule requires a contingent fee agreement to be in writing, signed by the client, and to say how expenses are handled.
+
+On the website, that means:
+
+- Say plainly if your firm works with other firms on mass tort cases, and that clients are told who is involved before they sign.
+- Explain the contingency fee and case costs consistently with your agreement.
+- Don't suggest the firm will personally try every case if co-counsel handles the MDL work.
+
+## How should the site explain settlements and Medicare repayment?
+
+When a mass tort settles, it's common for many claims to resolve through a group process. Your settlement page should explain how that works in general terms, and it should match the ethics rules on group settlements. Under North Dakota's [Rule 1.8(g)](https://www.ndcourts.gov/legal-resources/rules/ndrprofconduct/1-8), a lawyer representing two or more clients "shall not participate in making an aggregate settlement of the claims of or against the clients" unless, after "disclosure of the existence and nature of all the claims" and "the participation of each person in the settlement, each client consents." A plain-language line on your site can say: every client decides individually whether to accept a settlement offer.
+
+Medical repayment is the other big question. CMS's [attorney services page](https://www.cms.gov/medicare/coordination-benefits-recovery/attorney-services) explains that Medicare may pay conditionally, "subject to later recovery if there is a subsequent settlement, judgment, award, or other payment," and asks that the case be reported early through its recovery portal or contractor. Tell clients the firm handles that reporting and that any repayment shows on their settlement statement. Don't promise to make liens or recovery claims go away.
+
+## Can a mass tort firm show reviews and results?
+
+Yes, within your state's rules, and with care. Settlement totals in a mass tort are often reported for the whole litigation, not per client, so presenting a global number as if it reflects what an individual will receive is misleading. If you show results, describe what they were, add the disclaimers your state requires, and avoid suggesting future outcomes.
+
+For reviews, follow the FTC's rule on consumer reviews and testimonials, which the agency [announced in August 2024](https://www.ftc.gov/news-events/news/press-releases/2024/08/federal-trade-commission-announces-final-rule-banning-fake-reviews-testimonials): no fake or bought reviews, no undisclosed reviews from staff, and no pressure to remove honest ones.
+
+## Should a mass tort firm build a page for every state?
+
+Not if the pages are the same text with a state name swapped. Google's [spam policies](${SPAM}) treat that pattern as doorway pages. A state page earns its place only when it says something specific and true, such as a state court mass tort program where those cases are filed, or a state law that changes how a claim works. Otherwise, one national page per litigation, with a clear statement of where the firm can take cases, is better for readers and safer for search.
+
+For local search, a Google Business Profile belongs only at real offices that meet Google's [Business Profile guidelines](${GBP_GUIDELINES}). A national firm with two offices gets two profiles, not fifty.
+
+## How do mass tort pages earn a place in Google and AI answers?
+
+Search engines and AI answer tools favor pages that state facts clearly and cite sources. "The cases are consolidated in an MDL in a federal court; each client keeps an individual claim; the litigation is in the pretrial stage as of the date above" is quotable. "Huge payouts available now, act fast" is not, and it may break advertising rules too. Google's guidance on [helpful, people-first content](${HELPFUL}) is the right test: write from real case experience, name the sources, show who wrote and reviewed the page, and keep dates honest.
+
+## Mass tort lawyer website checklist
+
+- [ ] One page per litigation the firm actually handles
+- [ ] Court, case or MDL number and an honest "last updated" date on each
+- [ ] A plain explanation of MDL that says it isn't a class action
+- [ ] "Recall" used only for real recalls, with the agency's page linked
+- [ ] A medication warning to talk with a doctor before stopping any drug
+- [ ] Required statements built into every video, not only around it
+- [ ] A short screening form, a privacy note and a stated response time
+- [ ] Follow-up only with people who asked to be contacted
+- [ ] Co-counsel relationships disclosed before signing
+- [ ] Fees and case costs that match the written agreement
+- [ ] A settlement page that says each client decides individually
+- [ ] No state pages that only swap a place name
+- [ ] Reviews collected honestly, with nothing offered in exchange
+
+## How SaySites builds a mass tort law firm website
+
+SaySites is a website builder with plans made for law firms; Law Firm Starter is $79 a month after a 7-day free trial. A mass tort site gets a page for each litigation you handle, a "how mass torts work" page, attorney profiles, office pages and a consultation form that can use the personal injury question set: what happened, when, whether the person was hurt and has seen a doctor, whether they've spoken with an insurer, and the name of the other company involved, which for a mass tort is the manufacturer. Inquiries land in a leads list your team can work through, call and note. The firm is described to search engines as a LegalService, every page has to pass a 95+ speed check, and nothing goes live until you approve it.
+
+Updating a litigation page is a matter of saying what changed: "add today's date and a note that the judge set the first bellwether trial," "add the line about not stopping medication without a doctor under the drug section," or "add a section saying we work with co-counsel on these cases." Case facts, results and fee terms come only from you; SaySites never invents them and never promises rankings or a number of signed cases.
+
+See what a firm site includes on our [websites for law firms](/websites-for/law-firms) page and compare plans on the [pricing page](/pricing). [Start a 7-day free trial](/signup) to build your mass tort pages yourself, or [request a free redesign](/redesign) to see your current site rebuilt with your own litigation pages. Related reading: how a [wrongful death lawyer website](/blog/wrongful-death-lawyer-website) handles grieving families, and what a [law firm website should cost](/blog/law-firm-website-cost).`,
+    faq: [
+      { q: 'What should a mass tort lawyer website include?', a: 'A page for each litigation the firm actually handles, with the court, case or MDL number and an honest last-updated date; a plain explanation of multidistrict litigation; general qualifying criteria; fees and case costs; co-counsel disclosures; a settlement and Medicare page; a client updates page; and a short screening form with a stated response time.' },
+      { q: 'Is a multidistrict litigation the same as a class action?', a: 'No. Under 28 U.S.C. 1407, similar federal cases pending in different districts can be transferred to one court for coordinated pretrial proceedings, then sent back to their original courts for trial if they have not been resolved. Each person keeps an individual case and claim, which is different from a class action where one case represents many people.' },
+      { q: 'Can a law firm website call a drug or device “recalled”?', a: 'Only if it really was recalled by a government agency or the manufacturer. Texas law, for example, bars TV legal ads from using the word recall for products that have not been recalled, and in any state calling something recalled when it was not misleads readers. Link the agency’s own recall or safety page whenever you mention one.' },
+      { q: 'Does a mass tort firm need to tell clients about co-counsel?', a: 'Generally yes. State versions of Rule 1.5(e) allow lawyers in different firms to divide a fee only if the division is proportional to the work or each lawyer accepts joint responsibility in writing, the client consents in writing to every lawyer involved, and the total fee is reasonable. Your website should say plainly if your firm works with other firms.' },
+      { q: 'How do mass tort settlements work for individual clients?', a: 'Many claims may resolve through a group settlement process, but under Rule 1.8(g) a lawyer representing several clients cannot take part in an aggregate settlement unless each client consents after being told about all the claims involved and each person’s share. A firm’s website can explain that every client decides individually whether to accept an offer.' },
+      { q: 'Should a mass tort firm create a page for every state?', a: 'Only when each page says something real and specific, such as a state court mass tort program or a state law that changes the claim. Pages that repeat the same text with a different state name are doorway pages under Google’s spam policies. One strong national page per litigation, stating where the firm can take cases, usually serves readers better.' },
+      { q: 'How much does a SaySites mass tort law firm website cost?', a: 'The Law Firm Starter plan is $79 a month after a 7-day free trial. It includes litigation and practice pages, attorney profiles, office pages, a consultation form with a personal injury question set, a leads list, LegalService structured data and a 95+ speed check on every page. Firms with an existing site can request a free redesign first.' },
+    ],
+    about: ['Law firm websites', 'Mass tort litigation', 'Multidistrict litigation', 'Attorney advertising rules'],
+    published: '2026-12-28',
+    status: 'published',
+  },
+  {
+    slug: 'atlanta-medical-practice-website-design',
+    title: 'Atlanta Medical Practice Websites: Georgia Ad Rules',
+    description: 'Building an Atlanta medical practice website: Georgia’s license-type ad law, provider titles, multi-office rules, telehealth, records notices and local search.',
+    kind: 'guide',
+    summary: [
+      'Georgia Code 43-1-33 treats any electronic communication that names a health care practitioner or practice as an advertisement, so your website counts. Each ad by a practitioner must include their name and the type of license they hold.',
+      'Only physicians may use medical or medical specialty titles in Georgia advertising. Nurse practitioners and physician assistants should be listed by their own license type, never in a way that implies they are physicians.',
+      'Clinicians who practice in more than one office must post their name and license type conspicuously on their website, in practices where more than one type of practitioner sees patients.',
+      'Georgia’s medical board treats some telemedicine, record keeping and delegation shortcuts as unprofessional conduct, so telehealth, records and cosmetic service pages need careful wording.',
+      'About 12% of Atlanta residents age 5 and up speak a language other than English at home, so check your own patient mix before deciding which languages to add.',
+    ],
+    hero: { src: 'https://images.unsplash.com/photo-1575917649705-5b59aaa12e6b?auto=format&fit=crop&w=1600&h=1000&q=75', alt: 'Midtown Atlanta high-rises against a pale sky just after sunset' },
+    body: `An Atlanta medical practice website has to follow a Georgia law most practices have never read closely: the Consumer Information and Awareness Act, Georgia Code 43-1-33. It covers how every clinician is named and titled in advertising, and it reaches websites directly. Get that right, add careful telehealth and records language that matches the Georgia Composite Medical Board's rules, and the rest is what patients want anyway: clear service pages, real provider bios, easy booking, honest insurance information and a Google profile that matches the site. The short answer: list every clinician by name and license type, keep medical specialty titles for physicians, post provider credentials on the site if they work across offices, and describe telehealth and cosmetic services exactly as Georgia allows.
+
+This guide covers each rule with a link to its source. It's general information for practices planning a website, not legal advice. Laws and board rules change, so check the current versions before you publish.
+
+## What does Georgia's advertising law require of a medical practice website?
+
+[Georgia Code 43-1-33](https://law.justia.com/codes/georgia/title-43/chapter-1/section-43-1-33/) was enacted in 2015 and largely rewritten by a 2023 law known as the Health Care Practitioners Truth and Transparency Act, effective July 1, 2023. It defines "advertisement" broadly: "any communication or statement, whether printed, electronic, verbal, or in any way disseminated to the general public or to other health care practitioners, that names a health care practitioner or the practice, profession, or institution in which the practitioner is employed." A practice website, a Google Business Profile, a social media page and a paid search ad all fit.
+
+The core requirements in subsection (d):
+
+1. **Name and license type.** "An advertisement by a health care practitioner shall include the practitioner's name and disclose only the type of license under which the health care practitioner is authorized to provide services."
+2. **No misleading terms.** Ads may not include "deceptive or misleading terms or false representations," which the law defines to include words that misstate or falsely imply a practitioner's profession, skills, training, expertise, degree, board certification, licensure or services offered.
+3. **Specialty titles are for physicians.** Ads may not "include or reference medical or medical specialty titles, unless such health care practitioner is a physician" licensed under the Medical Practice Act.
+
+There's a sensible limit, too. The law says it doesn't require a practice with many practitioners "to list in an advertisement the name of every health care practitioner so employed." A home page promoting the practice doesn't have to name everyone, but a provider page or an ad featuring one clinician has to follow the name and license type rule.
+
+The law covers a long list of professions, from physicians, physician assistants and nurses to chiropractors, physical therapists, psychologists, pharmacists and medical assistants. If your practice employs several of them, every provider page needs the same care.
+
+## How should nurse practitioners and physician assistants appear on your site?
+
+This is where many Georgia practice sites slip. A bio that reads "Dr. Jordan Lee, our dermatology provider" is a problem if Jordan Lee is a nurse practitioner with a doctorate, because it implies a physician and uses a specialty title. Georgia's law lists, among the things a practitioner may not falsely imply, their "medical field, if such practitioner is not a physician."
+
+A safer pattern for every provider card:
+
+- **Full name, then license type in words:** "Jordan Lee, DNP, APRN, family nurse practitioner" or "Sam Ortiz, PA-C, physician assistant."
+- **Physicians with their specialty:** "Maria Chen, MD, board-certified in internal medicine by [the certifying board]," with the board named and the certification current.
+- **What each person does at the practice,** in plain words: annual exams, chronic care visits, same-day sick visits.
+
+The law also sets in-person rules that your site can echo. Under subsection (d.1), physician assistants and advanced practice registered nurses must identify themselves as such during each patient interaction, and those who hold a doctorate and use "doctor" in a clinical setting "shall clearly state that he or she is not a medical doctor or physician." If your clinicians introduce themselves that way in the exam room, the website should match.
+
+> **Tip:** Keep a simple table of every clinician's exact license type and any board certification, with the certifying board's name and expiry date. Update the website from that table, not from memory.
+
+![A doctor and a patient talking across a desk in a bright medical office](https://images.unsplash.com/photo-1758691462878-6edc3d3da1be?auto=format&fit=crop&w=1200&h=800&q=75)
+
+## Does a multi-office Atlanta practice have extra website duties?
+
+Yes, and it's one of the few laws that names websites outright. Subsection (e) requires practitioners in many practices to wear an identifier showing their name and "the type of license or educational degree the health care practitioner holds," and requires a notice in the reception area identifying the types of practitioners employed and "the right of a patient to inquire as to the type of license" of whoever is treating them. Then paragraph (e)(2) adds: "A health care practitioner who practices in more than one office shall place the identifier information conspicuously on such practitioner's website if he or she maintains a website."
+
+Two limits apply. Subsection (e) applies only to practices "where more than one type of health care practitioner interacts with patients in exam settings," and it doesn't apply where only one type of practitioner practices. So a practice with physicians and nurse practitioners seeing patients across Buckhead and Decatur offices should show each clinician's name and license type clearly on the site, ideally on both the provider page and each office page where they work.
+
+A good office page lists:
+
+1. The address, hours, parking and transit directions.
+2. Each clinician who sees patients there, with name and license type.
+3. A short version of the reception notice: the kinds of practitioners who work there and that patients may ask any clinician's license type.
+
+## What can an Atlanta practice say about telehealth?
+
+Telehealth pages are popular, and Georgia's board rules shape what they can promise. [Board Rule 360-3-.02](https://rules.sos.ga.gov/gac/360-3-.02) defines unprofessional conduct, and one item is "providing treatment via electronic or other means unless a history and physical examination of the patient has been performed by a Georgia licensee," with exceptions for on-call coverage and consultations. Another item restricts prescribing controlled substances and dangerous drugs "based solely on a consultation via electronic means," and points to Rule 360-3-.07, the board's telemedicine rule, for how those visits can be done properly.
+
+That doesn't mean you can't offer virtual visits. It means your telehealth page should:
+
+- Say which visits can happen by video and which need an in-person exam first.
+- Say clinicians are licensed in Georgia, and that patients generally need to be in Georgia during a visit if that's your policy.
+- Avoid promising prescriptions from a single online visit, especially for controlled medications.
+
+Have your medical director review the page against Rule 360-3-.07 before it goes live.
+
+## Do cosmetic services on a medical practice site need special care?
+
+If your practice offers injectables, yes. Rule 360-3-.02 lists, as unprofessional conduct for a physician, "delegating the injection of botulinum toxin and/or dermal fillers to medical assistants." Your aesthetics page should say who performs injections, by name and license type, and never suggest that any staff member can do them. The same name and license type rules from Georgia Code 43-1-33 apply to before-and-after photos and to any provider featured in a cosmetic ad.
+
+![A doctor speaking with a mother and her young child in an exam office](https://images.unsplash.com/photo-1758691462126-2ee47c8bf9e7?auto=format&fit=crop&w=1200&h=800&q=75)
+
+## What should the site say about medical records and practice changes?
+
+Patients often visit a practice website to request records, especially when a doctor retires or a practice is sold. Rule 360-3-.02 says physicians must keep complete treatment records "for a period of no less than 10 years from the patient's last office visit." When a physician retires or sells a practice, the rule describes three steps: mailing active patients, publishing a newspaper notice offering records, and placing a sign at the office "30 days prior to retirement or the sale of the practice."
+
+The website isn't on that list, but it's where patients will look first. A short "Medical records" page with the request process, the form, expected turnaround and any fees allowed by law saves your front desk calls. If a physician is retiring or the practice is changing hands, add a dated notice on the home page and the records page that mirrors the mailed letter.
+
+## How should an Atlanta practice handle reviews, prices and forms?
+
+- **Reviews.** Ask every patient the same way, and don't offer anything in exchange for a positive one. Never reply to a review in a way that confirms someone is a patient or discusses their care; HIPAA applies to review replies too.
+- **Prices.** If you list self-pay prices, say what each price includes and what can change it. For uninsured or self-pay patients, the federal No Surprises Act gives a right to a [good faith estimate](https://www.cms.gov/initiatives/your-patient-rights/medical-bill-rights), so it's worth a line on your pricing page that patients can ask for one.
+- **Forms.** Keep the appointment form to the basics: new or returning patient, insurance, preferred office and best time to call. Ask patients not to send symptoms or medical history through the form.
+
+## Do Atlanta practices need pages in other languages?
+
+It depends on your patients. Census [QuickFacts for Atlanta and Fulton County](https://www.census.gov/quickfacts/fact/table/fultoncountygeorgia,atlantacitygeorgia) shows 12.2% of Atlanta residents age 5 and older speak a language other than English at home, compared with 17.7% across Fulton County (2020 to 2024 estimates). Hispanic or Latino residents make up 6.3% of the city and 8.6% of the county.
+
+Those numbers don't point to one language for every practice, and the metro area's mix varies by neighborhood. Look at your own patient records and the calls your front desk takes. If a meaningful share of patients prefer Spanish, Korean, Vietnamese or another language and someone on staff can help them, translate the pages that matter most (new patients, insurance, office locations, telehealth) and link each English page to its translated version, following Google's guidance on [localized versions](${HREFLANG}).
+
+![The Atlanta skyline seen across trees and haze at sunset from Stone Mountain](https://images.unsplash.com/photo-1765036715646-69b53ebf10e7?auto=format&fit=crop&w=1200&h=800&q=75)
+
+## How do Atlanta practices show up in local search?
+
+Google says local results depend mainly on [relevance, distance and prominence](${LOCAL_RANKING}). In a metro this spread out, distance matters a lot: someone in Midtown and someone in Marietta see different results for "primary care near me."
+
+- **Business Profiles that follow the rules.** Use your real practice name with no added keywords, real addresses and accurate hours, under Google's [Business Profile guidelines](${GBP_GUIDELINES}). The guidelines allow individual practitioner profiles in some cases; keep their names and license types consistent with the website.
+- **One page per real office.** Each with its address, hours, clinicians (name and license type), parking and directions.
+- **No copy-and-paste suburb pages.** Pages that repeat the same text for Sandy Springs, Decatur, Smyrna and Alpharetta are what Google's [spam policies](${SPAM}) call doorway pages. If you don't have an office there, mention the areas you serve on one page instead.
+- **Structured data.** Describe the practice and each office as a [MedicalClinic or Physician](${LOCAL_SD}) type with details that match the page exactly.
+
+For the full page plan, see our [medical practice website checklist](/blog/medical-practice-website-checklist), and compare how another state handles similar rules in our [Houston medical practice website](/blog/houston-medical-practice-website-design) guide.
+
+## How do AI answers pick medical practices to mention?
+
+AI answer tools quote pages that state facts plainly and consistently. "Maria Chen, MD, is board-certified in internal medicine and sees patients at our Decatur office on Mondays and Wednesdays" is quotable and complies with Georgia law. "Atlanta's top doctors" is neither. Write short factual answers, keep provider details identical across your site and profiles, and use Google's [helpful content guidance](${HELPFUL}) as the test.
+
+## Atlanta medical practice website checklist
+
+- [ ] Every clinician listed by name and license type wherever they're featured
+- [ ] Medical specialty titles used only for physicians
+- [ ] Board certifications named with the certifying board, and current
+- [ ] Nurse practitioners and physician assistants never described in ways that imply a physician
+- [ ] Name and license type posted conspicuously for clinicians who work in more than one office
+- [ ] Office pages listing who sees patients there and the right to ask a clinician's license type
+- [ ] A telehealth page reviewed against the board's telemedicine rule
+- [ ] Injectables pages naming who performs injections
+- [ ] A medical records page, plus dated notices for any retirement or sale
+- [ ] Self-pay prices with what's included and a note about good faith estimates
+- [ ] A short appointment form that keeps medical details out
+- [ ] Translated pages only where your patients need them and staff can help
+- [ ] One page per real office and no swapped-name suburb pages
+
+## How SaySites builds an Atlanta medical practice website
+
+SaySites is a website builder for small businesses, including medical practices. A practice site gets a page for each service, a provider page, an office page for each location and a new patient appointment form that asks only the basics: new or returning patient, insurance provider and best time, with a note asking patients not to send detailed medical information. Requests come into a leads list your staff can work. The practice is described to search engines with structured data built from the details on your pages, sites can be written in English or Spanish, and every page has to pass a 95+ speed check before going live.
+
+You make changes by saying them: "add 'APRN, family nurse practitioner' after Jordan's name everywhere it appears," "list each clinician's name and license type on the Decatur office page," or "add a retirement notice for Dr. Patel to the home page dated today." Nothing publishes until you approve it. Credentials, prices and reviews come only from you; SaySites never makes them up and never promises rankings or a number of new patients.
+
+The Site plan is $15 a month. See what a practice site includes on our [websites for medical practices](/websites-for/medical-practices) page and compare plans on the [pricing page](/pricing). [Start a 7-day free trial](/signup) to build it yourself, or [request a free redesign](/redesign) and see your current site rebuilt with your own providers and offices.`,
+    faq: [
+      { q: 'Does Georgia law treat a medical practice website as advertising?', a: 'Yes. Georgia Code 43-1-33 defines an advertisement as any printed, electronic or verbal communication disseminated to the public that names a health care practitioner or the practice where they work. A practice website, Google Business Profile and social media pages all count, so each advertisement by a practitioner must include the practitioner’s name and the type of license they hold.' },
+      { q: 'Can a nurse practitioner be called a dermatology provider on a Georgia website?', a: 'It is risky. Georgia Code 43-1-33 says only physicians may include or reference medical or medical specialty titles in advertising, and it bans wording that falsely implies a practitioner’s medical field. List nurse practitioners and physician assistants by name and license type, describe the services they provide in plain words, and have counsel review any specialty wording.' },
+      { q: 'What must a multi-office Georgia practice post on its website?', a: 'Under Georgia Code 43-1-33(e)(2), a practitioner who practices in more than one office must place their identifier information, meaning their name and license type or degree, conspicuously on their website. This applies in practices where more than one type of health care practitioner sees patients in exam settings, so office and provider pages should both show it.' },
+      { q: 'Can an Atlanta practice offer telehealth visits?', a: 'Yes, within the Georgia Composite Medical Board’s rules. Rule 360-3-.02 treats treatment by electronic means without a history and physical by a Georgia licensee as unprofessional conduct, with listed exceptions, and limits prescribing based only on an electronic consultation. Rule 360-3-.07 sets the telemedicine standards, so have your medical director review the telehealth page against it.' },
+      { q: 'How long must Georgia physicians keep medical records?', a: 'Georgia Composite Medical Board Rule 360-3-.02 says physicians must keep a patient’s complete treatment records for no less than 10 years from the last office visit. When a physician retires or sells a practice, the rule describes mailing active patients, publishing a newspaper notice and posting a sign 30 days ahead. A website records page and dated notice help patients too.' },
+      { q: 'Should an Atlanta medical practice website be in Spanish?', a: 'Only if your patients need it. Census figures show 12.2% of Atlanta residents age 5 and older speak a language other than English at home and 6.3% are Hispanic or Latino, with higher shares across Fulton County. Check your own patient records and front desk calls, and translate key pages into the languages your patients use when staff can help them.' },
+      { q: 'How much does a SaySites medical practice website cost?', a: 'The Site plan is $15 a month after a 7-day free trial, with hosting included. A practice site includes service pages, provider pages, office pages, a new patient appointment form, a leads list, structured data from your real details, English or Spanish pages and a 95+ speed check on every page. Practices with a current site can request a free redesign first.' },
+    ],
+    about: ['Medical practice websites', 'Georgia health care advertising law', 'Georgia Composite Medical Board rules', 'Atlanta, Georgia'],
+    published: '2026-12-28',
+    status: 'published',
+  },
   // The pillar guides, one a day after these (lib/articles-pillars).
   ...PILLAR_ARTICLES,
 ]
