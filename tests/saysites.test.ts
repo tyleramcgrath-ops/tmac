@@ -16,7 +16,7 @@ import { sampleHome, samplePages, sampleServices, sampleSite } from '../apps/say
 import { HEADING_FONTS, headingFont } from '../apps/saysites/lib/schema'
 import { writeContent } from '../apps/saysites/lib/writer'
 import { resolveHost } from '../apps/saysites/lib/sites'
-import { classifyHost, cleanDomain } from '../apps/saysites/lib/hosts'
+import { classifyHost, cleanDomain, wwwRedirect } from '../apps/saysites/lib/hosts'
 import { handleCall, serveSitePath } from '../apps/saysites/lib/serve'
 import { MemoryStore } from '../apps/saysites/lib/store'
 import { buildStarterSite, subdomainFor } from '../apps/saysites/lib/starter'
@@ -412,6 +412,16 @@ describe('SaySites host routing', () => {
     expect(classifyHost('ss-rivertown-plumbing.vercel.app')).toMatchObject({ kind: 'customer', subdomain: 'rivertown-plumbing' })
     expect(classifyHost('rivertown-plumbing.localhost:3000')).toMatchObject({ kind: 'customer', subdomain: 'rivertown-plumbing' })
     expect(classifyHost('WWW.RivertownPlumbing.com')).toEqual({ kind: 'customer', subdomain: null, host: 'rivertownplumbing.com' })
+  })
+
+  it('sends page views on www.saysites.com to the bare domain, and nothing else', () => {
+    expect(wwwRedirect('www.saysites.com', 'GET', '/blog/a', '?kind=guide')).toBe('https://saysites.com/blog/a?kind=guide')
+    expect(wwwRedirect('WWW.saysites.com:443', 'HEAD', '/', '')).toBe('https://saysites.com/')
+    expect(wwwRedirect('www.saysites.com', 'GET', '//evil.example', '')).toBe('https://saysites.com/evil.example')
+    expect(wwwRedirect('www.saysites.com', 'POST', '/api/x', '')).toBeNull()
+    for (const h of ['saysites.com', 'app.saysites.com', 'rivertown-plumbing.saysites.com', 'www.rivertownplumbing.com', 'localhost:3000', null]) {
+      expect(wwwRedirect(h, 'GET', '/', '')).toBeNull()
+    }
   })
 
   it('resolves a subdomain to its site; test addresses are previews', async () => {
