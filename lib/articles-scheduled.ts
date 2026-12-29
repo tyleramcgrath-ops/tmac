@@ -23973,6 +23973,359 @@ The Site plan is $15 a month. See what a practice site includes on our [websites
     published: '2026-12-28',
     status: 'published',
   },
+  {
+    slug: "ada-compliant-law-firm-website",
+    title: "ADA Compliant Law Firm Website: A WCAG 2.2 Guide",
+    description: "What the ADA and DOJ guidance mean for a law firm website, which WCAG 2.2 rules matter most, and a 30-minute check you can run on your own site.",
+    kind: 'guide',
+    summary: [
+      "The ADA lists the \"office of an accountant or lawyer\" as a public accommodation, and the DOJ says ADA requirements reach what businesses offer on the web.",
+      "There is no DOJ regulation with a technical standard for private firms. WCAG 2.2 Level AA is the practical yardstick, and the DOJ names WCAG as helpful guidance.",
+      "Law firm sites most often fail on intake forms, scanned PDFs, uncaptioned video, auto-rotating sliders and low-contrast disclaimer text.",
+      "Automated scans and overlays help but don’t prove a site is accessible. The DOJ says a clean report doesn’t mean everything works; pair tools with manual checks.",
+    ],
+    hero: { src: "https://images.unsplash.com/photo-1517048676732-d65bc937f952?auto=format&fit=crop&w=1600&h=1000&q=75", alt: "Colleagues seated along a wooden conference table with notebooks during a meeting" },
+    body: `An ADA compliant law firm website is one that people with disabilities can use as fully as anyone else: they can read every page, fill in the intake form, play the videos and reach your office without a mouse or perfect eyesight. The Americans with Disabilities Act names the "office of an accountant or lawyer" as a public accommodation, and the Department of Justice says the ADA's requirements reach what businesses offer on the web. There is no federal rule spelling out a technical standard for private firms, so most firms measure their sites against the Web Content Accessibility Guidelines (WCAG) 2.2 at Level AA, the standard the DOJ itself points to as helpful guidance.
+
+This guide explains what the law and the official guidance actually say, where law firm sites most often fall short, a self-check you can run this afternoon, and what to ask anyone who builds or maintains your site. It's general information for firms planning a website, not legal advice about your own obligations.
+
+## Does the ADA apply to a law firm's website?
+
+Start with the statute. Title III of the ADA covers "public accommodations," and the list of examples in [42 U.S.C. 12181](https://www.law.cornell.edu/uscode/text/42/12181) includes "office of an accountant or lawyer." So your physical office is covered, the same way a pharmacy or a bank is.
+
+The website question is where firms get mixed messages. Here is what the Department of Justice says in its own [guidance on web accessibility and the ADA](https://www.ada.gov/resources/web-guidance/), published March 18, 2022:
+
+- The ADA applies to state and local governments (Title II) and to "businesses that are open to the public (Title III)."
+- The Department "has consistently taken the position that the ADA's requirements apply to all the goods, services, privileges, or activities offered by public accommodations, including those offered on the web."
+- Businesses "have flexibility in how they comply," but "they must comply with the ADA's requirements."
+- "The Department of Justice does not have a regulation setting out detailed standards."
+
+The DOJ announced the guidance in a [press release](https://www.justice.gov/opa/pr/justice-department-issues-web-accessibility-guidance-under-americans-disabilities-act) the same day. Two cautions apply. The guidance itself says guidance documents have no legally binding effect, and courts in different parts of the country have treated websites under Title III differently. That's exactly why a practical standard matters: if no rule tells you what "accessible" means, you want a widely accepted yardstick you can point to.
+
+> **Note:** The DOJ's web accessibility rule published in April 2024 covers state and local governments under Title II, not private law firms. The DOJ's web guidance page flags that rule in a banner at the top. If a vendor tells you that rule sets a deadline for your firm, ask them to show you where.
+
+![Two people pointing at a laptop screen while reviewing a web page together](https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=1200&h=800&q=75)
+
+## Which standard should a law firm website meet?
+
+The DOJ guidance names two existing technical standards as helpful: WCAG and the federal Section 508 Standards. For a private firm, WCAG is the practical choice. It's published by the World Wide Web Consortium, it's what designers and testing tools are built around, and it's what most accessibility professionals will audit against.
+
+The current version is [WCAG 2.2](https://www.w3.org/TR/WCAG22/), which W3C first published as a Recommendation on October 5, 2023, according to its [summary of what's new in 2.2](https://www.w3.org/WAI/standards-guidelines/wcag/new-in-22/). WCAG has three levels: A, AA and AAA. Level AA is the common target. It includes everything in Level A plus requirements such as a contrast ratio of at least 4.5:1 for normal-size text.
+
+WCAG organizes its requirements under four principles. In law firm terms:
+
+1. **Perceivable.** A client who is blind can hear your attorney photos described, your intake video has captions, and your text is readable against its background.
+2. **Operable.** Someone using only a keyboard or a switch device can reach every link, open the menu and submit the consultation form.
+3. **Understandable.** Pages work in predictable ways, form errors are explained in words, and your Spanish page is marked as Spanish so screen readers pronounce it correctly.
+4. **Robust.** The code is built so assistive technology can tell what each control is and what state it's in.
+
+WCAG 2.2 added nine success criteria over 2.1 and removed one (4.1.1 Parsing, now marked obsolete). Four of the additions matter a lot on firm websites:
+
+| WCAG 2.2 criterion | What it asks | Where firm sites trip |
+|---|---|---|
+| 2.4.11 Focus Not Obscured (Minimum) | The item a keyboard user is on isn't hidden by other content | Sticky "Call now" bars and chat bubbles that cover the focused link |
+| 2.5.8 Target Size (Minimum) | Click targets at least 24 by 24 CSS pixels, or spaced apart | Tiny phone icons, social icons and close buttons on pop-ups |
+| 3.3.7 Redundant Entry | Don't make people retype information they already gave in the same process | Multi-step intake that asks for the same contact details twice |
+| 3.3.8 Accessible Authentication (Minimum) | No memory or puzzle test to log in, unless there's an alternative | Client portal logins that block pasting a password or rely on a puzzle |
+
+## Where do law firm websites usually fall short?
+
+The DOJ guidance lists the barriers it sees most: poor color contrast, using color alone to convey information, images without text alternatives, videos without captions, online forms that lack labels, clear instructions or error messages, and sites that only work with a mouse. On a firm's site, those show up in predictable places.
+
+### The consultation form
+
+The intake form is the most important page on most firm sites, and the one most often built carelessly. Common problems:
+
+- Fields with placeholder text ("Your name") instead of a real label, so the label disappears once someone starts typing and a screen reader may not announce it.
+- Required fields shown only with a red asterisk, which fails people who can't distinguish red.
+- Error messages that appear only as a red outline, with no words saying what went wrong.
+- A puzzle-style CAPTCHA with no other option, which can lock out blind visitors entirely.
+- A time limit that wipes the form if a client takes too long describing their accident or their divorce.
+
+An injured person filling in a form on a phone, possibly with a hand in a cast, is exactly the visitor these details decide.
+
+### PDFs and documents
+
+Firms love PDFs: intake questionnaires, fee agreements, newsletters, "what to do after a crash" guides. A scanned PDF is a picture of text. A screen reader sees nothing. If a document matters, put the content on a web page, or make sure the PDF is a tagged, text-based file with a logical reading order. A good rule: anything a client needs to act on belongs on a page, not only in an attachment.
+
+### Video and audio
+
+Attorney introduction videos and recorded webinars need accurate captions, not just the automatic ones left uncorrected. Legal terms, names and case types are where automatic captions go wrong. If a video carries information that isn't said aloud, such as text on screen, a transcript helps too.
+
+### Moving and pop-up content
+
+Rotating banners of practice areas, auto-playing testimonial sliders and chat windows that open on their own all create problems: they can steal keyboard focus, cover content and move before someone finishes reading. WCAG asks for a way to pause, stop or hide content that moves automatically for more than five seconds. The simplest fix is to not auto-rotate at all.
+
+### Contrast in the fine print
+
+Light gray text on white is a design trend, and it's often where firms put their most legally sensitive words: the "attorney advertising" label, the disclaimer about past results, the note that contacting the firm doesn't create an attorney-client relationship. If your state bar requires a disclaimer, it should be readable by everyone. Check it against the 4.5:1 ratio.
+
+### Spanish-language and other language pages
+
+If your firm serves clients in Spanish or another language, each page needs to declare its language in the code, and a Spanish passage on an English page should be marked too (WCAG 3.1.1 and 3.1.2). Without that, a screen reader may read Spanish words with English pronunciation, which is close to useless for the listener.
+
+![Laptop and desktop monitor on a white desk beside large bright windows](https://images.unsplash.com/photo-1593642632559-0c6d3fc62b89?auto=format&fit=crop&w=1200&h=800&q=75)
+
+## How can you check your own site in 30 minutes?
+
+You don't need to be technical to find the biggest problems. The W3C's [Easy Checks](https://www.w3.org/WAI/test-evaluate/preliminary/) walk through a first review, and they're honest that passing them doesn't prove a site is accessible. Here's a version shaped for a law firm:
+
+1. **Page titles.** Open your home page, a practice area page and the contact page. Does each browser tab show a different, specific title? "Home" on every tab is a problem.
+2. **Unplug the mouse.** Press Tab repeatedly from the top of your home page. Can you see where you are at every step? Can you open the menu, reach the phone number and submit the form using only the keyboard? Does a sticky bar ever cover the highlighted item?
+3. **Zoom to 200 percent.** In your browser, zoom in twice. Does text reflow and stay readable, or do words overlap and buttons vanish?
+4. **Check images.** Ask your web person to show you the alt text for attorney photos and the logo. "Image1.jpg" or blank alt on a meaningful photo fails. A purely decorative background image should have empty alt so it's skipped.
+5. **Check headings.** Each page should have one main heading and a logical outline under it, not bold text pretending to be headings.
+6. **Test the form wrong on purpose.** Submit it empty. Are errors explained in words, next to the field, and announced?
+7. **Play a video with the sound off.** Are captions there and accurate?
+8. **Check contrast.** Run your disclaimer text and button colors through a contrast checker and compare to 4.5:1 for body text.
+9. **Open a PDF.** Try to select its text. If you can't, it's an image.
+
+Then run an automated test. Google's Lighthouse, built into Chrome's developer tools, includes an accessibility audit, and its [scoring documentation](https://developer.chrome.com/docs/lighthouse/accessibility/scoring) lists items it can't judge automatically and leaves as manual checks, such as logical tab order and whether focus moves to new content.
+
+> **Watch out:** The DOJ guidance warns that automated checkers and overlays "need to be used carefully" and that "A 'clean' report does not necessarily mean everything is accessible." Treat a high score as a starting point, not a certificate.
+
+## Do accessibility overlays and widgets make a site compliant?
+
+Overlays are the toolbars or scripts that promise to fix a site automatically with one line of code. Be skeptical of any product that claims to make you "ADA compliant" on its own. The DOJ's guidance groups overlays with automated checkers as tools that can help but need careful use, and it recommends pairing automated tools with manual checks. An overlay can't write meaningful alt text for an attorney's headshot, add captions to your video, or restructure a form that was built without labels. Those fixes happen in the site itself.
+
+If you already use one, don't treat it as the plan. Fix the underlying pages, then decide whether the widget still adds anything for your visitors.
+
+## What should an accessibility statement on a law firm site say?
+
+An accessibility statement isn't required by the ADA, but it's useful, and it gives people a way to tell you when something doesn't work, which the DOJ guidance lists among the things to consider: a way for the public to report accessibility problems so owners can fix them. Keep it short and true:
+
+- The standard you aim for (for example, WCAG 2.2 Level AA).
+- What you've done and when you last reviewed the site.
+- Any known gaps, such as older PDFs, with how to get that content another way.
+- A phone number and email for reporting problems, and a promise to respond and provide the information in another format.
+
+Don't claim "fully compliant" unless an expert has audited the site and you keep it that way. A firm that publishes an inaccurate compliance claim has created a new problem.
+
+If you want a SaySites site that already handles the structural parts below, you can [start a 7-day free trial](/signup) and see it with your own practice areas, or [request a free redesign](/redesign) of your current site first.
+
+## Accessibility checklist for a law firm website
+
+- [ ] Every page has a unique, descriptive title and one main heading
+- [ ] The whole site works with a keyboard alone, with a visible focus indicator
+- [ ] Sticky call bars and chat buttons never cover the focused item
+- [ ] Every form field has a visible label, and errors are explained in words
+- [ ] There's an alternative to any puzzle CAPTCHA, and no surprise time limits
+- [ ] Attorney photos and meaningful images have real alt text; decorative ones are skipped
+- [ ] Videos have corrected captions; key audio has a transcript
+- [ ] Nothing auto-rotates, or it can be paused
+- [ ] Body text, disclaimers and buttons meet a 4.5:1 contrast ratio
+- [ ] Each page declares its language, including Spanish pages
+- [ ] Important documents exist as web pages, not only scanned PDFs
+- [ ] Tap targets are at least 24 by 24 CSS pixels or well spaced
+- [ ] The client portal login allows password managers and pasting
+- [ ] An accessibility statement gives a phone and email for reporting problems
+- [ ] Someone reviews the site again after every redesign or new feature
+
+![Two professionals sharing a high five across a desk with papers, mugs and a laptop](https://images.unsplash.com/photo-1600880292203-757bb62b4baf?auto=format&fit=crop&w=1200&h=800&q=75)
+
+## What should you ask a web designer about accessibility?
+
+Accessibility is cheaper to build in than to retrofit, so ask before you sign. Our list of [questions to ask before hiring a law firm web designer](/blog/hiring-a-law-firm-web-designer) covers the wider decision; these are the accessibility ones:
+
+- Which WCAG version and level do you build to, and how do you test it?
+- Do you test with a keyboard and a screen reader, or only with automated tools?
+- Who writes the alt text and captions, and who checks them?
+- How do you handle our intake form, client portal and chat tool if they come from another vendor?
+- What happens to accessibility when we add a page ourselves? Do your templates keep headings, labels and contrast correct?
+- Will you tell us in writing what isn't covered?
+
+A designer who answers "we install a plugin" to the first question hasn't answered it. If you're replacing an older site, our guide to a [law firm website redesign](/blog/law-firm-website-redesign) explains how to keep your rankings and calls while you fix structural problems like these, and the [law firm website checklist](/blog/law-firm-website-checklist) covers everything else a firm site needs.
+
+## Does accessibility help with Google and AI answers?
+
+Accessibility is worth doing for the people it serves, and that's reason enough. It also overlaps with how search engines read pages. Real headings, descriptive page titles, text instead of pictures of text and meaningful image descriptions are all things that help both a screen reader and a crawler understand what a page says. Google's guidance on [helpful, people-first content](https://developers.google.com/search/docs/fundamentals/creating-helpful-content) asks whether visitors leave having found what they needed; a visitor who can't use your form didn't.
+
+No one can promise that accessibility work will move your rankings, and you should be wary of anyone who does. What it reliably does is stop you from turning away clients who found you and wanted to call.
+
+## How does SaySites handle accessibility for law firms?
+
+SaySites builds law firm sites from templates, so the structural pieces are handled the same way on every page you add. Each page declares its language in the code, and Spanish-language sites get Spanish interface words. Form fields carry visible labels rather than placeholders alone. Links, buttons and form fields show a clear outline when reached by keyboard. Navigation menus and breadcrumbs are labeled for screen readers, and the current page is marked. Decorative background photos are hidden from screen readers while content photos carry alt text, and moving elements respect a visitor's reduced-motion setting.
+
+What a builder can't do is write your content for you. You still choose alt text for your photos, caption your videos and decide what goes in a PDF. We'd rather say that plainly than sell you a compliance badge. See what's included for firms on our [law firm websites page](/websites-for/law-firms) and our [plans and pricing](/pricing): the Law Firm Starter plan is $79 a month after the free trial.
+
+The best next step is to look at your own site with the 30-minute check above. If it turns up problems, [request a free redesign](/redesign) and we'll show you your current site rebuilt on an accessible foundation, or [start your free trial](/signup) and build it yourself.`,
+    faq: [
+      { q: "Is my law firm legally required to have an accessible website?", a: "The ADA names lawyers’ offices as public accommodations, and the Department of Justice says ADA requirements apply to what businesses offer on the web. The DOJ has no regulation with detailed technical standards for private businesses, and courts have differed on websites. Talk to counsel about your own situation, but building to WCAG 2.2 Level AA is the sensible, widely accepted way to reduce the risk and serve every client." },
+      { q: "Which WCAG version should a law firm website follow?", a: "WCAG 2.2 is the current version from the World Wide Web Consortium, first published as a Recommendation in October 2023. Aim for Level AA, which covers color contrast, keyboard access, form labels, captions and the newer rules on target size and focus. Content that meets 2.2 also meets the earlier 2.1 and 2.0 versions, apart from the removed Parsing criterion." },
+      { q: "Will an accessibility overlay or plugin make my site ADA compliant?", a: "No tool can do that on its own. The DOJ’s guidance says automated checkers and overlays can help but need careful use, and that a clean report does not mean everything is accessible. An overlay cannot write accurate alt text for attorney photos, caption your videos or rebuild a form without labels. Those fixes have to be made in the website itself." },
+      { q: "What are the most common accessibility problems on law firm websites?", a: "Intake forms without real labels or clear error messages, puzzle CAPTCHAs with no alternative, scanned PDFs a screen reader cannot read, attorney videos without accurate captions, auto-rotating practice area sliders, tiny phone and social icons, and light gray disclaimer text that fails contrast. Sticky call bars that cover the item a keyboard user is on are a newer problem WCAG 2.2 addresses." },
+      { q: "Do I need an accessibility statement on my firm’s website?", a: "The ADA doesn’t require one, but it is useful. A short statement should name the standard you aim for, when you last reviewed the site, any known gaps and a phone number and email for reporting problems. The DOJ guidance lists a way for the public to report accessibility issues among the things to consider. Avoid claiming full compliance unless an expert audit backs it up." },
+      { q: "Can I check my law firm website for accessibility myself?", a: "Yes, for the biggest problems. Use the W3C’s Easy Checks: confirm each page has a unique title, move through the site with only the Tab key, zoom to 200 percent, submit your form empty to see the errors, play videos muted, and test contrast. Then run Chrome’s Lighthouse audit. These find a lot, but a full review needs manual testing with assistive technology." },
+    ],
+    about: ["ADA website accessibility", "WCAG 2.2", "Law firm websites", "Americans with Disabilities Act Title III"],
+    published: '2026-12-29',
+    status: 'published',
+  },
+  {
+    slug: "denver-plumber-website-design",
+    title: "Denver Plumber Websites: Licenses and Lead Lines",
+    description: "What a Denver plumber website needs: Colorado and Denver license details, honest lead service line pages, service-area setup and pages that win calls.",
+    kind: 'guide',
+    summary: [
+      "Colorado law requires licensed plumbers and a registered plumbing contractor that is, or employs full time, a master plumber. Denver adds its own contractor license.",
+      "Show your state registration, master plumber license and Denver license numbers on every page, and link to the state licensee search.",
+      "Denver Water replaces customer-owned lead service lines at no direct cost. A clear lead page explains the program, private replacement and pre-approval for partial reimbursement.",
+      "Set up your Google Business Profile as a service-area business, give each service its own page, and only build neighborhood pages you can fill with real detail.",
+    ],
+    hero: { src: "https://images.unsplash.com/photo-1546156929-a4c0ac411f47?auto=format&fit=crop&w=1600&h=1000&q=75", alt: "Downtown Denver skyline rising beyond a park and lake under a clear blue sky" },
+    body: `A Denver plumber website has to do three jobs at once. It has to prove you're licensed the way Colorado and the City and County of Denver require, it has to answer the emergency caller in seconds, and it has to speak to the questions Denver homeowners are actually asking right now, from "do I have a lead service line?" to "do I need a permit for a water heater?" The short version: show your Colorado license and Denver contractor license where people can check them, give every service and every neighborhood you cover a real page, set up your Google Business Profile as a service-area business, and write plainly about Denver Water's lead program instead of pretending it doesn't exist.
+
+Here's how to do each of those, with links to the official sources behind every rule. It's general information for plumbing businesses planning a website, not legal advice; check current rules with the agencies before you publish.
+
+## What licenses does a Denver plumber need to show?
+
+Two layers apply: the state and the city.
+
+**The state.** The [Colorado State Plumbing Board](https://dpo.colorado.gov/Plumbing) licenses, registers and regulates plumbers, apprentices and plumbing contractors. The law behind it, [Colorado Revised Statutes 12-155-108](https://law.justia.com/codes/colorado/2020/title-12/article-155/section-12-155-108/), sets out the basics:
+
+- Nobody may work as a residential, journeyman or master plumber without a license from the state (or a temporary permit).
+- No person or company may operate as a plumbing contractor until it holds a registration from the board.
+- A plumbing contractor must either be a master plumber or employ one full time, and that master plumber supervises the plumbing work. A master plumber can be responsible for only one contractor at a time.
+- Apprentices have to be registered with the board within 30 days of starting work, and the employer is responsible for that.
+
+**The city.** Denver's Community Planning and Development department runs [contractor licensing](https://www.denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Community-Planning-and-Development/Contractor-Licensing) for work inside the city. Its permit office says plainly that "all contractors performing work in Denver are required to obtain the appropriate contractor license" ([Denver: information for contractors](https://www.denvergov.org/My-Property/Remodeling-and-Construction/Permit-Office/Contractors)). Denver doesn't accept or reciprocate licenses from other counties or states, but a Colorado plumbing license substitutes for the city's supervisor certificate, which is the first step toward a Denver contractor license.
+
+### What that means on your website
+
+None of these sources tells you exactly where on a web page to print a number, so this is about trust, not a formatting rule. People who hire a plumber in Denver have heard stories about unlicensed work, and they can check you in a couple of minutes. Make it easy:
+
+- Put your Colorado plumbing contractor registration number and your master plumber's license number in the site footer, so they appear on every page.
+- Add your Denver contractor license number if you work inside city limits.
+- Link to the state's "Search for a Licensee" tool from the Plumbing Board's [licensing services page](https://dpo.colorado.gov/Plumbing/LicensingServices), so a cautious customer can verify you without leaving your site to hunt for it.
+- Name your master plumber on your About page. The statute makes that person responsible for your plumbing work, which is a good reason to introduce them.
+- If you work in suburbs that run their own contractor licensing, say which ones you're licensed in, and don't imply you hold a license you don't.
+
+![Close-up of a chrome faucet and hose fittings over a white sink](https://images.unsplash.com/photo-1585704032915-c3400ca199e7?auto=format&fit=crop&w=1200&h=800&q=75)
+
+## How should a Denver plumber talk about lead service lines?
+
+This is the topic that sets a Denver plumbing site apart from one in almost any other city, and most plumbing sites handle it badly or not at all.
+
+Denver Water runs a [Lead Reduction Program](https://www.denverwater.org/your-water/water-quality/lead/what-is-lead-reduction-program) that replaces customer-owned lead service lines with copper "at no direct cost to customers." The program was approved in December 2019 by the EPA and the Colorado Department of Public Health and Environment. Properties that might have a lead line are enrolled automatically, and households in the program get a free water pitcher and filters until six months after their line is replaced.
+
+Some facts your customers will ask about, straight from Denver Water:
+
+- **Who owns the pipe.** Denver Water describes the main source of lead in drinking water as "customer-owned lead service lines," the pipe from the water main in the street to the plumbing in the home ([Denver Water: lead service lines](https://www.denverwater.org/your-water/water-quality/lead/lead-service-lines)).
+- **Which homes.** In Denver Water's experience, homes built before 1951 are more likely to have lead service lines. The utility publishes an inventory of known and suspected lead lines and notifies owners whose homes are on it.
+- **How big the job is.** Denver Water estimates 60,000 to 64,000 properties may have lead service lines and says replacing all of them will take 15 years. In May 2024 it reported passing [more than 25,000 lines replaced](https://www.denverwater.org/tap/notched-25000-lead-service-lines-replaced).
+- **Doing it sooner, privately.** An owner who doesn't want to wait can replace the line at their own expense and may be eligible for a partial reimbursement, but the [Denver Water guidance for replacing lead service lines](https://www.denverwater.org/contractors/construction-information/replacing-lead-service-lines) says they must fill out a pre-approval form first. Denver Water's [lead FAQ](https://www.denverwater.org/your-water/water-quality/lead/faqs) describes it as a one-time payment of $3,800 that "covers some of the total cost," paid after the utility inspects the new line.
+- **Repairs.** Denver Water says a leaking lead service line should be replaced in full with copper, not repaired.
+
+### Turn that into a page people trust
+
+A good "Lead service line replacement in Denver" page does what a customer can't easily do alone: it puts the program, the options and your role in one place. Structure it like this:
+
+1. **Plain summary first.** Denver Water replaces most lead lines for free on its own schedule. You can also choose to replace yours sooner through a private plumber, with a possible partial reimbursement if you get pre-approval first.
+2. **How to find out if you have one.** Link to Denver Water's inventory and explain that homes built before 1951 are more likely to have lead lines.
+3. **When it makes sense to hire you.** A remodel that's opening walls or the yard anyway, a leak on a lead line, a home sale on a deadline, or simply not wanting to wait.
+4. **The order of steps.** Pre-approval from Denver Water before any work, then permit, replacement, inspection and paperwork.
+5. **What you'll handle and what the owner must do,** in a short table.
+6. **Sources.** Link every fact to Denver Water's own pages and give the date you last checked them.
+
+> **Watch out:** Never tell a customer their water is unsafe, or that the free program is slow or unreliable, to win a job. Don't promise the reimbursement amount either: Denver Water sets it and requires approval before work starts. Point to the utility's own pages and let the facts speak.
+
+Keep the page updated. Denver Water publishes monthly program dashboards, and a page that still quotes 2024 numbers in 2027 looks abandoned. Update the date only when you actually update the content.
+
+## What pages should a Denver plumbing website have?
+
+Beyond licensing and lead lines, the structure follows how people search: by problem, by service and by place.
+
+- **Home.** Your phone number in large type, a call button that stays on screen on phones, your main services, the areas you cover, and your license numbers.
+- **One page per service.** Water heater repair and replacement, drain cleaning, sewer line work, leak detection, frozen and burst pipe repair, fixture installs, gas line work if you're qualified, lead service line replacement. A single "Services" page with a bulleted list can't answer any one of those searches well.
+- **Emergency page.** What counts as an emergency, what to do before you arrive (where the main shutoff usually is), your after-hours policy and how call-out pricing works.
+- **Service area page.** A plain list of the neighborhoods and suburbs you actually serve. Write for people: which side of town your trucks are based on, how quickly you typically reach each area, any places you don't go.
+- **About.** Your master plumber, how long you've worked in Denver, and real photos of your team and trucks.
+- **Reviews.** Real reviews from real customers, linked to where they were left. Never invent or edit them.
+- **Contact.** A short form, your phone, hours and service area.
+
+Denver's winters make frozen and burst pipes a real seasonal search, and the home page is a good place to put a short "pipe burst? do this first" box from late fall to spring. Write it from your own experience in Denver homes, not a generic list.
+
+![Water pouring into a clear glass against a dark background](https://images.unsplash.com/photo-1548839140-29a749e1cf4d?auto=format&fit=crop&w=1200&h=800&q=75)
+
+## Should you build a page for every Denver neighborhood?
+
+Only where you have something real to say. Google's [spam policies](https://developers.google.com/search/docs/essentials/spam-policies) call out doorway pages: many near-identical pages made to rank for similar searches, such as the same text with a different neighborhood name swapped in. Those pages can hurt the whole site.
+
+A neighborhood page earns its place when it has substance you can stand behind:
+
+- The kinds of homes you work on there, for example older brick bungalows versus newer builds.
+- Jobs you've done in that area, described honestly, with the customer's permission if you name a street.
+- Who your crew is in that part of town and roughly how fast you get there.
+- Local specifics, such as whether those homes are more likely to be on Denver Water's lead inventory because of their age.
+
+If you can't write that for a neighborhood, list it on your service area page instead. One strong service area page beats thirty thin ones. Our guide to [showing Google where a service-area business works](/blog/service-area-business-google) goes deeper.
+
+If you'd rather not build all of this yourself, you can [start a 7-day free trial](/signup) and have a plumbing site set up with a page per service and a service area page, or [request a free redesign](/redesign) of the site you have now.
+
+## How should a Denver plumber set up a Google Business Profile?
+
+Most plumbers don't serve customers at their shop, which makes them a service-area business in Google's terms. Google's [guidelines for representing your business](https://support.google.com/business/answer/3038177) and its [service area help page](https://support.google.com/business/answer/9157481) set the rules:
+
+- If customers don't come to your address, remove the address from your profile and set a service area instead.
+- You can list up to 20 service areas by city, postal code or other area.
+- Your overall area shouldn't extend more than about two hours of driving time from where your business is based.
+- A rented mailing address or "virtual office" isn't eligible for a profile, and a co-working space only qualifies if it has your signage and staff during business hours.
+- Don't stuff keywords into your business name or address lines.
+
+Match your website to your profile exactly: the same business name, phone number and hours, and a service area page that lists the same places. Google says its local results rely mainly on relevance, distance and prominence ([how Google ranks local results](https://support.google.com/business/answer/7091)), and a consistent site and profile help on the first two. Nobody can promise you a position in the map results, and any company that does is guessing.
+
+## What else should Denver plumbers get right on the site?
+
+### Structured data
+
+Describe your business to search engines in structured data: the Plumber type from [Schema.org](https://schema.org/Plumber), with your name, phone, hours and service area, following Google's [local business structured data guidelines](https://developers.google.com/search/docs/appearance/structured-data/local-business). Markup must describe what's actually on the page. Don't mark up reviews you don't show, or hours you don't keep.
+
+### Spanish-language pages
+
+If your team serves Spanish-speaking customers, a real Spanish version of your key pages, written or checked by a fluent speaker, is worth more than a translate button. Mark each page with its language so browsers and screen readers handle it properly, and only offer Spanish service if someone who answers your phone can provide it.
+
+### Prices and promises
+
+Be careful with words like "cheapest," "guaranteed" or "same-day" unless they're true every time. If you charge a trip fee or after-hours rate, say so. People who feel tricked by a quote leave the kind of review that costs you more than the job was worth.
+
+![Modern bathroom with a glass shower, a long double vanity and a wall-mounted mirror](https://images.unsplash.com/photo-1584622650111-993a426fbf0a?auto=format&fit=crop&w=1200&h=800&q=75)
+
+## Denver plumber website checklist
+
+- [ ] Colorado plumbing contractor registration number in the footer
+- [ ] Master plumber named, with license number
+- [ ] Denver contractor license number if you work in city limits
+- [ ] Link to the state's licensee search
+- [ ] Phone number and tap-to-call button visible on every phone screen
+- [ ] One page per service, including lead service line replacement
+- [ ] Lead page linked to Denver Water's own program, inventory and reimbursement pages
+- [ ] Emergency page with shutoff advice and after-hours policy
+- [ ] Service area page that matches your Google Business Profile
+- [ ] Neighborhood pages only where you have real, specific content
+- [ ] Real reviews, linked to their source
+- [ ] Plumber structured data matching what the page shows
+- [ ] Spanish pages only if you can serve customers in Spanish
+- [ ] A "last checked" date on any page quoting a program or rule
+
+## How does SaySites build plumbing websites?
+
+SaySites sets up plumbing sites for exactly this kind of search: a page for each service, a service area page written for people, a large call button and a contact form, and Plumber structured data with your address, phone and hours. Every page has to pass a speed check of 95 or higher before it goes live, because emergency searches happen on phones. You can put your license numbers in the footer note so they show on every page, and add a lead service line page in your own words. See what's included on our [plumber websites page](/websites-for/plumbers) and our [pricing](/pricing): the Site plan is $15 a month after the free trial.
+
+If you also work on heating or other trades in Denver, our guides to [Denver HVAC websites](/blog/denver-hvac-website-design) and [Denver roofing websites](/blog/denver-roofing-website-design) cover the rules for those jobs, and the [home service website checklist](/blog/home-service-website-checklist) covers the basics any trade site needs.
+
+Ready to see it with your own business? [Start your 7-day free trial](/signup), or [request a free redesign](/redesign) and we'll rebuild your current site so you can compare side by side.`,
+    faq: [
+      { q: "What license does a plumber need to work in Denver?", a: "Colorado requires residential, journeyman and master plumbers to hold a state license, and a plumbing contractor must be registered with the Colorado State Plumbing Board and be, or employ full time, a master plumber. Inside the city, Denver also requires the appropriate contractor license from Community Planning and Development. Denver does not accept licenses from other counties or states, though a Colorado plumbing license substitutes for its supervisor certificate." },
+      { q: "Should a Denver plumber put license numbers on the website?", a: "Yes. It is the quickest way to show you are legitimate. Put your Colorado plumbing contractor registration, your master plumber’s license number and your Denver contractor license number in the footer so they appear on every page, and link to the state’s licensee search so customers can check them. Never list a license you do not currently hold." },
+      { q: "Does Denver Water replace lead service lines for free?", a: "Denver Water’s Lead Reduction Program replaces customer-owned lead service lines with copper at no direct cost to customers, on its own schedule over about 15 years. Owners who want it done sooner can hire a plumber and may qualify for a partial reimbursement, but Denver Water requires its pre-approval form before the work starts. Check Denver Water’s pages for current details." },
+      { q: "How can a Denver homeowner tell if they have a lead service line?", a: "Denver Water says homes built before 1951 are more likely to have lead service lines, and it publishes an online inventory of known and suspected lines. It also notifies owners whose homes are identified as possibly having one. A plumber can inspect the line where it enters the house, but the utility’s inventory is the place to start." },
+      { q: "Should my plumbing company list its address on Google?", a: "Only if customers come to it. Google says a service-area business that does not serve customers at its address should remove the address from its Business Profile and set a service area instead, with up to 20 areas within roughly two hours of driving. A rented mailing address or virtual office is not eligible. Keep your name, phone and hours identical on your website." },
+      { q: "How much does a SaySites plumbing website cost?", a: "The Site plan is $15 a month after a 7-day free trial, with hosting included. It sets up a page for each service, a service area page, a large call button, a contact form and Plumber structured data with your address, phone and hours. If you already have a website, you can request a free redesign first and compare." },
+    ],
+    about: ["Plumber websites", "Colorado plumbing license rules", "Denver Water Lead Reduction Program", "Denver, Colorado"],
+    published: '2026-12-29',
+    status: 'published',
+  },
   // The pillar guides, one a day after these (lib/articles-pillars).
   ...PILLAR_ARTICLES,
 ]
