@@ -24326,6 +24326,300 @@ Ready to see it with your own business? [Start your 7-day free trial](/signup), 
     published: '2026-12-29',
     status: 'published',
   },
+  {
+    slug: 'spanish-language-law-firm-website',
+    title: 'Spanish Language Law Firm Website: Rules and Setup',
+    description: 'How to build a Spanish-language or bilingual law firm website: bar rules on translated ads, who may say they speak Spanish, and how Google reads each version.',
+    kind: 'guide',
+    summary: [
+      'A Spanish page is still lawyer advertising. In states such as Florida and Missouri, any statement the rules require must appear in Spanish too, not only in English.',
+      'Say exactly who speaks Spanish. Alabama’s ethics opinion 2008-01 says an ad must state whether the lawyer or a nonlawyer employee has the language ability.',
+      'ABA Formal Opinion 500 expects a qualified, impartial interpreter when lawyer and client lack a shared language, so promise only the service you can actually give.',
+      'Google recommends a separate URL for each language, judges language from the visible text, and asks you to avoid side-by-side translations on one page.',
+      'Machine translation is not banned, but unreviewed pages that add little value can fall under Google’s scaled content abuse policy. Have a fluent reviewer read every page.',
+    ],
+    hero: { src: 'https://images.unsplash.com/photo-1714974528737-3e6c7e4d11af?auto=format&fit=crop&w=1600&h=1000&q=75', alt: 'Two men in suits and a woman with glasses talking around a small round table in a bright office lounge' },
+    body: `A Spanish-language law firm website works when three things line up: the bar rules your state applies to translated advertising, an honest description of who at the firm actually speaks Spanish, and a structure Google can tell apart from your English pages. Get those right and the Spanish version becomes a real front door for clients who search and decide in Spanish. Get them wrong and you have a page that misleads people, breaks an advertising rule, or never shows up in search at all.
+
+This guide is for firms deciding whether to add Spanish pages, or fixing ones they already have. It covers the rules first, then how to staff and describe the service honestly, then the technical setup and a page plan. It's general information about websites, not legal advice about your own obligations; your state bar's rules and ethics counsel have the final word.
+
+## Is there real demand for a Spanish law firm website?
+
+Nationally, yes, and the number is worth knowing before you spend money. The Census Bureau's [release on language spoken at home](https://www.census.gov/newsroom/press-releases/2023/language-at-home-acs-5-year.html), based on 2018 to 2022 American Community Survey data, found that 78.3% of people age 5 and older spoke only English at home. Among everyone who spoke another language, Spanish was by far the most common at 61.1%. The same release reports that 61.0% of Spanish speakers also spoke English "very well."
+
+That last figure matters. Plenty of bilingual clients will read your English site without trouble. The people a Spanish site truly serves are those who prefer Spanish for something as serious as a legal problem, and their relatives, who are often the ones doing the searching. National numbers only tell you the market exists. Your own intake records tell you whether it exists for you: count the calls where someone asked for a Spanish speaker, the consultations where a family member translated, and the leads you lost because nobody could answer.
+
+## Do bar advertising rules apply to Spanish pages?
+
+Every word of them. A translated page is a communication about your services, so the general rule in each state's version of Model Rule 7.1 applies: nothing false or misleading, in any language. Several states go further and say so outright for translations.
+
+- **Florida.** [Rule 4-7.12(c)](https://www-media.floridabar.org/uploads/2026/12/2027_06-DEC-Chapter-4-RRTFB.pdf) of the Rules Regulating The Florida Bar says words or statements the advertising rules require "must appear in the same language in which the advertisement appears," and if more than one language is used, in each of them. The Bar's own [quick reference checklist](https://www.floridabar.org/ethics/etad/quick-reference-checklist-print-internet-sponsored-social-media-not-targeted-tv-radio-ads/) asks the same question about disclosures, fee statements, testimonials and dramatization notices.
+- **Missouri.** [Rule 4-7.2(h)](https://www.courts.mo.gov/page.jsp?id=198957) requires statements demanded by Rules 4-7.1 to 4-7.3 to appear in the same language as the advertisement, and in each language when an ad uses more than one.
+- **Alabama.** Formal Opinion [2008-01](https://www.alabar.org/office-of-general-counsel/formal-opinions/2008-01/) says the disclaimer Alabama requires "must also be in that same foreign language" when an ad runs in that language, and in both languages when it is bilingual.
+
+The practical lesson is the same everywhere: translate the whole page, including the small print. A Spanish practice area page whose results disclaimer, fee statement or "responsible attorney" line stays in English has failed the rule in states that spell it out, and it fails the reader in every state. If your state is not one of these, read its version of Rules 7.1 and 7.2 and any ethics opinions on foreign-language ads before you publish.
+
+## Who can say "we speak Spanish" on your website?
+
+Only the people who do, and the page should say who they are. Alabama's opinion is the clearest statement of this. A firm may advertise that a nonlawyer employee speaks another language, but the ad must make clear that the employee, not the attorney, will be communicating. In the opinion's words, the advertisement "must state with particularity whether the attorney has the ability to communicate in the foreign language or whether an employee has that ability."
+
+That is good practice in any state, because it is what keeps "Se habla español" from being misleading. Compare three honest versions:
+
+1. **The lawyer is fluent.** "Attorney Ana Ruiz meets with clients in Spanish." Put it on her profile and the practice pages she handles.
+2. **Staff are fluent, the lawyer is not.** "Our intake coordinator and paralegal speak Spanish. Attorney meetings are held with a qualified interpreter." This is accurate and still reassuring.
+3. **Nobody is fluent yet.** Don't publish Spanish pages that promise service in Spanish. A Spanish page that leads to an English-only phone line costs you trust and wastes the visitor's time.
+
+### What does ABA Formal Opinion 500 add?
+
+The ABA's ethics committee issued [Formal Opinion 500](https://www.abajournal.com/news/article/new-aba-ethics-opinion-clarifies-obligations-for-language-access-in-the-lawyer-client-relationships) in October 2021 on lawyers and clients who don't share a language. As the ABA Journal reports it, when a lawyer and client don't communicate in a mutually understood language, the lawyer must take measures to establish "a reasonably effective mode of communication," which often means a qualified, impartial interpreter or translator. A multilingual lawyer or staff member can fill that role, and the lawyer remains responsible for confidentiality and for making sure the interpreter is not biased.
+
+For your website, that means the Spanish version describes a service you can deliver from the first call to the final hearing, not just a translated landing page. If you rely on an outside interpreter for attorney meetings, say so plainly. Clients would rather know than be surprised.
+
+## How should a bilingual law firm site be structured for Google?
+
+Google's own guidance on [multi-regional and multilingual sites](https://developers.google.com/search/docs/specialty/international/managing-multi-regional-sites) is short and specific. The points that matter most for a law firm:
+
+- **Use a different URL for each language version.** Google recommends separate URLs "rather than using cookies or browser settings to adjust the content language on the page." A pattern such as /es/divorcio next to /divorce is clear for people and crawlers.
+- **Make the page language obvious from the text.** Google says it uses the visible content of a page to determine its language and does not use code-level signals such as lang attributes. A Spanish page with an English menu, English buttons and an English footer sends a mixed signal.
+- **Avoid side-by-side translations.** Don't put English and Spanish paragraphs on the same page. Keep one language per page.
+- **Let visitors choose.** Google advises against automatically redirecting people from one language version to another. Offer a visible language link instead, because a bilingual client may want the English page, and so may the English-speaking relative helping them.
+
+When you publish both versions of the same page, connect them. Google's [hreflang documentation](https://developers.google.com/search/docs/specialty/international/localized-versions) says "each language version must list itself as well as all other language versions," and describes an x-default value for a page such as a language selector that serves anyone not matched to a listed language.
+
+The simplest arrangement many smaller firms use is a full Spanish site of its own: one language from top to bottom, its own address, its own Google listing text and its own contact form, linked from the English site. That avoids mixed pages entirely, and it suits firms whose Spanish-speaking clients mostly come for one or two practice areas.
+
+## Can you use machine translation or AI for the Spanish pages?
+
+You can use it as a first draft. You shouldn't publish it unread. In June 2025 Google removed a section of its multilingual documentation that had told site owners to block automatically translated pages with robots.txt. [Search Engine Roundtable reported](https://www.seroundtable.com/google-softens-automated-translation-stance-39579.html) Google's explanation that its policies do not strictly define content translated by AI as spam, while the article notes the scaled content abuse policy still covers automated translation that provides little value. Google's [spam policies](https://developers.google.com/search/docs/essentials/spam-policies) define scaled content abuse as pages generated "for the primary purpose of manipulating search rankings and not helping users."
+
+For a law firm, the search question is secondary. The bigger risk is a mistranslation of a legal term, a deadline or a fee condition, and in states like Florida a disclosure that is missing or wrong in the Spanish version. Use a fluent reviewer, ideally a Spanish-speaking lawyer or a professional legal translator, and have them read the finished page as it appears on the site, not a document in a folder.
+
+> **Watch out:** Translation tools often turn "notary" into "notario." The USCIS page on [common immigration scams](https://www.uscis.gov/scams-fraud-and-misconduct/avoid-scams/common-scams) warns that a notario público is not authorized to provide legal services related to immigration, and that "in many Spanish-speaking nations, 'notarios' are attorneys with special legal credentials." Check how every credential and title reads in Spanish before it goes live.
+
+Write for the way people actually talk, too. A client searching from Houston, Miami or Chicago may use different words for the same thing, and most will search for the problem ("me despidieron sin razón," "accidente de carro") before the legal category. A reviewer from your own client community catches more of this than any tool.
+
+## What pages should a Spanish law firm website include?
+
+Start smaller than your English site and do it properly. A good first set:
+
+1. **A home page written for Spanish speakers,** not a word-for-word copy. Say who you help, what kinds of cases you take, who speaks Spanish and how to reach them.
+2. **One page per practice area you actually handle in Spanish.** Explain the problem in plain words, what happens first, what to bring, how fees work and the deadlines that matter, with every required disclosure translated.
+3. **Attorney and staff profiles** that state each person's language ability accurately.
+4. **A contact page** with a Spanish form, a phone number answered in Spanish (or clear hours when it is), the address and directions.
+5. **A short "what to expect" page** covering the first consultation, documents to bring, whether an interpreter will join, and how you handle confidentiality.
+6. **A Spanish privacy page** that explains what the form collects, so the promise of confidentiality is backed by something readable.
+
+![Smiling mother and young daughter hugging cheek to cheek in front of a white wall](https://images.unsplash.com/photo-1534818113099-dbe2b2e800ae?auto=format&fit=crop&w=1200&h=800&q=75)
+
+Many Spanish-speaking clients come to a firm as a family. The search might start with a teenager, the call with an aunt and the consultation with the client. Pages that welcome that ("you can bring a family member, and we can also provide an interpreter") reflect how decisions are really made, and they let you explain gently why the lawyer still needs to hear from the client directly.
+
+If you are deciding what goes on each practice page, our guide to [writing a practice area page that earns calls](/blog/practice-area-page-that-earns-calls) applies in any language, and the [law firm website checklist](/blog/law-firm-website-checklist) covers the pages every firm site needs before you add a second language.
+
+> **Tip:** If you're comparing builders now, the SaySites [Law Firm Starter](/pricing) site can be set to Spanish from the start, and the [free redesign](/redesign) shows your current site rebuilt before you pay anything.
+
+## What should the Spanish contact form and intake look like?
+
+The form is where most bilingual sites quietly fall apart: a fully translated page ends in a form with English labels, English error messages and an English thank-you note. Every visible word of the form needs to be in Spanish, including the confirmation message and any notice about not sending confidential details before you've agreed to represent someone.
+
+Then make sure the follow-through matches. Decide who reads Spanish inquiries, how fast they reply, and what happens on weekends. If your firm uses a conflict check, the person who handles Spanish leads needs to collect the same names an English intake would. A short script in Spanish for the first call keeps that consistent.
+
+## How do Google Business Profile and reviews fit in?
+
+Your website and your Google Business Profile should tell the same story. If your Spanish-speaking lawyer or staff are a reason clients choose you, say so accurately in the profile's description and on the website, with the same wording about who speaks Spanish. Google's [Business Profile guidelines](https://support.google.com/business/answer/3038177) allow individual practitioners such as lawyers to have their own profiles in some cases, so a Spanish-speaking attorney with a public-facing role can mention it on their own listing too.
+
+Reviews in Spanish are welcome, and so are your replies in Spanish. Ask every client in the same way, never offer anything in return, and never write or edit a review for anyone. Our guide to [asking for Google reviews the right way](/blog/ask-for-google-reviews-the-right-way) covers the rules.
+
+## Checklist before your Spanish pages go live
+
+![Row of tall fluted stone columns along the front of a classical public building](https://images.unsplash.com/photo-1636652966850-5ac4d02370e9?auto=format&fit=crop&w=1200&h=800&q=75)
+
+- [ ] Every required statement under your state's rules appears in Spanish on each Spanish page.
+- [ ] Each page says who speaks Spanish: the lawyer, named staff, or an interpreter.
+- [ ] A fluent reviewer read the finished pages on the site, including fees, deadlines and titles.
+- [ ] No mixed pages: menus, buttons, footer and form are all in Spanish.
+- [ ] Each language version has its own URL, and pages link to their counterparts.
+- [ ] There is a visible language switch and no automatic redirect.
+- [ ] Spanish inquiries reach someone who can reply in Spanish, with a stated response time.
+- [ ] The Google Business Profile describes language ability the same way the site does.
+
+## How does SaySites handle Spanish law firm websites?
+
+Each SaySites site has a language setting: English or Spanish. Choose Spanish and the site's own words come in Spanish, from the menu and contact form labels to the thank-you message, breadcrumb and privacy page, and Sofie, our AI editor, writes your pages in Spanish. The whole site stays in one language, which is what Google's guidance asks for. Your attorney profiles, practice areas and disclosures come from you; SaySites never invents credentials, results or reviews, and nothing publishes until you approve it.
+
+One honest limit: the custom intake questions you can add to an English consultation form are in English, so they don't show on Spanish sites yet. A Spanish site still has a full contact form in Spanish that feeds your leads list, and you can ask the conflict-check questions on the first call.
+
+The [Law Firm Starter plan](/pricing) is $79 a month after a 7-day free trial and includes practice area pages, attorney profiles, office pages, structured data and hosting. See everything a firm site includes on our [websites for law firms](/websites-for/law-firms) page.
+
+The fastest way to see whether a Spanish site would work for your firm is to look at one. [Request a free redesign](/redesign) and we'll show you your current site rebuilt with your own content, or [start your 7-day free trial](/signup), set the language to Spanish, and build the first practice area page this afternoon.`,
+    faq: [
+      { q: 'Do lawyer advertising rules apply to a Spanish version of my website?', a: 'Yes. A translated page is still a communication about your services, so your state’s version of Rule 7.1 applies in full. Some states say so directly: Florida Rule 4-7.12(c) and Missouri Rule 4-7.2(h) require statements the rules demand to appear in the same language as the advertisement, and in each language when more than one is used.' },
+      { q: 'Can my firm say “Se habla español” if only our staff speak Spanish?', a: 'You can describe staff language ability, but say who it is. Alabama State Bar Opinion 2008-01 says an ad must state with particularity whether the attorney or a nonlawyer employee speaks the language, and must not imply the attorney does when an employee will be communicating. Naming the intake coordinator or paralegal and explaining how attorney meetings work keeps it accurate.' },
+      { q: 'Should a bilingual law firm put English and Spanish on the same page?', a: 'No. Google’s multilingual guidance recommends a separate URL for each language, says it judges a page’s language from its visible text, and advises avoiding side-by-side translations. Keep each page in one language, translate the menus and footer as well, link the versions to each other with hreflang, and give visitors a visible language switch instead of redirecting them automatically.' },
+      { q: 'Is it safe to use machine translation for a law firm’s Spanish pages?', a: 'Only as a first draft. Google says AI translation is not automatically spam, but pages that add little value can fall under its scaled content abuse policy. The larger risk is a wrong legal term, deadline, fee condition or missing disclosure. Have a fluent reviewer, ideally a Spanish-speaking lawyer or legal translator, read each finished page on the live site.' },
+      { q: 'What does ABA Formal Opinion 500 mean for a law firm website?', a: 'Opinion 500, issued in October 2021, says lawyers who do not share a language with a client must establish a reasonably effective way to communicate, often through a qualified, impartial interpreter. For your website, that means the Spanish pages should promise only service you can deliver, and explain whether the lawyer speaks Spanish or meetings include an interpreter.' },
+      { q: 'Which pages should go into Spanish first?', a: 'Start with a home page written for Spanish speakers, one page for each practice area you actually handle in Spanish, accurate attorney and staff profiles, a contact page with a Spanish form, and a short page on what to expect at the first consultation. Add a Spanish privacy page so your confidentiality promise is backed by something clients can read.' },
+      { q: 'Can a SaySites law firm website be built in Spanish?', a: 'Yes. Each SaySites site is set to English or Spanish. A Spanish site gets Spanish menus, form labels, messages and privacy page, and Sofie writes the pages in Spanish for you to approve. Custom intake questions are English only for now, so they do not appear on Spanish sites. The Law Firm Starter plan is $79 a month after a 7-day free trial.' },
+    ],
+    about: ['Spanish-language law firm websites', 'Lawyer advertising rules', 'Multilingual SEO', 'ABA Formal Opinion 500'],
+    published: '2026-12-30',
+    status: 'published',
+  },
+  {
+    slug: 'detroit-dental-practice-website-design',
+    title: 'Detroit Dental Websites: Michigan Specialty Ad Rules',
+    description: 'Plan a Detroit dental practice website under Michigan’s specialty advertising rule, the false advertising ban, Medicaid dental changes and local search.',
+    kind: 'guide',
+    summary: [
+      'Michigan Rule R 338.11525 bars a dentist without a Michigan specialty license from holding out as limiting practice to a specialty unless the ad discloses that status.',
+      'Licensed specialists must include their specialty license number in all public advertisements for that specialty, and that includes the practice website.',
+      'Michigan’s Public Health Code lists false or misleading advertising as grounds for discipline, so prices, “painless” claims and before-and-after photos need care.',
+      'Adult Medicaid dental was redesigned in April 2023 and children’s Healthy Kids Dental moved to a new contract in October 2026. Say clearly which plans you accept.',
+      'Detroit patients search by neighborhood and suburb, so each office needs its own page and Google Business Profile, with practitioners listed by Google’s rules.',
+    ],
+    hero: { src: 'https://images.unsplash.com/photo-1472262808738-234c7a128280?auto=format&fit=crop&w=1600&h=1000&q=75', alt: 'Detroit skyline with the Renaissance Center towers at sunset, seen across the Detroit River from a rocky shore' },
+    body: `A Detroit dental practice website has two jobs: help a nervous patient pick you and book, and stay inside Michigan's rules on how dentists advertise. The rule that trips up most practices is about specialties. Under Michigan Administrative Code [R 338.11525](https://www.law.cornell.edu/regulations/michigan/Mich-Admin-Code-R-338-11525), a general dentist who gives public emphasis to orthodontics, oral surgery or another recognized specialty, without a Michigan specialty license, has to disclose that they are not licensed in Michigan as a specialist. A site built around a big "Orthodontics" banner can break that rule without anyone noticing.
+
+This guide walks through Michigan's advertising rules with links to each source, then the Detroit details that make a dental site useful: Medicaid and insurance pages, offices across the city and suburbs, Google Business Profile and a page plan. It's general information about websites, not legal advice; the Michigan Board of Dentistry and your own counsel have the final word.
+
+## What does Michigan require on a dental website?
+
+Two sources do most of the work.
+
+The first is the specialty rule, R 338.11525, which the Board of Dentistry updated effective April 26, 2021. It says a dentist "shall not announce or hold himself or herself out to the public as limiting his or her practice to" a recognized specialty unless licensed as a specialist by the board. The rule explains that holding out includes giving public emphasis to a specialty "without disclosing that he or she is a dentist who is not licensed in this state as a specialist," and using signs, cards, letterheads or "other listings" that imply special knowledge in a specialty.
+
+The second is the Public Health Code. [MCL 333.16221](https://legislature.mi.gov/documents/mcl/pdf/MCL-333-16221.pdf) lists grounds for investigating a licensee, and subsection (d) names "unethical business practices," including "(i) False or misleading advertising." That one phrase covers everything from inflated before-and-after photos to fee claims that leave out conditions.
+
+### Which dental specialties does Michigan recognize?
+
+[R 338.11501](https://www.law.cornell.edu/regulations/michigan/Mich-Admin-Code-R-338-11501), effective October 2, 2023, lets the board issue a health profession specialty license in endodontics, oral and maxillofacial surgery, oral and maxillofacial pathology, orthodontics and dentofacial orthopedics, pediatric dentistry, periodontics and prosthodontics. It also names five more branches: dental anesthesiology, dental public health, oral and maxillofacial radiology, oral medicine and orofacial pain.
+
+Michigan treats a specialty as its own license. The state's [dentist specialty licensing guide](https://www.michigan.gov/documents/lara/Dentist_Specialty_Final_654118_7.pdf) describes a separate application, requires graduation from a CODA-approved specialty program, and says the specialty certification runs concurrently with the dentist license, renewing every three years.
+
+## Can a general dentist advertise orthodontics or implants?
+
+Yes, as services, if the site is honest about who is providing them. The rule targets holding out as a specialist, not offering treatment. A few practical ways to stay clear:
+
+1. **Describe services, not a specialty practice.** "We offer clear aligner treatment for adults" is a service description. "Detroit Orthodontics," as a heading over a general dentist's photo, implies a specialty practice.
+2. **Disclose where you give emphasis.** If a page leans heavily on a specialty area, add a plain statement near the top that the dentist is a general dentist, not licensed in Michigan as a specialist. The rule doesn't supply exact wording, so ask counsel or the board if you're unsure how to phrase it.
+3. **Watch who you associate with.** R 338.11525(3) says associating with a licensed specialist counts as an announcement of specialization unless the associate publicly states they are not licensed as one. If a visiting periodontist works in your office, make each person's status clear on the team page.
+4. **Specialists, show your number.** R 338.11525(2) says a licensed specialist "shall include his or her license number in all public advertisements for that specialty." On a website, the simplest approach is to show it on the specialist's profile and on each page that promotes the specialty, plus in the footer if the whole practice is a specialty practice.
+
+![Dentist in a mask and gloves working on a patient's teeth while an assistant in a headscarf helps at the chair](https://images.unsplash.com/photo-1758205308181-d52b41e00cef?auto=format&fit=crop&w=1200&h=800&q=75)
+
+## How should a Detroit practice present Medicaid and insurance?
+
+Clearly, because insurance is often the first question a Detroit patient asks, and Michigan's Medicaid dental coverage has changed recently.
+
+For adults, MDHHS announced a [Medicaid dental redesign](https://www.michigan.gov/mdhhs/inside-mdhhs/newsroom/2023/04/03/medicaid-dental-redesign) in April 2023. Benefit enhancements began April 1 of that year. Adults 21 and older, including Healthy Michigan Plan members and pregnant women enrolled in a Medicaid Health Plan, Integrated Care Organization or PACE, receive dental benefits through their health plan's dental network; those not enrolled in a plan use Medicaid fee-for-service. MDHHS lists newly covered adult services as deep cleanings, sealants, root canals, crowns and gum care, on top of X-rays, cleanings, fillings, extractions and dentures.
+
+For children, [Healthy Kids Dental](https://www.michigan.gov/mdhhs/inside-mdhhs/newsroom/2026/04/17/hkd-contract) serves about 955,000 children under 21, according to MDHHS. In April 2026 the department awarded the program's contract to Delta Dental of Michigan, with the new contract beginning October 1, 2026.
+
+What this means for your website:
+
+- **Name the plans you accept by name,** including which Medicaid health plans' dental networks you're in. "We accept most insurance" doesn't answer the question.
+- **Date the page and keep it current.** Networks change. A short note with the month you last checked helps patients and saves your front desk calls.
+- **Don't overpromise coverage.** Say "covered services depend on your plan" and invite patients to call with their member ID. That's both accurate and kinder than a surprise bill.
+- **Explain self-pay options** if you offer them, with real prices or ranges you're willing to stand behind.
+
+## What local details make a Detroit dental site useful?
+
+![Downtown Detroit rooftops and historic high-rise facades under a bright blue sky](https://images.unsplash.com/photo-1520095299392-5f952dc74c0c?auto=format&fit=crop&w=1200&h=800&q=75)
+
+Detroit patients don't search "dentist Michigan." They search near home or work: Midtown, Corktown, Southwest Detroit, the east side, or across 8 Mile in Southfield, Ferndale or Warren. A site that names the office's neighborhood, parking, the bus routes that stop nearby and the hours that suit shift workers answers questions a generic template ignores.
+
+A few Detroit details worth covering where they're true for you:
+
+- **Fluoride questions.** Fluoridation has been debated in some Michigan communities. MDHHS [recognized the Great Lakes Water Authority of Detroit](https://www.michigan.gov/mdhhs/inside-mdhhs/newsroom/2018/05/09/bronson-otsego-and-great-lakes-water-authority-of-detroit-honored-for-50-years-of-preventing-tooth-) in 2018 with a 50 Year Award for community water fluoridation. Parents ask about fluoride varnish and kids' cavities; a calm, sourced FAQ answer builds trust. If a patient's local water system has changed its practice, tell them to check that system's own notices.
+- **Language.** If someone on your team speaks Arabic, Spanish or another language your patients use, say who and on which days. Don't advertise a language nobody at the front desk can speak.
+- **Access.** Note step-free entry, elevator access and wheelchair-friendly operatories if you have them. Families caring for older relatives look for this.
+- **Emergency hours.** Say what you do with a broken tooth on a Saturday, even if the answer is a phone number and a nearby urgent option.
+
+> **Note:** MDHHS [licensed Michigan's first dental therapist](https://www.michigan.gov/mdhhs/inside-mdhhs/newsroom/2026/01/08/dental-therapist) in January 2026, a provider who delivers routine care such as exams, cleanings and fillings under a dentist's supervision. If your practice ever adds one, list them by name and license type on the team page so patients know who is treating them.
+
+## How should Detroit practices set up Google Business Profile?
+
+Your website and your Google Business Profile should match exactly: practice name, address, phone and hours. Google's [Business Profile guidelines](https://support.google.com/business/answer/3038177) have specific rules for practitioners that matter to dental groups:
+
+- An individual practitioner is a public-facing professional, typically with their own patient base, and may have a dedicated profile.
+- If several public-facing dentists work at one location, the practice should have its own profile for that location, separate from each dentist's.
+- A solo dentist who is the only public-facing practitioner at a branded practice is usually best served by sharing one profile with the practice.
+
+Give each office its own page on your site, linked from its own profile. The page should carry the office's address, hours, parking, providers who work there and the services offered at that location. If your Corktown office does sedation and your Southfield office doesn't, say so on each page.
+
+For the full setup, our [Google Business Profile setup guide](/blog/google-business-profile-setup-guide) covers categories, photos and posts, and [structured data for local businesses](/blog/structured-data-for-local-businesses) explains the markup that helps Google read your offices correctly.
+
+> **Tip:** If your current site already has these pages but they're slow or dated, the SaySites [free redesign](/redesign) rebuilds it with your own content so you can compare before paying anything.
+
+## What pages should a Detroit dental website include?
+
+1. **Home page:** who you treat, where you are, which insurance you take, and one clear way to book.
+2. **A page for each treatment you offer:** cleanings and exams, fillings, crowns, root canals, extractions, dentures, whitening, aligners, implants. Say who performs each and, where a page gives emphasis to a specialty area, include the R 338.11525 disclosure or license number as it applies.
+3. **New patients:** what to bring, forms, what happens at the first visit and how long it takes.
+4. **Insurance and payment:** plans by name, Medicaid details, self-pay and financing if offered.
+5. **Team:** every dentist, hygienist and assistant you want to feature, with license type, specialty status and languages.
+6. **One page per office,** matched to its Google Business Profile.
+7. **Emergencies:** what to do and who to call, with your after-hours policy.
+8. **An appointment request form** that asks only what you need and never asks for detailed health history over a basic web form.
+
+![Two women in white coats and headscarves, one wearing a face mask, standing in a bright dental clinic with treatment chairs behind them](https://images.unsplash.com/photo-1685022036574-12bffde5e2b7?auto=format&fit=crop&w=1200&h=800&q=75)
+
+## What should each treatment page tell a patient?
+
+A treatment page earns the booking when it answers the questions a patient is too embarrassed or too busy to ask on the phone. For each service, cover the same short list in the same order, so patients learn where to look:
+
+- **Who it's for.** "If a tooth hurts when you bite, or a filling has cracked" is more useful than a definition of a crown.
+- **Who does it.** Name the dentist, and their specialty status where it applies under the Michigan rule above.
+- **What happens on the day.** How long the visit takes, whether you numb the area, and whether a second visit is usually needed.
+- **Afterward.** What patients can eat, when soreness usually fades, and when to call you.
+- **Cost and coverage.** A price or range if you're willing to publish one, and a plain line about which plans usually cover it, with the condition that coverage depends on the patient's plan.
+- **One next step.** A button to request an appointment and a phone number that's answered.
+
+Write it in the words patients use. People search "tooth pulled," "fake teeth" and "gums bleeding," not only "extraction," "prosthodontics" and "periodontal therapy." Use both: the everyday phrase in the heading and the clinical term in the text.
+
+Keep the appointment form short as well. Name, phone or email, the reason for the visit in a few words, and a preferred time are enough to call someone back. Add a line asking patients not to send detailed health information through the form; your team can collect history securely at the visit.
+
+## What claims should a Michigan dental site avoid?
+
+Remember the phrase in MCL 333.16221(d)(i): false or misleading advertising. In practice that rules out a few common habits:
+
+- **"Best dentist in Detroit"** or "top-rated" without something verifiable behind it.
+- **"Painless"** as a promise. Describe your comfort options instead: numbing, sedation if you offer it, breaks during treatment.
+- **Before-and-after photos** that aren't your own patients, are edited beyond lighting and cropping, or are shown without the patient's written consent.
+- **Prices without conditions.** If a $99 new patient special excludes X-rays or periodontal cases, say so next to the price.
+- **Reviews you wrote or paid for.** Ask every patient the same way and never reward a review. Our guide on [asking for Google reviews the right way](/blog/ask-for-google-reviews-the-right-way) covers it.
+
+## Checklist for a Detroit dental website
+
+- [ ] No page holds out a specialty without a Michigan specialty license or the required disclosure.
+- [ ] Licensed specialists show their specialty license number wherever that specialty is advertised.
+- [ ] Insurance page names plans, explains Medicaid adult and child coverage and shows when it was last checked.
+- [ ] Each office has its own page, matching its Google Business Profile.
+- [ ] Team page lists license type, specialty status and languages for each provider.
+- [ ] Prices, specials and photos are accurate, with conditions stated.
+- [ ] The appointment form asks only for what you need to schedule.
+
+If you're still comparing options, our guide on [how to choose a dental practice website](/blog/how-to-choose-a-dental-practice-website) lists the questions to ask any builder or designer.
+
+## How does SaySites build Detroit dental websites?
+
+A SaySites dental site starts with the pages above: treatment pages, a new patients page, an insurance page, a team page, office pages and an appointment request form that feeds your leads list, with Dentist structured data built from your real details and a 95+ speed check on every page. You make changes by asking in plain words: "add 'general dentist, not licensed in Michigan as a specialist' under Dr. Hassan's name on the aligners page," "list Healthy Kids Dental on the insurance page," or "add Saturday hours to the Southfield office." Nothing publishes until you approve it, and SaySites never invents credentials, prices or reviews.
+
+The Site plan is $15 a month after a 7-day free trial, with hosting included. See what a dental site includes on our [websites for dentists](/websites-for/dentists) page and compare plans on the [pricing page](/pricing).
+
+[Start your free trial](/signup) and build your practice's site this week, or [request a free redesign](/redesign) and see your current site rebuilt with your own team, offices and insurance details before you decide.`,
+    faq: [
+      { q: 'Can a general dentist in Michigan advertise orthodontics or implants?', a: 'A general dentist can offer and describe those services, but Michigan Rule R 338.11525 bars holding out as limiting practice to a recognized specialty without a Michigan specialty license. If a page gives public emphasis to a specialty, it must disclose that the dentist is not licensed in Michigan as a specialist. Describe services plainly and avoid specialty-practice names.' },
+      { q: 'Do Michigan dental specialists have to show a license number online?', a: 'Yes, for specialty advertising. R 338.11525(2) says a licensed specialist shall include their license number in all public advertisements for that specialty. On a website, show it on the specialist’s profile and on each page that promotes the specialty. A practice that is entirely a specialty practice can also place it in the site footer.' },
+      { q: 'Which dental specialties does Michigan license?', a: 'Under R 338.11501, Michigan’s Board of Dentistry may issue specialty licenses in endodontics, oral and maxillofacial surgery, oral and maxillofacial pathology, orthodontics and dentofacial orthopedics, pediatric dentistry, periodontics and prosthodontics, plus dental anesthesiology, dental public health, oral and maxillofacial radiology, oral medicine and orofacial pain. Each requires a separate specialty license alongside the dentist license.' },
+      { q: 'How should a Detroit dental website explain Medicaid coverage?', a: 'Name the plans and dental networks you accept. Since April 2023, most Michigan Medicaid adults, including Healthy Michigan Plan members in a health plan, get dental benefits through that plan’s network, with expanded services such as root canals and crowns. Children use Healthy Kids Dental, run by Delta Dental of Michigan under a contract that began October 1, 2026.' },
+      { q: 'Should each Detroit dental office have its own Google Business Profile?', a: 'Yes, each location that sees patients should have its own profile and matching page on your website. Google’s guidelines also cover dentists: when several public-facing practitioners work at one location, the practice keeps its own profile separate from theirs, while a solo dentist at a branded practice usually shares one profile with the practice.' },
+      { q: 'What advertising claims should a Michigan dentist avoid?', a: 'Michigan’s Public Health Code lists false or misleading advertising as grounds for discipline. Avoid unprovable claims like best dentist in Detroit, promises of painless treatment, before-and-after photos that are not your own consenting patients or are heavily edited, prices that hide conditions, and reviews you wrote, paid for or rewarded. Describe comfort options and state conditions instead.' },
+      { q: 'How much does a SaySites website for a Detroit dental practice cost?', a: 'The Site plan is $15 a month after a 7-day free trial, with hosting included. It covers treatment pages, a new patients page, an insurance page, a team page, office pages, an appointment request form that feeds a leads list, Dentist structured data and a 95+ speed check. You can also request a free redesign of your current site first.' },
+    ],
+    about: ['Dental practice websites', 'Michigan dental advertising rules', 'Michigan Medicaid dental', 'Detroit, Michigan'],
+    published: '2026-12-30',
+    status: 'published',
+  },
   // The pillar guides, one a day after these (lib/articles-pillars).
   ...PILLAR_ARTICLES,
 ]
