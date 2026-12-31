@@ -24620,6 +24620,289 @@ The Site plan is $15 a month after a 7-day free trial, with hosting included. Se
     published: '2026-12-30',
     status: 'published',
   },
+  {
+    slug: 'law-firm-website-chatbot',
+    title: 'Law Firm Website Chatbot: Ethics Rules and Setup',
+    description: 'Should your law firm website have an AI chatbot? What ABA Opinion 512, Florida Opinion 24-1 and the FTC say, and how to set one up without ethics trouble.',
+    kind: 'guide',
+    summary: [
+      'A chatbot on a law firm website is allowed, but the firm answers for everything it says, the same as any other advertising or staff member.',
+      'Florida Bar Opinion 24-1 says a website chatbot must tell visitors they are talking with an AI program and not a lawyer, and warns it can create a lawyer-client relationship without the lawyer knowing.',
+      'Rule 1.18 protects what prospective clients type, so a bot that invites confidential details without clear warnings can create duties and conflicts you never agreed to.',
+      'ABA Formal Opinion 512 (July 29, 2024) requires informed consent before client information goes into a self-learning AI tool, and supervision of AI and its vendors like any other assistance.',
+      'For most small and mid-sized firms, a fast page with a short, well-written intake form answered quickly by a person does the same job with far less risk.',
+    ],
+    hero: { src: 'https://images.unsplash.com/photo-1758519288445-5847dd89f313?auto=format&fit=crop&w=1600&h=1000&q=75', alt: 'Smiling lawyer in a dark suit taking a phone call at his desk with a laptop and an open notebook' },
+    body: `Yes, a law firm can put an AI chatbot on its website, but only if the firm treats the bot like a new employee who talks to the public: trained, supervised and answerable to the rules of professional conduct. The bot has to say it is not a lawyer, it can't give legal advice, it can't make claims your advertising rules forbid, and what visitors type into it has to be protected like any other prospective client information. If you can't set it up that way, a short intake form and a fast human callback is the safer choice, and for many firms it converts just as well.
+
+This guide is for lawyers deciding whether to add a chatbot to a new or existing site, or wondering whether the one a vendor already installed is a problem. It covers what the ethics opinions actually say, the specific failure points, a setup checklist and the alternative. It's general information about websites, not legal advice about your own obligations. Your state's rules and ethics opinions control.
+
+## Can a law firm use an AI chatbot on its website?
+
+Nothing in the Model Rules bans it. The bar opinions written since generative AI arrived all take the same approach: you may use the tool, and every existing duty still applies to what it does.
+
+The clearest statement on website chatbots comes from Florida. The Florida Bar's Board of Governors unanimously approved [Ethics Advisory Opinion 24-1](https://www.floridabar.org/the-florida-bar-news/board-of-governors-adopts-ethics-guidelines-for-generative-ai-use/) on January 19, 2024. Its conclusion is that a lawyer may ethically use generative AI "but only to the extent that the lawyer can reasonably guarantee compliance" with the lawyer's ethical obligations, and the list of those obligations expressly includes the restrictions on advertising legal services. The Bar's own article notes that advisory opinions are nonbinding, but they are a strong signal of how a bar thinks about the question.
+
+[LawNext's summary of the opinion](https://www.lawnext.com/2024/01/florida-bar-ethics-opinion-oks-lawyers-use-of-generative-ai-but-with-cautions.html) picks out the passage that matters for websites: the opinion "urges caution in the use of website chatbots," because they present the risk of creating a lawyer-client relationship without the lawyer's knowledge. It describes the danger as an overly welcoming chatbot that may provide legal advice or fail to immediately identify itself as a chatbot.
+
+At the national level, the ABA's Formal Opinion 512, issued July 29, 2024, walks through competence, confidentiality, communication, supervision, candor and fees for generative AI tools ([NCBE summary of Opinion 512](https://thebarexaminer.ncbex.org/article/fall-2024/generative-artificial-intelligence-tools/)). It isn't written about chatbots specifically, but its framework covers one, and it names the confidentiality duty owed to prospective clients under Rule 1.18(b) among the obligations lawyers using AI must keep in mind. Texas followed with [Opinion 705](https://legalethicstexas.com/resources/opinions/opinion-705/) in February 2025, which describes itself as a snapshot of potential ethical concerns at the moment, and other states have issued their own guidance. Read your state's version before you switch anything on.
+
+## What does a chatbot have to say to visitors?
+
+Start with who, or what, is talking. According to LawNext's account of Opinion 24-1, "a lawyer must inform prospective clients that they are communicating with an AI program and not with a lawyer." Put that in the first message, in plain words, not in a terms link. Something like:
+
+> **Tip:** A first message that does the job: "Hi, I'm an automated assistant for Smith & Cole, not a lawyer. I can answer general questions about the firm and help you request a consultation. I can't give legal advice, and nothing you type here makes you our client."
+
+Then make the bot's limits match that promise. A chatbot that tells a visitor "you definitely have a case" or "you should file before Friday" is giving legal advice, whatever the opening message said. Configure it to answer questions about the firm, the process and logistics, and to hand anything about the visitor's own situation to a person.
+
+Finally, every statement it makes is advertising. Your state's version of Rule 7.1 bars false or misleading communications about your services, and the bot can't do what your website copy can't. That rules out promised outcomes, unverifiable superlatives, invented fee terms and anything that creates unjustified expectations. Generative tools are good at sounding confident and bad at knowing what your state permits, which is why a chatbot that writes its own answers needs tighter limits than one that only picks from answers you wrote.
+
+## How can a chatbot accidentally create a client relationship?
+
+This is the risk most firms underestimate, and it comes from Rule 1.18, the duties owed to prospective clients. The Massachusetts version of the rule, which tracks the Model Rule closely, defines a prospective client as "a person who consults with a lawyer about the possibility of forming a client-lawyer relationship" ([Mass. Rule 1.18](https://www.mass.gov/supreme-judicial-court-rules/rules-of-professional-conduct-rule-118-duties-to-prospective-client)). Even if no one is hired, the lawyer "shall not use or reveal" confidential information learned from that person, and what was learned can disqualify the firm from representing someone on the other side.
+
+Comment 2 to that rule is written with advertising in mind. A consultation is likely to have happened when a lawyer, through advertising in any medium, specifically requests or invites the submission of confidential information about a matter without "clear and reasonably understandable warnings and cautionary statements that limit the lawyer's obligations." Advertising that simply describes the lawyer's experience, practice areas and contact details does not create a consultation.
+
+A chatbot sits right on that line. Its whole design is to invite people to explain their problem. Picture a bot on a family law site that asks a visitor to describe what's going on, and the visitor types the details of a divorce, the assets, and the affair. If the other spouse already called your firm last week, you may now hold information that creates a conflict, and you may have to turn away a client you wanted.
+
+The ABA's [Formal Opinion 492](https://www.abajournal.com/news/article/new-aba-ethics-opinion-addresses-confidentiality-obligations-to-prospective-clients) (June 2020) on prospective clients puts it practically: "Lawyers should warn prospective clients against disclosing detailed information in these initial consultations." For a chatbot, that means three settings:
+
+1. **Warn before the first question.** Tell visitors not to share confidential details until the firm has checked for conflicts and agreed to talk with them.
+2. **Ask for less.** Collect contact details, the type of matter and the names of the other parties for a conflict check. Don't ask for the story.
+3. **Route, don't interview.** When a visitor starts explaining facts, the bot's job is to stop politely and offer a callback.
+
+## Where do chat transcripts go, and who can see them?
+
+Every chat is data, and much of it is the most sensitive kind a visitor will ever type on a website. The [National Conference of Bar Examiners' summary](https://thebarexaminer.ncbex.org/article/fall-2024/generative-artificial-intelligence-tools/) of ABA Formal Opinion 512 explains that before lawyers put information relating to a representation into a generative AI tool, they must evaluate the risk it will be disclosed to or accessed by others outside the firm. For self-learning tools, the opinion says a client's informed consent is required first, and boilerplate waivers won't do. It also tells lawyers to read the tool's terms of use and privacy policy to learn who has access to what they put in. Florida's opinion, per LawNext, says lawyers using generative AI "must take reasonable precautions to protect the confidentiality of client information."
+
+A website visitor isn't yet a client, but Rule 1.18 still protects what they tell you. Before you sign with a chatbot vendor, get written answers to these questions:
+
+- Where are transcripts stored, for how long, and can you delete them?
+- Does the vendor or the model provider use your visitors' messages to train or improve its products?
+- Who at the vendor can read conversations, and under what circumstances?
+- Can the bot be configured so it never asks for or stores the facts of a matter?
+- Does it load extra tracking scripts on your pages, and what do they send?
+
+If a vendor can't answer clearly, treat that as your answer. Opinion 512 also covers supervision: managerial lawyers must set clear policies on the firm's permitted use of AI, and supervisory lawyers must make reasonable efforts to ensure lawyers and nonlawyers comply. It points to the earlier opinions on outsourcing, which expect a third party to do the work capably and protect confidential information. A chatbot vendor is exactly that kind of third party.
+
+![Hand holding a smartphone in a dark bedroom at night, the screen glowing softly](https://images.unsplash.com/photo-1718866033984-c3ddab9af2a0?auto=format&fit=crop&w=1200&h=800&q=75)
+
+## Can a chatbot be solicitation?
+
+It can, depending on how it behaves. Most states' versions of Rule 7.3 prohibit soliciting professional employment through live, real-time electronic contact when a significant motive is the lawyer's financial gain, with narrow exceptions. A chat window that waits for the visitor to start the conversation is generally treated very differently from one that pops open, greets a person by what it guessed about them, and pushes for a signed agreement.
+
+Our state guides walk through the wording in specific jurisdictions. The [Omaha law firm website guide](/blog/omaha-law-firm-website-design) covers how Nebraska's comment frames real-time contact, for example, and the [New York law firm website rules](/blog/new-york-law-firm-website-rules) guide covers New York's version. Whatever your state, the safe settings are the same: no automatic pop-up that starts a sales conversation, no follow-up texts the visitor didn't ask for, and no pressure language.
+
+LawNext's summary of the Florida opinion adds a related point: lawyers are responsible if a chatbot gives prospective clients misleading information or communicates in an inappropriately intrusive or coercive way. A persuasive bot tuned to "close" visitors is the wrong tool for a law firm.
+
+## What can you say about the chatbot itself?
+
+Be careful with claims about your own technology. In February 2025 the Federal Trade Commission [finalized an order against DoNotPay](https://www.ftc.gov/news-events/news/press-releases/2025/02/ftc-finalizes-order-donotpay-prohibits-deceptive-ai-lawyer-claims-imposes-monetary-relief-requires), a company that promoted its service as "the world's first robot lawyer." The FTC said the company did not test whether its "AI lawyer" performed at the level of a human lawyer. The order requires it to pay $193,000 and bars it from advertising that its service performs like a real lawyer without sufficient evidence.
+
+That case was about a consumer product, not a law firm, but the lesson carries over. Don't describe your chatbot as giving answers "as good as an attorney," "instant legal advice" or "24/7 legal help." Florida's opinion, per LawNext, also says claims about a firm's AI are permitted only where they are objectively verifiable. "Our assistant can answer questions about our office hours and book a consultation" is verifiable. "Our AI evaluates your case" is a problem.
+
+## Does a chatbot help or hurt the website itself?
+
+It can hurt in two quiet ways. The first is speed. Chat widgets load their own scripts, and Google's [Core Web Vitals](https://developers.google.com/search/docs/appearance/core-web-vitals) measure loading, responsiveness and visual stability, the things heavy third-party code tends to damage. Test your pages in [PageSpeed Insights](https://pagespeed.web.dev/) with and without the widget, on mobile, before you decide it's worth it.
+
+The second is attention. A chat bubble that covers the phone number on a small screen, or a pop-up that opens before the visitor has read anything, gets in the way of the people who were ready to call. Many people looking for a lawyer are stressed and in a hurry. They want to know quickly whether you handle their kind of case, where you are, what happens next and how to reach a human.
+
+![Gray-haired man in glasses typing on a laptop at a white desk in a bright office](https://images.unsplash.com/photo-1790596684953-5e984c463cb2?auto=format&fit=crop&w=1200&h=800&q=75)
+
+## Chatbot or intake form: which is right for your firm?
+
+Here is how the two compare on the points that decide most firms' choice.
+
+| | AI chatbot | Intake form with fast human reply |
+|---|---|---|
+| Says it is not a lawyer | Must be configured and tested | Not an issue: a person replies |
+| Risk of legal advice | Real, especially with generative answers | Low: you write the form and the reply |
+| Rule 1.18 exposure | Invites visitors to tell their story | Fields limit what visitors share |
+| Data handling | Vendor and model provider involved | Stays with your website and inbox |
+| Page speed | Extra scripts on every page | No extra scripts |
+| Supervision | Review transcripts regularly | Review the form wording once |
+| Out-of-hours response | Instant, but limited | Instant confirmation, callback next morning |
+
+A chatbot can make sense for a high-volume practice with staff to review transcripts, a vendor contract that answers the data questions and a bot restricted to firm information and booking. For a solo or small firm, the form usually wins. If you want help deciding what the rest of the site needs, our [law firm website checklist](/blog/law-firm-website-checklist) covers every page, and [what to ask before hiring a law firm web designer](/blog/hiring-a-law-firm-web-designer) has questions you can put to any vendor, chatbot or not.
+
+> **Tip:** If you're comparing options now, SaySites' [free redesign](/redesign) rebuilds your current site with a proper intake form so you can see the difference before paying anything.
+
+## If you add a chatbot anyway, use this checklist
+
+- [ ] The first message says it is an automated assistant, not a lawyer, and that chatting does not create a lawyer-client relationship.
+- [ ] It never answers questions about the visitor's own legal situation; it offers a callback instead.
+- [ ] It warns visitors not to share confidential details before a conflict check.
+- [ ] It collects only contact details, matter type and the other parties' names.
+- [ ] Every answer it can give was written or approved by a lawyer at the firm, or its generated answers are tightly limited and reviewed.
+- [ ] It never opens a conversation on its own and never sends unrequested follow-up messages.
+- [ ] Nothing it says promises results, compares you with other lawyers or overstates what the AI can do.
+- [ ] The vendor has answered in writing where transcripts go, who can read them and whether they train models.
+- [ ] Someone at the firm reads a sample of transcripts every week and fixes bad answers.
+- [ ] Mobile pages still pass PageSpeed Insights with the widget loaded, and the bubble never covers the phone number.
+
+## What does SaySites do instead of a chatbot?
+
+SaySites doesn't put an AI chatbot on law firm websites, and that's a deliberate choice for the reasons above. What each site gets is a fast page and a contact form that feeds the Leads pipeline in your dashboard, where every inquiry gets an entry you can call, email, note and move from New to Booked to Won.
+
+Several pieces do the job a chatbot promises, without the risk:
+
+- **Intake questions.** You choose a question set for each page with a request form, including sets for personal injury, estate planning, family, criminal, employment and business matters. All the fields are optional, and the law sets ask for the other party's name so you can run a conflict check before you call back. They don't ask the visitor to tell their story. Intake questions are available on English sites for now.
+- **An instant reply.** Each person who sends the form gets an email confirming you received the message, with your phone number for anything urgent. The default wording never promises anything, and you can rewrite it.
+- **A reminder and an alert.** You're emailed when a lead arrives, and reminded if it's still marked New after a set time, so a new inquiry doesn't sit forgotten.
+- **Clio Grow and other integrations.** If your firm uses Clio Grow, HubSpot, Salesforce or Pipedrive, leads can be sent there with a key you paste in, and staff logins let your intake team see only the Leads tab.
+
+The [Law Firm Starter plan](/pricing) is $79 a month after a 7-day free trial and includes practice area pages, attorney profiles, office pages, structured data and hosting. Everything a firm site includes is on our [websites for law firms](/websites-for/law-firms) page.
+
+If you're weighing a chatbot because inquiries are slipping through the cracks, fix the follow-through first. [Start your 7-day free trial](/signup) and set up intake questions on your main practice page today, or [request a free redesign](/redesign) and see your current site rebuilt with a form that asks the right questions and nothing more.`,
+    faq: [
+      { q: 'Is it ethical for a law firm to use an AI chatbot on its website?', a: 'Generally yes, but the firm is responsible for everything the bot says and does. Florida Bar Opinion 24-1 allows generative AI only where the lawyer can reasonably ensure compliance with the ethics rules, including advertising rules, and urges caution with website chatbots. ABA Formal Opinion 512 applies the same duties of competence, confidentiality and supervision to AI tools. Check your own state’s rules and opinions first.' },
+      { q: 'Does a law firm chatbot have to say it is not a person?', a: 'Florida’s Opinion 24-1, as summarized by LawNext, says a lawyer must inform prospective clients that they are communicating with an AI program and not with a lawyer. Even where your state hasn’t said so directly, disclosing it in the first message is the safe choice, because a visitor who thinks they are talking to an attorney may rely on what the bot says.' },
+      { q: 'Can a website chatbot create an attorney-client relationship?', a: 'It can create duties to a prospective client. Under Rule 1.18, a person who consults about possibly hiring you is a prospective client, and information they share must be kept confidential and can create conflicts. Comment 2 says inviting confidential information through advertising without clear warnings makes a consultation likely. A bot that asks visitors to describe their case is doing exactly that.' },
+      { q: 'What information should a law firm chatbot collect?', a: 'As little as possible: name, phone or email, the type of matter and the names of other parties so you can check conflicts. ABA Formal Opinion 492 advises lawyers to warn prospective clients against sharing detailed information in initial consultations. Configure the bot to stop visitors from typing the facts of their case and to offer a callback from a person instead.' },
+      { q: 'Can I advertise that my firm offers AI legal help around the clock?', a: 'Avoid it. In 2025 the FTC finalized an order requiring DoNotPay, which called itself the world’s first robot lawyer, to pay $193,000 and stop claiming its service performs like a real lawyer without evidence. Florida’s opinion allows claims about a firm’s AI only if they are objectively verifiable. Describe what the tool actually does, such as booking consultations.' },
+      { q: 'Is an intake form better than a chatbot for a small law firm?', a: 'Often, yes. A well-written form limits what visitors share, adds no extra scripts that slow your pages, keeps data on your own site and is reviewed once rather than every week. Pair it with an instant confirmation email and a fast callback from a real person, and most visitors get what they wanted from a chatbot with far less ethics risk.' },
+      { q: 'Does SaySites include a chatbot on law firm websites?', a: 'No. SaySites law firm sites use a contact form that feeds a Leads pipeline, with optional intake questions by practice area that include the other party’s name for a conflict check, an instant reply email, owner alerts and reminders, and integrations such as Clio Grow. The Law Firm Starter plan is $79 a month after a 7-day free trial.' },
+    ],
+    about: ['Law firm website chatbots', 'ABA Formal Opinion 512', 'Florida Bar Ethics Opinion 24-1', 'Duties to prospective clients'],
+    published: '2026-12-31',
+    status: 'published',
+  },
+  {
+    slug: 'new-york-city-hvac-website-design',
+    title: 'NYC HVAC Websites: DCWP Licenses, Heat Season, LL97',
+    description: 'Build a New York City HVAC website around the DCWP license rule, DOB trade licenses, heat season, Local Law 97 and 154, and Con Edison Clean Heat work.',
+    kind: 'guide',
+    summary: [
+      'DCWP’s exam guide treats central heating and air conditioning installation as home improvement, and says all advertising must carry your Home Improvement Contractor license number.',
+      'Boiler, burner and gas or oil piping work in NYC belongs to specific DOB license holders, such as Licensed Master Plumbers and Class A or B Oil Burner Equipment Installers. Say whose license covers which job.',
+      'Heat season runs October 1 to May 31, with 68°F required by day when it is below 55°F outside and 62°F every night. No-heat pages should be written for both landlords and tenants.',
+      'Local Law 97 covers most buildings over 25,000 square feet, with stricter limits from 2030, and Local Law 154 bans most fossil fuel combustion in new buildings. Both create steady electrification work.',
+      'Con Edison lists participating Clean Heat contractors publicly. If you are one, say so and link the program, without promising a rebate amount.',
+    ],
+    hero: { src: 'https://images.unsplash.com/photo-1796326710058-57275833cdab?auto=format&fit=crop&w=1600&h=1000&q=75', alt: 'Narrow cobblestone lane in New York City lined with matching row houses, wooden stoops and old street lamps' },
+    body: `A New York City HVAC company's website has to do three jobs that sites in most other cities don't. It has to show the right license for the right work, because heating and cooling jobs here cross the lines between a Department of Consumer and Worker Protection license and several Department of Buildings trade licenses. It has to answer the city's heat season, when a dead boiler is a legal problem for a landlord and a cold night for a tenant. And it has to speak to building owners working through Local Law 97 and the shift to heat pumps. Get those right and the site does real work for you: it sorts callers, builds trust before the first visit and wins the electrification jobs that are coming whether or not you market for them.
+
+This guide is for HVAC, heating and boiler contractors in the five boroughs who are building a site or fixing one. It's general information about websites, not legal advice. Check every license point with the agency before you publish.
+
+## Which license number belongs on a NYC HVAC website?
+
+Start with the city's consumer license. The Department of Consumer and Worker Protection says a business needs a [Home Improvement Contractor license](https://www.nyc.gov/site/dca/businesses/license-checklist-home-improvement-contractor.page) to do construction, repair, remodeling or other home improvement work on residential land or buildings in the city. DCWP's [Home Improvement Business Examination Guide](https://www.nyc.gov/assets/dca/downloads/pdf/businesses/Home-Improvement-Business-Exam-Guide.pdf) lists central heating and air conditioning installation among the examples of home improvement work, and its advertising section is one line long: "All advertising and sales literature must contain the DCWP Home Improvement Contractor license number."
+
+Your website is advertising. Put the license number in the footer of every page, not only on an About page, and repeat it on any page built to get estimate requests. The guide is dated 2021, so confirm the current wording with DCWP when you renew, but the safe habit is the same either way: the number shows wherever a homeowner might decide to call you.
+
+A few other points from DCWP's materials belong on the site because they answer questions homeowners ask:
+
+- **Contracts in writing.** The guide says every home improvement contract must be in writing and signed by everyone involved, must show your DCWP license number, and must include the homeowner's three-day right to cancel. Saying "every job gets a written contract with your cancellation rights" on your estimate page is accurate and reassuring.
+- **No hidden extras.** The guide says if installation is extra, the ad must clearly say so. If your site shows equipment prices or packages, state what installation includes.
+- **No "lifetime" promises.** The guide lists lifetime guarantees among the claims to avoid. Describe your warranty in years and conditions instead.
+- **Electrical work.** The guide says anything to do with light, heat and power must be installed by a licensed electrician. If your company handles the electrical side of a heat pump install through a licensed partner or employee, say so.
+
+The license runs for two years and expires on February 28 of odd-numbered years, according to DCWP's checklist. That makes the start of 2027 a natural moment to update the number and the expiration date on your site, if you display one.
+
+## Who is allowed to do boiler, burner and piping work?
+
+This is where New York City HVAC sites most often blur the truth, usually by accident. The Department of Buildings says [mechanical work](https://www.nyc.gov/site/buildings/industry/project-requirements-skilled-trades-mechanical-allowable-without-rdp.page), including piping, fuel-burning equipment, ductwork and air-conditioning equipment, "can only be performed by designated Skilled Trades or Contractors with specialized licenses," and that permits are issued to those registered license holders. The same page sets out limited alterations that trades can file without a registered design professional:
+
+- **Gas.** A Licensed Master Plumber can file limited gas boiler alterations, including replacing gas-fired boilers of 1 million Btu per hour or less and gas burners of 2.8 million Btu per hour or less, within the page's cost and size limits.
+- **Oil.** A Licensed Oil Burner Installer can file limited oil-burning alterations, including oil equipment, piping and tanks of 330 gallons or less, and replacing oil burners of 2.8 million Btu per hour or less.
+- **Beyond those limits,** the page says a registered design professional must submit construction plans for approval before a permit is issued.
+
+The DOB's [Oil Burner Equipment Installer](https://www.nyc.gov/site/buildings/industry/oil-burner-equipment-installer.page) page explains the two classes: Class A installers "are licensed to install any type of oil-burning equipment," and Class B installers are limited to equipment that uses domestic grade fuel oils one to four.
+
+What this means for your website is simple: describe who does what. If your company holds a DCWP license and a Class B oil burner license, and works with a Licensed Master Plumber for gas boiler replacements, write that. Put each license holder's name, license type and number on the page for the service it covers. A homeowner or a property manager comparing bids can then check each one, and you never imply a license your company doesn't hold.
+
+> **Watch out:** Don't call yourself a plumbing company, or put gas piping at the top of your services, unless a licensed master plumber business is behind it. Our [NYC plumber website guide](/blog/new-york-city-plumber-website-design) covers the city's rule on who may use the words "plumber" and "plumbing."
+
+![Technician's hands attaching a red refrigerant gauge hose to the service port of an outdoor air conditioning unit](https://images.unsplash.com/photo-1792799881226-e841c0f9c125?auto=format&fit=crop&w=1200&h=800&q=75)
+
+## How should your site handle heat season calls?
+
+From October through May, a large share of your calls are about heat, and many of them come from people who don't own the boiler. The city's Department of Housing Preservation and Development sets out the [heat and hot water rules](https://www.nyc.gov/site/hpd/services-and-information/heat-and-hot-water-information.page): "Heat must be provided between October 1st and May 31st." Between 6 a.m. and 10 p.m., when it's below 55°F outside, the inside temperature must be at least 68°F. Between 10 p.m. and 6 a.m., it must be at least 62°F regardless of the outside temperature. Hot water must be provided all year at a constant minimum of 120°F. HPD lists fines of $250 to $500 a day for a first heat violation, and more for repeat violations.
+
+That gives you two audiences with two different questions, and they deserve two pages:
+
+1. **A page for owners and managers.** "No heat in your building?" Explain how fast you respond, what you need to know on the phone (building address, boiler type, fuel, whether hot water is also out), whether you service the building's existing equipment brand, and that you can work with the super. Link HPD's page so the owner can check the rules themselves.
+2. **A page for tenants.** Be honest about what you can do: in most rentals, the landlord arranges the repair. HPD tells tenants to contact the landlord first and to use 311 if the landlord doesn't respond. A short, accurate page that says so, and invites tenants to pass your number to their landlord or super, earns goodwill and occasionally a building contract.
+
+Keep heat season content live all year, but put the no-heat call first on your home page from October 1 and swap to cooling in late spring. A single sentence near the top, such as "Heat out? Call us, we answer 24 hours in heat season," does more than a carousel of offers, as long as the promise is true.
+
+## Why do Local Law 97 and Local Law 154 belong on your site?
+
+Because building owners are searching for help with them, and they want a contractor who understands what they're facing.
+
+**Local Law 97.** The city says the law covers a building that exceeds 25,000 gross square feet, two or more buildings on the same tax lot that together exceed 50,000 square feet, and certain condominium groups ([LL97 overview](https://www.nyc.gov/LL97)). Most covered buildings faced emissions limits from 2024, with stricter limits coming into effect in 2030. Covered buildings file a report each year by May 1, certified by a registered design professional.
+
+**Local Law 154.** The [building electrification law](https://www.nyc.gov/site/buildings/codes/ll154-building-electrification.page) prohibits onsite combustion of fuels that emit more than 25 kg of CO2 per million Btu in new construction, phasing out fossil fuels for space heating and hot water. It took effect for buildings under seven stories from January 1, 2024, and the page lists July 2, 2027 for all occupancies, with separate dates for affordable housing. It applies to new building filings, not to replacing equipment in existing buildings.
+
+Neither law makes an HVAC contractor the compliance filer, so don't claim you'll "handle your LL97 compliance." What you can honestly offer is the work: heat pump retrofits, boiler controls, distribution upgrades, ventilation and the data an owner's engineer needs. Write a page aimed at owners and managers of larger buildings that explains which projects you do, how you work with their registered design professional, and what an initial site visit covers. Write a second page for builders and developers of small new buildings about all-electric heating and hot water under LL154.
+
+![Low view of a brownstone walk-up with a black fire escape, framed by autumn tree branches](https://images.unsplash.com/photo-1796408916429-7c59f881acd9?auto=format&fit=crop&w=1200&h=800&q=75)
+
+## How should you present heat pump rebates?
+
+Carefully, with links instead of numbers. Con Edison says participating contractors in its clean energy programs are [publicly listed on its website](https://www.coned.com/en/save-money/rebates-incentives-tax-credits/participating-contractor-resources-and-directory/become-a-participating-contractor), and that it may cover part of the cost of eligible HVAC upgrades. Its table of programs lists NYS Clean Heat for air-source and ground-source heat pumps and heat pump water heaters, available to single-family and small multifamily owners and renters, owners of larger multifamily buildings, small commercial customers and nonprofits, alongside separate multifamily and commercial programs. Each program has its own criteria, and contractors have to review and apply for each.
+
+If you're enrolled, that's worth saying on the site because customers can check it. Put "Con Edison Clean Heat participating contractor" on your heat pump page with a link to the program, and explain your process: you assess the home or building, confirm whether the equipment and job qualify, and handle the paperwork the program requires of you. Leave rebate dollar figures off the page unless you update them every time the program changes. Incentive amounts and rules change, and a stale number on your site becomes a broken promise in someone's kitchen.
+
+## What pages should a New York City HVAC website have?
+
+A plan that fits how New Yorkers actually call:
+
+| Page | Who it's for | What it must answer |
+|---|---|---|
+| Home | Everyone | What you fix, which boroughs, how fast, your DCWP license number |
+| No heat / boiler repair | Owners, managers, supers | Response time, what to have ready, fuels and systems you service |
+| For tenants | Renters | What you can do, who arranges repairs, HPD and 311 |
+| AC repair and installation | Homeowners, small businesses | Window, through-wall, split and central systems you work on |
+| Heat pumps and electrification | Owners, co-op and condo boards | Projects you do, Clean Heat status, how you work with engineers |
+| Licenses and permits | Anyone comparing bids | Every license holder, license type and number, and who files permits |
+| Service area pages | Borough searches | Real details per borough, not copies with the name changed |
+| Estimate request | Ready buyers | Short form, written contract promise, cancellation rights |
+
+On service areas: Google's guidance for [service-area businesses](https://support.google.com/business/answer/9157481) asks you to set your service area in your Business Profile and to hide your address if you don't serve customers there. Our guide to [Google for service-area businesses](/blog/service-area-business-google) covers the setup. On the website, a page per borough only earns its place if it says something specific, such as the building types you see most there or the jobs you do most often. Five pages with the borough name swapped are the kind of near-duplicate doorway pages Google's [spam policies](https://developers.google.com/search/docs/essentials/spam-policies) warn against.
+
+For language, look at your own calls and your neighborhoods rather than guessing. DCWP itself publishes its home improvement materials in other languages, including a [Traditional Chinese inspection checklist](https://www.nyc.gov/assets/dca/downloads/pdf/businesses/DCAInspectionChecklist_HomeImprovement-TraditionalChinese.pdf). If your office answers the phone in Spanish, Chinese or Russian, say so on the site, and only if it's true every time someone calls.
+
+> **Tip:** Comparing website options now? SaySites' [free redesign](/redesign) rebuilds your current HVAC site with your license block, heat season pages and estimate form, so you can see it before you pay anything.
+
+## A NYC HVAC website checklist
+
+- [ ] DCWP Home Improvement Contractor license number in the footer of every page.
+- [ ] Each DOB license holder named with license type and number on the services it covers.
+- [ ] No claim of plumbing, gas or electrical work your licenses don't cover.
+- [ ] Separate no-heat pages for owners and for tenants, linking HPD's heat rules.
+- [ ] Heat season call-to-action at the top from October 1 to May 31.
+- [ ] Heat pump page states Clean Heat status only if enrolled, with a link and no stale rebate figures.
+- [ ] LL97 and LL154 pages describe the work you do, not compliance you can't certify.
+- [ ] Written contract and three-day cancellation rights explained on the estimate page.
+- [ ] Warranty described in years and conditions, never "lifetime."
+- [ ] Borough pages with genuinely different content, or none at all.
+- [ ] Mobile pages pass [PageSpeed Insights](https://pagespeed.web.dev/), since many no-heat searches happen on a phone in a cold apartment.
+
+For the pages every trade site needs, our [home service website checklist](/blog/home-service-website-checklist) goes further, and the [Houston HVAC website guide](/blog/houston-hvac-website-design) shows how the same planning works under a very different state licensing system.
+
+## How SaySites builds a New York City HVAC website
+
+SaySites builds trade sites with a contractor layout made for calls: a photo hero with a request bar, numbered service cards, a "need help?" block and a call band. Every site is assembled differently, so yours won't look like the next HVAC company's in Queens. You describe your business, the site is built, and after that you ask Sofie, our AI editor, for changes in plain words, such as "add my DCWP license number and my oil burner license to the footer" or "put the no-heat banner at the top from October 1." Each change is a draft you check before it goes live, and anything can be undone. Sofie works from the details you give her and never invents licenses, reviews or results.
+
+The estimate form feeds a Leads pipeline where each request gets a page you can call, text, email and note. You can turn on an instant reply, an email alert to you, a reminder when a lead is still waiting, and a review request after a job is marked won. A site can also be set to Spanish from the start if your customers search in Spanish.
+
+The Site plan is $15 a month after a 7-day free trial. See what an HVAC site includes on our [websites for HVAC companies](/websites-for/hvac-companies) page, and compare plans on [pricing](/pricing).
+
+Heat season is the busiest stretch of your year, and it's already here. [Start your 7-day free trial](/signup) and have the license block and no-heat page live tonight, or [request a free redesign](/redesign) and see your current site rebuilt for New York before you decide.`,
+    faq: [
+      { q: 'Does a NYC HVAC company need a DCWP Home Improvement Contractor license?', a: 'For home improvement work on residential property, generally yes. DCWP requires the license for construction, repair and remodeling work on homes and residential buildings in the city, and its exam guide lists central heating and air conditioning installation as home improvement work. Licensed plumbers and electricians working within their own trade are treated differently. Confirm your situation with DCWP before you advertise.' },
+      { q: 'Where should the license number go on an HVAC website in New York City?', a: 'DCWP’s exam guide says all advertising and sales literature must contain your Home Improvement Contractor license number. Put it in the site footer so it appears on every page, and repeat it on estimate and contact pages. Add each Department of Buildings trade license, such as an oil burner installer or master plumber license, on the service pages it covers.' },
+      { q: 'Who can replace a boiler in New York City?', a: 'The Department of Buildings says mechanical work such as fuel-burning equipment and piping can only be done by designated licensed trades. Licensed Master Plumbers can file limited gas boiler alterations, and Licensed Oil Burner Installers handle limited oil-burning work, within DOB size and cost limits. Larger jobs need plans from a registered design professional. Your site should say whose license covers each job.' },
+      { q: 'What are the heat season rules HVAC websites should mention?', a: 'HPD says heat must be provided from October 1 to May 31. From 6 a.m. to 10 p.m., when it is below 55°F outside, apartments must be at least 68°F inside; from 10 p.m. to 6 a.m., at least 62°F whatever the weather. Hot water must be at least 120°F all year. Link HPD’s page from your no-heat pages so readers can check.' },
+      { q: 'Should a NYC HVAC website talk about Local Law 97?', a: 'Yes, if you do the work. Local Law 97 covers most buildings over 25,000 square feet, with stricter emissions limits from 2030, and owners file yearly reports certified by a registered design professional. An HVAC contractor doesn’t certify compliance, so describe the projects you do, such as heat pump retrofits and controls, and how you work with the owner’s engineer.' },
+      { q: 'Can I list heat pump rebate amounts on my website?', a: 'It is safer not to. Con Edison and NYS Clean Heat incentives have program rules that change, and a stale figure becomes a broken promise. If you are a participating contractor, say so, link the program and explain your process. Con Edison says participating contractors are publicly listed on its website, so customers can confirm your status.' },
+      { q: 'How much does an HVAC website from SaySites cost?', a: 'The SaySites Site plan is $15 a month, or $150 a year, after a 7-day free trial. It includes the contractor layout, service and area pages, an estimate form that feeds a Leads pipeline, and Sofie, the AI editor who makes changes when you ask in plain words. You can also request a free redesign preview of your current site first.' },
+    ],
+    about: ['HVAC company websites', 'NYC Home Improvement Contractor license', 'NYC heat season', 'Local Law 97', 'New York City'],
+    published: '2026-12-31',
+    status: 'published',
+  },
   // The pillar guides, one a day after these (lib/articles-pillars).
   ...PILLAR_ARTICLES,
 ]
