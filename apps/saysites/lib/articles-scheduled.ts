@@ -24903,6 +24903,326 @@ Heat season is the busiest stretch of your year, and it's already here. [Start y
     published: '2026-12-31',
     status: 'published',
   },
+  {
+    slug: "law-firm-website-testimonials",
+    title: "Law Firm Website Testimonials: Ethics, FTC and Google Rules",
+    description: "How to show client testimonials and reviews on a law firm website without breaking bar rules, the FTC fake review rule or Google's review policies.",
+    kind: 'guide',
+    summary: [
+      "Most states allow client testimonials on a law firm website if they are real, not misleading and don't suggest the reader will get the same result.",
+      "Some states add exact requirements: New Jersey's Opinion 49 (September 2025) requires the disclaimer \"Results may vary depending on your particular facts and legal circumstances\" beside testimonials about past results.",
+      "The FTC's rule at 16 CFR Part 465 bans fake testimonials, rewards for positive reviews, undisclosed insider reviews and presenting a hand-picked set as all your reviews.",
+      "Google's Maps policy forbids incentives and selectively asking happy clients for reviews, and its structured data rules make review stars for your own firm ineligible.",
+      "Quotes about how clients were treated are safer and often more persuasive than quotes about outcomes.",
+    ],
+    hero: { src: "https://images.unsplash.com/photo-1507679799987-c73779587ccf?auto=format&fit=crop&w=1600&h=1000&q=75", alt: "Lawyer in a navy suit and striped tie buttoning his jacket at the foot of an office staircase" },
+    body: `Yes, a law firm website can show client testimonials and reviews, and for most firms it should, because a short, honest quote from a real client often does more to earn a call than any paragraph the firm writes about itself. But testimonials are advertising, so three sets of rules apply at once: your state's version of Rule 7.1 on misleading communications (plus any testimonial rules your state adds), the Federal Trade Commission's 2024 rule on consumer reviews, and Google's own policies for reviews on Maps and in search results. This guide walks through what each one asks of a law firm website and gives you a setup that satisfies all three.
+
+It's general information about websites, not legal advice. Check your own state's rules and opinions before you publish, because states differ, and some change their advertising rules often.
+
+## Can a law firm put client testimonials on its website?
+
+In most states, yes, as long as the testimonial is real, isn't misleading, and doesn't leave a reader expecting the same outcome in their own case. The core rule is short. California's Rule 7.1, for example, says: "A lawyer shall not make a false or misleading communication about the lawyer or the lawyer's services." The comments to [California's Chapter 7 rules](https://www.calbar.ca.gov/legal-professionals/rules/rules-professional-conduct/current-rules-professional-conduct/chapter-7-information-about-legal-services) then explain how testimonials fit. Comment 4 says a testimonial "may be misleading if presented so as to lead a reasonable person to form an unjustified expectation that the same results could be obtained for other clients" without reference to the facts of each case. It also says "an appropriate disclaimer or qualifying language often avoids creating unjustified expectations."
+
+That reasoning, taken from the ABA's model comments, shows up in many states. New Hampshire's [Rule 7.1](https://www.courts.nh.gov/new-hampshire-rules-professional-conduct/rule-71-communications-concerning-lawyers-services) targets communications "likely to create an unjustified expectation about results the lawyer can achieve," and its comment notes that an appropriate disclaimer "may preclude a finding" that a statement misleads.
+
+Some states go further and spell out exactly how testimonials must be presented. New Jersey is a useful recent example, and it's covered below. The practical point: a testimonial page is allowed almost everywhere, but the details (names, disclaimers, where the disclaimer sits, whether a statement about results needs extra wording) come from your state, so read its rules and any advertising opinions before you build the page.
+
+## What makes a testimonial misleading under the ethics rules?
+
+Across the rules and opinions, the same few problems come up again and again. A testimonial is likely to get a firm in trouble when it:
+
+- **Implies a result the next client will get.** "They got me a huge settlement and they'll do the same for you" is the classic problem. The client's experience is real; the promise to the reader is not.
+- **Reports a result without context.** A dollar figure with no description of the case invites the reader to assume their case is worth the same.
+- **Compares the lawyer to others.** New Jersey's opinion, for example, says endorsements should not call the lawyer "the best," "the only," "the top" or "the ultimate."
+- **Was paid for or rewarded.** Paying for a testimonial is a separate problem under both the ethics rules and federal law, covered below.
+- **Comes from someone who isn't a real client, or was staged.** Actors portraying clients need a clear dramatization disclosure in states that allow them at all.
+- **Guarantees anything.** California's Comment 2 is blunt: a communication with "an express guarantee or warranty of the result of a particular representation is a false or misleading communication under this rule." A client quote that promises an outcome can carry that problem onto your page.
+
+What usually works is the opposite: quotes about how the client was treated. "They called me back the same afternoon." "She explained every step before my hearing." "I never had to chase them for an update." These describe service, not outcomes, they're what prospective clients actually want to know, and they are far less likely to create an unjustified expectation.
+
+## What does New Jersey's 2025 testimonial opinion require?
+
+New Jersey's Committee on Attorney Advertising issued [Opinion 49](https://www.njcourts.gov/notices/committee-attorney-advertising-opinion-49-use-of-client-endorsements-and-testimonials) on September 30, 2025, replacing its earlier Opinions 15 and 33. It's one of the most detailed recent statements on testimonials, and it's worth reading even if you practice elsewhere, because it shows the kind of detail a state can require. According to the opinion:
+
+1. **A total ban is "unjustified."** Testimonials are allowed, because the Committee recognizes they can help the public, but they "could contain material misrepresentations of fact or law or create unjustified expectations."
+2. **The person must be identified.** Full name, last name with first initial, last name only, first name only, or initials only are all acceptable, and the Committee can ask the lawyer for the client's full name and contact details.
+3. **A results disclaimer is required when the testimonial talks about past performance.** The exact wording is: "Results may vary depending on your particular facts and legal circumstances."
+4. **The disclaimer must be conspicuous.** Written disclaimers should match the testimonial's font size and color where possible.
+5. **Video testimonials on a website have two options.** The video itself can carry the disclaimer, or the page can show a conspicuous written disclaimer "directly above or below the link to the testimonial video."
+6. **Dramatizations need disclosure.** If an actor portrays a client, the ad must say it's a dramatization.
+7. **No comparative superlatives.** Not "the best," "the only," "the top" or "the ultimate."
+8. **Caution with dollar amounts,** so the statement isn't false or misleading.
+9. **No payment.** The opinion states: "Lawyers cannot pay for endorsements or testimonials," citing New Jersey's Rule 7.3(d).
+
+For a New Jersey firm, this translates directly into website layout: a disclaimer line in the same type as the quote, placed right beside each testimonial that mentions an outcome, and directly above or below any embedded testimonial video. Our [New Jersey law firm website guide](/blog/new-jersey-law-firm-website-design) covers the rest of that state's advertising rules.
+
+> **Tip:** Even in states without a required phrase, a short line such as "Every case is different, and past results don't predict future outcomes" next to results-based quotes follows the reasoning in California's Comment 4 and New Hampshire's comment. Use your own state's wording wherever it sets one.
+
+## What does the FTC's fake review rule mean for law firms?
+
+State ethics rules aren't the only law here. In August 2024 the Federal Trade Commission [announced a final rule banning fake reviews and testimonials](https://www.ftc.gov/news-events/news/press-releases/2024/08/federal-trade-commission-announces-final-rule-banning-fake-reviews-testimonials), adopted by a 5-0 vote, which lets the agency "seek civil penalties against knowing violators." The rule is at [16 CFR Part 465](https://www.ecfr.gov/current/title-16/chapter-I/subchapter-D/part-465), and it applies to businesses generally, law firms included. The sections that matter most for a firm website are:
+
+| Section | What it covers | What it means for your site |
+|---|---|---|
+| 465.2 | Fake or false reviews and testimonials | Every quote must come from a real client describing a real experience. No invented, AI-written or composite testimonials. |
+| 465.4 | Buying positive or negative reviews | No gift cards, fee discounts or other rewards conditioned on a review expressing a particular sentiment. |
+| 465.5 | Insider reviews and testimonials | A testimonial from an officer, manager, employee or agent needs a clear disclosure of that relationship unless it's already obvious. |
+| 465.6 | Company-controlled review websites | Don't present a site or "review page" you control as if it were an independent source of reviews. |
+| 465.7 | Review suppression | No unfounded legal threats or intimidation to get a review removed, and don't present a hand-picked set as if it were all or most of your reviews. |
+| 465.8 | Fake indicators of social media influence | No bought followers or views. |
+
+Two of these deserve extra attention from law firms.
+
+**Section 465.4 on incentives.** The rule makes it unlawful to offer "compensation or other incentives in exchange for, or conditioned expressly or by implication on, the writing or creation of consumer reviews expressing a particular sentiment." A lawyer offering a client anything for a five-star review fails this test, and most states' ethics rules independently forbid paying for recommendations, as New Jersey's opinion notes.
+
+**Section 465.7 on suppression.** Part (b) addresses a business that misrepresents that the reviews displayed in a part of its site dedicated to reviews "represent most or all" of the reviews it received. If your site has a page called "Client Reviews," don't let it suggest it shows everything when you've chosen only the glowing ones. Label a curated selection honestly, for example "A few words from clients," and link out to your Google Business Profile so readers can see the full picture.
+
+## Can you ask clients for Google reviews?
+
+Yes, and you should, but the way you ask matters. Google's [policy on fake engagement and rating manipulation](https://support.google.com/contributionpolicy/answer/7400114) for Maps content says businesses may "solicit or encourage the posting of content that does represent a genuine experience, without offering incentives to do so or attempting to influence the rating or the contents of the review." It also lists what it does not allow merchants to do, including to "discourage or prohibit negative reviews, or selectively solicit positive reviews from customers," and to request that specific content be included.
+
+For a law firm, that rules out a few common habits:
+
+- **Review gating.** Sending a "how did we do?" survey and only passing happy clients to Google is selective solicitation.
+- **Scripts.** Asking a client to mention "best personal injury lawyer in Tampa" in their review is requesting specific content.
+- **Staff quotas.** The policy says merchants shouldn't request "that staff solicit a certain number of reviews."
+- **Rewards.** Any discount, gift or favor in exchange for a review breaks Google's policy, the FTC rule and, in most states, the ethics rules.
+- **Reviews from people close to the firm.** Google lists content based on a conflict of interest, including "current or former employment" and "familial relationships," as rating manipulation.
+
+A compliant approach is simple: at the natural end of a matter, send every client the same short, neutral message with your review link, and don't follow up differently based on how you think they'll rate you. Our guide on [how to ask for Google reviews the right way](/blog/ask-for-google-reviews-the-right-way) covers timing and wording for any local business. Before you send any request, also consider confidentiality: some clients won't want it known that they hired a lawyer at all, and a review request shouldn't pressure them.
+
+## Should you add review stars to your law firm website with schema markup?
+
+Usually no, and this is where many law firm sites get it wrong. Google's [review snippet documentation](https://developers.google.com/search/docs/appearance/structured-data/review-snippet) sets an extra rule for local businesses and organizations: "If the entity that's being reviewed controls the reviews about itself, their pages that use LocalBusiness or any other type of Organization structured data are ineligible for star review feature." It gives the example of a review about a business placed on that business's own website, "either directly in their structured data or through an embedded third-party widget."
+
+A law firm is an organization, and testimonials on its own site are reviews it controls. So adding AggregateRating or Review markup to your home page won't earn star ratings in Google for those reviews, and Google's structured data policies treat markup that doesn't match what the page shows as a problem in its own right. Mark up what's true and visible instead: your firm's name, address, phone and hours with LegalService or Attorney data, your attorneys, and an FAQ if the page shows one. Our guide to [structured data for local businesses](/blog/structured-data-for-local-businesses) explains which types fit.
+
+## How should a law firm show past case results?
+
+Case results aren't testimonials, but they raise the same "unjustified expectation" problem, and they usually sit on the same pages. A results section is most defensible when each entry:
+
+- **Describes the matter in a sentence or two:** the type of case and what was at issue, without identifying the client unless they've agreed in writing.
+- **Is accurate and provable.** Keep the file that supports each figure. If a figure is gross, say so.
+- **Carries your state's required disclaimer,** placed where your state says and in readable type.
+- **Doesn't cherry-pick in a misleading way.** A page of only your largest verdicts, with no context, is exactly what California's Comment 4 describes.
+
+Several states set specific rules for results, and some changed them recently, so check yours. New York's rules are a good example of how detailed this gets; our [New York law firm website guide](/blog/new-york-law-firm-website-rules) covers that state's 2026 changes.
+
+## How to build a testimonial page that passes every set of rules
+
+Here's a practical checklist for a firm website, in the order you'd actually do the work.
+
+- [ ] Collect testimonials only from real clients, in their own words, with written permission to publish their words and the form of their name you'll use.
+- [ ] Keep a file for each one: the original message or form, the date, the permission and the matter it relates to.
+- [ ] Don't edit a testimonial's meaning. Trimming for length is fine; changing what the client said isn't.
+- [ ] Prefer quotes about service, responsiveness and clarity over quotes about outcomes.
+- [ ] Add your state's disclaimer beside any quote that mentions a result, in the same font size and color where your state asks for it.
+- [ ] Put a disclaimer directly above or below any testimonial video if your state requires it (New Jersey does).
+- [ ] Remove superlatives and comparisons ("the best," "the top") from quotes, or don't use those quotes.
+- [ ] Disclose any relationship (an employee, a relative, a referral partner) if that person's quote appears.
+- [ ] Never offer anything in exchange for a review or testimonial.
+- [ ] Label curated quotes honestly and link to your Google Business Profile for the full set.
+- [ ] Don't add Review or AggregateRating markup for reviews about your own firm.
+- [ ] Review the page whenever your state changes its advertising rules, and at least once a year.
+
+> **Watch out:** Don't copy reviews from Google onto your website and tidy up the wording. If you quote a review, quote it exactly, and make sure the reviewer agreed or the platform's terms allow it. A silently "improved" review is no longer the client's words.
+
+## Where testimonials belong on a law firm website
+
+Placement matters as much as wording. Prospective clients tend to look for reassurance right before they act, so put one or two short quotes where people decide:
+
+- **On each practice area page,** near the contact form, a quote from a client with that kind of matter. Our guide to a [practice area page that earns calls](/blog/practice-area-page-that-earns-calls) shows where it fits in the page structure.
+- **On attorney bio pages,** a quote that mentions that lawyer by name, if the client is comfortable with it.
+- **On the contact page,** a quote about responsiveness ("they called me back within the hour") that speaks to the fear of being ignored.
+- **On a dedicated reviews page,** a larger, honestly labeled selection, with a link to your Google Business Profile.
+
+Avoid sliders and carousels that rotate quotes automatically. They hide most of the content most of the time, they can be hard to use with a keyboard or screen reader, and a disclaimer tied to one slide can drift away from the quote it belongs to. A simple list of quotes, each with its name and disclaimer right beside it, is easier to read and easier to keep compliant. Our [law firm website checklist](/blog/law-firm-website-checklist) covers the rest of what a firm site needs.
+
+## How SaySites handles testimonials on law firm sites
+
+If you're choosing a website platform now, it helps to know how one handles reviews before you sign. On SaySites, the testimonials section shows only quotes you provide, word for word: Sofie, the assistant you describe changes to, is set up never to invent or paraphrase reviews. Stars appear only if you add them to a quote. You place each quote and its disclaimer where you want them by saying so in your own words, and you can change the wording yourself at any time. Every request from your contact form lands in your Leads pipeline, so you can see which pages people contacted you from.
+
+The [Law Firm Starter plan](/pricing) is $79 a month or $790 a year, with a 7-day free trial. If you already have a site and want to see it improved first, [request a free redesign](/redesign): you'll see your own pages and words in a fresh design before you pay anything. Or [start your free trial](/signup) and build your testimonial page this afternoon. You can read more about what's included on our [websites for law firms](/websites-for/law-firms) page.
+
+## Common mistakes to fix this week
+
+If you only have an hour, check your current site for these:
+
+1. A results-based quote with no disclaimer beside it.
+2. A testimonial video with no disclaimer near it.
+3. A quote calling you "the best" or "the top" anything.
+4. Review stars in your site's structured data for reviews about your own firm.
+5. A "Reviews" page that implies it shows everything when it's a hand-picked selection.
+6. Any review request process that treats happy and unhappy clients differently.
+7. Testimonials you can't trace back to a real client and written permission.
+
+Fixing those covers the most common ethics, FTC and Google problems at once, and it leaves you with a testimonial page prospective clients can actually trust.`,
+    faq: [
+      { q: "Are client testimonials allowed on law firm websites?", a: "In most states, yes. The rules prohibit false or misleading communications, and testimonials become a problem when they create an unjustified expectation that a reader will get the same result. Some states add specific requirements, such as identifying the client or placing a disclaimer beside testimonials that mention past results, so check your state's rules and advertising opinions before publishing." },
+      { q: "What disclaimer should go next to a law firm testimonial?", a: "Use your state's wording if it sets one. New Jersey's Opinion 49 requires \"Results may vary depending on your particular facts and legal circumstances\" whenever a testimonial discusses past performance, in conspicuous type matching the testimonial where possible. Where no phrase is required, a short note that every case is different and past results don't predict outcomes follows the same reasoning." },
+      { q: "Can a lawyer offer a discount or gift for a Google review?", a: "No. The FTC's rule at 16 CFR 465.4 bans compensation or incentives conditioned on a review expressing a particular sentiment, Google's Maps policy bans incentives for any review, and many state ethics rules forbid giving anything of value for a recommendation. Ask every client the same neutral way, with nothing offered in return." },
+      { q: "Can my law firm website show star ratings in Google search results?", a: "Not for reviews about your own firm that you host. Google's review snippet guidelines say pages using LocalBusiness or Organization markup are ineligible for star reviews when the business controls the reviews about itself, including through an embedded widget. Mark up your firm's real details instead, such as name, address, phone and hours." },
+      { q: "Is it okay to only show positive reviews on my website?", a: "You can choose which quotes to display, but be honest about it. The FTC rule at 16 CFR 465.7 bars misrepresenting that the reviews shown in a review section are most or all of the reviews you received. Label a selection as a selection, and link to your Google Business Profile so readers can see every review." },
+      { q: "Do I need a client's permission to put their testimonial on my website?", a: "Get written permission every time. It protects client confidentiality, which matters especially when a client may not want others to know they hired a lawyer, and it documents that the testimonial is real. Record the exact words, the date, the form of name you may use and the matter it relates to, and keep that file." },
+      { q: "Can employees or family members write reviews for my law firm?", a: "Avoid it. The FTC rule requires clear disclosure of an insider's relationship to the business in testimonials from officers, managers, employees or agents, and Google treats reviews based on a conflict of interest, including employment and family ties, as rating manipulation that it removes. Reviews should come from real clients describing real experiences." },
+    ],
+    about: ["Law firm website testimonials", "Attorney advertising rules", "FTC Trade Regulation Rule on Consumer Reviews and Testimonials", "Google review policies"],
+    published: '2027-01-01',
+    status: 'published',
+  },
+  {
+    slug: "new-jersey-dental-practice-website-design",
+    title: "New Jersey Dental Websites: N.J.A.C. 13:30-6.2 Rules",
+    description: "What New Jersey's dental advertising rule requires on a practice website: General Dentist wording, specialty limits, fee offers, photos and records.",
+    kind: 'guide',
+    summary: [
+      "New Jersey's dental advertising rule, N.J.A.C. 13:30-6.2, covers the Internet, so your website is advertising under it.",
+      "Every ad must show the dentist's name with \"General Dentist\" or the Board-permitted specialty, plus the practice name, address, phone and owning dentists.",
+      "General dentists can list orthodontics, implants or root canals only with \"General Dentist\" beside each claim, and never words like \"specialist\" or \"specializing.\"",
+      "Fee, discount and free offers need a described service, a fee or value, what's included, the dates the offer runs and equal availability regardless of insurance.",
+      "Testimonials can't vouch for technical quality, patient photos need written permission, model photos need a disclosure, and copies of every web page must be kept for three years.",
+    ],
+    body: `A New Jersey dental website has to follow one of the most detailed dental advertising rules in the country. N.J.A.C. 13:30-6.2, the Board of Dentistry's professional advertising rule, counts the Internet as advertising and then spells out what every ad must say, how fees and free offers must be written, which words a general dentist can't use, how photos must be handled and how long you keep copies. Most of it turns into specific, fixable items on a website: a phrase in your header, a line beside every offer, a caption under before-and-after photos and a folder of saved page copies. This guide goes through the rule section by section and shows what each part means for the pages of a New Jersey practice, from Newark and Jersey City to Cherry Hill and the shore towns.
+
+It's general information about websites, not legal advice. The quotes below come from the rule as published; check the current text with the [New Jersey State Board of Dentistry](https://www.njconsumeraffairs.gov/den/Pages/default.aspx) before you publish, and ask a health care attorney about anything specific to your practice.
+
+## Does New Jersey's dental advertising rule apply to websites?
+
+Yes. The rule defines "advertisement" as "any attempt directly or indirectly by publication, dissemination, solicitation, endorsement or circulation or in any other way to attract directly or indirectly any person to enter into an express or implied agreement to accept dental services." It then defines "electronic media" as "radio, television and the Internet." A practice website, a Google Business Profile, a social media page and a paid search ad all fit.
+
+The rule is current. The Board readopted all of its rules, N.J.A.C. 13:30, [without change effective August 22, 2024](https://njconsumeraffairs.gov/Adoptions/denado_09162024.pdf), for a seven-year period, so the advertising section you're reading about here is the one in force. The full text of [N.J.A.C. 13:30-6.2](https://law.cornell.edu/regulations/new-jersey/N-J-A-C-13-30-6-2) is worth keeping open as you work through your pages.
+
+## What must every New Jersey dental website show?
+
+Two subsections set the required content, and both apply to each ad, which on a website means each page a patient might land on.
+
+**The dentist's name and "General Dentist" or the specialty.** Subsection (e) says: "All advertisements shall contain the licensee's name and the phrase 'General Dentist,'" or, for a dentist who holds a specialty permit from the Board, the specialty for which the permit was granted. Many practices only put the doctor's name on the About page. Under this rule, the safe setup is a line in your site-wide footer such as "Dr. Jane Example, General Dentist" (or "Dr. Sam Example, Orthodontist" for a permit holder), so it appears on every page, including service pages patients reach straight from Google.
+
+**The practice's name, address and phone, and its principals.** Subsection (o) says every advertisement must contain "the name, address and telephone number of the licensee, professional service corporation or trade name under which the practice is conducted" and "the names of all licensees who are principals, partners, or officers" in the practice. If your site uses a trade name like "Example Family Dental," the footer should also carry the address, phone and the names of the owning dentists.
+
+A footer that handles both subsections at once might read:
+
+> Example Family Dental, 100 Main Street, Anytown, NJ, (555) 555-0100. Owned by Dr. Jane Example, General Dentist, and Dr. Sam Example, Orthodontist.
+
+That single block also helps search. Google says [complete and accurate business information](https://support.google.com/business/answer/7091) helps it match you to the right searches, and the same name, address and phone on every page and on your Business Profile is the plainest way to give it that.
+
+## Can a general dentist advertise implants, braces or root canals in New Jersey?
+
+Yes, but the wording is controlled. The Board recognizes nine specialty areas in [N.J.A.C. 13:30-6.1(c)](https://www.law.cornell.edu/regulations/new-jersey/N-J-A-C-13-30-6-1): endodontics; oral or maxillofacial surgery; oral or maxillofacial radiology; oral pathology; orthodontics; pediatric dentistry; periodontics; prosthodontics; and public health. A dentist needs a Board permit to announce one of them as a specialty.
+
+A general dentist who offers services in those areas can still list them, under subsection (f), with two conditions:
+
+1. **"General Dentist" goes next to each claim.** The ad must contain the licensee's name and the phrase "General Dentist" "immediately preceding or following each specialty area claim in a type size and style at least as prominent as any service described."
+2. **No specialist words.** The ad "shall not use the terms 'specialist,' 'specialty,' 'specializing,' 'practice limited to,' or any other word or phrase connoting that the licensee is a specialist."
+
+This is where most websites need real edits. A typical general practice services page has headings like "Orthodontics," "Root Canal Therapy," "Pediatric Dentistry" and "Dental Implants," with a phrase like "we specialize in Invisalign" somewhere in the copy. For a New Jersey general dentist, each of those service blocks should carry the dentist's name and "General Dentist" in type at least as prominent as the service heading, and "specialize" has to go. You can describe what you do ("Dr. Example, General Dentist, provides clear aligner treatment for adults and teens") without suggesting a specialty.
+
+Two more subsections catch common website copy:
+
+- **Areas that aren't recognized specialties.** Under subsection (h), services outside the nine areas, such as cosmetic dentistry, sleep apnea appliances or TMJ care, also can't be called a "specialty" or described with "specializing." "Cosmetic dentistry specialist" is out. "Cosmetic dentistry" as a service name is fine.
+- **Fellowships and diplomate status.** Under subsection (i), an ad mentioning "master, member, fellow or diplomate status in any dental organization" must disclose whether you are a general dentist or a specialty permit holder, name the organization, and, if the area isn't a recognized specialty, say "that the services provided are not a recognized dental specialty." If your bio page lists a fellowship in implant dentistry, add that line right beside it.
+
+## How should a New Jersey dental website show fees, specials and "free" offers?
+
+New-patient specials are on nearly every dental website, and New Jersey regulates them closely. Subsections (m) and (n) set the rules.
+
+- **A fee or free service needs a described service and a fixed fee or range.** Advertising "setting forth a fee or the provision of a free service shall contain a fixed or a stated range of fees for a specifically described professional service." "Affordable cleanings" with no number is vague; "New patient exam, X-rays and cleaning" with a stated fee is what the rule expects.
+- **Say what's included.** The ad must disclose "all the relevant variables and considerations" ordinarily included, and other services recommended as part of it. If you don't, "the stated fees shall be presumed to include everything ordinarily required for such a service." In other words, if your page says a whitening package costs a set amount and doesn't mention the exam you require first, you may be held to a fee that includes it.
+- **Discounts and free offers need a reference value.** Offers "shall indicate the advertiser's fixed or stated range of fees against which the discount is to be made and/or the value of the free service," based on your "most commonly charged fee for the stated service within the most recent 60 days prior to, or to be charged in the first 60 days following," the ad's effective date. "Free consultation" should say what the consultation is normally worth.
+- **Across-the-board discounts need a list.** A "15 percent off all services for seniors" offer must include a representative list of your most frequently performed services, with regular and discount fees, drawn from preventive, diagnostic, restorative, endodontic, periodontic, prosthodontic and oral surgery services.
+- **Show the dates.** "The effective period during which a fee or discount shall remain in effect shall be set forth on the face of the advertisement." Without a stated period, the rule treats the offer as running 30 days from first publication for enforcement purposes. An offer on a page that's been live for two years with no dates is a problem.
+- **Offer it to everyone it names.** Free or discounted services "shall be offered equally to all patients identified as eligible in the advertisement," for example new patients, "regardless of the patient's third-party coverage." A "new patient special" that quietly excludes insured patients doesn't fit.
+
+> **Tip:** Keep every offer in one place on your site, a single "New patient offers" page, and link to it from your home page. Each offer then carries its service description, its fee or value, what's included and its start and end dates, and you have one page to update when it changes instead of hunting through banners.
+
+## What can a dental website say in testimonials and reviews?
+
+New Jersey's rule is narrower than most. Subsection (c)5 bans "the use of any personal testimonial attesting to the technical quality or technical competence of a service or treatment offered by a licensee." Other testimonials are permitted as long as they don't break another part of the rule.
+
+On a website, that means a patient quote about how they were treated is generally fine ("the front desk fit me in the same day," "Dr. Example explained everything and I wasn't nervous"), while a quote vouching for the clinical quality of the work ("the best crown work in New Jersey," "perfect fillings") is the kind the rule prohibits. Subsection (c)2 separately bans claims that your services or materials are "professionally superior" to what is ordinarily performed or used, which rules out "the most advanced implants in the state" in your own copy too.
+
+Subsection (c)6 adds a privacy point: no "personally identifiable facts, data, or information about a patient without first obtaining the written consent of the patient." A review quote with a patient's full name and treatment details needs their written consent before it goes on your site.
+
+Federal law sits on top of the state rule: the FTC's rule on fake reviews, [16 CFR Part 465](https://www.ecfr.gov/current/title-16/chapter-I/subchapter-D/part-465), bans fake testimonials and rewards tied to positive reviews for every business. Google's [Maps content policy](https://support.google.com/contributionpolicy/answer/7400114) also says businesses must not "selectively solicit positive reviews." Our guide to [asking for Google reviews the right way](/blog/ask-for-google-reviews-the-right-way) covers a compliant request process.
+
+## Are before-and-after photos allowed on a New Jersey dental website?
+
+Yes, with two rules from subsection (k):
+
+1. **Real patients need written permission.** "A licensee may use a patient's photograph as part of an advertisement provided the licensee obtains the patient's written permission to do so." Keep the signed permission with the patient's chart and note which photos it covers.
+2. **Model or stock photos need a disclosure.** A photo of a model can represent services you provide only if you disclose "that the photograph does not represent services actually performed by the licensee." If your home page uses a stock photo of a smiling person, a short caption or note such as "Model photo, not a patient of this practice" meets that requirement.
+
+Smile galleries are some of the most persuasive pages on a dental site, so this is worth doing properly: real cases, signed permissions, a short description of the treatment under each pair, and no retouching that changes what the result looks like (which would run into the misleading-claims ban in subsection (c)).
+
+## What about sedation and "sleep dentistry" pages?
+
+Be careful with the words. Subsection (s) says a dentist advertising sedation who uses "sleep," "sleep dentistry," "sleeplike-state," or similar terms "shall be considered to be inducing deep sedation" and must meet the deep sedation requirements in N.J.A.C. 13:30-8.3. If your practice offers nitrous oxide or oral conscious sedation but doesn't hold what's needed for deep sedation, a page titled "Sleep dentistry" can describe a service you aren't permitted to provide. Name the sedation you actually offer ("nitrous oxide," "oral conscious sedation") and describe what patients will feel.
+
+## How long must a New Jersey dental practice keep copies of its website?
+
+Three years. Subsection (r) says a licensee must "keep copies of all advertisements for a period of three years" and make them available to the Board on request, including "a printed copy of an advertisement communicated on the Internet." All copies must show the date and place of publication.
+
+For a website that changes often, the practical way to do this is:
+
+- Save a dated PDF of each page whenever you change it, and at least once a quarter regardless.
+- Save each offer page when it goes up and when it comes down, with its dates.
+- Keep the files in one folder your office manager can find quickly, organized by month.
+
+Subsection (p) makes the point that matters most: a licensee is "presumed to have approved and shall be personally responsible for the form and contents of an advertisement" that carries their name, address or phone, including one made by a marketing agency or other agent. If a vendor writes your pages, the responsibility still sits with you, so review what goes live.
+
+## Collective ads and directory-style pages
+
+If you're part of a group website or a directory that lists several unaffiliated practices, subsection (q) applies. Where a collective ad could look like a referral service, it must display, "in capital letters" and in type no smaller than the smallest in the ad and at least 10 point: "THIS IS AN ADVERTISEMENT PAID FOR BY THE PARTICIPATING DENTISTS--IT IS NOT A DENTIST REFERRAL SERVICE." At least one participant's name, address, phone and license number must appear, and if more than half of the responses go to one dentist or practice, that has to be disclosed. If you join a shared "find a dentist" site, confirm it does this before your name goes on it.
+
+## How New Jersey patients search, and what that means for your pages
+
+The rules tell you what you can't say. Patients tell you what you should. Three patterns are worth building around in New Jersey.
+
+**Town-by-town searching.** New Jersey is a state of many small, closely packed municipalities, and people often search by their own town ("dentist Montclair," "emergency dentist Toms River") or simply "dentist near me." A single home page can't serve all of that. What helps is one strong page per real office location, with its own address, hours, parking or transit notes and a map, plus a Google Business Profile for each location that uses the same name, address and phone as the page. Don't create near-identical pages for towns where you have no office: Google's [spam policies](https://developers.google.com/search/docs/essentials/spam-policies) treat those as doorway pages.
+
+**More than one language.** Many New Jersey families speak a language other than English at home, and in some towns that's the norm rather than the exception. If your team speaks a patient's language, say so on the page, in that language, and think about a full translated version of your most important pages (new patients, insurance, emergencies). A translation tool's output isn't enough on its own; have someone fluent check it, especially any fee or offer wording, since the advertising rule applies in every language.
+
+**Insurance questions first.** Many patients decide on the insurance page. List the plans you're in network with, say plainly how out-of-network claims work and keep it current. An out-of-date list is the kind of material omission subsection (c)8 warns about.
+
+## A New Jersey dental website checklist
+
+Use this to review an existing site or brief a new one.
+
+- [ ] Every page shows the dentist's name with "General Dentist" or the permitted specialty (subsection e).
+- [ ] The footer shows the practice or trade name, address, phone and the names of all dentist owners (subsection o).
+- [ ] Each service in one of the nine specialty areas carries "General Dentist" in type at least as prominent as the service heading, unless the dentist holds that permit (subsection f).
+- [ ] No "specialist," "specialize," "specializing" or "practice limited to" for a general dentist, or for any area outside the nine (subsections f and h).
+- [ ] Fellowships and diplomate status name the organization and your status, and say when an area isn't a recognized specialty (subsection i).
+- [ ] Every fee or free offer names the service, gives a fee or range and says what's included (subsection m).
+- [ ] Discounts and free services show the reference fee or value, the effective dates and who's eligible regardless of insurance (subsection n).
+- [ ] Testimonials talk about the experience, never the technical quality of the work, and have written consent if they identify a patient (subsections c5 and c6).
+- [ ] Patient photos have written permission; model photos say they aren't your patients (subsection k).
+- [ ] Sedation pages use the names of the sedation you actually provide, not "sleep dentistry," unless you meet the deep sedation rules (subsection s).
+- [ ] Dated copies of every page and offer are saved for three years (subsection r).
+- [ ] Each real office has its own location page and matching Google Business Profile.
+- [ ] Translated pages are checked by a fluent speaker.
+
+## How SaySites helps New Jersey dentists get this right
+
+Most of the rule comes down to words on the page being exactly right, and that's what SaySites is built around. On SaySites you build and change your site by saying what you want in your own words to Sofie, the assistant in your editor: "add 'Dr. Example, General Dentist' next to each service," "put our new patient offer on its own page with the dates," "replace 'specialize' everywhere." You approve every change, and you can edit any word yourself. Testimonials appear only as patients wrote them, because Sofie never invents or rewrites reviews, and your contact form sends every request to your Leads pipeline so nothing is missed.
+
+The [Site plan](/pricing) is $15 a month with a 7-day free trial, and it includes a dental site you can change yourself as often as you like. If you already have a website, [request a free redesign](/redesign) to see your own pages and words in a fresh design before you pay anything, then use the checklist above to fix the wording together. See what's included on our [websites for dentists](/websites-for/dentists) page, or [start your free trial](/signup) today.
+
+For a wider look at choosing a platform, read [how to choose a dental website](/blog/how-to-choose-a-dental-practice-website). If you also see patients across the river, our guide to [dental website design in New York City](/blog/new-york-city-dental-practice-website-design) covers New York's different rules.`,
+    faq: [
+      { q: "Does a New Jersey dentist's website have to say \"General Dentist\"?", a: "Under N.J.A.C. 13:30-6.2(e), every advertisement must contain the licensee's name and the phrase \"General Dentist,\" or the specialty for which the Board granted a permit. The rule treats the Internet as advertising, so the simplest way to comply is a footer line with each dentist's name and \"General Dentist\" or their specialty on every page." },
+      { q: "Can a general dentist in New Jersey say they specialize in implants or Invisalign?", a: "No. A general dentist can describe services in specialty areas only with \"General Dentist\" next to each claim, in type at least as prominent as the service, and may not use \"specialist,\" \"specialty,\" \"specializing\" or \"practice limited to.\" The same words are banned for areas that aren't recognized specialties, such as cosmetic dentistry." },
+      { q: "How should a New Jersey dental website advertise a new patient special?", a: "Describe the specific services included, give a fixed fee or range, and state what else may be recommended at extra cost. Show the dates the offer runs on the page itself; otherwise the rule treats it as lasting 30 days from first publication. The offer must be available to every eligible patient regardless of their insurance coverage." },
+      { q: "Can I post patient reviews on my New Jersey dental website?", a: "Yes, with limits. N.J.A.C. 13:30-6.2(c)5 bans testimonials that attest to the technical quality or technical competence of a treatment, while other testimonials are allowed. Quotes about friendly staff, short waits or clear explanations are generally fine. Get written consent before publishing anything that identifies a patient, and never reward reviews." },
+      { q: "Are stock photos allowed on a New Jersey dental website?", a: "Yes, but a photo of a model used to represent services you offer must carry a disclosure that it does not show services actually performed by you. Photos of your real patients, including before-and-after pictures, need each patient's written permission. Keep those permissions on file with the photos they cover." },
+      { q: "How long must I keep copies of my dental website?", a: "Three years. N.J.A.C. 13:30-6.2(r) requires copies of all advertisements for three years, including a printed copy of Internet ads, each showing the date and place of publication. Saving a dated PDF of every page when it changes, and of each offer page when it starts and ends, is a practical way to do it." },
+      { q: "Can my website say I offer sleep dentistry?", a: "Only if you meet New Jersey's deep sedation requirements. Under subsection (s), a dentist who uses \"sleep,\" \"sleep dentistry\" or similar words is treated as inducing deep sedation and must comply with N.J.A.C. 13:30-8.3. If you provide nitrous oxide or oral conscious sedation, name that service plainly instead." },
+    ],
+    about: ["Dental practice websites", "New Jersey State Board of Dentistry", "N.J.A.C. 13:30-6.2 professional advertising", "Dental advertising rules"],
+    published: '2027-01-01',
+    status: 'published',
+  },
   // The pillar guides, one a day after these (lib/articles-pillars).
   ...PILLAR_ARTICLES,
 ]
