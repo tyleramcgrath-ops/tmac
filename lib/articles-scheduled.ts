@@ -24903,6 +24903,293 @@ Heat season is the busiest stretch of your year, and it's already here. [Start y
     published: '2026-12-31',
     status: 'published',
   },
+  {
+    slug: 'appellate-lawyer-website',
+    title: 'Appellate Lawyer Website: Certification, Briefs, Referrals',
+    description: 'Build an appellate lawyer website: specialist wording by state, posting briefs under Rule 1.6, deadline pages and a page for referring trial lawyers.',
+    kind: 'guide',
+    summary: [
+      'An appellate practice gets most of its work from two groups, trial lawyers looking for co-counsel and people who just received a judgment, so the site needs a page for each.',
+      'Calling yourself an appellate "specialist" depends on your state: Florida, California, North Carolina and Louisiana certify appellate lawyers, and Pennsylvania allows an uncertified claim only with a disclaimer.',
+      'ABA Formal Opinion 480 (March 6, 2018) says information in a public record is still confidential under Rule 1.6, so get informed consent before you post a client\'s brief or describe their appeal.',
+      'Deadlines are the most useful fact you can publish: in federal civil cases the notice of appeal is generally due 30 days after judgment, 60 when the United States is a party, and 14 days for a criminal defendant.',
+      'Writing samples, court admissions and a plain explanation of how an appeal works persuade better than a win rate, which is easy to make misleading.',
+    ],
+    hero: { src: 'https://images.unsplash.com/photo-1788543638604-12d02138c2a1?auto=format&fit=crop&w=1600&h=1000&q=75', alt: 'Marble columns and the carved pediment of the U.S. Supreme Court building, with the words Equal Justice Under Law, against a blue sky' },
+    body: `An appellate lawyer's website has a different job from a trial firm's. Most appeals reach you through another lawyer or through a person who has just lost, or won, at trial and has a deadline running. So the site has to do four things well: show the quality of your written work, state your credentials in words your state's rules allow, explain the deadlines and process in plain language, and make it easy for a trial lawyer to bring you in. It must also respect a confidentiality rule that surprises many appellate lawyers: a brief being on the public docket doesn't make it yours to publish.
+
+This guide is for appellate boutiques, solo appellate practitioners and the appellate group inside a larger firm. It covers who actually visits these sites, how to describe certification in four states that offer it, what to do with briefs and opinions, which pages to build and what to leave off. It is general information about websites, not legal advice about your own obligations; your state's rules and ethics opinions control.
+
+## Who visits an appellate lawyer's website?
+
+Three kinds of visitors, and they read the site differently.
+
+**Trial lawyers.** A lawyer who has a case going to trial, or a judgment to defend or attack, wants to know whether you write well, which courts you appear in, whether you work with trial counsel or take the file over, and how you bill. They will read a brief if you offer one. They are comparing two or three names a colleague gave them.
+
+**People with a judgment in hand.** Someone who just lost a trial, a custody ruling or a criminal case arrives anxious and short on time. They want to know whether they can appeal, how long they have, what an appeal can and cannot do, and what it costs to find out. Many will read on a phone the evening after a bad day in court.
+
+**Parties whose opponent appealed.** A business or person who won below and now faces an appeal wants reassurance that the result can be defended, and a sense of what the next year looks like.
+
+Google's guidance on [helpful, people-first content](${HELPFUL}) asks whether a page leaves readers feeling they learned enough to reach their goal. For an appellate site, that means a page written for each of these readers, not one general "appeals" page trying to serve all three.
+
+## Can you call yourself an appellate specialist?
+
+It depends on where you practice, and the rules differ enough that copying wording from another state's lawyer is risky.
+
+**Florida.** The Florida Bar offers board certification in both Appellate Practice and Criminal Appellate. Its [summary of the appellate practice standards](https://www.floridabar.org/about/cert/cert-applications-and-requirements/cert-ap/), from Rule 6-13.3, lists at least five years of practice, substantial involvement in appellate practice of 30 percent or more during the three years before applying, at least 25 appellate actions and five appellate oral arguments in the preceding five years, 45 hours of approved continuing legal education, peer review and a written examination. The [criminal appellate standards](https://www.floridabar.org/about/cert/cert-applications-and-requirements/cert-ca/) under Rule 6-8.5 are similar, with 25 criminal appellate actions. A certified lawyer usually writes "Board Certified in Appellate Practice by The Florida Bar"; an uncertified Florida lawyer should avoid "specialist" and "expert" altogether.
+
+**California.** The State Bar's Board of Legal Specialization lists Appellate Law among its [certified specialty areas](https://www.calbar.ca.gov/legal-professionals/legal-specialization/legal-specialty-areas). The [appellate law standards](https://www.calbar.ca.gov/sites/default/files/portals/0/documents/rules/Rules_Title3_Div2-Ch2_LegSpec_App.pdf) use a points system: an applicant needs 125 points, at least 75 of them from the five years before applying, with 5 points for handling an appeal that includes the opening brief and 4 for a respondent's brief. The applicant must also have presented seven oral arguments during their career and completed 45 hours of education in three years, at least 20 of them in appeals and writs.
+
+**North Carolina and Louisiana.** Appellate practice appears on the North Carolina State Bar's list of [legal specialties](https://www.ncbar.gov/for-the-public/finding-a-lawyer/legal-specialists) and on the Louisiana State Bar Association's [specialization page](https://www.lsba.org/Specialization/).
+
+**States without appellate certification.** Here the wording rules vary most. Pennsylvania's [Rule 7.2(c)](https://www.law.cornell.edu/regulations/pennsylvania/204-Pa-Code-r-7.2) is a useful example of how detailed they get. A lawyer certified by an approved organization may advertise it. A lawyer certified by another state's highest court must name that jurisdiction and, unless also certified in Pennsylvania, say they are not certified there. A lawyer with no certification "may not claim to be a specialist" unless the claim can be objectively verified by experience, training or education, must include a disclaimer saying they are not certified in the claimed specialty, and may not claim specialization in more than one field.
+
+Whatever your state, a few phrasings stay safe almost everywhere: "our practice is limited to appeals," "we handle appeals and post-trial motions" and "concentrating in appellate law." They describe what you do without implying a credential. If someone at the firm is certified, put the exact certification, the certifying body and a link to the public verification on their profile, and keep the wording identical everywhere it appears.
+
+## Can you post your briefs and opinions on your website?
+
+This is the question that catches appellate lawyers, because their best marketing material is public record. ABA Formal Opinion 480, issued March 6, 2018, addresses it directly ([read the opinion](https://lawnext.com/wp-content/uploads/2024/09/FO_480_FINAL.pdf)). Its opening line says lawyers who blog or publish commentary "may not reveal information relating to a representation, including information contained in a public record," unless a rule authorizes it. The opinion says Rule 1.6 has no exception for information that is "generally known" or in a "public record," and that calling something a hypothetical doesn't help if readers could still identify the client.
+
+The [ABA Journal's report on the opinion](https://www.abajournal.com/news/article/ethics_opinion_stresses_lawyers_duty_of_confidentiality_blogging) quotes its central point: if a lawyer's public commentary includes client information and the lawyer has not secured the client's informed consent, the lawyer violates Rule 1.6(a). Some states read their own rules differently, and the opinion itself notes a Virginia case it treats as limited to its facts, but the ABA's view is the cautious baseline.
+
+In practice, that gives an appellate site three workable routes:
+
+1. **Get written, informed consent** before posting a brief, linking to an opinion or describing a client's appeal. Ask at the end of the matter, explain exactly what will be posted and where, and keep the consent in the file.
+2. **Post work where the client is a public body or has already agreed,** such as amicus briefs filed for an organization that wants them publicized.
+3. **Write original samples** that don't come from a client matter: an article on preservation of error, a short piece on the standard of review in your state's intermediate court, a plain-language guide to the appellate record.
+
+One more caution: an appellate "record" of wins is a form of past results. Your state's version of Rule 7.1 prohibits misleading communications, and a reversal rate or a list of wins without the cases you lost, the ones you settled and the ones you were brought into late can easily create an unjustified expectation. Writing samples and a clear account of how you approach a brief persuade trial lawyers more than a number does.
+
+![Rows of old leather-bound law reports on tall wooden library shelves](https://images.unsplash.com/photo-1576414160011-98dfab3aa889?auto=format&fit=crop&w=1200&h=800&q=75)
+
+## What pages should an appellate lawyer's website have?
+
+A compact site with the right pages beats a large one. Here is the set that answers what each visitor came for.
+
+- **Home page.** One sentence on what you do ("We handle civil and criminal appeals in the Eleventh Circuit and Florida's district courts of appeal"), who you work with, and two doors: "I'm a lawyer" and "I have a judgment." Both lead to the pages below.
+- **For trial lawyers.** How you work alongside trial counsel, when to call you (before trial for jury instructions and preservation, after the verdict for post-trial motions, or after judgment), whether you take over or co-counsel, how fees and referral arrangements work within your state's rules, and how to send the file.
+- **Can I appeal?** A plain-language page for people with a judgment: what an appeal is and isn't (no new trial, no new witnesses in most cases), why the deadline matters, and how to get a review of their case. Link it from every page.
+- **How an appeal works.** The stages in order: notice of appeal, the record, briefs, oral argument if granted, the decision, and what can follow. Give realistic timing in ranges and say that every court and case differs.
+- **Courts.** Each court whose bar you are admitted to, state and federal, with the court's own website linked. This helps a trial lawyer checking fit, and it gives search engines and AI answers clear facts about where you practice.
+- **Writing samples.** The briefs and articles you have consent or the right to post, each with a two-line summary of the issue.
+- **Attorney profiles.** Education, clerkships, certifications stated exactly, court admissions, publications and speaking, and a photo. For a one-lawyer practice this page and the home page carry most of the trust.
+- **Fees.** How you bill: hourly, flat fee by stage, or a fixed fee for a case evaluation. You don't need numbers, but you should remove the mystery.
+- **Contact and intake.** A short form that asks for the court, the date judgment was entered and the other parties' names, so you can check conflicts and deadlines before you call back.
+
+If your practice includes criminal appeals, the [criminal defense lawyer website](/blog/criminal-defense-lawyer-website) guide covers how families of defendants search, and our [practice area page guide](/blog/practice-area-page-that-earns-calls) explains how to structure each of these pages so it answers one question completely.
+
+> **Tip:** A free [SaySites redesign](/redesign) rebuilds your current site around these pages, with your own attorney profiles, courts and wording, so you can compare it with what you have before spending anything.
+
+## How should the site explain appeal deadlines?
+
+Deadlines are the single most useful fact an appellate site can publish, and the one most likely to bring a person to you in time. State them accurately, cite the rule and tell people to act now rather than calculate the deadline themselves.
+
+In federal court, Federal Rule of Appellate Procedure 4 sets the basic periods ([FRAP 4 at Cornell's LII](https://www.law.cornell.edu/rules/frap/rule_4)). In a civil case, the notice of appeal generally "must be filed with the district clerk within 30 days after entry of the judgment or order appealed from." That becomes 60 days if one of the parties is the United States, a federal agency, or a federal officer or employee sued in certain capacities. In a criminal case, a defendant's notice of appeal must be filed within 14 days after the later of the judgment or the government's notice of appeal. Post-judgment motions and other exceptions in the rule can change the calculation, which is exactly why your page should end with "call us now" rather than a countdown.
+
+State courts have their own rules and periods, often different for civil, criminal, family and administrative appeals. Put the deadlines for your courts on a single page, each with its rule citation, and review it whenever the rules are amended. A wrong deadline on a lawyer's website is worse than none at all. Add the date you last reviewed the page, and change that date only when you actually review it; Google's guidance warns against updating dates without real changes.
+
+On the contact form, ask "When was the judgment or order entered?" as a date field. It lets you sort new inquiries by urgency the moment they arrive.
+
+## How do trial lawyers find and judge appellate counsel?
+
+Usually by name. A trial lawyer hears about you from a colleague, a judge's former clerk, a bar section or a CLE you taught, and then searches your name to check you out. That changes what matters on the site.
+
+**Your name should lead to you.** Use the same name on your site, your bar profile, your Google Business Profile and your publications. Google's [Business Profile guidelines](${GBP_GUIDELINES}) ask for your real-world business name with no added keywords, so "Rivera Appellate Law" stays that, not "Rivera Appellate Law Best Appeals Attorney."
+
+**Your work should be one click away.** The lawyer checking you wants to read how you write. A writing samples page linked from the menu and from your profile answers that faster than any description.
+
+**The logistics should be explicit.** State whether you take appeals where you were not trial counsel, whether you consult on preservation before trial, how quickly you can review a record, and whether you work on a referral or co-counsel basis where your state's fee-division rules permit it.
+
+**Speaking and publishing show up in search.** Article titles, CLE topics and bar section roles are real evidence of expertise. List them with dates and links, and keep them current.
+
+For people searching without a referral, the queries are plainer: "appeal a custody decision," "how long do I have to appeal," "appellate lawyer near me." A page that answers the specific question, for the specific court, is what earns that visit, and it is also the kind of passage AI answers quote.
+
+![A long aisle of law library shelves lined with bound volumes under bright ceiling lights](https://images.unsplash.com/photo-1669348849154-25e23e2ccf05?auto=format&fit=crop&w=1200&h=800&q=75)
+
+## What should an appellate website leave out?
+
+- **Guarantees or odds.** "We win most of our appeals" or "strong chance of reversal" invites the misleading-expectation problem described above.
+- **Client names and facts without consent,** including names drawn from published opinions.
+- **Specialist language your state doesn't allow,** or certification wording that doesn't match the certifying body's own.
+- **Stock photos of gavels and scales.** They tell a trial lawyer nothing. Use real photos of your team and, if you have it, your office.
+- **Pop-up chats that interview visitors about their case.** Many states restrict real-time solicitation, and a bot inviting the facts of a matter can create prospective-client duties.
+- **Dozens of thin city pages.** A page per suburb with the same text and a changed place name is what Google's [spam policies](https://developers.google.com/search/docs/essentials/spam-policies) call doorway pages. One good courts page does the job honestly.
+
+## Appellate website checklist
+
+- [ ] Two clear doors on the home page: one for lawyers, one for people with a judgment.
+- [ ] A "for trial lawyers" page covering when to call, co-counsel or takeover, fees and how to send the file.
+- [ ] Certification wording copied exactly from the certifying body, with a verification link, or plain "practice limited to appeals" wording if no one is certified.
+- [ ] Written, informed client consent on file for every brief, opinion or case description posted.
+- [ ] A deadlines page for each court you practice in, with rule citations and a real review date.
+- [ ] A courts page listing every court whose bar you are admitted to.
+- [ ] Attorney profiles with clerkships, admissions, publications and a real photo.
+- [ ] An intake form that asks for the court, the date judgment was entered and the other parties' names.
+- [ ] No win rates, guarantees, or client names without consent.
+- [ ] Fast mobile pages, because the person with a judgment is often reading on a phone.
+
+For a wider list that fits any firm, see our [law firm website checklist](/blog/law-firm-website-checklist), and if you're comparing builders and designers, [what a law firm website should cost](/blog/law-firm-website-cost) and the [questions to ask a law firm web designer](/blog/hiring-a-law-firm-web-designer) will help.
+
+## How does SaySites build appellate lawyer websites?
+
+A SaySites law firm site gives you the pages above without a web developer: practice area pages for civil, criminal or family appeals, attorney profiles described to search engines as people, office pages, structured data from your real details, and a 95+ speed check on every page. Its contact form feeds a Leads pipeline in your dashboard, where each inquiry can be called, emailed, noted and moved from New to Booked to Won. You can add intake questions to a form, and the law question sets ask for the other party's name so you can check conflicts before you call back.
+
+You change the site by saying what you want in plain words: "add our Eleventh Circuit admission to the courts page," "put Maria's Florida Bar certification on her profile exactly as the Bar words it," or "add a date field asking when judgment was entered." SaySites doesn't invent credentials, results or reviews, and it doesn't post anything about a client that you didn't write.
+
+The Law Firm Starter plan is $79 a month after a 7-day free trial, with hosting included. See what a firm site includes on our [websites for law firms](/websites-for/law-firms) page and compare plans on the [pricing page](/pricing).
+
+[Start your 7-day free trial](/signup) and have your deadlines and trial-lawyer pages live this week, or [request a free redesign](/redesign) to see your current site rebuilt with your own briefs, courts and profiles before you decide.`,
+    faq: [
+      { q: 'Can an appellate lawyer call themselves a specialist?', a: 'Only where the state allows it. Florida, California, North Carolina and Louisiana certify appellate lawyers, and a certified lawyer can say so using the certifying body\'s wording. In states without certification, rules vary. Pennsylvania, for example, lets an uncertified lawyer claim a specialty only if it is objectively verifiable, with a disclaimer saying they are not certified, and in one field only.' },
+      { q: 'Can I post a client\'s appellate brief on my website if it is public record?', a: 'Be careful. ABA Formal Opinion 480 says Rule 1.6 protects information relating to a representation even when it is in a public record, and that posting it without the client\'s informed consent violates the rule. Some states read their rules differently, but the safe course is written, informed consent before posting any brief, opinion or case description.' },
+      { q: 'What are the federal appeal deadlines an appellate website should mention?', a: 'Federal Rule of Appellate Procedure 4 generally gives 30 days after entry of judgment to file a notice of appeal in a civil case, or 60 days when the United States, a federal agency or certain federal officers are parties. A criminal defendant generally has 14 days. Exceptions and post-judgment motions can change this, so the page should urge people to call right away.' },
+      { q: 'What does Florida require for board certification in appellate practice?', a: 'The Florida Bar\'s summary of Rule 6-13.3 lists at least five years of practice, 30 percent or more substantial involvement in appellate practice during the prior three years, at least 25 appellate actions and five oral arguments in the prior five years, 45 hours of approved continuing legal education, peer review and a written examination. Criminal Appellate is a separate certification.' },
+      { q: 'Should an appellate law firm website show its win rate?', a: 'Usually not. A win rate is a kind of past result, and every state\'s version of Rule 7.1 bars misleading communications. A rate that leaves out losses, settlements or appeals joined late can create unjustified expectations. Writing samples, court admissions, clerkships and a clear explanation of how you handle an appeal tell trial lawyers and clients more.' },
+      { q: 'What pages do trial lawyers look for on an appellate lawyer\'s website?', a: 'Trial lawyers usually arrive by name after a referral and check three things: writing quality, court admissions and how you work with them. Give them a writing samples page, a courts page and a page for trial lawyers that explains when to call, whether you co-counsel or take over, how fees work under your state\'s rules and how to send the file.' },
+      { q: 'How much does a SaySites website for an appellate practice cost?', a: 'The Law Firm Starter plan is $79 a month after a 7-day free trial, with hosting included. It covers practice area pages, attorney profiles, office pages, structured data, a 95+ speed check and a contact form that feeds a Leads pipeline with optional intake questions. You can also request a free redesign of your current site first.' },
+    ],
+    about: ['Appellate lawyer websites', 'Attorney specialization and certification rules', 'ABA Formal Opinion 480', 'Federal Rule of Appellate Procedure 4'],
+    published: '2027-01-02',
+    status: 'published',
+  },
+  {
+    slug: 'st-louis-dental-practice-website-design',
+    title: 'St. Louis Dental Websites: Missouri Ad and Specialty Rules',
+    description: 'A St. Louis dental website that fits Missouri law: dentist names by office, the specialist notice, sedation terms, fees, MO HealthNet and Metro East.',
+    kind: 'guide',
+    summary: [
+      'Missouri\'s dental advertising rules live in the statute, RSMo 332.321.2(14), since the Dental Board rescinded its own "Addressing the Public" rule in 2018.',
+      'Every ad, including a website, must name at least one licensed dentist who works at and is responsible for each office it lists.',
+      'A page that promotes a recognized specialty, such as orthodontics or pediatric dentistry, must list any non-specialist dentists under a set "Notice:" statement, and only Missouri-licensed specialists may use "specialist".',
+      'Sedation may be advertised only as moderate sedation, deep sedation or general anesthesia, and only by a dentist holding that permit, so "sleep dentistry" wording is out.',
+      'St. Louis city and St. Louis County are separate governments, and Metro East offices across the river need Illinois licenses, so office pages should say exactly where each one is and who practices there.',
+    ],
+    hero: { src: 'https://images.unsplash.com/photo-1777594583359-5c29b3dad867?auto=format&fit=crop&w=1600&h=1000&q=75', alt: 'The Gateway Arch and downtown St. Louis skyline silhouetted against a pink and orange sunset' },
+    body: `A St. Louis dental website is an advertisement under Missouri law, and Missouri spells out more about dental ads than most states do. Before it looks good, it should get five things right: name a licensed dentist for every office it lists, use "specialist" only for dentists with a Missouri specialist license, add the required notice when it promotes a specialty service done by a general dentist, describe sedation only in the three terms the statute allows, and show fees in a way that includes everything the patient will pay. Then build it around how St. Louis patients choose a dentist: by neighborhood or suburb, by insurance, and often by whether the office takes MO HealthNet.
+
+This guide is for general and specialty practices in the city, St. Louis County, St. Charles County and the Illinois side of the metro. It walks through the Missouri rules that shape a website, the pages patients expect, and what to leave out. It is general information about websites, not legal advice; for your own practice, read the statute and talk to your counsel or the Missouri Dental Board.
+
+## Where are Missouri's dental advertising rules?
+
+In the statute itself. The Missouri Dental Board's regulations once had a rule titled "Addressing the Public" for dentists, 20 CSR 2110-2.110, but the [current chapter of the Board's rules](https://www.sos.mo.gov/cmsimages/adrules/csr/current/20csr/20c2110-2.pdf) shows it as rescinded on July 30, 2018. What governs today is the list of discipline grounds in [RSMo 332.321](https://revisor.mo.gov/main/OneSection.aspx?section=332.321), whose subdivision 2(14) makes it a ground for discipline to use "any advertisement or solicitation that is false, misleading or deceptive" to the public.
+
+The statute defines an advertisement by pointing to section 332.071(9), which covers using titles such as "Doctor," "Dentist," "D.D.S." or "D.M.D." and any other words that indicate a person is willing or able to perform dental services. A practice website, a Google Business Profile, a social post and a paid ad all fall comfortably inside that.
+
+Subdivision 2(14) then lists nine specific kinds of advertising that count as false, misleading or deceptive, labeled (a) through (i). Most of the rest of this guide turns them into website decisions.
+
+## Whose name has to be on a Missouri dental website?
+
+Paragraph (h) prohibits "any advertisement that does not contain the name of one or more" licensed dentists who are regularly employed in, and responsible for the management, supervision and operation of, each office location listed in the advertisement.
+
+For a website, that means:
+
+- **Every office page names its dentist.** If you list a Kirkwood office and a St. Charles office, each page shows at least one licensed dentist who actually works there and runs it, not only the practice brand.
+- **The home page follows the same rule** if it lists locations. A footer with three addresses and no names is the common mistake.
+- **Keep it current.** When a dentist leaves or moves offices, change the page the same week. An ad naming someone who no longer works there fails the rule as surely as one naming no one.
+
+Brand names are fine. Missouri dental corporations must be organized under chapter 355 or 356 unless an exception applies, and [RSMo 332.081](https://revisor.mo.gov/main/OneSection.aspx?section=332.081) adds that a dentist may not sign a contract letting a non-dentist "influence or interfere" with professional judgment. A clear "Dr. Priya Shah, DDS, practices at our Kirkwood office" next to the brand satisfies the naming rule and reassures patients at the same time.
+
+## Who can be called a specialist in Missouri?
+
+Only a dentist with a Missouri specialist license. Paragraph (e) bars any announcement using the word "specialist" or the phrase "limited to the specialty of" unless each person named with it holds a valid Missouri certificate and license as a specialist in that area.
+
+Missouri issues those licenses under [RSMo 332.171](https://revisor.mo.gov/main/OneSection.aspx?section=332.171) to licensed dentists certified by an examining board recognized by the American Dental Association, with a second route for graduates of accredited specialty programs. The Board's rule 20 CSR 2110-2.090 lists endodontics, oral pathology, oral and maxillofacial radiology, oral and maxillofacial surgery, orthodontics and dentofacial orthopedics, pediatric dentistry, periodontics, prosthodontics and public health, "or any other area of specialty recognized by the American Dental Association." The ADA's National Commission currently recognizes [12 dental specialties](https://ncrdscb.ada.org/recognized-dental-specialties). Paragraph (g) adds that an ad may not use terms "denoting or implying specialty areas that are not recognized by the American Dental Association," so "cosmetic specialist" or "implant specialist" is out for everyone.
+
+On the site, put each specialist's license and certification on their profile, worded exactly, and use "specialist" only next to their name.
+
+## What notice does a general dentist need for specialty services?
+
+This is the rule most Missouri dental sites get wrong. General dentists can offer orthodontic aligners, root canals, extractions or children's care. But paragraph (f) says that any announcement using the terms for a recognized specialty, or "other descriptive terms carrying the same meaning," must list each dentist who is not licensed as a specialist in Missouri, after this statement:
+
+> "Notice: the following dentist(s) in this practice is (are) not licensed in Missouri as specialists in the advertised dental specialty(s) of _________ "
+
+The statute also sets the size: "clearly legible" means print equal to or larger than the announcement of services. A tiny gray line in the footer doesn't meet it.
+
+So if your general practice has an "Orthodontics" page, or a home page tile that says "Pediatric Dentistry," put the notice on that page, in body-size text, with the dentists' names. Many practices avoid the issue by describing the service rather than the specialty: "clear aligners," "root canal treatment," "dental care for kids." Whether that avoids "descriptive terms carrying the same meaning" is a judgment call, so when in doubt, include the notice. It costs one sentence and protects the license.
+
+![Dentist in a white coat and pink mask examining a patient's teeth in a bright treatment room](https://images.unsplash.com/photo-1749638479393-5f2b74e2a66c?auto=format&fit=crop&w=1200&h=800&q=75)
+
+## How should a Missouri dental website describe sedation?
+
+Carefully and in the statute's words. Paragraph (i) prohibits advertising sedation services "using any term other than deep sedation, general anesthesia, or moderate sedation," and says those terms may only be used by a dentist holding the matching permit or license.
+
+That rules out the friendly phrases common on dental sites elsewhere: "sleep dentistry," "twilight sedation," "sedation dentistry" as a headline, or "we'll put you to sleep." If your office holds a moderate sedation permit, say "moderate sedation is available from Dr. Lee, who holds a Missouri moderate sedation permit." If no one holds a permit, describe the comfort options you do offer without the word sedation, and check with the Board before advertising nitrous oxide in sedation language.
+
+## What can a Missouri dental website say about fees and free offers?
+
+Three paragraphs of 2(14) apply.
+
+**Free services.** Paragraph (b) targets misleading offers of a free service, but it says it isn't unlawful to offer a no-charge service "if the offer is announced as part of a full disclosure of routine fees including consultation fees." A "free consultation" line belongs next to your routine fees, with what the consultation includes and what would be billed if X-rays or treatment follow.
+
+**Announced fees.** Paragraph (d) treats as misleading any announced fee that leaves out necessary related services, or that the patient could end up paying more than. The statute does allow announcing the maximum fee, including related services, with "up to" if you like. So "New patient exam, cleaning and X-rays: $X for uninsured patients" works only if nothing else is added; otherwise, publish a maximum, or no number at all.
+
+**Claims of superiority or savings.** Paragraph (c) covers claims of cure, superiority, new or improved treatment, or reduced costs, and allows them only if "readily verifiable by existing documentation, data or other substantial evidence." Paragraph (a) separately treats promises of cure or relief from pain as misleading. "Painless dentistry" and "the best dentist in St. Louis" are the classic examples to drop. "We numb the area before every injection and stop whenever you raise your hand" describes the same care honestly.
+
+One business point that affects your marketing choices: RSMo 332.321.2(18) lists splitting fees with any other person as a discipline ground, with exceptions for partnerships and dental corporations distributing profits. If a marketing vendor wants a percentage of treatment revenue from the patients it sends, ask your counsel before you sign.
+
+## What do St. Louis patients look for on a dental website?
+
+**Where exactly you are.** St. Louis has been an independent city since 1876, and the [city's own explanation of its government](https://www.stlouis-mo.gov/government/about/city-government-structure.cfm) notes that St. Louis County is "an entirely separate governmental entity surrounding the City." Patients know the difference and search by the place they live: South City, Tower Grove, the Central West End, Clayton, Kirkwood, Florissant, Chesterfield, St. Charles, O'Fallon. Your office page should say which neighborhood or municipality you are in, the nearest highway exit or MetroLink stop if one is close, parking and whether the building has step-free access.
+
+**Insurance, stated plainly.** List the plans you are in-network with, and say what happens with plans you aren't. If you take MO HealthNet, say so prominently, because many adults are still learning what it covers. The state's [MO HealthNet dental page](https://dss.mo.gov/mhd/dental) describes comprehensive dental services for children, pregnant women, the blind and nursing facility residents, with more limited coverage for other adults. [KCUR reported](https://www.kcur.org/health/2024-07-14/missouris-medicaid-just-started-covering-regular-dental-exams-for-adults-a-very-big-win) that routine dental exams for adults were added on July 1, 2024, after cleanings were added a few years earlier, while dentures and crowns were still not covered. Benefits change, so link patients to the state's page rather than restating the benefit list, and say which services your office provides to MO HealthNet patients.
+
+**The dentist, as a person.** Patients choosing a new dentist read the team page closely. Give each dentist a real photo, education, licenses stated exactly (with specialist licenses and sedation permits where held), languages spoken, and a few plain sentences about how they work with nervous patients or children.
+
+**A way to book from the phone.** Most new patient searches happen on a phone. Put the phone number and a short request form at the top of every page, and ask only what you need to call back.
+
+![Evening view of the Gateway Arch and downtown St. Louis lit up across the Mississippi River](https://images.unsplash.com/photo-1675906798393-89cbae461520?auto=format&fit=crop&w=1200&h=800&q=75)
+
+## What about offices on the Illinois side?
+
+Belleville, Edwardsville, O'Fallon, Illinois and the rest of the Metro East are part of the same market, and some St. Louis practices have an office there. An Illinois office is a different licensing world: dentists practicing there are licensed by the Illinois Department of Financial and Professional Regulation, whose [dental professions page](https://idfpr.illinois.gov/profs/dentist.html) lists licenses for dentists, hygienists and a registered specialty in dentistry. The Missouri advertising rules in this guide don't carry over automatically, and Illinois has its own.
+
+On the website, give each Illinois office its own page, name the dentists who practice there and are licensed in Illinois, and avoid a shared "our dentists" block that implies every dentist sees patients at every location. Patients notice the river, and so do regulators.
+
+## How should Google Business Profiles work for a St. Louis practice?
+
+One profile for each office where patients are seen, matched to its own page on your site. Google's [Business Profile guidelines](${GBP_GUIDELINES}) ask for your real business name with no added keywords, a real address where you serve patients, and accurate hours. They also explain when individual dentists in a group practice may have their own profiles. Keep the name, address, phone and hours identical on the profile and the office page.
+
+On the website, describe each office with Dentist structured data built from the same facts. Google's [local business structured data guide](${LOCAL_SD}) and schema.org's [Dentist type](${SCHEMA_DENTIST}) cover the fields. Mark up only what is visible on the page.
+
+Avoid a page for every suburb you hope to draw from. Pages with the same text and a swapped town name are what Google's spam policies call doorway pages. A real page for each real office, plus one honest "patients we see" paragraph naming the areas people drive in from, is enough.
+
+## St. Louis dental website checklist
+
+- [ ] Every office page, and any page listing offices, names at least one licensed dentist who works at and runs that office.
+- [ ] "Specialist" appears only next to dentists with a Missouri specialist license, never for cosmetics or implants.
+- [ ] Each specialty-service page by a general dentist carries the statutory "Notice:" in body-size text with the dentists' names.
+- [ ] Sedation is described only as moderate sedation, deep sedation or general anesthesia, by a dentist holding that permit.
+- [ ] Free offers sit beside routine fees; any announced price includes everything or is stated as a maximum with "up to."
+- [ ] No promises of cure or pain-free treatment, and no unverifiable "best" claims.
+- [ ] Insurance plans and MO HealthNet participation stated plainly, with a link to the state's own page.
+- [ ] Each Metro East office names its Illinois-licensed dentists.
+- [ ] One Google Business Profile per office, matching the office page exactly.
+- [ ] Mobile pages load fast and keep the phone number in reach.
+
+For the questions to ask any website builder, see our guide on [how to choose a dental practice website](/blog/how-to-choose-a-dental-practice-website). The [Detroit dental website guide](/blog/detroit-dental-practice-website-design) shows how a neighboring state handles specialty advertising differently, and the [local SEO checklist](/blog/local-seo-checklist-small-business) covers the basics every office needs.
+
+## How does SaySites build St. Louis dental websites?
+
+A SaySites dental site starts with the pages above: treatment pages, a new patients page, an insurance page, a team page, office pages and an appointment request form that feeds your Leads list, with Dentist structured data from your real details and a 95+ speed check on every page. You can add a new-patient question set to the form, and it asks nothing clinical.
+
+You make changes by saying them in plain words: "add the Missouri specialist notice to the aligners page with Dr. Shah's name," "change 'sedation dentistry' to 'moderate sedation with Dr. Lee'," or "put Dr. Okafor on the Belleville page as our Illinois dentist." Nothing publishes until you approve it, and SaySites never invents credentials, prices or reviews.
+
+The Site plan is $15 a month after a 7-day free trial, with hosting included. See what a dental site includes on our [websites for dentists](/websites-for/dentists) page and compare plans on the [pricing page](/pricing).
+
+[Start your free trial](/signup) and have your office pages and specialist notice right this week, or [request a free redesign](/redesign) to see your current site rebuilt with your own dentists, offices and insurance details before you decide.`,
+    faq: [
+      { q: 'Does Missouri have specific rules for dental advertising?', a: 'Yes. RSMo 332.321.2(14) makes false, misleading or deceptive advertising a ground for discipline and lists nine specific examples, covering cure promises, free offers, unverifiable claims, incomplete fees, the word specialist, specialty services by general dentists, specialties the ADA does not recognize, dentist names for each office and sedation terms. The Dental Board\'s own advertising rule was rescinded in 2018.' },
+      { q: 'Does a Missouri dental website have to name a dentist?', a: 'Yes. Under RSMo 332.321.2(14)(h), an advertisement must contain the name of one or more licensed dentists regularly employed in and responsible for the management, supervision and operation of each office it lists. On a website, name at least one such dentist on every office page and on any page that lists your locations, and update it when staff change.' },
+      { q: 'Can a general dentist in Missouri advertise orthodontics or root canals?', a: 'Yes, with the required notice. Paragraph (f) says any announcement using a recognized specialty\'s terms must list each dentist not licensed as a Missouri specialist after a set statement beginning "Notice: the following dentist(s) in this practice is (are) not licensed in Missouri as specialists." The notice must be at least as large as the service announcement.' },
+      { q: 'Can a St. Louis dentist advertise sleep dentistry?', a: 'Not in those words. RSMo 332.321.2(14)(i) allows sedation services to be advertised only as deep sedation, general anesthesia or moderate sedation, and only by a dentist who holds the matching Missouri permit or license. Describe the permit holder and the level of sedation offered, and leave out terms like sleep dentistry or twilight sedation.' },
+      { q: 'Can a Missouri dental office advertise a free exam or a set price?', a: 'Yes, with care. A free service is allowed if it is announced with a full disclosure of routine fees, including consultation fees. An announced fee is misleading if it leaves out necessary related services or could be exceeded, though you may announce a maximum fee that includes related services, using up to if you wish.' },
+      { q: 'Does MO HealthNet cover dental care for adults?', a: 'Partly. The state describes comprehensive dental coverage for children, pregnant women, the blind and nursing facility residents, and more limited coverage for other adults. KCUR reported that routine adult exams were added on July 1, 2024, after cleanings, while dentures and crowns were still not covered. Link patients to the state\'s page, since benefits change.' },
+      { q: 'How much does a SaySites website for a St. Louis dental practice cost?', a: 'The Site plan is $15 a month after a 7-day free trial, with hosting included. It covers treatment pages, a new patients page, an insurance page, a team page, office pages, an appointment request form that feeds a Leads list, Dentist structured data and a 95+ speed check. You can also request a free redesign of your current site first.' },
+    ],
+    about: ['Dental practice websites', 'Missouri dental advertising rules', 'Missouri dental specialist licensing', 'MO HealthNet dental', 'St. Louis, Missouri'],
+    published: '2027-01-02',
+    status: 'published',
+  },
   // The pillar guides, one a day after these (lib/articles-pillars).
   ...PILLAR_ARTICLES,
 ]
